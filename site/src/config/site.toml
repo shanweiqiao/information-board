@@ -1,8 +1,8 @@
 [config.site]
-title = "shanweiqiao"
-description = "个人主页与项目。"
-pageTitle = "shanweiqiao"
-pageDescription = "个人主页与项目。"
+title = "单韦乔"
+description = "单韦乔（Weiqiao Shan）的个人主页，记录自然语言处理研究与个人项目。"
+pageTitle = "单韦乔 · Weiqiao Shan"
+pageDescription = "单韦乔（Weiqiao Shan）的学习经历、研究方向、论文和个人项目。"
 url = "https://shanweiqiao.github.io/information-board/"
 repository = "https://github.com/shanweiqiao/information-board"
 footerNote = "使用 Navfolio"
@@ -27,13 +27,13 @@ note = ""
 kicker = ""
 
 [config.profile]
-name = "shanweiqiao"
-handle = "@shanweiqiao"
-role = "个人主页"
-email = ""
+name = "单韦乔"
+handle = "Weiqiao Shan"
+role = "东北大学 · 自然语言处理"
+email = "shanweiqiao96@gmail.com"
 website = "https://shanweiqiao.github.io/information-board/"
 github = "https://github.com/shanweiqiao"
-avatar = "/images/profile.svg"
+avatar = "/images/weiqiao-shan.jpg"
 
 [[config.topNav.links]]
 label = "主页"
@@ -43,16 +43,23 @@ href = "/"
 label = "项目"
 module = "projects"
 
+[[config.topNav.links]]
+label = "关于"
+href = "/about/"
+
 [config.home]
 doing = []
 
 [config.home.quote]
-text = ["项目、文章与公开信息。"]
+text = ["该做的都做好，认真活着。"]
 
 [config.home.intro]
-title = "这里是 shanweiqiao"
-name = "shanweiqiao"
-body = ["这里记录我做的工具和关注的研究。"]
+title = "这里是单韦乔"
+name = "单韦乔"
+body = [
+  "东北大学计算机科学与技术专业硕博连读，方向为自然语言处理。",
+  "我关注机器翻译、语音处理和条件计算，尤其对早退、混合专家和大语言模型的高效推理感兴趣。",
+]
 
 [[config.home.navigation]]
 icon = "compass"
@@ -64,4 +71,16 @@ href = "/projects/ai-watch/"
 label = "GitHub"
 icon = "github"
 tooltip = "https://github.com/shanweiqiao"
+copy = false
+
+[[config.home.links]]
+label = "Google Scholar"
+icon = "book"
+tooltip = "https://scholar.google.com/citations?user=zsXzXD4AAAAJ&hl=zh-CN"
+copy = false
+
+[[config.home.links]]
+label = "电子邮件"
+icon = "mail"
+tooltip = "mailto:shanweiqiao96@gmail.com"
 copy = false

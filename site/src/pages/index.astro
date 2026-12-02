@@ -9,6 +9,23 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const { home, profile, site } = await getSiteConfig();
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const publications = [
+  {
+    title: 'Enhancing Speech Large Language Models with Prompt-Aware Mixture of Audio Encoders',
+    venue: 'EMNLP 2025',
+    url: 'https://aclanthology.org/2025.emnlp-main.974/',
+  },
+  {
+    title: 'Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation',
+    venue: 'Findings of ACL 2025',
+    url: 'https://aclanthology.org/2025.findings-acl.75/',
+  },
+  {
+    title: 'PartialFormer: Modeling Part Instead of Whole for Machine Translation',
+    venue: 'Findings of ACL 2024',
+    url: 'https://aclanthology.org/2024.findings-acl.434/',
+  },
+];
 ---
 
 <BaseLayout title={site.pageTitle} description={site.pageDescription}>
@@ -22,6 +39,17 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         <a href={`${base}/projects/ai-watch/`}>AI 研究与模型动态</a>
         <p>追踪 Codex、Claude Code 的公开额度公告，以及 OpenAI、Anthropic 的科研与模型消息。</p>
       </section>
+      <section class="featured-publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">代表论文</h2>
+        <ul>
+          {publications.map((paper) => (
+            <li>
+              <a href={paper.url} lang="en">{paper.title}</a>
+              <span lang="en">{paper.venue}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
     </Fragment>
     <Fragment slot="navigation"><NavigationCard items={home.navigation} /></Fragment>
     <Fragment slot="connect"><ConnectCard links={home.links} /></Fragment>
@@ -29,8 +57,27 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 </BaseLayout>
 
 <style>
-  .latest-project { border-top: 1px solid var(--border, #dce4db); padding-block: 1.5rem; }
-  .latest-project h2 { font-size: 1rem; margin: 0 0 .75rem; }
+  .latest-project, .featured-publications {
+    border-top: 1px solid var(--paper-line);
+    padding-block: 1.5rem;
+  }
+  .latest-project h2, .featured-publications h2 { font-size: 1rem; margin: 0 0 .75rem; }
   .latest-project a { font-size: 1.14rem; text-underline-offset: .24em; }
   .latest-project p { margin-block: .5rem 0; max-width: 35rem; }
+  .featured-publications ul { list-style: none; padding: 0; margin: 0; }
+  .featured-publications li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: .75rem;
+    align-items: baseline;
+    padding-block: .65rem;
+    border-bottom: 1px solid var(--paper-line);
+    font-size: .95rem;
+    line-height: 1.55;
+  }
+  .featured-publications li a { color: var(--paper-ink); overflow-wrap: anywhere; }
+  .featured-publications li span { color: var(--paper-ink-soft); font-size: .875rem; }
+  @media (max-width: 620px) {
+    .featured-publications li { grid-template-columns: minmax(0, 1fr); gap: .2rem; }
+  }
 </style>
