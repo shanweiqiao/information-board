@@ -318,5 +318,70 @@
       "archive": "https://arxiv.org/list/eess.AS/pastweek?show=1000",
       "zone": "America/New_York"
     }
+  ],
+  "social": [
+    {
+      "id": "wechat-frontier",
+      "name": "人工智能前沿讲习",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIzNjc0MTMwMA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_ee3cbd1da497.xml"
+    },
+    {
+      "id": "wechat-sota",
+      "name": "机器之心SOTA",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzkyMzcwMDIyMQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_b81ad58dc224.xml"
+    },
+    {
+      "id": "wechat-ainlp",
+      "name": "AINLP",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MjM5ODkzMzMwMQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_5034e4edc067.xml"
+    },
+    {
+      "id": "wechat-scir",
+      "name": "哈工大赛尔实验室",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIxMjAzNDY5Mg==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_310660a555a6.xml"
+    },
+    {
+      "id": "wechat-caai",
+      "name": "中国人工智能学会",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MjM5ODIwNjEzNQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_4c61a9d0b449.xml"
+    },
+    {
+      "id": "wechat-jiqizhixin",
+      "name": "机器之心",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzA3MzI4MjgzMw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_dbc0a5474692.xml"
+    },
+    {
+      "id": "wechat-ai-frontline",
+      "name": "AI前线",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzU1NDA4NjU2MA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_b7682654f4a3.xml"
+    },
+    {
+      "id": "xiaohongshu-public",
+      "name": "小红书",
+      "platform": "xiaohongshu",
+      "zone": "Asia/Shanghai",
+      "posts": []
+    }
   ]
 }

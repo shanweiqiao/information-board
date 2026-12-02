@@ -21,10 +21,10 @@ DATA = Path(__file__).resolve().parents[1] / "data"
 WEEK = timedelta(days=7)
 ATOM = "{http://www.w3.org/2005/Atom}"
 TOPICS = {
-    "conditional": r"condition(?:al|ally) (?:comput|execut|rout)|adaptive (?:comput|depth|inference|routing|halting)|dynamic (?:depth|token pruning|layer skipping)|input.dependent (?:comput|depth)|per.token (?:comput|depth)|动态计算|条件计算",
-    "moe": r"\bmoe\b|mixture[\s-]of[\s-]experts?|expert rout|稀疏专家|混合专家|专家路由",
+    "conditional": r"condition(?:al|ally) (?:comput|execut|rout)|adaptive (?:comput|depth|inference|routing|halting)|dynamic (?:depth|token pruning|layer skipping)|input.dependent (?:comput|depth)|per.token (?:comput|depth)|动态计算|条件计算|动态路由",
+    "moe": r"\bmoe\b|mixture[\s-]of[\s-]experts?|expert rout|稀疏专家|混合专家|专家混合|专家路由",
     "early-exit": r"early[\s-]+exit|early[\s-]+terminat|multi[\s-]+exit|layer skipping|selective[\s-]+layer execution|提前退出|早退|动态跳层",
-    "audio": r"audio[-\s](?:language|model|llm|generation|reasoning|understanding|encoder)|(?:speech|spoken)[-\s](?:language|model|llm|recognition|synthesis|generation|reasoning|understanding)|text-to-speech|speech-to-speech|\basr\b|\btts\b|语音识别|语音合成|语音模型|音频模型|音频大模型|语音大模型",
+    "audio": r"audio[-\s](?:language|model|llm|generation|reasoning|understanding|encoder)|(?:speech|spoken)[-\s](?:language|model|llm|recognition|synthesis|generation|reasoning|understanding)|text-to-speech|speech-to-speech|\basr\b|\btts\b|语音识别|语音合成|语音模型|音频模型|音频大模型|语音大模型|大语音模型",
     "loop": r"recurrent[\s-]depth|\b(?:loopmoe|looptitan)\b|\blooped\b|looping transformer|loop(?:ing)?\s+(?:language|model|layers?)|shared[-\s]depth|layer recurrence|recursive (?:language|transformer)|test.time recurrence|循环深度|循环模型|循环计算",
     "llm": r"\bllms?\b|language model|foundation model|large multimodal|vision.language|deep research agent|\bqwen\b|\bdeepseek\b|\b(?:cell)?gemma\b|大模型|语言模型|千问",
     "learning": r"deep learning|neural (?:networks?|architecture)|representation learning|reinforcement learning|\bfinetun|fine.tun|\bdiffusion\b|\btransformers?\b|深度学习|神经网络|强化学习|大模型|语言模型",
@@ -82,7 +82,7 @@ def feed_link(feed, link):
     if not link or not link.strip():
         return ""
     resolved = urlsplit(urljoin(feed, link.strip()))
-    if resolved.scheme == "http" and resolved.hostname == urlsplit(feed).hostname:
+    if resolved.scheme == "http" and resolved.hostname in {urlsplit(feed).hostname, "mp.weixin.qq.com"}:
         resolved = resolved._replace(scheme="https")
     return canonical(resolved.geturl())
 
@@ -228,6 +228,75 @@ def limit_by_topic(items):
     return [item for item in ordered if item["url"] in included]
 
 
+def social_key(url):
+    parts = urlsplit(url)
+    if parts.scheme != "https":
+        return ""
+    if parts.hostname == "mp.weixin.qq.com" and parts.path == "/s":
+        params = dict(parse_qsl(parts.query))
+        keys = ("__biz", "mid", "idx", "sn")
+        if all(params.get(key) for key in keys):
+            return urlencode({key: params[key] for key in keys})
+    if parts.hostname in {"www.xiaohongshu.com", "xiaohongshu.com"}:
+        match = re.fullmatch(r"/(?:explore|discovery/item)/([\da-f]{24})/?", parts.path)
+        if match:
+            return match[1]
+    return ""
+
+
+def excerpt(text):
+    if not text:
+        return ""
+    short = " ".join(text.split()[:22])[:80].rstrip()
+    return short + ("…" if len(text) > len(short) else "")
+
+
+def social_items(source, now):
+    if source["platform"] == "wechat":
+        items = feed_items(source)
+    else:
+        items = ({
+            "title": post["title"], "description": post.get("excerpt", ""),
+            "url": post["url"], "published": date(post.get("publishedAt")),
+        } for post in source.get("posts", []))
+    matches = []
+    for item in items:
+        raw_url = item["url"]
+        if source["platform"] == "wechat":
+            parts = urlsplit(raw_url)
+            params = dict(parse_qsl(parts.query))
+            if parts.hostname != "mp.weixin.qq.com" or params.get("__biz") != source["account"]:
+                continue
+            raw_url = parts._replace(scheme="https").geturl()
+        elif urlsplit(raw_url).hostname not in {"www.xiaohongshu.com", "xiaohongshu.com"}:
+            continue
+        key = social_key(raw_url)
+        if not key or not item["title"] or not within_week(item["published"], now):
+            continue
+        if source["platform"] == "wechat":
+            raw_url = "https://mp.weixin.qq.com/s?" + key
+        description = clean(item.get("description"))
+        tags = matching_topics(item["title"], description)
+        text = item["title"] + " " + description
+        if "audio" in tags and "llm" not in tags and not re.search(r"语音.{0,3}大模型|音频.{0,3}大模型|audio[ -]language model", text, re.I):
+            tags.remove("audio")
+        if re.search(r"同一层再跑|重复应用同一层|LoopTitan", text, re.I) and "loop" not in tags:
+            tags.append("loop")
+        if "early-exit" in tags and "conditional" not in tags:
+            tags.append("conditional")
+        if tags:
+            matches.append({
+                "source": source["id"], "url": raw_url, "title": clean(item["title"]),
+                "publishedAt": stamp(item["published"]), "topics": tags, "excerpt": excerpt(description),
+            })
+    matches.sort(key=lambda item: item["publishedAt"], reverse=True)
+    # Limit new candidates without shortening the lifetime of already collected posts.
+    specialist = {"conditional", "moe", "early-exit", "audio", "loop"}
+    featured = [item for item in matches if specialist.intersection(item["topics"])][:6]
+    selected = {social_key(item["url"]): item for item in featured + matches[:6]}
+    return list(selected.values())
+
+
 def due(source, checks, now, force):
     local_day = now.astimezone(ZoneInfo(source["zone"])).date().isoformat()
     return force or checks.get(source["id"], {}).get("localDay") != local_day
@@ -237,8 +306,11 @@ def update(config, previous, now, force=False):
     catalog = dict(previous.get("catalog", {}))
     sources = [(source, "library") for source in config["library"] if "zone" in source]
     sources += [(source, "stream") for source in config["stream"]]
+    social_sources = config.get("social", [])
+    sources += [(source, "social") for source in social_sources if source.get("feed") or source.get("posts")]
     active = {source["id"] for source, _ in sources}
     paper_sources = {source["id"] for source in config["stream"]}
+    social_source_ids = {source["id"] for source in social_sources}
     checks = {key: value for key, value in previous.get("checks", {}).items() if key in active}
     stream = {
         item["url"]: {**item, "publishedAt": stamp(date(item["publishedAt"]))}
@@ -246,20 +318,28 @@ def update(config, previous, now, force=False):
         if item["source"] in paper_sources and arxiv_paper(item["url"])
         and within_week(date(item["publishedAt"]), now) and within_week(date(item["firstSeenAt"]), now)
     }
+    social = {
+        social_key(item["url"]): item
+        for item in previous.get("social", [])
+        if item["source"] in social_source_ids and social_key(item["url"])
+        and within_week(date(item["firstSeenAt"]), now)
+    }
 
     def collect(task):
         source, section = task
         try:
-            reading = library_items(source) if section == "library" else None
-            updates = stream_items(source, now, force or source["id"] not in checks) if section == "stream" else []
-            return source, reading, updates
+            if section == "library":
+                return source, section, library_items(source)
+            if section == "social":
+                return source, section, social_items(source, now)
+            return source, section, stream_items(source, now, force or source["id"] not in checks)
         except (OSError, ValueError, ElementTree.ParseError) as exc:
             print(f'{source["id"]}: {exc}', flush=True)
-            return source, None, None
+            return source, section, None
 
     tasks = [task for task in sources if due(task[0], checks, now, force)]
     with ThreadPoolExecutor(max_workers=10) as pool:
-        for source, reading, fresh in pool.map(collect, tasks):
+        for source, section, fresh in pool.map(collect, tasks):
             if fresh is None:
                 continue
             sid = source["id"]
@@ -267,23 +347,28 @@ def update(config, previous, now, force=False):
                 "localDay": now.astimezone(ZoneInfo(source["zone"])).date().isoformat(),
                 "checkedAt": stamp(now),
             }
-            if reading:
-                catalog[sid] = reading
-            for item in fresh:
-                seen = stream.get(item["url"])
-                if seen:
-                    item["firstSeenAt"] = seen["firstSeenAt"]
-                    item["topics"] = list(dict.fromkeys(seen["topics"] + item["topics"]))
-                    item["source"] = seen["source"]
-                    item["publishedAt"] = min(seen["publishedAt"], item["publishedAt"])
-                else:
-                    item["firstSeenAt"] = stamp(now)
-                stream[item["url"]] = item
-            print(f"{sid}: {len(reading or [])} library entries, {len(fresh)} matching papers", flush=True)
+            if section == "library":
+                if fresh:
+                    catalog[sid] = fresh
+            else:
+                table = stream if section == "stream" else social
+                for item in fresh:
+                    key = item["url"] if section == "stream" else social_key(item["url"])
+                    seen = table.get(key)
+                    if seen:
+                        item["firstSeenAt"] = seen["firstSeenAt"]
+                        item["topics"] = list(dict.fromkeys(seen["topics"] + item["topics"]))
+                        item["source"] = seen["source"]
+                        item["publishedAt"] = min(seen["publishedAt"], item["publishedAt"])
+                    else:
+                        item["firstSeenAt"] = stamp(now)
+                    table[key] = item
+            print(f"{sid}: {len(fresh)} items", flush=True)
 
     return {
         "catalog": catalog, "checks": checks,
         "stream": limit_by_topic(stream.values()),
+        "social": sorted(social.values(), key=lambda item: item["publishedAt"], reverse=True),
     }
 
 

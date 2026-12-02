@@ -203,6 +203,34 @@
     "arxiv-as": {
       "localDay": "2026-12-02",
       "checkedAt": "2026-12-02T13:08:46Z"
+    },
+    "wechat-frontier": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-02T13:23:30Z"
+    },
+    "wechat-sota": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-02T13:23:30Z"
+    },
+    "wechat-ainlp": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-02T13:23:30Z"
+    },
+    "wechat-scir": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-02T13:23:30Z"
+    },
+    "wechat-caai": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-02T13:23:30Z"
+    },
+    "wechat-jiqizhixin": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-02T13:23:30Z"
+    },
+    "wechat-ai-frontline": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-02T13:23:30Z"
     }
   },
   "stream": [
@@ -801,6 +829,183 @@
         "llm"
       ],
       "firstSeenAt": "2026-12-02T13:07:40Z"
+    }
+  ],
+  "social": [
+    {
+      "source": "wechat-ai-frontline",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247669908&idx=2&sn=8a5db6b5a9834ede83bb14c0282c16a6",
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
+      "publishedAt": "2026-12-02T04:25:33Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "作者 | 王璟尧，阿里云智能集团 / 高级技术专家 编辑 | 宇琪 审核 | Kitty 策划 | AICon 全球人工智能开发与应用大会 大模型能力的快速提升…",
+      "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "wechat-frontier",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619614&idx=1&sn=6d92700156b20892b638be0004eb4551",
+      "title": "Daily Paper | 模型把同一层再跑一遍，真的会带来增益吗？",
+      "publishedAt": "2026-12-01T10:42:03Z",
+      "topics": [
+        "loop"
+      ],
+      "excerpt": "把同一层再跑一遍，听着像不加参数就换来的深度。LoopTitan 把这件事拆开测了。存下来的参数是 1.3B，训练 50 亿 token，优化器用 Muon。整…",
+      "firstSeenAt": "2026-12-02T13:20:54Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651077389&idx=1&sn=4bc632915933b89ae7f119dc644f6e6f",
+      "title": "前阿里字节大模型核心团队出手：百万美元从零训出一线大模型",
+      "publishedAt": "2026-12-01T03:35:09Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "编辑｜Panda2026 年末，海外头部云厂商的算力资本开支已达数千亿美元量级，市场对投入产出的担忧随之升温。而一线基座模型的预训练算力成本动辄数千万乃至上亿美…",
+      "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe",
+      "title": "比DSpark再提速40%！jetspec++让投机解码学会预判与自我修正",
+      "publishedAt": "2026-12-01T03:35:09Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "今年 6 月，DeepSeek 发布了 DSpark。近期，腾讯又发布了 DSpine。投机解码（speculative decoding）的研究正在收敛：并行…",
+      "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "wechat-caai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODIwNjEzNQ%3D%3D&mid=2649933046&idx=1&sn=fbbe6f6b5e4e05634ccb9a441b5a5855",
+      "title": "CCAI2026专题论坛丨数智化转型的核心引擎：智能决策大模型的理论创新与应用实践",
+      "publishedAt": "2026-11-30T12:36:50Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "CCAI20262026年12月5日—6日，由中国人工智能学会主办的2026中国人工智能大会（CCAI）暨全国人工智能学院院长（系主任）年会即将在成都空港国际会…",
+      "firstSeenAt": "2026-12-02T13:20:54Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651077091&idx=2&sn=c7e238b5f0cab22298d3d2f4f9196b44",
+      "title": "线性注意力大「瘦身」！循环状态无损压到6-bit",
+      "publishedAt": "2026-11-30T04:03:06Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "在大模型推理的显存账本里，最为人熟知的两项是权重和 KV Cache。线性注意力（Linear Attention）改写了后者：它把历史信息压缩进一个固定大小的…",
+      "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "wechat-ainlp",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ%3D%3D&mid=2650457821&idx=1&sn=d5c620f921660a0f2ca729db42d4b65c",
+      "title": "24KB 纯汇编系统，开机直接跑 Qwen3-0.6B",
+      "publishedAt": "2026-11-29T12:58:36Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "开发者 Alexey Fateev 最近把 Qwen3-0.6B 装进了一套自己写的操作系统。系统启动后，屏幕上直接出现 asm-llm>，敲一句问题，千问就在…",
+      "firstSeenAt": "2026-12-02T13:20:54Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651076952&idx=3&sn=1e119fcc11a8b03b3a04e9b02d6d5d8f",
+      "title": "新国立开源ForceHarness，让大模型用上机械臂的力",
+      "publishedAt": "2026-11-29T08:34:24Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "在我们日常生活中，需要力的操作是无处不在的。比如拧螺丝、插 U 盘的时候，很多判断靠的不是眼睛，而是手上的感觉，需要通过阻力来感知螺纹的咬合状态和插头的对齐位置…",
+      "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "wechat-frontier",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619591&idx=1&sn=d97c5f2f7b0dcd35114bbca349613005",
+      "title": "完全使用昇腾训练！中国电信发布大模型Xing 4.1 ，编程能力冲入第一梯队！",
+      "publishedAt": "2026-11-29T06:59:38Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "中国电信人工智能科技（北京）把星辰 4.1 预览版放到了 Hugging Face。训练用 8192 张昇腾 910C，框架是 MindSpore。总参数 28…",
+      "firstSeenAt": "2026-12-02T13:20:54Z"
+    },
+    {
+      "source": "wechat-ai-frontline",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247669838&idx=1&sn=f516aee504db77827c580016dbc38f0a",
+      "title": "英伟达暂停向东南亚四国出货服务器；DeepSeek新增增值电信业务；前OpenAI科学家王若宸疑似加盟混元｜AI 周报",
+      "publishedAt": "2026-11-29T05:40:29Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "整理 | 傅宇琪、飞野编辑｜四月英伟达暂停向东南亚四国出货服务器，戴尔、超微电脑已通知买家；DeepSeek 新增增值电信业务；OpenAI 反诉苹果窃密硬件，…",
+      "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "wechat-ai-frontline",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247669799&idx=1&sn=f74c2faf83e97b7446d0e64d792ef9ae",
+      "title": "把 MiniMax H3Image 塞进 1L 盒子：ThinkStation PGX 单机与双机原生 4K 生图实测",
+      "publishedAt": "2026-11-27T09:40:52Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "作者 | 于曦 原生 4K 生图落地桌面，统一内存正在成为这类图像大模型适配本地运行的优选底座。MiniMax H3-Image 开源后热度走高，优势十分突出：…",
+      "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd",
+      "title": "NeurIPS 2026｜基模告别重训！港科大、混元开源Rosetta：终结基模「学新忘旧」",
+      "publishedAt": "2026-11-27T09:00:00Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "训完一版旗舰模型，训下一版时又要从头起训？基模没办法复用，造成资源浪费真让人头大。训好了 VLM 基模，继续训额外的能力比如生图，却发现基模原本的能力退化掉了，…",
+      "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "wechat-caai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODIwNjEzNQ%3D%3D&mid=2649932899&idx=3&sn=ad44b26cee0a075c8e4136b6856f4963",
+      "title": "CCAI2026专题论坛丨由外围防护转向内生原生：构筑大模型安全可信生态",
+      "publishedAt": "2026-11-26T11:34:02Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "CCAI20262026年12月5日—6日，由中国人工智能学会主办的2026中国人工智能大会（CCAI）暨全国人工智能学院院长（系主任）年会即将在成都空港国际会…",
+      "firstSeenAt": "2026-12-02T13:20:54Z"
+    },
+    {
+      "source": "wechat-sota",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzcwMDIyMQ%3D%3D&mid=2247504201&idx=1&sn=e41de2641a10e2a462cd37f522165e0d",
+      "title": "Lucebox发布Inkling 2 Mini Fast量化版本，CompilerKV开源长上下文KV缓存压缩方案",
+      "publishedAt": "2026-11-26T11:13:30Z",
+      "topics": [
+        "moe"
+      ],
+      "excerpt": "11 月 26 日，今天值得关注的项目覆盖模型推理、电商理解、多模态检索和视觉生成：Lucebox 为循环式 MoE 模型提供优化量化版本，腾讯开放面向电商与证…",
+      "firstSeenAt": "2026-12-02T13:20:54Z"
+    },
+    {
+      "source": "wechat-frontier",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619566&idx=1&sn=6f5b4d5301390638efb8894b7fb9fbe3",
+      "title": "Yandex也干了？「从头训练」的大模型AliceAI正式开源，数学能力领先一众更大强基座！",
+      "publishedAt": "2026-11-26T09:57:11Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "Yandex 把 AliceAI-Foundation-80B-A3B-Base 放上了 Hugging Face，Apache 2.0，从头训，而不是从某个开…",
+      "firstSeenAt": "2026-12-02T13:20:54Z"
     }
   ]
 }
