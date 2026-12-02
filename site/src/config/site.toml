@@ -1,0 +1,67 @@
+[config.site]
+title = "shanweiqiao"
+description = "个人主页与项目。"
+pageTitle = "shanweiqiao"
+pageDescription = "个人主页与项目。"
+url = "https://shanweiqiao.github.io/information-board/"
+repository = "https://github.com/shanweiqiao/information-board"
+footerNote = "使用 Navfolio"
+
+[config.theme]
+palette = "green-soft"
+lang = "zh-CN"
+
+[config.fonts]
+en = "Maple Mono"
+code = "Monaco"
+zh = "ChillRoundM"
+file = ""
+
+[config.search]
+enabled = false
+
+[config.pages.projects]
+title = "项目"
+subtitle = "个人工具与公开信息整理。"
+note = ""
+kicker = ""
+
+[config.profile]
+name = "shanweiqiao"
+handle = "@shanweiqiao"
+role = "个人主页"
+email = ""
+website = "https://shanweiqiao.github.io/information-board/"
+github = "https://github.com/shanweiqiao"
+avatar = "/images/profile.svg"
+
+[[config.topNav.links]]
+label = "主页"
+href = "/"
+
+[[config.topNav.links]]
+label = "项目"
+module = "projects"
+
+[config.home]
+doing = []
+
+[config.home.quote]
+text = ["项目、文章与公开信息。"]
+
+[config.home.intro]
+title = "这里是 shanweiqiao"
+name = "shanweiqiao"
+body = ["这里记录我做的工具和关注的研究。"]
+
+[[config.home.navigation]]
+icon = "compass"
+title = "AI 研究与模型动态"
+subtitle = "OpenAI 与 Anthropic 的公开动态"
+href = "/projects/ai-watch/"
+
+[[config.home.links]]
+label = "GitHub"
+icon = "github"
+tooltip = "https://github.com/shanweiqiao"
+copy = false

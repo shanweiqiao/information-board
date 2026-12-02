@@ -1,0 +1,117 @@
+---
+import quota from '../../../data/ai-quota.json';
+import news from '../../../data/ai-news.json';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const mark = new Intl.DateTimeFormat('zh-CN', {
+  timeZone: 'Asia/Shanghai', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+});
+const products = [
+  { id: 'codex' as const, name: 'Codex', publisher: 'OpenAI', help: 'https://help.openai.com/en/articles/20001498-how-resets-work-in-codex' },
+  { id: 'claude' as const, name: 'Claude Code', publisher: 'Anthropic', help: 'https://support.claude.com/en/articles/17007452-what-is-a-limit-reset' },
+];
+const providers = [
+  { id: 'openai', name: 'OpenAI', research: 'https://openai.com/news/research/', models: 'https://openai.com/news/rss.xml' },
+  { id: 'anthropic', name: 'Anthropic', research: 'https://www.anthropic.com/research', models: 'https://www.anthropic.com/news/models' },
+];
+const kindLabel = { research: '科研', model: '模型', preview: '模型预告' } as const;
+const allSources = Object.values(news.sources);
+const allItems = (provider: string) => allSources.filter((feed) => feed.provider === provider)
+  .flatMap((feed) => feed.items).sort((a,b) => b.date.localeCompare(a.date));
+const checkedAt = allSources.map((source) => source.checkedAt).filter(Boolean).sort().at(-1);
+const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送重置次数' && ('expiresAt' in item) && Date.parse(String(item.expiresAt)) <= Date.now() ? '赠送重置已过期' : item.tags[0];
+---
+
+<main class="watch" data-ai-watch>
+  <header class="watch-header">
+    <div class="breadcrumb"><a href={`${base}/projects/`}>项目</a><span aria-hidden="true">/</span><span>AI 研究与模型动态</span></div>
+    <h1>额度刷新</h1>
+    <p>Codex 与 Claude Code 的最近一条官方消息。发帖时间采用北京时间。</p>
+  </header>
+
+  <section class="quota-grid" aria-label="官方额度消息">
+    {products.map((product) => {
+      const item = quota[product.id][0];
+      return (
+        <article class="quota-card" data-quota={product.id}>
+          <div class="quota-title"><h2>{product.name}</h2><span class="issuer">{product.publisher}</span></div>
+          <div data-quota-content>
+            {item ? <div class="notice" data-id={item.id}>
+              <div class="quota-meta"><span class="pill">{title(item)}</span>{item.tags.slice(1).map((tag) => <span class="pill">{tag}</span>)}<time datetime={item.at}>{mark.format(new Date(item.at))}</time></div>
+              <p>{item.summary}</p>
+              <a href={item.url}>查看官方 X 原帖</a>
+            </div> : <p>暂未收录已核验的公开公告。</p>}
+          </div>
+          <a class="help-link" href={product.help}>官方重置规则</a>
+        </article>
+      );
+    })}
+  </section>
+  <p class="quiet quota-note">页面打开时约每分钟检查一次官方额度消息。公开公告的适用计划与个人使用窗口以原帖和账户为准。</p>
+
+  <section aria-labelledby="research-heading" class="research">
+    <div class="research-header">
+      <div><h2 id="research-heading">研究与模型动态</h2><p class="quiet">按来源当地午夜刷新 · 美国太平洋时间</p></div>
+      {checkedAt && <time class="quiet" data-news-checked datetime={checkedAt}>最近核验 {mark.format(new Date(checkedAt))}（北京时间）</time>}
+    </div>
+    <div class="filters" aria-label="消息分类" role="group" hidden data-filter-group>
+      <button type="button" aria-pressed="true" data-filter="all">全部</button>
+      <button type="button" aria-pressed="false" data-filter="research">科研</button>
+      <button type="button" aria-pressed="false" data-filter="model">模型与预告</button>
+    </div>
+    <div class="news-grid">
+      {providers.map((provider) => (
+        <section class="provider" data-provider={provider.id} aria-label={provider.name}>
+          <h3>{provider.name}</h3>
+          <ul data-news-list>
+            {allItems(provider.id).map((item) => (
+              <li data-kind={item.kind}>
+                <div class="row-meta"><time datetime={item.date}>{item.date}</time><span>{kindLabel[item.kind as keyof typeof kindLabel]}</span></div>
+                <a href={item.url}>{item.title}</a>
+              </li>
+            ))}
+          </ul>
+          <p data-empty hidden class="quiet">暂无此分类的官方消息。</p>
+          <div class="official-links"><a href={provider.research}>官方研究</a><a href={provider.models}>{provider.id === 'openai' ? '官方新闻 RSS' : '官方模型公告'}</a></div>
+        </section>
+      ))}
+    </div>
+  </section>
+</main>
+<script is:inline id="quota-seed" type="application/json" set:html={JSON.stringify(quota).replace(/</g, '\\u003c')} />
+<script is:inline type="module" src={`${base}/live/ai-watch.mjs`}></script>
+
+<style is:global>
+  .watch { --watch-line: color-mix(in srgb, currentColor 17%, transparent); --watch-subtle: color-mix(in srgb, currentColor 7%, transparent); width: min(100%, 1160px); margin-inline: auto; padding: 112px clamp(16px, 4vw, 38px) 70px; font-family: var(--font-ui, system-ui, sans-serif); }
+  .watch [hidden] { display: none !important; }
+  .watch h1,.watch h2,.watch h3,.watch p { margin: 0; }
+  .watch h1 { font-size: clamp(2rem, 6vw, 3.05rem); line-height: 1.15; letter-spacing: -.045em; }
+  .watch h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); line-height: 1.3; }
+  .watch-header > p { margin-top: .55rem; opacity: .78; }
+  .watch a { text-underline-offset: .24em; overflow-wrap: anywhere; }
+  .breadcrumb,.quota-meta,.official-links,.filters,.row-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+  .breadcrumb { margin-bottom: .85rem; font-size: .875rem; }
+  .quota-grid,.news-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .quota-grid { margin-top: 1.15rem; }
+  .quota-card { border: 1px solid var(--watch-line); border-radius: 14px; padding: 1.1rem 1.2rem; background: var(--watch-subtle); display: flex; flex-direction: column; gap: .6rem; }
+  .quota-title { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .65rem; }
+  .quota-card p { margin-block: .6rem; line-height: 1.6; }
+  .quota-meta,.issuer,.help-link,.quiet,.row-meta,.official-links { font-size: .875rem; }
+  .pill { border-radius: 7px; padding: .09rem .4rem; font-weight: 550; background: var(--watch-subtle); }
+  .watch .quiet,.issuer,.quota-meta time,.row-meta { opacity: .76; }
+  .watch .quota-note { margin-top: .65rem; }
+  .research { margin-top: 2.35rem; }
+  .research-header { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: .55rem; margin-bottom: .9rem; }
+  .research-header p { margin-top: .3rem; }
+  .filters { margin-bottom: .8rem; }
+  .filters button { border: 1px solid var(--watch-line); border-radius: 8px; padding: .32rem .72rem; font: inherit; cursor: pointer; background: transparent; color: inherit; }
+  .filters button[aria-pressed="true"] { background: var(--watch-subtle); font-weight: 600; }
+  .provider { min-width: 0; }
+  .provider h3 { padding-bottom: .55rem; border-bottom: 1px solid var(--watch-line); font-size: 1.18rem; }
+  .provider ul { list-style: none; padding: 0; margin: 0; }
+  .provider li { border-bottom: 1px solid var(--watch-line); padding: .67rem 0; }
+  .provider li a { font-weight: 500; }
+  .official-links { padding-top: .65rem; }
+  .provider [data-empty] { padding-block: .7rem; }
+  @media (max-width: 650px) { .watch { padding-top: 94px; } .quota-grid,.news-grid { grid-template-columns: minmax(0, 1fr); } .news-grid { gap: 1.6rem; } }
+</style>

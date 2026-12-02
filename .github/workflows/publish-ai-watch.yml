@@ -1,0 +1,113 @@
+name: Publish & refresh AI Watch
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'scripts/update_ai_*'
+      - 'data/ai-*.json'
+      - '.github/workflows/publish-ai-watch.yml'
+  schedule:
+    - cron: '2-57/5 * * * *'
+    - cron: '0 0 * * *'
+      timezone: 'America/Los_Angeles'
+  workflow_dispatch:
+
+concurrency:
+  group: information-board-pages
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      publish: ${{ steps.snapshot.outputs.publish }}
+      revision: ${{ steps.snapshot.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v6
+        if: github.event_name != 'schedule' || github.event.schedule == '0 0 * * *'
+        with:
+          python-version: '3.12'
+      - name: Refresh verified quota
+        run: node scripts/update_ai_quota.mjs
+      - name: Update research & model news at Pacific midnight
+        if: github.event_name != 'schedule' || github.event.schedule == '0 0 * * *'
+        run: |
+          python -m pip install --disable-pip-version-check beautifulsoup4==4.13.5
+          python scripts/update_ai_news.py
+      - name: Save latest verified snapshots
+        id: snapshot
+        env:
+          EVENT_TYPE: ${{ github.event_name }}
+        run: |
+          publish=false
+          git add -- data/ai-news.json data/ai-quota.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m 'Refresh official AI notices'
+            git push origin HEAD:main
+            publish=true
+          fi
+          if [[ "$EVENT_TYPE" != schedule ]]; then
+            publish=true
+          fi
+          printf 'publish=%s\n' "$publish" >> "$GITHUB_OUTPUT"
+          printf 'revision=%s\n' "$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: refresh
+    if: needs.refresh.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.refresh.outputs.revision }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.3.4'
+      - name: Install pinned Navfolio dependencies
+        working-directory: site
+        run: bun install --frozen-lockfile --ignore-scripts
+      - name: Build Navfolio site
+        working-directory: site
+        env:
+          ASTRO_TELEMETRY_DISABLED: '1'
+          SITE_URL: https://shanweiqiao.github.io/information-board
+          SITE_BASE: /information-board
+        run: node node_modules/.bin/astro build
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Publish to Pages
+        id: pages
+        uses: actions/deploy-pages@v4

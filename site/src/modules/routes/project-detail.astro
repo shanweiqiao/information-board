@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from 'astro:content';
+import BlogArticle from '../../layouts/BlogArticle.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AiWatch from '../../components/AiWatch.astro';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects', ({ id, data }) => id !== 'index' && !data.draft);
+  return projects.map((project) => ({ params: { slug: project.id }, props: project }));
+}
+
+const project = Astro.props;
+const aiWatch = project.id === 'ai-watch';
+const { Content, headings } = await render(project);
+---
+
+{aiWatch ? (
+  <BaseLayout title={project.data.title} description={project.data.description}><AiWatch /></BaseLayout>
+) : (
+  <BlogArticle post={project} headings={headings} sidebar={{ enable: false, ...project.data.sidebar }}>
+    <Content />
+  </BlogArticle>
+)}
