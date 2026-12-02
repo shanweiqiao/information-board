@@ -13,9 +13,9 @@ lang = "zh-CN"
 
 [config.fonts]
 en = "Maple Mono"
-code = "Monaco"
-zh = "ChillRoundM"
-file = ""
+code = "Menlo"
+zh = "Board Rounded UI"
+file = "/fonts/board-rounded-ui.woff2"
 
 [config.search]
 enabled = false

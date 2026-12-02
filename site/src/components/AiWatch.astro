@@ -23,10 +23,15 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
 ---
 
 <main class="watch" data-ai-watch>
-  <header class="watch-header">
-    <div class="breadcrumb"><a href={`${base}/projects/`}>项目</a><span aria-hidden="true">/</span><span>AI 研究与模型动态</span></div>
-    <h1>额度刷新</h1>
-    <p>Codex 与 Claude Code 的最近一条官方消息。发帖时间采用北京时间。</p>
+  <header class="watch-header archive-header-shared">
+    <div class="archive-header-main">
+      <nav class="breadcrumb archive-kicker" aria-label="当前位置"><a href={`${base}/projects/`}>项目</a><span aria-hidden="true">/</span><span>AI 研究与模型动态</span></nav>
+      <h1 class="archive-title">额度刷新</h1>
+    </div>
+    <div class="archive-copy">
+      <p class="archive-subtitle">Codex 与 Claude Code 的官方额度消息</p>
+      <p class="archive-note">发帖时间采用北京时间。</p>
+    </div>
   </header>
 
   <section class="quota-grid" aria-label="官方额度消息">
@@ -82,36 +87,96 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
 <script is:inline type="module" src={`${base}/live/ai-watch.mjs`}></script>
 
 <style is:global>
-  .watch { --watch-line: color-mix(in srgb, currentColor 17%, transparent); --watch-subtle: color-mix(in srgb, currentColor 7%, transparent); width: min(100%, 1160px); margin-inline: auto; padding: 112px clamp(16px, 4vw, 38px) 70px; font-family: var(--font-ui, system-ui, sans-serif); }
+  .watch {
+    width: min(100%, var(--layout-shell-width));
+    margin-inline: auto;
+    padding: var(--layout-page-top) var(--layout-page-gutter) var(--layout-page-bottom);
+    color: var(--paper-ink);
+    font-family: var(--font-body);
+    font-size: 1rem;
+  }
+
   .watch [hidden] { display: none !important; }
-  .watch h1,.watch h2,.watch h3,.watch p { margin: 0; }
-  .watch h1 { font-size: clamp(2rem, 6vw, 3.05rem); line-height: 1.15; letter-spacing: -.045em; }
-  .watch h2 { font-size: clamp(1.25rem, 3vw, 1.55rem); line-height: 1.3; }
-  .watch-header > p { margin-top: .55rem; opacity: .78; }
   .watch a { text-underline-offset: .24em; overflow-wrap: anywhere; }
-  .breadcrumb,.quota-meta,.official-links,.filters,.row-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
-  .breadcrumb { margin-bottom: .85rem; font-size: .875rem; }
-  .quota-grid,.news-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-  .quota-grid { margin-top: 1.15rem; }
-  .quota-card { border: 1px solid var(--watch-line); border-radius: 14px; padding: 1.1rem 1.2rem; background: var(--watch-subtle); display: flex; flex-direction: column; gap: .6rem; }
-  .quota-title { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .65rem; }
-  .quota-card p { margin-block: .6rem; line-height: 1.6; }
-  .quota-meta,.issuer,.help-link,.quiet,.row-meta,.official-links { font-size: .875rem; }
-  .pill { border-radius: 7px; padding: .09rem .4rem; font-weight: 550; background: var(--watch-subtle); }
-  .watch .quiet,.issuer,.quota-meta time,.row-meta { opacity: .76; }
-  .watch .quota-note { margin-top: .65rem; }
-  .research { margin-top: 2.35rem; }
-  .research-header { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: .55rem; margin-bottom: .9rem; }
-  .research-header p { margin-top: .3rem; }
-  .filters { margin-bottom: .8rem; }
-  .filters button { border: 1px solid var(--watch-line); border-radius: 8px; padding: .32rem .72rem; font: inherit; cursor: pointer; background: transparent; color: inherit; }
-  .filters button[aria-pressed="true"] { background: var(--watch-subtle); font-weight: 600; }
+  .watch h2, .watch h3 { margin: 0; }
+  .watch-header { margin-block: 0 clamp(1.5rem, 3vw, 2.35rem); }
+  .watch-header .archive-copy { align-self: center; }
+
+  .breadcrumb, .quota-meta, .official-links, .filters, .row-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .6rem;
+  }
+  .breadcrumb a { color: inherit; }
+
+  .quota-grid, .news-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(.95rem, 2.2vw, 1.65rem);
+  }
+  .quota-card {
+    display: flex;
+    flex-direction: column;
+    gap: .65rem;
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid var(--paper-line);
+    border-radius: 8px;
+    background: linear-gradient(180deg, var(--paper-card-wash-top), var(--paper-card-wash-bottom));
+  }
+  .quota-title { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; flex-wrap: wrap; }
+  .quota-title h2 { font-family: var(--font-page-heading); font-size: 1.32rem; line-height: 1.35; }
+  .quota-card p { margin: .55rem 0; font-family: var(--font-article); line-height: 1.78; }
+  .notice > a, .help-link, .official-links a { color: var(--paper-accent); }
+  .help-link { align-self: flex-start; }
+  .quota-meta, .issuer, .help-link, .quiet, .row-meta, .official-links { font-size: .875rem; }
+  .watch .quiet, .issuer, .quota-meta time, .row-meta { color: var(--paper-ink-soft); }
+  .pill {
+    padding: .04rem .45rem;
+    border: 1px solid var(--paper-line);
+    border-radius: 999px;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+  }
+  .watch .quota-note { margin: .7rem 0 0; }
+
+  .research { margin-top: clamp(2.25rem, 5vw, 3.5rem); }
+  .research-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: .6rem;
+    margin-bottom: 1rem;
+  }
+  .research-header h2 { font-family: var(--font-page-heading); font-size: 1.52rem; }
+  .research-header p { margin: .28rem 0 0; }
+  .filters { margin-bottom: 1.25rem; }
+  .filters button {
+    padding: .23rem .68rem;
+    border: 1px solid var(--paper-line);
+    border-radius: 6px;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    font: inherit;
+    font-size: .875rem;
+    cursor: pointer;
+  }
+  .filters button:hover, .filters button[aria-pressed="true"] { background: var(--paper-control-hover); }
+  .filters button[aria-pressed="true"] { border-color: var(--paper-line-strong); color: var(--paper-accent); }
+
   .provider { min-width: 0; }
-  .provider h3 { padding-bottom: .55rem; border-bottom: 1px solid var(--watch-line); font-size: 1.18rem; }
+  .provider h3 { padding-bottom: .5rem; border-bottom: 1px solid var(--paper-line); font: 600 1.15rem var(--font-page-heading); }
   .provider ul { list-style: none; padding: 0; margin: 0; }
-  .provider li { border-bottom: 1px solid var(--watch-line); padding: .67rem 0; }
-  .provider li a { font-weight: 500; }
+  .provider li { padding: .65rem 0; border-bottom: 1px solid var(--paper-line); }
+  .provider li a { color: var(--paper-ink); text-decoration: none; }
+  .provider li a:hover, .provider li a:focus-visible { color: var(--paper-accent); text-decoration: underline; }
   .official-links { padding-top: .65rem; }
-  .provider [data-empty] { padding-block: .7rem; }
-  @media (max-width: 650px) { .watch { padding-top: 94px; } .quota-grid,.news-grid { grid-template-columns: minmax(0, 1fr); } .news-grid { gap: 1.6rem; } }
+  .provider [data-empty] { padding-block: .65rem; }
+
+  @media (max-width: 650px) {
+    .quota-grid, .news-grid { grid-template-columns: minmax(0, 1fr); }
+    .news-grid { gap: 1.6rem; }
+  }
 </style>
