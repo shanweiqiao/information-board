@@ -66,6 +66,12 @@ const resolvedBase =
 export default defineConfig({
   site: resolvedSite,
   base: resolvedBase,
+  redirects: {
+    '/projects/ai-watch': {
+      destination: `${resolvedBase.replace(/\/$/, '')}/ai-watch/`,
+      status: 302,
+    },
+  },
   markdown: {
     remarkPlugins: astroPluginConfig.remarkPlugins,
     rehypePlugins: astroPluginConfig.rehypePlugins,

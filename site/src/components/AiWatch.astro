@@ -25,7 +25,7 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
 <main class="watch" data-ai-watch>
   <header class="watch-header archive-header-shared">
     <div class="archive-header-main">
-      <nav class="breadcrumb archive-kicker" aria-label="当前位置"><a href={`${base}/projects/`}>项目</a><span aria-hidden="true">/</span><span>AI 研究与模型动态</span></nav>
+      <p class="archive-kicker">AI 研究与模型动态</p>
       <h1 class="archive-title">额度刷新</h1>
     </div>
     <div class="archive-copy">
@@ -102,13 +102,12 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
   .watch-header { margin-block: 0 clamp(1.5rem, 3vw, 2.35rem); }
   .watch-header .archive-copy { align-self: center; }
 
-  .breadcrumb, .quota-meta, .official-links, .filters, .row-meta {
+  .quota-meta, .official-links, .filters, .row-meta {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: .6rem;
   }
-  .breadcrumb a { color: inherit; }
 
   .quota-grid, .news-grid {
     display: grid;

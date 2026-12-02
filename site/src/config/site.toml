@@ -44,6 +44,10 @@ label = "项目"
 module = "projects"
 
 [[config.topNav.links]]
+label = "AI 研究与模型动态"
+href = "/ai-watch/"
+
+[[config.topNav.links]]
 label = "关于"
 href = "/about/"
 
@@ -65,7 +69,7 @@ body = [
 icon = "compass"
 title = "AI 研究与模型动态"
 subtitle = "OpenAI 与 Anthropic 的公开动态"
-href = "/projects/ai-watch/"
+href = "/ai-watch/"
 
 [[config.home.links]]
 label = "GitHub"
