@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="%%DESCRIPTION%%">
+  <title>%%TITLE%%</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101418;
+      --panel: #171f24;
+      --border: #303d44;
+      --text: #ebf4f7;
+      --muted: #a9bbc4;
+      --accent: #9ce5c6;
+      --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      font: 100%/1.55 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--text); background: var(--bg); }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    button { font: inherit; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--border); }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; min-height: 4.25rem; padding-block: .65rem; }
+    .brand { display: inline-flex; gap: .7rem; align-items: center; font-weight: 650; }
+    .brand::before { content: ""; width: .8rem; height: .8rem; border: 2px solid var(--accent); border-radius: 3px; transform: rotate(45deg); }
+    .top nav { display: flex; gap: .55rem; flex-wrap: wrap; font-size: .92rem; }
+    main { padding-block: clamp(2rem, 5vw, 4.5rem) 2rem; }
+    .hero { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 1.5rem 3rem; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(2.1rem, 6vw, 4rem); letter-spacing: -.05em; line-height: 1.12; }
+    .intro p { margin-top: .85rem; color: var(--muted); }
+    .featured { border: 1px solid #3f685e; border-radius: 1rem; padding: 1.35rem; background: linear-gradient(120deg, #1c302d, var(--panel) 82%); }
+    .feature-meta { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-bottom: .65rem; }
+    .feature-title { color: var(--accent); font-size: .9rem; font-weight: 650; }
+    .feature-date, .entry-time { color: var(--muted); font-family: var(--mono); font-size: .875rem; }
+    .featured h2 { font-size: 1.4rem; }
+    .featured p { margin-top: .3rem; color: var(--muted); overflow-wrap: anywhere; }
+    .source-link { display: inline-block; margin-top: .8rem; }
+    .warning { margin-top: 1.5rem; color: #ffd49c; padding: .8rem 1rem; background: #322919; border-radius: .65rem; }
+    .feed { margin-top: clamp(2rem, 6vw, 4rem); }
+    .feed-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+    .feed-head p { color: var(--muted); font-size: .875rem; text-align: right; }
+    .filters { display: flex; flex-wrap: wrap; gap: .45rem; margin-block: .85rem 1.05rem; }
+    .filters[hidden], [hidden] { display: none !important; }
+    .filters button { background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: .55rem; padding: .42rem .85rem; cursor: pointer; }
+    .filters button:hover { border-color: var(--accent); }
+    .filters button[aria-pressed="true"] { color: var(--bg); background: var(--accent); border-color: var(--accent); font-weight: 650; }
+    .entries { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
+    .entry { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1rem; padding: 1.05rem 0; border-bottom: 1px solid var(--border); }
+    .entry-time { padding-top: .18rem; }
+    .entry-meta { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin-bottom: .4rem; color: var(--muted); font-size: .875rem; }
+    .chip { border-radius: .35rem; background: #26353c; padding: .06rem .45rem; color: #d5e4ea; }
+    [data-kind="quota"] .chip { background: #223d34; color: var(--accent); }
+    [data-kind="release"] .chip { background: #27344f; color: #cbd9ff; }
+    .entry h3 { font-size: 1.075rem; }
+    .entry h3 a { color: var(--text); text-decoration: none; overflow-wrap: anywhere; }
+    .entry h3 a:hover { color: var(--accent); text-decoration: underline; }
+    .entry article p { margin-top: .25rem; color: var(--muted); overflow-wrap: anywhere; }
+    .empty { color: var(--muted); padding-block: 1rem; }
+    footer { border-top: 1px solid var(--border); }
+    footer .wrap { padding-block: 1.25rem; color: var(--muted); font-size: .875rem; }
+    @media (max-width: 46rem) { .hero { grid-template-columns: 1fr; } }
+    @media (max-width: 34rem) { .entry { grid-template-columns: 1fr; gap: .35rem; } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap top">
+    <span class="brand">公开来源</span>
+    <nav aria-label="相关链接">%%LINKS%%</nav>
+  </div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="intro">
+        <h1 id="page-title">%%TITLE%%</h1>
+        <p>%%DESCRIPTION%%</p>
+      </div>
+      <section class="featured" aria-label="最新额度消息">
+        %%FEATURED%%
+      </section>
+    </section>
+    %%WARNINGS%%
+    <section class="feed" aria-labelledby="feed-title">
+      <div class="feed-head"><h2 id="feed-title">动态记录</h2><p>北京时间 UTC+8</p></div>
+      <div class="filters" role="group" aria-label="筛选动态" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        %%FILTERS%%
+      </div>
+      <ol class="entries" aria-label="按时间倒序排列的动态">
+        %%ENTRIES%%
+      </ol>
+      <p class="empty" role="status" hidden>暂无此类动态。</p>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    %%CREDITS%%
+  </div></footer>
+  <script>
+    const filters = document.querySelector('.filters');
+    const buttons = filters.querySelectorAll('button');
+    const entries = document.querySelectorAll('.entry');
+    const empty = document.querySelector('.empty');
+
+    filters.hidden = false;
+    empty.hidden = entries.length > 0;
+    filters.addEventListener('click', event => {
+      const button = event.target.closest('button[data-filter]');
+      if (!button) return;
+
+      const selected = button.dataset.filter;
+      buttons.forEach(option => option.setAttribute('aria-pressed', String(option === button)));
+      let visible = 0;
+      entries.forEach(entry => {
+        entry.hidden = selected !== 'all' && entry.dataset.kind !== selected;
+        if (!entry.hidden) visible += 1;
+      });
+      empty.hidden = visible > 0;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "title": "信息看板",
+  "description": "浏览来自不同公开来源的最新消息。",
+  "featured_category": "quota",
+  "links": [
+    {"label": "我的 Codex 用量", "url": "https://chatgpt.com/codex/settings/usage"},
+    {"label": "OpenAI 额度重置规则", "url": "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex"}
+  ],
+  "categories": [
+    {"id": "quota", "label": "额度公告"},
+    {"id": "status", "label": "服务状态"},
+    {"id": "release", "label": "版本发布"}
+  ],
+  "sources": [
+    {
+      "id": "reset",
+      "label": "Tibo · X",
+      "category": "quota",
+      "type": "codex_reset",
+      "url": "https://codex-reset.com/api/feed",
+      "credit": {"label": "Codex Reset 公开数据", "url": "https://codex-reset.com/"}
+    },
+    {
+      "id": "incident",
+      "label": "OpenAI Status",
+      "category": "status",
+      "type": "openai_status",
+      "url": "https://status.openai.com/api/v2/incidents.json"
+    },
+    {
+      "id": "release",
+      "label": "OpenAI · GitHub",
+      "category": "release",
+      "type": "atom",
+      "url": "https://github.com/openai/codex/releases.atom",
+      "filter": {"field": "url", "pattern": "/releases/tag/rust-v[0-9]+\\.[0-9]+\\.[0-9]+$"},
+      "title_prefix": "Codex CLI ",
+      "show_summary": false
+    }
+  ]
+}
