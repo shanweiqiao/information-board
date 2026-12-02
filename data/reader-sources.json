@@ -1,0 +1,269 @@
+{
+  "library": [
+    {
+      "id": "spaces",
+      "name": "科学空间 · 苏剑林",
+      "category": "learning",
+      "description": "深度学习、模型架构与数学推导",
+      "url": "https://spaces.ac.cn/",
+      "feed": "https://spaces.ac.cn/feed/",
+      "zone": "Asia/Shanghai",
+      "channel": "作者博客"
+    },
+    {
+      "id": "lil-log",
+      "name": "Lil’Log · Lilian Weng",
+      "category": "learning",
+      "description": "大语言模型、强化学习与 AI 安全综述",
+      "url": "https://lilianweng.github.io/",
+      "feed": "https://lilianweng.github.io/index.xml",
+      "zone": "America/Los_Angeles",
+      "channel": "作者博客"
+    },
+    {
+      "id": "ahead-of-ai",
+      "name": "Ahead of AI · Sebastian Raschka",
+      "category": "learning",
+      "description": "大模型架构、开源实现与论文解读",
+      "url": "https://magazine.sebastianraschka.com/",
+      "feed": "https://magazine.sebastianraschka.com/feed",
+      "zone": "America/Chicago",
+      "channel": "作者博客"
+    },
+    {
+      "id": "jay-alammar",
+      "name": "Language Models & Co. · Jay Alammar",
+      "category": "learning",
+      "description": "用图解释 Transformer、语言模型与嵌入",
+      "url": "https://newsletter.languagemodels.co/",
+      "feed": "https://newsletter.languagemodels.co/feed",
+      "zone": "America/Toronto"
+    },
+    {
+      "id": "quanta",
+      "name": "Quanta Magazine · 物理栏目",
+      "category": "universe",
+      "description": "基础物理、宇宙学与数学的长篇报道",
+      "url": "https://www.quantamagazine.org/physics/",
+      "feed": "https://www.quantamagazine.org/physics/feed/",
+      "zone": "America/New_York"
+    },
+    {
+      "id": "one-universe",
+      "name": "One Universe at a Time · Brian Koberlein",
+      "category": "universe",
+      "description": "天文学、恒星、星系与宇宙学",
+      "url": "https://briankoberlein.com/",
+      "feed": "https://briankoberlein.com/index.xml",
+      "zone": "America/New_York"
+    },
+    {
+      "id": "dance-magazine",
+      "name": "Dance Magazine",
+      "category": "dance",
+      "description": "舞蹈创作、职业训练与演出报道",
+      "url": "https://dancemagazine.com/",
+      "feed": "https://dancemagazine.com/feed/",
+      "zone": "America/New_York"
+    },
+    {
+      "id": "dance-informa",
+      "name": "Dance Informa",
+      "category": "dance",
+      "description": "澳洲舞蹈行业动态、创作者访谈与演出",
+      "url": "https://dancemagazine.com.au/",
+      "feed": "https://dancemagazine.com.au/feed/",
+      "zone": "Australia/Sydney"
+    },
+    {
+      "id": "ballet-focus",
+      "name": "Ballet Focus",
+      "category": "dance",
+      "description": "芭蕾舞者、经典剧目与演出影像",
+      "url": "https://balletfocus.com/",
+      "feed": "https://balletfocus.com/feed/",
+      "zone": "America/New_York"
+    },
+    {
+      "id": "mofan",
+      "name": "莫烦 Python",
+      "category": "courses",
+      "description": "Python、机器学习与 PyTorch 中文实操",
+      "url": "https://mofanpy.com/",
+      "links": [
+        {
+          "title": "交互式学 Python",
+          "url": "https://mofanpy.com/tutorials/python-basic/interactive-python/"
+        },
+        {
+          "title": "PyTorch 教程",
+          "url": "https://mofanpy.com/tutorials/machine-learning/torch/"
+        },
+        {
+          "title": "自然语言处理教程",
+          "url": "https://mofanpy.com/tutorials/machine-learning/nlp/"
+        }
+      ]
+    },
+    {
+      "id": "hylee",
+      "name": "李宏毅 · 台大课程",
+      "category": "courses",
+      "description": "机器学习、生成式 AI 与深度学习公开课",
+      "url": "https://speech.ee.ntu.edu.tw/~hylee/index.php",
+      "type": "courses",
+      "zone": "Asia/Taipei"
+    }
+  ],
+  "stream": [
+    {
+      "id": "arxiv-cl",
+      "name": "arXiv · 计算语言学",
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "feed": "https://rss.arxiv.org/rss/cs.CL",
+      "archive": "https://arxiv.org/list/cs.CL/pastweek?show=500",
+      "zone": "America/New_York",
+      "channel": "论文原文",
+      "limit": 10
+    },
+    {
+      "id": "arxiv-lg",
+      "name": "arXiv · 机器学习",
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "feed": "https://rss.arxiv.org/rss/cs.LG",
+      "archive": "https://arxiv.org/list/cs.LG/pastweek?show=500",
+      "zone": "America/New_York",
+      "channel": "论文原文",
+      "limit": 8
+    },
+    {
+      "id": "arxiv-sd",
+      "name": "arXiv · 音频与语音",
+      "url": "https://arxiv.org/list/cs.SD/recent",
+      "feed": "https://rss.arxiv.org/rss/cs.SD",
+      "zone": "America/New_York",
+      "channel": "论文原文",
+      "limit": 6
+    },
+    {
+      "id": "bair",
+      "name": "Berkeley AI Research",
+      "url": "https://bair.berkeley.edu/blog/",
+      "feed": "https://bair.berkeley.edu/blog/feed.xml",
+      "zone": "America/Los_Angeles",
+      "channel": "研究团队官网"
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "zone": "Europe/London",
+      "channel": "研究团队官网"
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/blog/",
+      "feed": "https://www.microsoft.com/en-us/research/feed/",
+      "zone": "America/Los_Angeles",
+      "channel": "研究团队官网"
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "feed": "https://huggingface.co/blog/feed.xml",
+      "zone": "America/New_York",
+      "channel": "作者博客"
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/",
+      "feed": "https://simonwillison.net/atom/entries/",
+      "zone": "America/Los_Angeles",
+      "channel": "作者博客"
+    },
+    {
+      "id": "hn",
+      "name": "Hacker News 热门",
+      "url": "https://news.ycombinator.com/",
+      "feed": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "zone": "America/Los_Angeles",
+      "type": "hacker-news",
+      "channel": "热门文章原文"
+    },
+    {
+      "id": "qwen-x",
+      "name": "Qwen",
+      "url": "https://x.com/Alibaba_Qwen",
+      "feed": "https://www.teapawt.net/Alibaba_Qwen/rss",
+      "handle": "Alibaba_Qwen",
+      "zone": "Asia/Shanghai",
+      "type": "x",
+      "channel": "X"
+    },
+    {
+      "id": "deepmind-x",
+      "name": "Google DeepMind",
+      "url": "https://x.com/GoogleDeepMind",
+      "feed": "https://www.teapawt.net/GoogleDeepMind/rss",
+      "handle": "GoogleDeepMind",
+      "zone": "Europe/London",
+      "type": "x",
+      "channel": "X"
+    },
+    {
+      "id": "karpathy-x",
+      "name": "Andrej Karpathy",
+      "url": "https://x.com/karpathy",
+      "feed": "https://www.teapawt.net/karpathy/rss",
+      "handle": "karpathy",
+      "zone": "America/Los_Angeles",
+      "type": "x",
+      "channel": "X"
+    },
+    {
+      "id": "deepseek-x",
+      "name": "DeepSeek",
+      "url": "https://x.com/deepseek_ai",
+      "feed": "https://www.teapawt.net/DeepSeek_AI/rss",
+      "handle": "deepseek_ai",
+      "zone": "Asia/Shanghai",
+      "type": "x",
+      "channel": "X"
+    },
+    {
+      "id": "caai-wechat",
+      "name": "中国人工智能学会",
+      "url": "https://www.caai.cn/",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_4c61a9d0b449.xml",
+      "account": "MjM5ODIwNjEzNQ==",
+      "zone": "Asia/Shanghai",
+      "type": "wechat",
+      "channel": "微信公众号",
+      "limit": 3
+    },
+    {
+      "id": "scir-wechat",
+      "name": "哈工大赛尔实验室",
+      "url": "https://ir.hit.edu.cn/",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_310660a555a6.xml",
+      "account": "MzIxMjAzNDY5Mg==",
+      "zone": "Asia/Shanghai",
+      "type": "wechat",
+      "channel": "微信公众号",
+      "limit": 3
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "url": "https://www.xiaohongshu.com/",
+      "zone": "Asia/Shanghai",
+      "type": "public-posts",
+      "channel": "小红书",
+      "posts": []
+    }
+  ]
+}

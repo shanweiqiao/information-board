@@ -1,0 +1,207 @@
+---
+import config from '../../../data/reader-sources.json';
+import snapshot from '../../../data/reader.json';
+
+type Entry = { url: string; title: string; date?: string };
+type Source = { id: string; name: string; url: string; zone?: string; channel?: string; category?: string;
+  description?: string; links?: Entry[]; type?: string; posts?: unknown[] };
+type Research = { url: string; title: string; source: string; publishedAt: string; firstSeenAt: string; topics: string[] };
+const library: Source[] = config.library;
+const sources: Source[] = [...library.filter((source) => source.channel), ...config.stream];
+const sourceById = new Map(sources.map((source) => [source.id, source]));
+const catalog: Record<string, Entry[]> = snapshot.catalog;
+const checks: Record<string, { checkedAt: string }> = snapshot.checks;
+const categories = [
+  ['learning', '深度学习'], ['universe', '物理与宇宙'],
+  ['dance', '舞蹈'], ['courses', '课程与教程'],
+];
+const topics = [
+  ['learning', '深度学习'], ['llm', '大模型'], ['conditional', '条件计算'],
+  ['moe', 'MoE'], ['early-exit', '早退'], ['audio', '音频大模型'], ['loop', 'Loop 模型'],
+];
+const topicLabel = new Map(topics);
+const dateLabel = (date: string, zone: string) => new Intl.DateTimeFormat('zh-CN', {
+  timeZone: zone, month: 'numeric', day: 'numeric',
+}).format(new Date(date));
+const lastCheck = Object.entries(checks).filter(([id]) => sourceById.has(id))
+  .map(([, status]) => status.checkedAt).sort().at(-1);
+const weekMs = 7 * 24 * 60 * 60 * 1000;
+const updates = (snapshot.stream as Research[]).filter((item) =>
+  sourceById.has(item.source) && Date.parse(item.firstSeenAt) + weekMs > Date.now());
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<main class="reader" data-reader>
+  <header class="archive-header-shared reader-header">
+    <div class="archive-header-main"><h1 class="archive-title">阅读与订阅</h1></div>
+    <div class="archive-copy">
+      <p class="archive-subtitle">常读的博客与课程，最近的研究与发布。</p>
+    </div>
+  </header>
+
+  <section aria-labelledby="reader-library-heading">
+    <div class="section-heading">
+      <div>
+        <h2 id="reader-library-heading">长期书架</h2>
+        <p>收藏持续累加。滚动查看各站最近更新和课程入口。</p>
+      </div>
+      <span class="muted">{library.length} 个收藏</span>
+    </div>
+    <div class="filters" data-catalog-filters role="group" aria-label="收藏分类" hidden>
+      <button type="button" data-value="all" aria-pressed="true">全部</button>
+      {categories.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
+    </div>
+    <div class="bookshelf" data-bookshelf tabindex="0" role="region" aria-labelledby="reader-library-heading">
+      {categories.map(([id, label]) => (
+        <section class="book-group" data-category={id} aria-labelledby={`reader-category-${id}`}>
+          <h3 id={`reader-category-${id}`}>{label}</h3>
+          <div class="book-grid">
+            {library.filter((source) => source.category === id).map((source) => {
+              const entries = catalog[source.id] ?? source.links ?? [];
+              return (
+                <article class="book">
+                  <h4><a href={source.url}>{source.name}</a></h4>
+                  <p>{source.description}</p>
+                  {entries.length ? <ul>
+                    {entries.map((entry) => <li>
+                      {entry.date && <time datetime={entry.date}>{entry.date}</time>}
+                      <a href={entry.url}>{entry.title}</a>
+                    </li>)}
+                  </ul> : <p>访问原站查看内容。</p>}
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      ))}
+    </div>
+  </section>
+
+  <section class="dispatch" aria-labelledby="reader-research-heading">
+    <div class="section-heading">
+      <div>
+        <h2 id="reader-research-heading">一手研究动态</h2>
+        <p>按来源当地午夜刷新。从首次收录起保留 7 天。</p>
+      </div>
+      {lastCheck && <span class="muted">最近检查 <time datetime={lastCheck}>{dateLabel(lastCheck, 'Asia/Shanghai')}</time></span>}
+    </div>
+    <div class="filters" data-topic-filters role="group" aria-label="研究主题" hidden>
+      <button type="button" data-value="all" aria-pressed="true">全部</button>
+      {topics.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
+    </div>
+    <ul class="updates">
+      {updates.map((item, index) => {
+        const source = sourceById.get(item.source)!;
+        return <li data-update data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} hidden={index >= 20}>
+          <div class="update-meta">
+            <time datetime={item.publishedAt}>{dateLabel(item.publishedAt, source.zone!)}</time>
+            <span>{source.name}</span>
+            <span>{source.channel}</span>
+          </div>
+          <a class="update-title" href={item.url}>{item.title}</a>
+          <div class="update-tags" aria-label="主题">
+            {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
+          </div>
+        </li>;
+      })}
+    </ul>
+    <p class="muted" data-no-updates role="status" hidden={updates.length > 0}>近一周暂无此主题的一手动态。</p>
+    <button class="more" type="button" data-more hidden>加载更多</button>
+    <details class="source-notes">
+      <summary>来源与收录方式</summary>
+      <p>论文来自 arXiv，研究与模型更新来自作者博客、实验室官网和经 X 官方嵌入核验的原帖。Hacker News 用于发现热门文章，条目链接到有发布日期的原文。</p>
+      <p>微信公众号通过公开索引跟踪已列出的机构账号。小红书目前通过手动登记的公开原帖链接接入。</p>
+      <ul>
+        {sources.map((source) => <li><a href={source.url}>{source.name}</a><span>{source.channel}</span><span>{source.zone}</span></li>)}
+      </ul>
+    </details>
+  </section>
+</main>
+
+<script is:inline type="module" src={`${base}/live/reader.mjs`}></script>
+
+<style>
+  .reader {
+    width: min(100%, var(--layout-shell-width));
+    margin-inline: auto;
+    padding: var(--layout-page-top) var(--layout-page-gutter) var(--layout-page-bottom);
+    color: var(--paper-ink);
+    font: 1rem var(--font-body);
+  }
+  .reader [hidden] { display: none !important; }
+  .reader a { color: var(--paper-ink); overflow-wrap: anywhere; text-underline-offset: .24em; }
+  .reader a:hover, .reader a:focus-visible { color: var(--paper-accent); text-decoration: underline; }
+  .reader-header { margin-block: 0 clamp(1.5rem, 3vw, 2.35rem); }
+  .reader-header .archive-copy { align-self: center; }
+  .section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .5rem 1rem;
+    margin-block-end: .85rem;
+  }
+  .section-heading h2 { font: 600 1.52rem var(--font-page-heading); margin: 0; }
+  .section-heading p { margin: .28rem 0 0; }
+  .section-heading p, .muted { color: var(--paper-ink-soft); font-size: .875rem; }
+  .filters { display: flex; flex-wrap: wrap; gap: .4rem; margin-block-end: .75rem; }
+  .filters button, .more {
+    padding: .25rem .65rem;
+    border: 1px solid var(--paper-line);
+    border-radius: 6px;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    font: inherit;
+    font-size: .875rem;
+    cursor: pointer;
+  }
+  .filters button:hover, .more:hover, .filters button[aria-pressed="true"] { background: var(--paper-control-hover); }
+  .filters button[aria-pressed="true"] { border-color: var(--paper-line-strong); color: var(--paper-accent); }
+  .bookshelf {
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+    block-size: clamp(21rem, 53vh, 30rem);
+    padding: clamp(.8rem, 2.3vw, 1.2rem);
+    border: 1px solid var(--paper-line);
+    border-radius: 8px;
+    background: var(--paper-card-wash-bottom);
+  }
+  .bookshelf:focus-visible { outline: 2px solid var(--paper-accent); outline-offset: 2px; }
+  .book-group:not([hidden]) ~ .book-group:not([hidden]) { margin-block-start: 1.3rem; }
+  .book-group h3 {
+    margin: 0 0 .55rem;
+    padding-bottom: .38rem;
+    border-bottom: 1px solid var(--paper-line);
+    color: var(--paper-accent);
+    font: 600 .9rem var(--font-page-heading);
+  }
+  .book-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+  .book {
+    min-width: 0;
+    padding: .7rem .75rem;
+    border: 1px solid var(--paper-line);
+    border-radius: 6px;
+    background: linear-gradient(180deg, var(--paper-card-wash-top), var(--paper-card-wash-bottom));
+  }
+  .book h4 { margin: 0; font: 600 1rem var(--font-page-heading); }
+  .book p { margin: .3rem 0; color: var(--paper-ink-soft); font-size: .8rem; }
+  .book ul, .updates, .source-notes ul { margin: 0; padding: 0; list-style: none; }
+  .book li { display: flex; gap: .4rem; align-items: baseline; font-size: .79rem; line-height: 1.5; }
+  .book li + li { margin-block-start: .25rem; }
+  .book time { color: var(--paper-ink-soft); font-size: .7rem; white-space: nowrap; }
+  .dispatch { margin-block-start: clamp(2.25rem, 5vw, 3.5rem); }
+  .updates li { padding-block: .65rem; border-bottom: 1px solid var(--paper-line); }
+  .updates li:first-child { border-top: 1px solid var(--paper-line); }
+  .update-meta, .update-tags { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .55rem; font-size: .78rem; }
+  .update-meta { color: var(--paper-ink-soft); }
+  .update-meta time { min-width: 3.6rem; font-variant-numeric: tabular-nums; }
+  .update-title { display: inline-block; margin: .2rem 0; font-weight: 600; line-height: 1.5; }
+  .update-tags span { color: var(--paper-accent); }
+  .more { margin-top: .9rem; }
+  .source-notes { margin-block-start: 1.3rem; color: var(--paper-ink-soft); font-size: .8rem; }
+  .source-notes summary { cursor: pointer; color: var(--paper-accent); }
+  .source-notes li { display: flex; flex-wrap: wrap; gap: .2rem .6rem; margin-block: .3rem; }
+  @media (max-width: 660px) {
+    .book-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
