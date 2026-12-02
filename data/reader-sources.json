@@ -7,8 +7,7 @@
       "description": "深度学习、模型架构与数学推导",
       "url": "https://spaces.ac.cn/",
       "feed": "https://spaces.ac.cn/feed/",
-      "zone": "Asia/Shanghai",
-      "channel": "作者博客"
+      "zone": "Asia/Shanghai"
     },
     {
       "id": "lil-log",
@@ -17,8 +16,7 @@
       "description": "大语言模型、强化学习与 AI 安全综述",
       "url": "https://lilianweng.github.io/",
       "feed": "https://lilianweng.github.io/index.xml",
-      "zone": "America/Los_Angeles",
-      "channel": "作者博客"
+      "zone": "America/Los_Angeles"
     },
     {
       "id": "ahead-of-ai",
@@ -27,8 +25,7 @@
       "description": "大模型架构、开源实现与论文解读",
       "url": "https://magazine.sebastianraschka.com/",
       "feed": "https://magazine.sebastianraschka.com/feed",
-      "zone": "America/Chicago",
-      "channel": "作者博客"
+      "zone": "America/Chicago"
     },
     {
       "id": "jay-alammar",
@@ -287,152 +284,39 @@
   "stream": [
     {
       "id": "arxiv-cl",
-      "name": "arXiv · 计算语言学",
+      "name": "计算语言学",
+      "subject": "cs.CL",
       "url": "https://arxiv.org/list/cs.CL/recent",
       "feed": "https://rss.arxiv.org/rss/cs.CL",
-      "archive": "https://arxiv.org/list/cs.CL/pastweek?show=500",
-      "zone": "America/New_York",
-      "channel": "论文原文",
-      "limit": 10
+      "archive": "https://arxiv.org/list/cs.CL/pastweek?show=1000",
+      "zone": "America/New_York"
     },
     {
       "id": "arxiv-lg",
-      "name": "arXiv · 机器学习",
+      "name": "机器学习",
+      "subject": "cs.LG",
       "url": "https://arxiv.org/list/cs.LG/recent",
       "feed": "https://rss.arxiv.org/rss/cs.LG",
-      "archive": "https://arxiv.org/list/cs.LG/pastweek?show=500",
-      "zone": "America/New_York",
-      "channel": "论文原文",
-      "limit": 8
+      "archive": "https://arxiv.org/list/cs.LG/pastweek?show=1000",
+      "zone": "America/New_York"
     },
     {
       "id": "arxiv-sd",
-      "name": "arXiv · 音频与语音",
+      "name": "声音计算",
+      "subject": "cs.SD",
       "url": "https://arxiv.org/list/cs.SD/recent",
       "feed": "https://rss.arxiv.org/rss/cs.SD",
-      "zone": "America/New_York",
-      "channel": "论文原文",
-      "limit": 6
+      "archive": "https://arxiv.org/list/cs.SD/pastweek?show=1000",
+      "zone": "America/New_York"
     },
     {
-      "id": "bair",
-      "name": "Berkeley AI Research",
-      "url": "https://bair.berkeley.edu/blog/",
-      "feed": "https://bair.berkeley.edu/blog/feed.xml",
-      "zone": "America/Los_Angeles",
-      "channel": "研究团队官网"
-    },
-    {
-      "id": "deepmind-blog",
-      "name": "Google DeepMind",
-      "url": "https://deepmind.google/blog/",
-      "feed": "https://deepmind.google/blog/rss.xml",
-      "zone": "Europe/London",
-      "channel": "研究团队官网"
-    },
-    {
-      "id": "microsoft-research",
-      "name": "Microsoft Research",
-      "url": "https://www.microsoft.com/en-us/research/blog/",
-      "feed": "https://www.microsoft.com/en-us/research/feed/",
-      "zone": "America/Los_Angeles",
-      "channel": "研究团队官网"
-    },
-    {
-      "id": "huggingface",
-      "name": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog",
-      "feed": "https://huggingface.co/blog/feed.xml",
-      "zone": "America/New_York",
-      "channel": "作者博客"
-    },
-    {
-      "id": "simon-willison",
-      "name": "Simon Willison",
-      "url": "https://simonwillison.net/",
-      "feed": "https://simonwillison.net/atom/entries/",
-      "zone": "America/Los_Angeles",
-      "channel": "作者博客"
-    },
-    {
-      "id": "hn",
-      "name": "Hacker News 热门",
-      "url": "https://news.ycombinator.com/",
-      "feed": "https://hacker-news.firebaseio.com/v0/topstories.json",
-      "zone": "America/Los_Angeles",
-      "type": "hacker-news",
-      "channel": "热门文章原文"
-    },
-    {
-      "id": "qwen-x",
-      "name": "Qwen",
-      "url": "https://x.com/Alibaba_Qwen",
-      "feed": "https://www.teapawt.net/Alibaba_Qwen/rss",
-      "handle": "Alibaba_Qwen",
-      "zone": "Asia/Shanghai",
-      "type": "x",
-      "channel": "X"
-    },
-    {
-      "id": "deepmind-x",
-      "name": "Google DeepMind",
-      "url": "https://x.com/GoogleDeepMind",
-      "feed": "https://www.teapawt.net/GoogleDeepMind/rss",
-      "handle": "GoogleDeepMind",
-      "zone": "Europe/London",
-      "type": "x",
-      "channel": "X"
-    },
-    {
-      "id": "karpathy-x",
-      "name": "Andrej Karpathy",
-      "url": "https://x.com/karpathy",
-      "feed": "https://www.teapawt.net/karpathy/rss",
-      "handle": "karpathy",
-      "zone": "America/Los_Angeles",
-      "type": "x",
-      "channel": "X"
-    },
-    {
-      "id": "deepseek-x",
-      "name": "DeepSeek",
-      "url": "https://x.com/deepseek_ai",
-      "feed": "https://www.teapawt.net/DeepSeek_AI/rss",
-      "handle": "deepseek_ai",
-      "zone": "Asia/Shanghai",
-      "type": "x",
-      "channel": "X"
-    },
-    {
-      "id": "caai-wechat",
-      "name": "中国人工智能学会",
-      "url": "https://www.caai.cn/",
-      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_4c61a9d0b449.xml",
-      "account": "MjM5ODIwNjEzNQ==",
-      "zone": "Asia/Shanghai",
-      "type": "wechat",
-      "channel": "微信公众号",
-      "limit": 3
-    },
-    {
-      "id": "scir-wechat",
-      "name": "哈工大赛尔实验室",
-      "url": "https://ir.hit.edu.cn/",
-      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_310660a555a6.xml",
-      "account": "MzIxMjAzNDY5Mg==",
-      "zone": "Asia/Shanghai",
-      "type": "wechat",
-      "channel": "微信公众号",
-      "limit": 3
-    },
-    {
-      "id": "xiaohongshu",
-      "name": "小红书",
-      "url": "https://www.xiaohongshu.com/",
-      "zone": "Asia/Shanghai",
-      "type": "public-posts",
-      "channel": "小红书",
-      "posts": []
+      "id": "arxiv-as",
+      "name": "音频与语音处理",
+      "subject": "eess.AS",
+      "url": "https://arxiv.org/list/eess.AS/recent",
+      "feed": "https://rss.arxiv.org/rss/eess.AS",
+      "archive": "https://arxiv.org/list/eess.AS/pastweek?show=1000",
+      "zone": "America/New_York"
     }
   ]
 }

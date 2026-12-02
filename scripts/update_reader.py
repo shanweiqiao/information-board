@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
+from itertools import chain
 import json
 from pathlib import Path
 import re
@@ -20,20 +21,17 @@ DATA = Path(__file__).resolve().parents[1] / "data"
 WEEK = timedelta(days=7)
 ATOM = "{http://www.w3.org/2005/Atom}"
 TOPICS = {
-    "conditional": r"conditional (?:comput|rout)|adaptive (?:comput|depth|inference|routing)|dynamic (?:depth|token pruning|layer skipping)|动态计算|条件计算",
+    "conditional": r"condition(?:al|ally) (?:comput|execut|rout)|adaptive (?:comput|depth|inference|routing|halting)|dynamic (?:depth|token pruning|layer skipping)|input.dependent (?:comput|depth)|per.token (?:comput|depth)|动态计算|条件计算",
     "moe": r"\bmoe\b|mixture[\s-]of[\s-]experts?|expert rout|稀疏专家|混合专家|专家路由",
-    "early-exit": r"early[\s-]+exit|layer skipping|提前退出|早退|动态跳层",
+    "early-exit": r"early[\s-]+exit|early[\s-]+terminat|multi[\s-]+exit|layer skipping|selective[\s-]+layer execution|提前退出|早退|动态跳层",
     "audio": r"audio[-\s](?:language|model|llm|generation|reasoning|understanding|encoder)|(?:speech|spoken)[-\s](?:language|model|llm|recognition|synthesis|generation|reasoning|understanding)|text-to-speech|speech-to-speech|\basr\b|\btts\b|语音识别|语音合成|语音模型|音频模型|音频大模型|语音大模型",
-    "loop": r"recurrent[\s-]depth|\b(?:loopmoe|looptitan)\b|\blooped\b|looping transformer|loop(?:ing)?\s+(?:language|model|layers?)|shared[-\s]depth|test.time recurrence|循环深度|循环模型|循环计算",
-    "llm": r"\bllms?\b|language model|foundation model|large multimodal|vision.language|deep research agent|\bqwen\b|\bdeepseek\b|\b(?:cell)?gemma\b|\btransformers?\b|大模型|语言模型|千问",
-    "learning": r"deep learning|neural (?:networks?|architecture)|representation learning|reinforcement learning|\bfinetun|fine.tun|\bdiffusion\b|深度学习|神经网络|强化学习|大模型|语言模型",
+    "loop": r"recurrent[\s-]depth|\b(?:loopmoe|looptitan)\b|\blooped\b|looping transformer|loop(?:ing)?\s+(?:language|model|layers?)|shared[-\s]depth|layer recurrence|recursive (?:language|transformer)|test.time recurrence|循环深度|循环模型|循环计算",
+    "llm": r"\bllms?\b|language model|foundation model|large multimodal|vision.language|deep research agent|\bqwen\b|\bdeepseek\b|\b(?:cell)?gemma\b|大模型|语言模型|千问",
+    "learning": r"deep learning|neural (?:networks?|architecture)|representation learning|reinforcement learning|\bfinetun|fine.tun|\bdiffusion\b|\btransformers?\b|深度学习|神经网络|强化学习|大模型|语言模型",
 }
-ORIGINAL_DOMAINS = {
-    "ai.meta.com", "allenai.org", "anthropic.com", "bair.berkeley.edu",
-    "deepmind.google", "huggingface.co", "lilianweng.github.io",
-    "magazine.sebastianraschka.com", "openai.com", "pytorch.org", "qwen.ai",
-    "research.google", "simonwillison.net", "spaces.ac.cn", "vllm.ai",
-}
+ARXIV_ANNOUNCEMENT = "{http://arxiv.org/schemas/atom}announce_type"
+CORE_TOPICS = {"llm", "learning"}
+TOPIC_LIMIT = 12
 
 
 def clean(value):
@@ -50,10 +48,6 @@ def fetch(url):
         if len(content) > 8_000_000:
             raise ValueError("response exceeds 8 MB")
         return content, response.url
-
-
-def read_json(url):
-    return json.loads(fetch(url)[0])
 
 
 def date(value):
@@ -88,7 +82,7 @@ def feed_link(feed, link):
     if not link or not link.strip():
         return ""
     resolved = urlsplit(urljoin(feed, link.strip()))
-    if resolved.scheme == "http" and resolved.hostname in {urlsplit(feed).hostname, "mp.weixin.qq.com"}:
+    if resolved.scheme == "http" and resolved.hostname == urlsplit(feed).hostname:
         resolved = resolved._replace(scheme="https")
     return canonical(resolved.geturl())
 
@@ -102,7 +96,7 @@ def feed_items(source):
             "url": feed_link(final_url, entry.findtext("link")),
             "published": date(entry.findtext("pubDate") or entry.findtext("{http://purl.org/dc/elements/1.1/}date")),
             "description": entry.findtext("description") or "",
-            "original": entry.findtext("title") or "",
+            "announcement": entry.findtext(ARXIV_ANNOUNCEMENT),
         }
     for entry in root.findall(f"{ATOM}entry"):
         link = next((link.get("href") for link in entry.findall(f"{ATOM}link")
@@ -122,127 +116,6 @@ def within_week(value, now):
 def matching_topics(title, description=""):
     return [term for term, pattern in TOPICS.items()
             if re.search(pattern, title + " " + description, re.IGNORECASE)]
-
-
-def article_date(soup):
-    for key in ("article:published_time", "og:published_time", "datePublished", "DC.date.issued",
-                "citation_publication_date", "citation_date", "pubdate"):
-        meta = soup.find("meta", attrs={"property": key}) or soup.find("meta", attrs={"name": key})
-        if meta and (published := date(meta.get("content"))):
-            return published
-    for script in soup.find_all("script", type="application/ld+json"):
-        match = re.search(r'"datePublished"\s*:\s*"([^"]+)"', script.get_text())
-        if match and (published := date(match[1])):
-            return published
-    time = soup.select_one('time[itemprop="datePublished"][datetime], article time[datetime]')
-    return date(time.get("datetime")) if time else None
-
-
-def hacker_news_items(source, now):
-    def original(story_id):
-        try:
-            story = read_json(f"https://hacker-news.firebaseio.com/v0/item/{story_id}.json")
-            if not story or not story.get("url") or not story.get("title"):
-                return None
-            link = canonical(story["url"])
-            host = urlsplit(link).hostname
-            if not host or host.removeprefix("www.") not in ORIGINAL_DOMAINS:
-                return None
-            if not within_week(datetime.fromtimestamp(story["time"], timezone.utc), now):
-                return None
-            raw, final_url = fetch(link)
-            if (urlsplit(final_url).hostname or "").removeprefix("www.") not in ORIGINAL_DOMAINS:
-                return None
-            soup = BeautifulSoup(raw.decode("utf-8", errors="replace"), "html.parser")
-            headline = soup.find("meta", property="og:title")
-            description = soup.find("meta", property="og:description")
-            return {
-                "title": clean(headline.get("content")) if headline else clean(story["title"]),
-                "url": canonical(final_url), "published": article_date(soup),
-                "description": description.get("content", "") if description else "",
-            }
-        except (ValueError, KeyError, OSError):
-            return None
-
-    with ThreadPoolExecutor(max_workers=12) as pool:
-        return [item for item in pool.map(original, read_json(source["feed"])[:60]) if item]
-
-
-def x_items(source, now):
-    handle = source["handle"]
-    candidates = [item for item in feed_items(source)
-                  if within_week(item["published"], now)
-                  and not item["original"].startswith(("RT @", "R to @"))][:9]
-    verified = []
-    for item in candidates:
-        path = urlsplit(item["url"]).path
-        match = re.fullmatch(fr"/{handle}/status/(\d+)(?:/m)?/?", path, re.IGNORECASE)
-        if not match:
-            continue
-        link = f"https://x.com/{handle}/status/{match[1]}"
-        try:
-            embed = read_json("https://publish.x.com/oembed?" + urlencode({"url": link, "omit_script": "true"}))
-        except (OSError, ValueError):
-            continue
-        author = urlsplit(embed.get("author_url", ""))
-        if (author.hostname not in {"x.com", "twitter.com"} or author.path.strip("/").lower() != handle.lower()
-                or urlsplit(embed.get("url", "")).path.rstrip("/").lower() != urlsplit(link).path.lower()):
-            continue
-        post = BeautifulSoup(embed.get("html", ""), "html.parser").find("p")
-        if not post:
-            continue
-        title = " ".join(post.get_text(" ", strip=True).split())
-        excerpt = " ".join(title.split()[:20])
-        published = datetime.fromtimestamp(((int(match[1]) >> 22) + 1288834974657) / 1000, timezone.utc)
-        # Use the publication day exposed by the index when it agrees with the official post ID.
-        if abs(published - item["published"]) > timedelta(minutes=5):
-            continue
-        verified.append({
-            "title": excerpt[:145].rstrip() + ("…" if len(title) > min(len(excerpt), 145) else ""),
-            "url": link, "published": published, "description": title,
-        })
-    return verified
-
-
-def public_post_items(source, now):
-    for post in source.get("posts", []):
-        # Entries are curated links to author posts, with a date checked against the original.
-        published = date(post.get("publishedAt"))
-        if not within_week(published, now):
-            continue
-        url = canonical(post["url"])
-        platform = urlsplit(source["url"]).hostname
-        if urlsplit(url).hostname != platform:
-            continue
-        try:
-            raw, final_url = fetch(url)
-        except OSError:
-            continue
-        if urlsplit(final_url).hostname != platform:
-            continue
-        soup = BeautifulSoup(raw, "html.parser")
-        meta = soup.find("meta", property="og:title")
-        title = clean(meta.get("content")) if meta else ""
-        if title and clean(post["title"]) in title:
-            yield {"title": clean(post["title"]), "url": url, "published": published}
-
-
-def wechat_items(source, now):
-    for item in feed_items(source):
-        parts = urlsplit(item["url"])
-        params = dict(parse_qsl(parts.query))
-        if (parts.hostname != "mp.weixin.qq.com" or parts.path != "/s"
-                or params.get("__biz") != source["account"] or not within_week(item["published"], now)):
-            continue
-        if not all(params.get(key) for key in ("mid", "idx", "sn")):
-            continue
-        text = item["title"] + " " + clean(item["description"])
-        if re.search(r"转载|来源[：:]|来源于|转自", text):
-            continue
-        item["url"] = "https://mp.weixin.qq.com/s?" + urlencode({
-            key: params[key] for key in ("__biz", "mid", "idx", "sn")
-        })
-        yield item
 
 
 def library_items(source):
@@ -303,44 +176,56 @@ def archive_items(source, now):
         summary = node.find_next_sibling("dd")
         title = summary.select_one(".list-title") if summary else None
         if link and title:
-            headline = title.get_text(" ", strip=True).removeprefix("Title: ")
-            if set(matching_topics(headline)) - {"llm", "learning"}:
-                yield {"title": headline, "url": feed_link(final_url, link["href"]), "published": announced}
+            yield {
+                "title": title.get_text(" ", strip=True).removeprefix("Title: "),
+                "url": feed_link(final_url, link["href"]),
+                "published": announced,
+            }
+
+
+def arxiv_paper(url):
+    link = urlsplit(url)
+    return (link.scheme == "https" and link.hostname == "arxiv.org"
+            and re.fullmatch(r"/abs/\d{4}\.\d{4,5}", link.path) is not None)
 
 
 def stream_items(source, now, include_archive=False):
-    collectors = {
-        "x": x_items, "hacker-news": hacker_news_items, "wechat": wechat_items, "public-posts": public_post_items,
-    }
-    collector = collectors.get(source.get("type"))
-    items = collector(source, now) if collector else feed_items(source)
-    matches = []
-    for item in items:
-        if not item["url"] or not item["title"] or not within_week(item["published"], now):
+    items = list(feed_items(source))
+    archive = archive_items(source, now) if include_archive else ()
+    matches = {}
+    for item in chain(items, archive):
+        if not arxiv_paper(item["url"]) or not item["title"] or not within_week(item["published"], now):
             continue
-        # Include abstracts for specialist tags, without matching only broad background terms.
+        if (item.get("announcement") or "").startswith("replace"):
+            continue
         title_tags = matching_topics(item["title"])
-        more_tags = matching_topics("", clean(item.get("description", "")))
-        tags = list(dict.fromkeys(title_tags + [tag for tag in more_tags if tag not in {"llm", "learning"}]))
-        if source.get("type") == "wechat" and "llm" in more_tags and "llm" not in tags:
-            tags.append("llm")
-        if tags:
-            matches.append({
+        abstract = clean(item.get("description", ""))
+        detail_tags = matching_topics("", abstract)
+        tags = list(dict.fromkeys(title_tags + [tag for tag in detail_tags if tag not in CORE_TOPICS]))
+        if "audio" in tags and not (
+            "llm" in title_tags or "llm" in detail_tags
+            or re.search(r"large[-\s](?:scale )?(?:speech|audio)|audio[\s-]language|spoken[\s-]language model", item["title"], re.I)
+        ):
+            tags.remove("audio")
+        if "early-exit" in tags and "conditional" not in tags:
+            tags.append("conditional")
+        if tags and item["url"] not in matches:
+            matches[item["url"]] = {
                 "url": item["url"], "title": item["title"], "source": source["id"],
                 "publishedAt": stamp(item["published"]), "topics": tags,
-            })
-    specialist = set(TOPICS) - {"llm", "learning"}
-    matches.sort(key=lambda item: (item["publishedAt"], len(specialist.intersection(item["topics"]))), reverse=True)
-    selected = matches[:source.get("limit", 8)]
-    if include_archive and source.get("archive"):
-        present = {item["url"] for item in selected}
-        for item in list(archive_items(source, now))[:12]:
-            if item["url"] not in present:
-                selected.append({
-                    "url": item["url"], "title": item["title"], "source": source["id"],
-                    "publishedAt": stamp(item["published"]), "topics": matching_topics(item["title"]),
-                })
-    return selected
+            }
+    return list(matches.values())
+
+
+def limit_by_topic(items):
+    ordered = sorted(items, key=lambda item: (item["publishedAt"], item["url"]), reverse=True)
+    title_tags = {item["url"]: set(matching_topics(item["title"])) for item in ordered}
+    included = set()
+    for topic in TOPICS:
+        matching = [item for item in ordered if topic in item["topics"]]
+        matching.sort(key=lambda item: (item["publishedAt"], topic in title_tags[item["url"]]), reverse=True)
+        included.update(item["url"] for item in matching[:TOPIC_LIMIT])
+    return [item for item in ordered if item["url"] in included]
 
 
 def due(source, checks, now, force):
@@ -350,30 +235,29 @@ def due(source, checks, now, force):
 
 def update(config, previous, now, force=False):
     catalog = dict(previous.get("catalog", {}))
-    checks = dict(previous.get("checks", {}))
+    sources = [(source, "library") for source in config["library"] if "zone" in source]
+    sources += [(source, "stream") for source in config["stream"]]
+    active = {source["id"] for source, _ in sources}
+    paper_sources = {source["id"] for source in config["stream"]}
+    checks = {key: value for key, value in previous.get("checks", {}).items() if key in active}
     stream = {
         item["url"]: {**item, "publishedAt": stamp(date(item["publishedAt"]))}
-        for item in previous.get("stream", []) if within_week(date(item["firstSeenAt"]), now)
+        for item in previous.get("stream", [])
+        if item["source"] in paper_sources and arxiv_paper(item["url"])
+        and within_week(date(item["publishedAt"]), now) and within_week(date(item["firstSeenAt"]), now)
     }
-    sources = [(source, "library") for source in config["library"] if "zone" in source]
-    sources += [(source, "stream") for source in config["stream"]
-                if source.get("type") != "public-posts" or source.get("posts")]
-    sources += [(source, "stream") for source in config["library"] if "channel" in source]
-    sections = {}
-    for source, section in sources:
-        sections.setdefault(source["id"], (source, []))[1].append(section)
 
     def collect(task):
-        source, purposes = task
+        source, section = task
         try:
-            reading = library_items(source) if "library" in purposes else None
-            updates = stream_items(source, now, force or source["id"] not in checks) if "stream" in purposes else []
+            reading = library_items(source) if section == "library" else None
+            updates = stream_items(source, now, force or source["id"] not in checks) if section == "stream" else []
             return source, reading, updates
         except (OSError, ValueError, ElementTree.ParseError) as exc:
             print(f'{source["id"]}: {exc}', flush=True)
             return source, None, None
 
-    tasks = [task for task in sections.values() if due(task[0], checks, now, force)]
+    tasks = [task for task in sources if due(task[0], checks, now, force)]
     with ThreadPoolExecutor(max_workers=10) as pool:
         for source, reading, fresh in pool.map(collect, tasks):
             if fresh is None:
@@ -390,16 +274,16 @@ def update(config, previous, now, force=False):
                 if seen:
                     item["firstSeenAt"] = seen["firstSeenAt"]
                     item["topics"] = list(dict.fromkeys(seen["topics"] + item["topics"]))
-                    if seen["source"] == "hn":
-                        item["source"] = seen["source"]
+                    item["source"] = seen["source"]
+                    item["publishedAt"] = min(seen["publishedAt"], item["publishedAt"])
                 else:
                     item["firstSeenAt"] = stamp(now)
                 stream[item["url"]] = item
-            print(f"{sid}: {len(reading or [])} library entries, {len(fresh)} updates", flush=True)
+            print(f"{sid}: {len(reading or [])} library entries, {len(fresh)} matching papers", flush=True)
 
     return {
         "catalog": catalog, "checks": checks,
-        "stream": sorted(stream.values(), key=lambda item: (item["publishedAt"], item["url"]), reverse=True),
+        "stream": limit_by_topic(stream.values()),
     }
 
 

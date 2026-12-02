@@ -3,11 +3,10 @@ import config from '../../../data/reader-sources.json';
 import snapshot from '../../../data/reader.json';
 
 type Entry = { url: string; title: string; date?: string };
-type Source = { id: string; name: string; url: string; zone?: string; channel?: string; category?: string;
-  description?: string; links?: Entry[]; type?: string; posts?: unknown[] };
-type Research = { url: string; title: string; source: string; publishedAt: string; firstSeenAt: string; topics: string[] };
-const library: Source[] = config.library;
-const sources: Source[] = [...library.filter((source) => source.channel), ...config.stream];
+type LibrarySource = { id: string; name: string; url: string; category: string; description: string; links?: Entry[] };
+type Paper = { url: string; title: string; source: string; publishedAt: string; firstSeenAt: string; topics: string[] };
+const library: LibrarySource[] = config.library;
+const sources = config.stream;
 const sourceById = new Map(sources.map((source) => [source.id, source]));
 const catalog: Record<string, Entry[]> = snapshot.catalog;
 const checks: Record<string, { checkedAt: string }> = snapshot.checks;
@@ -26,8 +25,9 @@ const dateLabel = (date: string, zone: string) => new Intl.DateTimeFormat('zh-CN
 const lastCheck = Object.entries(checks).filter(([id]) => sourceById.has(id))
   .map(([, status]) => status.checkedAt).sort().at(-1);
 const weekMs = 7 * 24 * 60 * 60 * 1000;
-const updates = (snapshot.stream as Research[]).filter((item) =>
-  sourceById.has(item.source) && Date.parse(item.firstSeenAt) + weekMs > Date.now());
+const cutoff = Date.now() - weekMs;
+const papers = (snapshot.stream as Paper[]).filter((item) =>
+  sourceById.has(item.source) && Date.parse(item.publishedAt) > cutoff && Date.parse(item.firstSeenAt) > cutoff);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
@@ -35,7 +35,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   <header class="archive-header-shared reader-header">
     <div class="archive-header-main"><h1 class="archive-title">阅读与订阅</h1></div>
     <div class="archive-copy">
-      <p class="archive-subtitle">常读的博客与课程，最近的研究与发布。</p>
+      <p class="archive-subtitle">常读的博客、课程和最新的 arXiv 论文。</p>
     </div>
   </header>
 
@@ -79,26 +79,25 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     </div>
   </section>
 
-  <section class="dispatch" aria-labelledby="reader-research-heading">
+  <section class="dispatch" aria-labelledby="reader-papers-heading">
     <div class="section-heading">
       <div>
-        <h2 id="reader-research-heading">一手研究动态</h2>
-        <p>按来源当地午夜刷新。从首次收录起保留 7 天。</p>
+        <h2 id="reader-papers-heading">最新论文</h2>
+        <p>近 7 天在 arXiv 公布的论文，按主题筛选。</p>
       </div>
       {lastCheck && <span class="muted">最近检查 <time datetime={lastCheck}>{dateLabel(lastCheck, 'Asia/Shanghai')}</time></span>}
     </div>
-    <div class="filters" data-topic-filters role="group" aria-label="研究主题" hidden>
+    <div class="filters" data-topic-filters role="group" aria-label="论文主题" hidden>
       <button type="button" data-value="all" aria-pressed="true">全部</button>
       {topics.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
     </div>
     <ul class="updates">
-      {updates.map((item, index) => {
+      {papers.map((item, index) => {
         const source = sourceById.get(item.source)!;
-        return <li data-update data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} hidden={index >= 20}>
+        return <li data-update data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} data-published={item.publishedAt} hidden={index >= 20}>
           <div class="update-meta">
-            <time datetime={item.publishedAt}>{dateLabel(item.publishedAt, source.zone!)}</time>
-            <span>{source.name}</span>
-            <span>{source.channel}</span>
+            <time datetime={item.publishedAt}>{dateLabel(item.publishedAt, source.zone)}</time>
+            <span>arXiv · {source.subject}</span>
           </div>
           <a class="update-title" href={item.url}>{item.title}</a>
           <div class="update-tags" aria-label="主题">
@@ -107,14 +106,13 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         </li>;
       })}
     </ul>
-    <p class="muted" data-no-updates role="status" hidden={updates.length > 0}>近一周暂无此主题的一手动态。</p>
+    <p class="muted" data-no-updates role="status" hidden={papers.length > 0}>近一周未收录这个主题的论文。</p>
     <button class="more" type="button" data-more hidden>加载更多</button>
     <details class="source-notes">
       <summary>来源与收录方式</summary>
-      <p>论文来自 arXiv，研究与模型更新来自作者博客、实验室官网和经 X 官方嵌入核验的原帖。Hacker News 用于发现热门文章，条目链接到有发布日期的原文。</p>
-      <p>微信公众号通过公开索引跟踪已列出的机构账号。小红书目前通过手动登记的公开原帖链接接入。</p>
+      <p>直接从 arXiv 的学科列表和 RSS 收录。日期以 arXiv 的公布日期为准，点击标题可查看论文摘要和 PDF。</p>
       <ul>
-        {sources.map((source) => <li><a href={source.url}>{source.name}</a><span>{source.channel}</span><span>{source.zone}</span></li>)}
+        {sources.map((source) => <li><a href={source.url}>{source.name}</a><span>{source.subject}</span></li>)}
       </ul>
     </details>
   </section>

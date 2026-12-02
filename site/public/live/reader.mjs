@@ -19,7 +19,7 @@ function initReader() {
     const now = Date.now();
     let count = 0;
     for (const item of updates) {
-      const active = Date.parse(item.dataset.firstSeen) + week > now;
+      const active = Math.min(Date.parse(item.dataset.firstSeen), Date.parse(item.dataset.published)) + week > now;
       const match = topic === 'all' || item.dataset.topics.split(' ').includes(topic);
       item.hidden = !(active && match && count++ < limit);
     }
