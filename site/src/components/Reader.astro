@@ -13,7 +13,7 @@ const catalog: Record<string, Entry[]> = snapshot.catalog;
 const checks: Record<string, { checkedAt: string }> = snapshot.checks;
 const categories = [
   ['learning', '深度学习'], ['universe', '物理与宇宙'],
-  ['dance', '舞蹈'], ['courses', '课程与教程'],
+  ['street-dance', '街舞与 Urban 编舞'], ['fitness', '运动健身'], ['courses', '课程与教程'],
 ];
 const topics = [
   ['learning', '深度学习'], ['llm', '大模型'], ['conditional', '条件计算'],
@@ -43,7 +43,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <div class="section-heading">
       <div>
         <h2 id="reader-library-heading">长期书架</h2>
-        <p>收藏持续累加。滚动查看各站最近更新和课程入口。</p>
+        <p>滚动浏览近期更新、精选文章和课程。</p>
       </div>
       <span class="muted">{library.length} 个收藏</span>
     </div>
@@ -57,7 +57,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
           <h3 id={`reader-category-${id}`}>{label}</h3>
           <div class="book-grid">
             {library.filter((source) => source.category === id).map((source) => {
-              const entries = catalog[source.id] ?? source.links ?? [];
+              const links = source.links ?? [];
+              const updates = (catalog[source.id] ?? []).filter((entry) => !links.some((link) => link.url === entry.url));
+              const entries = [...links, ...updates];
               return (
                 <article class="book">
                   <h4><a href={source.url}>{source.name}</a></h4>

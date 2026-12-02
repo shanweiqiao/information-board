@@ -58,31 +58,200 @@
       "zone": "America/New_York"
     },
     {
-      "id": "dance-magazine",
-      "name": "Dance Magazine",
-      "category": "dance",
-      "description": "舞蹈创作、职业训练与演出报道",
-      "url": "https://dancemagazine.com/",
-      "feed": "https://dancemagazine.com/feed/",
-      "zone": "America/New_York"
+      "id": "tianbao",
+      "name": "Tianbao · 天宝",
+      "category": "street-dance",
+      "description": "Urban 编舞与课堂练习 · 作品检索",
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%AE%9D%E7%BC%96%E8%88%9E",
+      "links": [
+        {
+          "title": "《Throw a Fit》编舞检索",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%AE%9D%E7%BC%96%E8%88%9E%20Throw%20a%20Fit"
+        },
+        {
+          "title": "《UNMB》片段 · 天宝编舞",
+          "url": "https://www.douyin.com/video/7689661039000588645"
+        }
+      ]
     },
     {
-      "id": "dance-informa",
-      "name": "Dance Informa",
-      "category": "dance",
-      "description": "澳洲舞蹈行业动态、创作者访谈与演出",
-      "url": "https://dancemagazine.com.au/",
-      "feed": "https://dancemagazine.com.au/feed/",
-      "zone": "Australia/Sydney"
+      "id": "yebai",
+      "name": "野白",
+      "category": "street-dance",
+      "description": "Urban 编舞与课堂片段 · 作品检索",
+      "url": "https://search.bilibili.com/all?keyword=%E9%87%8E%E7%99%BD%E7%BC%96%E8%88%9E",
+      "links": [
+        {
+          "title": "《Only One》编舞课 · HeyGirls",
+          "url": "https://www.douyin.com/video/7701298591567250923"
+        },
+        {
+          "title": "《Amnesia》课堂片段",
+          "url": "https://www.douyin.com/video/7680602103899960164"
+        }
+      ]
     },
     {
-      "id": "ballet-focus",
-      "name": "Ballet Focus",
-      "category": "dance",
-      "description": "芭蕾舞者、经典剧目与演出影像",
-      "url": "https://balletfocus.com/",
-      "feed": "https://balletfocus.com/feed/",
-      "zone": "America/New_York"
+      "id": "feixian",
+      "name": "飞现",
+      "category": "street-dance",
+      "description": "飞现的 B 站主页、齐舞作品与翻跳",
+      "url": "https://space.bilibili.com/1023583262",
+      "links": [
+        {
+          "title": "《关于老师、关于校园、关于青春》齐舞",
+          "url": "https://www.bilibili.com/video/BV14g411q7sn/"
+        },
+        {
+          "title": "《风吹一夏》· 小孟编舞，飞现翻跳",
+          "url": "https://www.bilibili.com/video/BV12S4y1S7ob/"
+        }
+      ]
+    },
+    {
+      "id": "steezy",
+      "name": "STEEZY Blog",
+      "category": "street-dance",
+      "description": "街舞基本功、律动和独立练习",
+      "url": "https://www.steezy.co/blog",
+      "links": [
+        {
+          "title": "Hip Hop 入门 · 节拍、律动与动作",
+          "url": "https://www.steezy.co/posts/how-to-dance-hip-hop-for-beginners"
+        },
+        {
+          "title": "如何练基本功",
+          "url": "https://www.steezy.co/posts/how-to-train-your-foundation-fundamentals-2"
+        },
+        {
+          "title": "如何安排自己的练舞时间",
+          "url": "https://www.steezy.co/posts/how-to-practice-dancing"
+        }
+      ]
+    },
+    {
+      "id": "fhylin",
+      "name": "Fhylin 飞霖 · 街舞教学",
+      "category": "street-dance",
+      "description": "中文 Hip Hop 基础与身体运用",
+      "url": "https://space.bilibili.com/1507802217",
+      "links": [
+        {
+          "title": "Hip Hop 基础 · 跟着街舞片段练身体运用",
+          "url": "https://www.bilibili.com/video/BV1gT411w7CL/"
+        }
+      ]
+    },
+    {
+      "id": "one-million",
+      "name": "1MILLION Dance Studio",
+      "category": "street-dance",
+      "description": "首尔舞室的编舞、课堂与作品示范",
+      "url": "https://www.youtube.com/@1MILLION_Dance_Studio",
+      "links": [
+        {
+          "title": "浏览编舞与课堂视频",
+          "url": "https://www.youtube.com/@1MILLION_Dance_Studio/videos"
+        }
+      ]
+    },
+    {
+      "id": "danceusa",
+      "name": "Dance/USA · 舞者健康",
+      "category": "street-dance",
+      "description": "长期训练、交叉训练和舞者体能",
+      "url": "https://www.danceusa.org/informational-papers",
+      "links": [
+        {
+          "title": "舞者交叉训练视频",
+          "url": "https://www.danceusa.org/aboutthetaskforce/cross-training-workout-videos-for-dancers"
+        },
+        {
+          "title": "热身、补水与伤病预防 · NYU Harkness",
+          "url": "https://nyulangone.org/care-services/harkness-center-for-dance-injuries/dance-injury-prevention-programs"
+        }
+      ]
+    },
+    {
+      "id": "ace-exercises",
+      "name": "ACE 动作库",
+      "category": "fitness",
+      "description": "按身体部位、器械和难度查动作与示范",
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/",
+      "links": [
+        {
+          "title": "初学者动作库",
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/experience/beginner/"
+        },
+        {
+          "title": "徒手动作库",
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/equipment/no-equipment/"
+        }
+      ]
+    },
+    {
+      "id": "stronglifts",
+      "name": "Stronglifts · 5×5",
+      "category": "fitness",
+      "description": "入门杠铃力量训练计划、每周安排和进阶方式",
+      "url": "https://stronglifts.com/stronglifts-5x5/",
+      "links": [
+        {
+          "title": "快速开始 · 训练 A / B",
+          "url": "https://stronglifts.com/stronglifts-5x5/workout-program/"
+        },
+        {
+          "title": "训练记录表",
+          "url": "https://stronglifts.com/spreadsheet/stronglifts-5x5/"
+        }
+      ]
+    },
+    {
+      "id": "stronger-by-science",
+      "name": "Stronger by Science",
+      "category": "fitness",
+      "description": "力量训练、增肌与训练量研究解读",
+      "url": "https://www.strongerbyscience.com/",
+      "feed": "https://www.strongerbyscience.com/feed/",
+      "zone": "America/New_York",
+      "links": [
+        {
+          "title": "系统力量训练指南",
+          "url": "https://www.strongerbyscience.com/complete-strength-training-guide/"
+        }
+      ]
+    },
+    {
+      "id": "acsm-strength",
+      "name": "ACSM · 力量训练指南",
+      "category": "fitness",
+      "description": "美国运动医学会的成人抗阻训练立场文件",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/",
+      "links": [
+        {
+          "title": "五个训练计划要点 · 图解 PDF",
+          "url": "https://acsm.org/wp-content/uploads/2026/03/Resistance-Training-Position-Stand-infographic.pdf"
+        }
+      ]
+    },
+    {
+      "id": "meal-prep-manual",
+      "name": "The Meal Prep Manual",
+      "category": "fitness",
+      "description": "可批量备餐的食谱，标注份量与营养信息",
+      "url": "https://mealprepmanual.com/",
+      "feed": "https://mealprepmanual.com/feed/",
+      "zone": "America/Chicago",
+      "links": [
+        {
+          "title": "按食材和菜式找健身餐",
+          "url": "https://mealprepmanual.com/recipes/"
+        },
+        {
+          "title": "示例 · 青柠鸡肉饭碗",
+          "url": "https://mealprepmanual.com/sriracha-lime-chicken-bowls/"
+        }
+      ]
     },
     {
       "id": "mofan",

@@ -85,57 +85,6 @@
         "date": "2026-10-20"
       }
     ],
-    "dance-magazine": [
-      {
-        "title": "Christian Spuck Brings The Nutcracker Back to Staatsballett Berlin",
-        "url": "https://dancemagazine.com/christian-spuck-nutcracker/",
-        "date": "2026-12-01"
-      },
-      {
-        "title": "Inside the 2026 Dance Magazine Awards",
-        "url": "https://dancemagazine.com/2026-dance-magazine-awards-recap/",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "Jane Raleigh’s DC Dance Network Brings Hope—and Modest Funds—to Dance Artists in the Capitol",
-        "url": "https://dancemagazine.com/dc-dance-network/",
-        "date": "2026-11-24"
-      }
-    ],
-    "dance-informa": [
-      {
-        "title": "A sense of discovery: The McDonald College’s International Summer School 2027",
-        "url": "https://dancemagazine.com.au/2026/11/a-sense-of-discovery-the-mcdonald-colleges-international-summer-school-2027/",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "RAD announces 2026 Diana de Vos Awards winners",
-        "url": "https://dancemagazine.com.au/2026/11/rad-announces-2026-diana-de-vos-awards-winners/",
-        "date": "2026-11-24"
-      },
-      {
-        "title": "An Aussie success story: Central School of Ballet graduate Ella Brownlow-Ziirsen",
-        "url": "https://dancemagazine.com.au/2026/11/an-aussie-success-story-central-school-of-ballet-graduate-ella-brownlow-ziirsen/",
-        "date": "2026-11-23"
-      }
-    ],
-    "ballet-focus": [
-      {
-        "title": "New YouTube Video-Baryshnikov: The Making of the G.O.A.T",
-        "url": "https://balletfocus.com/new-youtube-video-baryshnikov-the-making-of-the-g-o-a-t/",
-        "date": "2025-12-15"
-      },
-      {
-        "title": "Tschaikovsky Pas de Deux: Baryshnikov, Bocca",
-        "url": "https://balletfocus.com/tschaikovsky-pas-de-deux-baryshnikov-bocca/",
-        "date": "2025-05-30"
-      },
-      {
-        "title": "Julio Bocca Don Quixote Video",
-        "url": "https://balletfocus.com/julio-bocca-don-quixote-video/",
-        "date": "2025-03-20"
-      }
-    ],
     "hylee": [
       {
         "title": "机器学习 · 2026 春季",
@@ -166,6 +115,40 @@
         "url": "https://newsletter.languagemodels.co/p/the-illustrated-gpt-oss",
         "date": "2025-08-19"
       }
+    ],
+    "stronger-by-science": [
+      {
+        "title": "Is the Correlation Between Hypertrophy and Strength Gains Stronger Than We Realized?",
+        "url": "https://www.strongerbyscience.com/correlation-strength-hypertrophy/",
+        "date": "2026-06-11"
+      },
+      {
+        "title": "Hold Still: What Does the Evidence Actually Say About Isometric Training for Strength and Hypertrophy?",
+        "url": "https://www.strongerbyscience.com/isometric-training/",
+        "date": "2026-04-23"
+      },
+      {
+        "title": "High volume vs high intensity: which builds more muscle?",
+        "url": "https://www.strongerbyscience.com/high-volume-vs-high-intensity/",
+        "date": "2025-12-31"
+      }
+    ],
+    "meal-prep-manual": [
+      {
+        "title": "Big Boy Korean BBQ Beef Bowls",
+        "url": "https://mealprepmanual.com/big-boy-korean-bbq-beef-bowls/",
+        "date": "2026-11-14"
+      },
+      {
+        "title": "Mediterranean Spiced Beef",
+        "url": "https://mealprepmanual.com/mediterranean-spiced-beef/",
+        "date": "2026-10-17"
+      },
+      {
+        "title": "Broccoli Cheddar Rice",
+        "url": "https://mealprepmanual.com/broccoli-cheddar-rice/",
+        "date": "2026-07-31"
+      }
     ]
   },
   "checks": {
@@ -190,18 +173,6 @@
       "checkedAt": "2026-12-02T12:34:32Z"
     },
     "one-universe": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T12:34:32Z"
-    },
-    "dance-magazine": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T12:34:32Z"
-    },
-    "dance-informa": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T12:34:32Z"
-    },
-    "ballet-focus": {
       "localDay": "2026-12-02",
       "checkedAt": "2026-12-02T12:34:32Z"
     },
@@ -268,6 +239,14 @@
     "scir-wechat": {
       "localDay": "2026-12-02",
       "checkedAt": "2026-12-02T12:34:32Z"
+    },
+    "stronger-by-science": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-02T12:52:12Z"
+    },
+    "meal-prep-manual": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-02T12:52:12Z"
     }
   },
   "stream": [
