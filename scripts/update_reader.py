@@ -2,19 +2,22 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import ExitStack
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
+from importlib.util import find_spec
 from itertools import chain
 import json
 from pathlib import Path
 import re
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
-
-from bs4 import BeautifulSoup
 
 
 DATA = Path(__file__).resolve().parents[1] / "data"
@@ -37,6 +40,8 @@ TOPIC_LIMIT = 12
 def clean(value):
     text = value or ""
     if "<" in text:
+        from bs4 import BeautifulSoup
+
         text = BeautifulSoup(text, "html.parser").get_text(" ", strip=True)
     return " ".join(unescape(text).split())
 
@@ -120,6 +125,8 @@ def matching_topics(title, description=""):
 
 def library_items(source):
     if source.get("type") == "courses":
+        from bs4 import BeautifulSoup
+
         raw, final_url = fetch(source["url"])
         soup = BeautifulSoup(raw, "html.parser")
         courses = []
@@ -154,6 +161,8 @@ def library_items(source):
 
 
 def archive_items(source, now):
+    from bs4 import BeautifulSoup
+
     try:
         raw, final_url = fetch(source["archive"])
     except OSError as exc:
@@ -302,12 +311,18 @@ def due(source, checks, now, force):
     return force or checks.get(source["id"], {}).get("localDay") != local_day
 
 
+def configured_sources(config):
+    library = [(source, "library") for source in config["library"] if "zone" in source]
+    papers = [(source, "stream") for source in config["stream"]]
+    social = [(source, "social") for source in config.get("social", [])
+              if source.get("feed") or source.get("posts")]
+    return library + papers + social
+
+
 def update(config, previous, now, force=False):
     catalog = dict(previous.get("catalog", {}))
-    sources = [(source, "library") for source in config["library"] if "zone" in source]
-    sources += [(source, "stream") for source in config["stream"]]
+    sources = configured_sources(config)
     social_sources = config.get("social", [])
-    sources += [(source, "social") for source in social_sources if source.get("feed") or source.get("posts")]
     active = {source["id"] for source, _ in sources}
     paper_sources = {source["id"] for source in config["stream"]}
     social_source_ids = {source["id"] for source in social_sources}
@@ -375,15 +390,30 @@ def update(config, previous, now, force=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--force", action="store_true", help="check all public sources now")
+    parser.add_argument("--ci", action="store_true", help="stage the snapshot for the Pages workflow")
     args = parser.parse_args()
     path = DATA / "reader.json"
     config = json.loads((DATA / "reader-sources.json").read_text())
     previous = json.loads(path.read_text()) if path.exists() else {}
-    updated = update(config, previous, datetime.now(timezone.utc), args.force)
+    now = datetime.now(timezone.utc)
+    checks = previous.get("checks", {})
+    collect = any(due(source, checks, now, args.force) for source, _ in configured_sources(config))
+    with ExitStack() as resources:
+        if args.ci and collect and find_spec("bs4") is None:
+            packages = resources.enter_context(TemporaryDirectory(prefix="reader-deps-"))
+            subprocess.run(
+                [sys.executable, "-m", "pip", "install", "--disable-pip-version-check",
+                 "--no-input", "--target", packages, "beautifulsoup4==4.13.5"],
+                check=True, timeout=50,
+            )
+            sys.path.insert(0, packages)
+        updated = update(config, previous, now, args.force)
     if updated != previous:
         temporary = path.with_suffix(".json.tmp")
         temporary.write_text(json.dumps(updated, ensure_ascii=False, indent=2) + "\n")
         temporary.replace(path)
+        if args.ci:
+            subprocess.run(["git", "add", "--", str(path)], cwd=DATA.parent, check=True)
 
 
 if __name__ == "__main__":
