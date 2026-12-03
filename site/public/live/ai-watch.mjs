@@ -1,4 +1,4 @@
-import { getPublic, ordered, refreshQuota } from './quota-sources.mjs';
+import { getPublic, ordered, quotaCountdown, quotaTiming, quotaTimingLabel, refreshQuota } from './quota-sources.mjs?v=2';
 import { favoriteButton } from './favorites.mjs?v=1';
 import { t } from './language.mjs';
 
@@ -65,7 +65,9 @@ function watch(root) {
     const expired = notice.expiresAt && Date.parse(notice.expiresAt) <= Date.now();
     const label = expired ? '赠送重置已过期' : notice.tags[0];
     const status = tags[label] ?? label;
-    if (body.firstElementChild?.dataset.id === notice.id && body.querySelector('.pill')?.textContent === status) return;
+    const target = quotaTiming(notice);
+    if (body.firstElementChild?.dataset.id === notice.id && body.querySelector('.pill')?.textContent === status
+      && body.querySelector('[data-quota-target]')?.dataset.quotaTarget === target?.at) return;
     const wrapper = node('div', '', 'notice');
     wrapper.dataset.id = notice.id;
     const meta = node('div', '', 'quota-meta');
@@ -78,10 +80,23 @@ function watch(root) {
     const summary = summaries[notice.id] ?? notice.summary;
     const name = provider === 'codex' ? 'Codex' : 'Claude Code';
     const publisher = provider === 'codex' ? 'OpenAI' : 'Anthropic';
-    wrapper.append(meta, node('p', summary), source, favoriteButton({
+    wrapper.append(meta);
+    if (target) {
+      const timing = node('div', '', 'quota-timing');
+      timing.dataset.quotaTarget = target.at;
+      timing.dataset.quotaKind = target.kind;
+      const date = node('time', formatTime(target.at));
+      date.dateTime = target.at;
+      const countdown = node('b', '');
+      countdown.dataset.quotaCountdown = '';
+      timing.append(node('span', quotaTimingLabel(target.kind, t)), date, countdown);
+      wrapper.append(timing);
+    }
+    wrapper.append(node('p', summary), source, favoriteButton({
       url: notice.url, title: `${name} · ${status}`, source: publisher, date: notice.at, summary,
     }));
     body.replaceChildren(wrapper);
+    updateTimers();
   }
 
   async function checkQuota() {
@@ -150,17 +165,39 @@ function watch(root) {
     }
   }
 
+  function updateTimers() {
+    const now = Date.now();
+    for (const target of root.querySelectorAll('[data-quota-target]')) {
+      const { quotaTarget: at, quotaKind: kind } = target.dataset;
+      const countdown = target.querySelector('[data-quota-countdown]');
+      const label = quotaCountdown({ at, kind }, now, t);
+      if (countdown.textContent !== label) countdown.textContent = label;
+      countdown.hidden = false;
+      if (kind === 'deadline' && Date.parse(at) <= now) {
+        const pill = target.closest('.notice').querySelector('.pill');
+        const expired = tags['赠送重置已过期'] ?? '赠送重置已过期';
+        if (pill.textContent !== expired) pill.textContent = expired;
+      }
+    }
+  }
+
   function refreshVisible() {
     if (!root.isConnected || document.visibilityState !== 'visible') return;
+    updateTimers();
     void checkQuota();
     void checkNews();
   }
 
   requestAnimationFrame(() => setTimeout(refreshVisible, 0));
+  updateTimers();
+  const timer = setInterval(() => {
+    if (document.visibilityState === 'visible') updateTimers();
+  }, 1000);
   const interval = setInterval(refreshVisible, 60_000);
   document.addEventListener('visibilitychange', refreshVisible);
   return () => {
     clearInterval(interval);
+    clearInterval(timer);
     document.removeEventListener('visibilitychange', refreshVisible);
   };
 }

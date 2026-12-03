@@ -3,13 +3,21 @@
 import re
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
-from bs4 import BeautifulSoup
-
 
 SENTENCES = re.compile(r"(?<=[。！？])\s*|(?<=[.!?])\s+(?=[A-Z0-9“‘])")
 CONTENT_ORDER = {"公开正文摘编": 3, "官方发布摘编": 3, "公开来源摘编": 3, "论文摘要摘编": 2, "公开索引摘编": 1}
 ARXIV_LINKS = {"arxiv.org", "www.arxiv.org", "github.com", "huggingface.co", "doi.org", "aclanthology.org"}
 
+UNRELATED_IMAGE = re.compile(
+    r"二维码|关注公众号|作者(?:照片|头像)|本文作者|嘉宾照片|宣传海报|广告|"
+    r"qr[\s-]*code|qrcode|avatar|headshot|author photo|banner|share[- ]icon|sponsor(?:ed)?|\blogo\b",
+    re.I,
+)
+GENERIC_CAPTION = re.compile(r"(?:(?:an? )?image|thumbnail|picture|photo|refer to caption|配图|图片|封面图|插图)[.!。]?", re.I)
+TECHNICAL_FIGURE = re.compile(r"^\s*(?:fig(?:ure)?\.?|图)\s*[a-z]?\d+.{0,120}(?:架构|流程|模块|性能|实验|消融|对比|评估|结果|architecture|pipeline|benchmark|experiment|ablation|performance|results?)", re.I)
+IMAGE_STOP_WORDS = {"article", "could", "image", "model", "models", "paper", "post", "research", "showing", "their", "these", "using", "video", "which", "would"}
+
+IMAGE_WORDS = re.compile(r"[a-z0-9][a-z0-9.-]{4,}")
 
 def clip(text, size):
     text = " ".join((text or "").split())
@@ -50,23 +58,48 @@ def https_url(base, value):
     return urlunsplit(parts._replace(fragment=""))
 
 
-def media(root, url, kind):
+def related_caption(title, caption, paper=False):
+    if len(caption) < 6 or GENERIC_CAPTION.fullmatch(caption) or UNRELATED_IMAGE.search(caption):
+        return False
+    if paper or TECHNICAL_FIGURE.search(caption):
+        return True
+    title_words = set(IMAGE_WORDS.findall(title.lower())) - IMAGE_STOP_WORDS
+    if title_words.intersection(IMAGE_WORDS.findall(caption.lower())):
+        return True
+    fragments = (word[i:i + 4] for word in re.findall(r"[\u3400-\u9fff]{4,}", title) for i in range(len(word) - 3))
+    return any(fragment in caption for fragment in fragments)
+
+
+def with_related_images(item, paper=False):
+    entry = item.get("reading")
+    if not entry or not entry.get("images"):
+        return item
+    images = [
+        image for image in entry["images"]
+        if entry["kind"] != "公开索引摘编"
+        and related_caption(item["title"], image.get("caption", ""), paper)
+    ]
+    return {**item, "reading": {**entry, "images": images}} if images != entry["images"] else item
+
+
+def media(root, url, kind, title, show_images):
     if root is None:
         return [], []
-    if kind == "paper":
-        image_nodes = root.select("figure img")
-    else:
-        image_nodes = root.select("img")
+    selector = "figure img" if kind == "paper" else "img"
+    image_nodes = root.select(selector) if show_images else ()
     images = {}
     for node in image_nodes:
         src = https_url(url, node.get("data-src") or node.get("src"))
-        if not src or re.search(r"qrcode|avatar|share-icon|\.svg(?:\?|$)", src, re.I):
+        if not src or UNRELATED_IMAGE.search(urlsplit(src).path) or re.search(r"\.svg(?:\?|$)", src, re.I):
             continue
         if kind == "paper" and not urlsplit(src).path.startswith("/html/"):
             continue
         figure = node.find_parent("figure")
         caption = figure.find("figcaption") if figure else None
-        images.setdefault(src, clip(caption.get_text(" ", strip=True) if caption else node.get("alt"), 105))
+        label = clip(caption.get_text(" ", strip=True) if caption else node.get("alt"), 105)
+        if not related_caption(title, label, kind == "paper"):
+            continue
+        images.setdefault(src, label)
         if len(images) >= 2:
             break
     links = {}
@@ -86,10 +119,10 @@ def media(root, url, kind):
             [{"url": href, "label": label} for href, label in links.items()])
 
 
-def reading(text, kind, root=None, url="", paper=False):
+def reading(text, kind, root=None, url="", paper=False, title=""):
     limit = 1 if kind == "公开索引摘编" else 3
     points = points_from(text, limit, 80 if kind == "公开索引摘编" else 210)
-    images, links = media(root, url, "paper" if paper else "social")
+    images, links = media(root, url, "paper" if paper else "social", title, kind != "公开索引摘编")
     if not (points or images or links):
         return {}
     return {"kind": kind, "points": points, "images": images, "links": links}
@@ -99,6 +132,8 @@ def paper_reading(url, abstract="", html_url=None, document=None):
     links = [{"url": url.replace("/abs/", "/pdf/"), "label": "PDF"}]
     root = None
     if document:
+        from bs4 import BeautifulSoup
+
         root = BeautifulSoup(document, "html.parser")
         body = root.select_one(".ltx_abstract, blockquote.abstract")
         if body:
@@ -113,7 +148,9 @@ def paper_reading(url, abstract="", html_url=None, document=None):
     }
 
 
-def social_reading(url, description, document=None, *, publisher=False, preview_kind=None):
+def social_reading(url, description, document=None, *, title="", publisher=False, preview_kind=None):
+    from bs4 import BeautifulSoup
+
     if document:
         doc = BeautifulSoup(document, "html.parser")
         body = doc.select_one("#js_content, #detail-desc, .note-content")
@@ -122,7 +159,7 @@ def social_reading(url, description, document=None, *, publisher=False, preview_
                 elem.decompose()
             blocks = [node.get_text(" ", strip=True) for node in body.select("p")]
             text = "\n".join(blocks) if any(blocks) else body.get_text(" ", strip=True)
-            result = reading(text, "公开正文摘编", body, url)
+            result = reading(text, "公开正文摘编", body, url, title=title)
             if result.get("points"):
                 return result
         if "xiaohongshu.com" in urlsplit(url).netloc:
@@ -135,7 +172,7 @@ def social_reading(url, description, document=None, *, publisher=False, preview_
             element.decompose()
         paragraphs = [node.get_text(" ", strip=True) for node in preview.select("p")]
         text = "\n".join(filter(None, paragraphs)) or preview.get_text(" ", strip=True)
-        return reading(text, preview_kind or "官方发布摘编", preview, url)
+        return reading(text, preview_kind or "官方发布摘编", preview, url, title=title)
     return reading(preview.get_text(" ", strip=True), "公开索引摘编", preview, url)
 
 

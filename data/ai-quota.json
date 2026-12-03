@@ -9,7 +9,8 @@
       "id": "2127987172976529572",
       "url": "https://x.com/thsottiaux/status/2127987172976529572",
       "account": "thsottiaux",
-      "at": "2026-12-02T04:44:12.784Z"
+      "at": "2026-12-02T04:44:12.784Z",
+      "nextResetBy": "2026-12-03T08:00:00Z"
     },
     {
       "tags": [
@@ -19,7 +20,8 @@
       "id": "2127647342405054646",
       "url": "https://x.com/thsottiaux/status/2127647342405054646",
       "account": "thsottiaux",
-      "at": "2026-12-01T06:13:50.862Z"
+      "at": "2026-12-01T06:13:50.862Z",
+      "estimatedResetAt": "2026-12-02T00:00:00Z"
     }
   ],
   "claude": [

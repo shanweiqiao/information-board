@@ -390,7 +390,7 @@ def social_items(source, now):
             record = {
                 "source": source["id"], "url": raw_url, "title": clean(item["title"]),
                 "publishedAt": stamp(item["published"]), "topics": tags, "excerpt": excerpt(description),
-                "reading": social_reading(raw_url, item.get("description", ""), publisher=publisher),
+                "reading": social_reading(raw_url, item.get("description", ""), title=title, publisher=publisher),
             }
             if item.get("publishedDay"):
                 record["publishedDay"] = item["publishedDay"]
@@ -444,7 +444,7 @@ def overseas_items(source, now, known_urls=frozenset()):
             "source": source["id"], "url": url, "title": title, "publishedAt": stamp(item["published"]),
             "topics": matching_topics(title, description),
             "excerpt": excerpt(description),
-            "reading": social_reading(url, item.get("description", ""), preview_kind="公开来源摘编"),
+            "reading": social_reading(url, item.get("description", ""), title=title, preview_kind="公开来源摘编"),
         }
         if item.get("publishedDay"):
             record["publishedDay"] = item["publishedDay"]
@@ -489,7 +489,7 @@ def enrich_articles(papers, social, checked_sources):
             document, final = fetch(url, {"mp.weixin.qq.com", "www.xiaohongshu.com", "xiaohongshu.com"})
             if not social_key(final):
                 return {}
-            return social_reading(url, "", document)
+            return social_reading(url, "", document, title=item["title"])
         except (OSError, ValueError):
             return {}
 
@@ -509,6 +509,8 @@ def enrich_articles(papers, social, checked_sources):
 
 
 def update(config, previous, now, force=False):
+    from reader_details import with_related_images
+
     catalog = dict(previous.get("catalog", {}))
     sources = configured_sources(config)
     social_sources = {source["id"]: source for source in config.get("social", [])}
@@ -598,9 +600,9 @@ def update(config, previous, now, force=False):
     enrich_articles(papers, public_posts, checked_sources)
     return {
         "catalog": catalog, "checks": checks,
-        "stream": papers,
-        "social": sorted(social.values(), key=lambda item: item["publishedAt"], reverse=True),
-        "overseas": sorted(overseas.values(), key=lambda item: item["publishedAt"], reverse=True),
+        "stream": [with_related_images(item, paper=True) for item in papers],
+        "social": [with_related_images(item) for item in sorted(social.values(), key=lambda item: item["publishedAt"], reverse=True)],
+        "overseas": [with_related_images(item) for item in sorted(overseas.values(), key=lambda item: item["publishedAt"], reverse=True)],
     }
 
 

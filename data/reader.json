@@ -451,16 +451,7 @@
           "Simple enough -- but these functions behave in a manner not found in other fields of mathematics, complicating a mathematical analysis.",
           "In this work, we introduce the heterogeneous taped category to capture these dynamics formally, bringing us closer to developing a mathematically tractable form of deep learning models."
         ],
-        "images": [
-          {
-            "url": "https://arxiv.org/html/2612.04311v1/fig1_adhoc.png",
-            "caption": "Refer to caption"
-          },
-          {
-            "url": "https://arxiv.org/html/2612.04311v1/fig2_hidden.png",
-            "caption": "Refer to caption"
-          }
-        ],
+        "images": [],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.04311",
@@ -2849,12 +2840,7 @@
         "points": [
           "允中 发自 凹非寺量子位 | 公众号QbitAI随着模型训练全面进入“大Benchmark时代”，大模型数据供应链的底层逻辑正在被改写。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/A6fTew8FFGEpfx6q85iaeQ9nNW4f6f6Kykb9Ec8DPriaicahh1TMtiaLhwMy7rQQORqkNq1YgqLoY8pFn2icXQ5vzQee5EFMujxReGgPgdEAlLss/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -2874,12 +2860,7 @@
         "points": [
           "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/DAeaTPqPfibqxRsia04CzCvoIZNKyo7l918bMPiaEs1RsKibhHCIhjyCwWAWMRic6icu5yHUglP4iaicXaiaCuWibVcdYLY0Vm2XVfGIN0Mgbs1YuYHl0/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -2899,12 +2880,7 @@
         "points": [
           "新智元报道 过去两年，计算机视觉社区始终笼罩着一种悲观情绪。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/Rvq8Ow69CYWibCpibvKQOrkKz4ASkMEiaZicYtyDdXIogjc1pLriajOfoH4C7n2aYD1oiamH7LfTlmQLrxibJ8suW5BMdaRWuljUDr2tTxEr4Q18nY/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -2963,12 +2939,7 @@
         "points": [
           "DeepMind 在 12 月 1 日放出 CellGemma，一张工作站显卡就能跑。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/NNRB91r8oSXFP9pt50pibVEic2fpj7P3BR4eel82Wo9EDdjepl9rOtsokS7x62rXVRxqwR6nmFGHZrImOHYFR8YEHLMLvIPMJv1Jicq7PY42sQ/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T02:25:00Z"
@@ -2988,12 +2959,7 @@
         "points": [
           "新智元报道 进入2026下半年，全球具身智能赛道风向巨变。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/Rvq8Ow69CYWBPslDxT8TPgtxk2cD5PsEibZiaslwrWiaqCUuAGzQMOQ0CaNnZ2l7YzgDGvU3ZMA2EHVLwich7cWMzykINYe64VGibBHMQLozqW2c/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3013,12 +2979,7 @@
         "points": [
           "新智元报道 给Agent看一段示范视频，或者告诉它一条规则，它能学会并照着做吗？"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/Rvq8Ow69CYXcFafhHD72zORYyRuUusicBomBEQvFcLHvRhKPKssCY5PtWEFbYYN18avh6tB5O7BNRwjDibkzPkxV4kB8kDWPicWiceicA47zic4bo/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3039,12 +3000,7 @@
         "points": [
           "就在昨晚，DeepSeek 正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码，覆盖核心算子、通信与内存管理"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/5L8bhP5dIqH557dib95oHJTZs6PfnZqs1BxGbeYpuwH1UjxCwFf710Vhq5F3L2DFQkNzjxk2dnRichXiaibGY3TiaJLJSNFmibqn4YtPvbwe9S0v0/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T02:25:00Z"
@@ -3064,12 +3020,7 @@
         "points": [
           "本文第一作者郑轩宇为可灵 AI Kling-Keye 视频理解组 Tech Leader、多模态大模型算法专家，为 Keye-VL 系列核心贡献者，研究方向聚…"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/5L8bhP5dIqGMSwzfVAHcCUWA7DfY5lP7P3dfvEKia22vSnWtBaxor0FNOAFclJiaaId51MH9iatTA2CsYAaGpFLI52EGMNfC8v8RWaEUlSWyEM/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T02:25:00Z"
@@ -3088,12 +3039,7 @@
         "points": [
           "Amazon 以开放权重发布 1.1 万亿参数混合专家模型 Ergo，主打企业 agent 与软件开发，即日在 Bedrock 与 Kiro 可用；OpenA…"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/UibyxhuYSuFZjjX8j2DRkJiaxbLULruc1Iw8vBOdyxhPPVQRqoAtibRNNGO80g9uCHNSlcpj9lfdSj6R1ubibCy8q7H0BkzbBTqdTe2JibucEnz8/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T02:25:00Z"
@@ -3113,12 +3059,7 @@
         "points": [
           "作者 | 王璟尧，阿里云智能集团 / 高级技术专家 编辑 | 宇琪 审核 | Kitty 策划 | AICon 全球人工智能开发与应用大会 大模型能力的快速提…"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/lYDricib2fsm7ITMQKsJ3IORibV8bWHXicic3fabVuuzaI0JyiaGY7XiccSSEg169S3uFUAicEQzZdZNrsMsvBX7ibIXZdiazw8Fkne2fyBA2GNY9mYFc/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:23:30Z"
@@ -3138,12 +3079,7 @@
         "points": [
           "金磊 发自 凹非寺量子位 | 公众号 QbitAISurprise~~就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon…"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/A6fTew8FFGF54NGsCqd71wQ0KsibQpvhXXuphDNK5CSQWG0nyibJgxJ8UcvKcx7cxdLdcCMweB0a4n3A2ZBgz28fzdykxKO905ZqSUrPs05lM/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3163,12 +3099,7 @@
         "points": [
           "程浅 发自 凹非寺量子位 | 公众号QbitAI啥？"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/A6fTew8FFGFPWPEEHDDKsIKB8hlmtEwQhhPx4ra0GNz52o33Ds9f9SUs2hDAJSjQq8gBTbMlOowWj7IT1ULlewh8wjma4CL3zibKibxprwkic8/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3187,12 +3118,7 @@
         "points": [
           "存下来的参数是 1.3B，训练 50 亿 token，优化器用 Muon。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSXpbJW1novTG4sgg2wBhMic8tjbcInMlwoj1cOuCVmbicUv9VYcLNsNnicN9QMjjmy7oeg05akVtEaqpQ8cpXic7azibiaQrSPQ8qI50/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:20:54Z"
@@ -3212,12 +3138,7 @@
         "points": [
           "新智元报道 过去两年，Computer Use让通用大模型学会了像人一样操作电脑：看屏幕、点鼠标、敲键盘，在真实软件中端到端完成复杂的工作流。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Rvq8Ow69CYXnnAz1YE734lmdiaOVbf8BYqGXtH8037Aoz65hYqIez8yNCNKwraMtviaIkxp4VGGsgwgZQh0YVibViaVwLV5LsAMDwNLtGusx5TY/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3237,12 +3158,7 @@
         "points": [
           "而一线基座模型的预训练算力成本动辄数千万乃至上亿美元，让许多企业对自研望而却步。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/5L8bhP5dIqHKibHVWsszCGauOB1W4s8zFRKLT1hlKFNzJ5etRmIjeUWkvib6ib5N9tAkhpuPqxy7CBEVX3hnUVhpuSPDiadOnVjicMZbxeQTbDWQ/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:23:30Z"
@@ -3262,12 +3178,7 @@
         "points": [
           "今年 6 月，DeepSeek 发布了 DSpark。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/5L8bhP5dIqFSdeHLhnBOtibjOHDHe2WGh9EcUTticDfxfD8aIf5ibUiaSW2II4WhTHgMbBkq1Pg1u4Y0BCJSmqSBsicnMn687d2SsAyd39OBICrE/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:23:30Z"
@@ -3339,12 +3250,7 @@
         "points": [
           "CCAI20262026年12月5日—6日，由中国人工智能学会主办的2026中国人工智能大会（CCAI）暨全国人工智能学院院长（系主任）年会即将在成都空港国际…"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/GshX88czoMCz5Gv5tghfQD7CEzvffy9xwibh4qKAoQDW4viaWxLEddibxmu7z5yCmDvywYFbibVuncsdjuIHrStx6eKfUjhvWxhWrKO283BQSiaE/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:20:54Z"
@@ -3364,12 +3270,7 @@
         "points": [
           "在大模型推理的显存账本里，最为人熟知的两项是权重和 KV Cache。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/5L8bhP5dIqElmWJgAMTCu78JkauO1nibq59BfSOFK0nzWBgZGhztzr7ulcBTniaxDbWDTdrbyic1ZTSuWwFicyLkDqWxbFdZSibYyUDPvel4zuxg/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:23:30Z"
@@ -3389,12 +3290,7 @@
         "points": [
           "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/DAeaTPqPfiboibDNT0EcYXHEuAK1Hf8NyicRY82AerWEIAuTt7ge65B0WyNiboW5HjJBJaicT09WEotSibPickjILRSJvL2cTul7ehwXCVibSCYZic4g/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3414,12 +3310,7 @@
         "points": [
           "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/DAeaTPqPfibricKbJwl5ncRCN1VJ7LDz1B5qeBsDwoib7SYMwMuGecTew9SRjrb3ibJeq1ZMpiahmyZTPOsSV5ibnIZiacF1hNmTnZDVMY7djWtR2c/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3480,12 +3371,7 @@
         "points": [
           "开发者 Alexey Fateev 最近把 Qwen3-0.6B 装进了一套自己写的操作系统。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvkLF1TaPVTAbiaLUad052iaYqCnX212g68HWGx0PwdvMNrbVnFKib6O88yzLiaWNhulwLaCWJVZ7Zk68jbaXsnBjdGN8icWdzVlFUvM/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:20:54Z"
@@ -3505,12 +3391,7 @@
         "points": [
           "比如拧螺丝、插 U 盘的时候，很多判断靠的不是眼睛，而是手上的感觉，需要通过阻力来感知螺纹的咬合状态和插头的对齐位置。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/5L8bhP5dIqFm0xynffvaCz2miarKZ1ckLsM3fpiaGrnwk4sU7ECDa8kpoMRibYLIRCarKabkWqe8HRlEqhHQP14mHoLIvV4vwibm1zicNMuS9vTs/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:23:30Z"
@@ -3530,12 +3411,7 @@
         "points": [
           "中国电信人工智能科技（北京）把星辰 4.1 预览版放到了 Hugging Face。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSVVl05JFL8P4VnQlBLVXj5QBxvVfULM2P3xWeQWyjlfQFZJoLR0BL04X38KVnHbNibBCUCXuA4ICwA6cK2gCibayllib45wY3B4Po/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:20:54Z"
@@ -3554,12 +3430,7 @@
         "points": [
           "整理 | 傅宇琪、飞野编辑｜四月英伟达暂停向东南亚四国出货服务器，戴尔、超微电脑已通知买家；DeepSeek 新增增值电信业务；OpenAI 反诉苹果窃密硬件…"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/lYDricib2fsm6ywtNpR6LLFGySoRQV0IZwuGmToAEVUwxBdthBwdvltKib33hKLuDUHFKRvCI4oumSsF7o0qibfzpicmFQHZKvPdWQQLH9TmQ1qY/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:23:30Z"
@@ -3579,12 +3450,7 @@
         "points": [
           "henry 发自 凹非寺量子位 | 公众号 QbitAI8192张昇腾卡、2850亿参数、百万上下文、整整32页技术报告。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/A6fTew8FFGFbtIyPjFt0sScRuVia1SKrL66ScNJqtTMLMIFubRYh2pLuxOnId0VClrFE2iaFv9YWE361LP8yIdXPKw5ml5NO8szLUXtcc7kM8/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3604,12 +3470,7 @@
         "points": [
           "HyperThink团队 投稿量子位 | 公众号QbitAI大模型想得越多，答得越准，但速度也越慢。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/A6fTew8FFGGCDJiaLfyTncGrGpDxyCWmegGDpOrj3DCRjUrpKL9MsXkpx47enY6zF2YbC5yhiaPHf7NyTRRnfaM3iaYW9YftDbBuAq4SniapoAs/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3630,12 +3491,7 @@
         "points": [
           "作者 | 于曦 原生 4K 生图落地桌面，统一内存正在成为这类图像大模型适配本地运行的优选底座。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/lYDricib2fsm7mzeT9a0iboC3aFuTkKTky1bmzWnG7lVpHdMy6gRPMeKOTwCjyTRGXK8ZVib0eXnWojOZcNp4uTFdqAicRibqs2tx7hjTJicNLK150/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:23:30Z"
@@ -3667,12 +3523,7 @@
         "points": [
           "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/DAeaTPqPfibrmwJk4mcnLGQGAEeVuEdEbyX07G5ntZf7krj7YmUwwG8I63W0lO9lQAjwO1MLJ7Wib9ehGp6Y9a8oxcyTfzDIEIGObmY9RicA9I/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3692,12 +3543,7 @@
         "points": [
           "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/DAeaTPqPfibqAsZ5T4tUcwxwiadaMeHTeIBRz07uQdGoh5dojesIFcC7pXKiaMLicuAGlnWy5CmfCznLXLG6j5kjVLDeL5p8pHAIvcEmH5ZbWK0/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3717,12 +3563,7 @@
         "points": [
           "林方舟 发自 凹非寺 量子位 | 公众号 QbitAI焦虑，焦虑，焦虑。"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/A6fTew8FFGHHzoFFK8rSKr7Vsp9GGjicvWS175qK5nfibEDFGRY7CowDmgiaHK649ibqZb5LwC6AFuT76lQcWbxZn4FjzmxAAPMSOdciaqlyP1I8/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
@@ -3742,12 +3583,7 @@
         "points": [
           "CCAI20262026年12月5日—6日，由中国人工智能学会主办的2026中国人工智能大会（CCAI）暨全国人工智能学院院长（系主任）年会即将在成都空港国际…"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/GshX88czoMDnUyMd27IoBQgxicF1TaWTibBFUuVdVGskrtcV77MCGDlf1jrygBmqB8jB6sDuyLJsXWVbqCYF85y1x2O8O0mPO2UwyKkrTCe50/300?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:20:54Z"
@@ -3766,12 +3602,7 @@
         "points": [
           "11 月 26 日，今天值得关注的项目覆盖模型推理、电商理解、多模态检索和视觉生成：Lucebox 为循环式 MoE 模型提供优化量化版本，腾讯开放面向电商与…"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/UibyxhuYSuFbxic0ibaJCaHAwqCjZs4kB2CfhPONyxn9BnbvSicPjk9HBuZawq3qqNfibTAmFN3z1Gg78pshJOJ5EPfVsf6dys3E3icz5rkQC4M00/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:20:54Z"
@@ -3791,12 +3622,7 @@
         "points": [
           "Yandex 把 AliceAI-Foundation-80B-A3B-Base 放上了 Hugging Face，Apache 2.0，从头训，而不是从某个…"
         ],
-        "images": [
-          {
-            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSXcd1Y7O1dD4ZJ3ADSKf7h028VKWPAPaATx6Gia5J31a505mREkqoZlYxialKv4aQ8jV5TarU41RrPmBVMaypzG5h2t7dJ9ECx9I/640?wxtype=jpeg&wxfrom=0",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:20:54Z"
@@ -4265,12 +4091,7 @@
         "points": [
           "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies."
         ],
-        "images": [
-          {
-            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T07:00:13Z"
@@ -4473,12 +4294,7 @@
         "points": [
           "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
         ],
-        "images": [
-          {
-            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-            "caption": ""
-          }
-        ],
+        "images": [],
         "links": []
       },
       "firstSeenAt": "2026-12-03T07:00:13Z"

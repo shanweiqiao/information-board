@@ -6,10 +6,12 @@ const PROFILES = {
 const KNOWN = {
   '2127987172976529572': {
     tags: ['已确认刷新', '下一轮预告'],
+    nextResetBy: '2026-12-03T08:00:00Z',
     summary: 'Tibo 确认这轮全局重置已经完成。他同时预告，美西时间 12 月 2 日结束前会再重置一次，约为北京时间 12 月 3 日 16:00 前。具体时刻以原帖后续为准。',
   },
   '2127647342405054646': {
     tags: ['官方预告'],
+    estimatedResetAt: '2026-12-02T00:00:00Z',
     summary: 'Tibo 预告美西时间 12 月 1 日 16:00 左右进行全局重置，对应北京时间 12 月 2 日 08:00 左右。',
   },
   '2120275296637321476': {
@@ -86,6 +88,39 @@ export async function verify(provider, link, fetcher = fetch) {
   const details = KNOWN[verified.id] || describe(text);
   if (!details) return null;
   return { ...details, id: verified.id, url: verified.url, account: verified.account, at: statusDate(verified.id) };
+}
+
+export function quotaTiming(notice) {
+  const known = KNOWN[notice.id] || {};
+  const times = [
+    ['deadline', notice.expiresAt ?? known.expiresAt],
+    ['latest', notice.nextResetBy ?? known.nextResetBy],
+    ['estimate', notice.estimatedResetAt ?? known.estimatedResetAt],
+  ];
+  const match = times.find(([, at]) => Number.isFinite(Date.parse(at)));
+  return match ? { kind: match[0], at: match[1] } : null;
+}
+
+export function quotaTimingLabel(kind, t) {
+  if (kind === 'deadline') return t('使用截止', 'Redemption deadline');
+  if (kind === 'latest') return t('官方预告最晚时间', 'Latest announced reset time');
+  return t('预估刷新时间', 'Estimated reset time');
+}
+
+export function quotaCountdown(target, now, t) {
+  const seconds = Math.ceil((Date.parse(target.at) - now) / 1000);
+  if (seconds <= 0) {
+    return target.kind === 'deadline'
+      ? t('使用已截止', 'Redemption closed')
+      : t('已到预告时间，等待官方确认', 'Announced time reached. Awaiting confirmation.');
+  }
+  const days = Math.floor(seconds / 86400);
+  const clock = [Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60]
+    .map((value) => String(value).padStart(2, '0')).join(':');
+  const duration = days ? t(`${days} 天 ${clock}`, `${days}d ${clock}`) : clock;
+  return target.kind === 'deadline'
+    ? t(`距截止 ${duration}`, `Closes in ${duration}`)
+    : t(`距预告时间 ${duration}`, `Announced time in ${duration}`);
 }
 
 export function ordered(entries) {

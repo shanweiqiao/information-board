@@ -2,6 +2,7 @@
 import quota from '../../../data/ai-quota.json';
 import news from '../../../data/ai-news.json';
 import FavoriteButton from './FavoriteButton.astro';
+import { quotaTiming, quotaTimingLabel } from '../../public/live/quota-sources.mjs';
 import { isEnglish, languageText } from '../utils/site-language';
 
 const english = isEnglish(Astro.url.pathname);
@@ -44,7 +45,7 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
     </div>
     <div class="archive-copy">
       <p class="archive-subtitle">{t('Codex 与 Claude Code 的官方额度消息', 'Official usage notices for Codex and Claude Code')}</p>
-      <p class="archive-note">{t('发帖时间采用北京时间。', 'Times are shown in China Standard Time.')}</p>
+      <p class="archive-note">{t('时间统一采用北京时间。', 'Times are shown in China Standard Time.')}</p>
     </div>
   </header>
 
@@ -52,12 +53,18 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
     {products.map((product) => {
       const item = quota[product.id][0];
       const summary = item && (summaries[item.id] ?? item.summary);
+      const target = item && quotaTiming(item);
       return (
         <article class="quota-card" data-quota={product.id}>
           <div class="quota-title"><h2>{product.name}</h2><span class="issuer">{product.publisher}</span></div>
           <div data-quota-content>
             {item ? <div class="notice" data-id={item.id}>
               <div class="quota-meta"><span class="pill">{tag(title(item))}</span>{item.tags.slice(1).map((value) => <span class="pill">{tag(value)}</span>)}<time datetime={item.at}>{mark.format(new Date(item.at))}</time></div>
+              {target && <div class="quota-timing" data-quota-target={target.at} data-quota-kind={target.kind}>
+                <span>{quotaTimingLabel(target.kind, t)}</span>
+                <time datetime={target.at}>{mark.format(new Date(target.at))}</time>
+                <b data-quota-countdown hidden></b>
+              </div>}
               <p>{summary}</p>
               <a href={item.url}>{t('查看官方 X 原帖', 'Official post on X')}</a>
               <FavoriteButton url={item.url} title={`${product.name} · ${tag(title(item))}`} source={product.publisher} date={item.at} summary={summary} />
@@ -101,7 +108,7 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
   </section>
 </main>
 <script is:inline id="quota-seed" type="application/json" set:html={JSON.stringify({ quota, tags, summaries, kindLabel }).replace(/</g, '\\u003c')} />
-<script is:inline type="module" src={`${base}/live/ai-watch.mjs?v=2`}></script>
+<script is:inline type="module" src={`${base}/live/ai-watch.mjs?v=3`}></script>
 
 <style is:global>
   .watch {
@@ -147,7 +154,24 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
   .notice > a, .help-link, .official-links a { color: var(--paper-accent); }
   .help-link { align-self: flex-start; }
   .quota-meta, .issuer, .help-link, .quiet, .row-meta, .official-links { font-size: .875rem; }
-  .watch .quiet, .issuer, .quota-meta time, .row-meta { color: var(--paper-ink-soft); }
+  .watch .quiet, .issuer, .row-meta { color: var(--paper-ink-soft); }
+  .watch { --quota-time-ink: #8d252e; }
+  :root[data-theme='dark'] .watch { --quota-time-ink: #f1a6ae; }
+  .quota-meta time, .quota-timing time, .quota-timing b {
+    color: var(--quota-time-ink);
+    font-variant-numeric: tabular-nums;
+  }
+  .quota-timing {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .15rem .55rem;
+    align-items: baseline;
+    margin-block: .6rem .25rem;
+    padding-inline-start: .55rem;
+    border-inline-start: 2px solid var(--quota-time-ink);
+    font-size: .85rem;
+  }
+  .quota-timing b { font-weight: 600; }
   .pill {
     padding: .04rem .45rem;
     border: 1px solid var(--paper-line);

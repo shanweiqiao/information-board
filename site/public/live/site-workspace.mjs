@@ -1,6 +1,8 @@
 import { isEnglish, t } from './language.mjs';
 
-const MEMO_KEY = 'information-board:memo:v1';
+const MEMO_KEY = 'information-board:memo:v2';
+const LEGACY_MEMO_KEY = 'information-board:memo:v1';
+const memoPriorities = ['high', 'normal', 'low'];
 const WEATHER_KEY = 'information-board:weather-places:v1';
 const weatherLifetime = 15 * 60 * 1000;
 const desktop = matchMedia('(min-width: 72rem)');
@@ -42,23 +44,131 @@ function button(text, label, key, value) {
   return control;
 }
 
-function mountMemo(panel) {
-  const form = panel.querySelector('[data-memo-form]');
-  const textarea = form.querySelector('textarea');
-  const status = form.querySelector('[data-memo-status]');
-  textarea.value = readLocal(MEMO_KEY) ?? '';
-  textarea.disabled = false;
-  form.querySelector('button').disabled = false;
-  function save() {
-    const saved = saveLocal(MEMO_KEY, textarea.value);
-    status.textContent = saved ? t('已保存在当前浏览器', 'Saved in this browser') : t('浏览器未能保存备忘录', 'The browser could not save this note');
-    return saved;
+function savedMemos() {
+  const value = readLocal(MEMO_KEY);
+  if (value) {
+    try {
+      const entries = JSON.parse(value);
+      if (Array.isArray(entries)) {
+        return entries.filter((entry) => entry && typeof entry.id === 'string' && typeof entry.text === 'string'
+          && typeof entry.deadline === 'string' && memoPriorities.includes(entry.priority));
+      }
+    } catch {
+      // Fall back to the original note if the task list cannot be read.
+    }
   }
-  textarea.addEventListener('input', save);
+  const text = readLocal(LEGACY_MEMO_KEY);
+  return text?.trim() ? [{ id: 'previous-note', text, priority: 'normal', deadline: '' }] : [];
+}
+
+function calendarDay(now) {
+  return [now.getFullYear(), now.getMonth() + 1, now.getDate()]
+    .map((value) => String(value).padStart(2, '0')).join('-');
+}
+
+function mountMemo(panel) {
+  const list = panel.querySelector('[data-memo-list]');
+  const add = panel.querySelector('[data-add-memo]');
+  const form = panel.querySelector('[data-memo-form]');
+  const status = panel.querySelector('[data-memo-status]');
+  const remove = form.querySelector('[data-remove-memo]');
+  const { text, priority, deadline } = form.elements;
+  const priorityName = { high: t('高优先级', 'High priority'), normal: t('普通', 'Normal'), low: t('低优先级', 'Low priority') };
+  let editing = null;
+  let notes = savedMemos();
+
+  function render() {
+    const today = calendarDay(new Date());
+    const ordered = [...notes].sort((a, b) =>
+      memoPriorities.indexOf(a.priority) - memoPriorities.indexOf(b.priority)
+      || (a.deadline || '9999').localeCompare(b.deadline || '9999'));
+    list.replaceChildren(...ordered.map((note) => {
+      const row = node('li');
+      const control = node('button', '', 'memo-entry');
+      control.type = 'button';
+      control.dataset.memoId = note.id;
+      control.dataset.priority = note.priority;
+      control.append(node('span', note.text, 'memo-entry-content'));
+      const details = node('span', '', 'memo-meta');
+      details.append(node('span', priorityName[note.priority], 'memo-priority'));
+      if (note.deadline) {
+        const due = node('time', note.deadline);
+        due.dateTime = note.deadline;
+        if (note.deadline < today) {
+          due.dataset.overdue = '';
+          details.append(node('span', t('已逾期', 'Overdue')));
+        }
+        details.append(due);
+      }
+      control.append(details);
+      row.append(control);
+      return row;
+    }));
+  }
+
+  function open(note) {
+    form.reset();
+    editing = note?.id ?? null;
+    if (note) {
+      text.value = note.text;
+      priority.value = note.priority;
+      deadline.value = note.deadline;
+    }
+    remove.hidden = !editing;
+    form.hidden = false;
+    add.hidden = true;
+    text.focus();
+  }
+
+  function close() {
+    const prior = editing;
+    form.hidden = true;
+    add.hidden = false;
+    editing = null;
+    const previousNote = [...list.querySelectorAll('[data-memo-id]')].find((entry) => entry.dataset.memoId === prior);
+    (previousNote ?? add).focus();
+  }
+
+  function store(next) {
+    if (!saveLocal(MEMO_KEY, JSON.stringify(next))) {
+      status.textContent = t('浏览器未能保存备忘录', 'The browser could not save your notes');
+      return false;
+    }
+    notes = next;
+    status.textContent = t('已保存在当前浏览器', 'Saved in this browser');
+    render();
+    close();
+    return true;
+  }
+
+  add.disabled = false;
+  add.addEventListener('click', () => open());
+  form.querySelector('[data-cancel-memo]').addEventListener('click', close);
+  list.addEventListener('click', (event) => {
+    const control = event.target.closest('[data-memo-id]');
+    if (control) open(notes.find((note) => note.id === control.dataset.memoId));
+  });
+  remove.addEventListener('click', () => {
+    if (editing && confirm(t('删除这条备忘？', 'Delete this note?'))) {
+      store(savedMemos().filter((note) => note.id !== editing));
+    }
+  });
   form.addEventListener('submit', (event) => {
     event.preventDefault();
-    save();
+    if (!text.value.trim()) {
+      text.focus();
+      return;
+    }
+    const id = editing ?? crypto.randomUUID();
+    const entry = { id, text: text.value, priority: priority.value, deadline: deadline.value };
+    const current = savedMemos();
+    store(current.some((note) => note.id === id) ? current.map((note) => note.id === id ? entry : note) : [...current, entry]);
   });
+  render();
+  return () => {
+    notes = savedMemos();
+    render();
+  };
 }
 
 function savedPlaces() {
@@ -331,12 +441,15 @@ function mountWeather(panel) {
 
 let weather;
 let weatherPanel;
+let refreshMemo;
+let memoPanel;
 function mountWorkspace() {
-  const memoPanel = document.querySelector('[data-memo-panel]');
-  if (memoPanel && !ready.has(memoPanel)) {
-    ready.add(memoPanel);
-    memoPanel.open = desktop.matches;
-    mountMemo(memoPanel);
+  const nextMemoPanel = document.querySelector('[data-memo-panel]');
+  if (nextMemoPanel && !ready.has(nextMemoPanel)) {
+    ready.add(nextMemoPanel);
+    nextMemoPanel.open = desktop.matches;
+    memoPanel = nextMemoPanel;
+    refreshMemo = mountMemo(memoPanel);
   }
   const panel = document.querySelector('[data-weather-panel]');
   if (panel && !ready.has(panel)) {
@@ -349,6 +462,9 @@ function mountWorkspace() {
 
 mountWorkspace();
 document.addEventListener('astro:page-load', mountWorkspace);
+window.addEventListener('storage', (event) => {
+  if (memoPanel?.isConnected && event.key === MEMO_KEY) refreshMemo();
+});
 setInterval(() => {
   if (weatherPanel?.isConnected) weather.updateClock();
 }, 5000);

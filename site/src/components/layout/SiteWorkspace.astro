@@ -10,14 +10,28 @@ const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
   <aside class="workspace-rail memo-rail" aria-label={t('个人备忘录', 'Personal notes')}>
     <details class="workspace-panel" data-memo-panel transition:persist={`site-memo-panel-${locale}`}>
       <summary>{t('备忘录', 'Notes')}</summary>
-      <form data-memo-form class="panel-body">
-        <label class="sr-only" for="personal-memo">{t('个人备忘录内容', 'Personal note')}</label>
-        <textarea id="personal-memo" rows="8" placeholder={t('写点什么…', 'Write a note…')} disabled></textarea>
-        <div class="panel-actions">
-          <button type="submit" disabled>{t('保存', 'Save')}</button>
-          <span class="panel-status" data-memo-status role="status">{t('保存在当前浏览器', 'Stored in this browser')}</span>
-        </div>
-      </form>
+      <div class="panel-body">
+        <ul class="memo-list" data-memo-list></ul>
+        <button type="button" data-add-memo disabled>{t('新增备忘', 'Add note')}</button>
+        <form data-memo-form class="memo-form" hidden>
+          <label for="personal-memo">{t('内容', 'Note')}</label>
+          <textarea id="personal-memo" name="text" rows="3" placeholder={t('写点什么…', 'Write a note…')} required></textarea>
+          <label for="memo-priority">{t('优先级', 'Priority')}</label>
+          <select id="memo-priority" name="priority">
+            <option value="normal">{t('普通', 'Normal')}</option>
+            <option value="high">{t('高', 'High')}</option>
+            <option value="low">{t('低', 'Low')}</option>
+          </select>
+          <label for="memo-deadline">{t('截止日', 'Due date')}</label>
+          <input id="memo-deadline" name="deadline" type="date" />
+          <div class="panel-actions">
+            <button type="submit">{t('保存', 'Save')}</button>
+            <button class="text-button" type="button" data-cancel-memo>{t('取消', 'Cancel')}</button>
+            <button class="text-button memo-remove" type="button" data-remove-memo hidden>{t('删除', 'Delete')}</button>
+          </div>
+        </form>
+        <p class="panel-status" data-memo-status role="status">{t('保存在当前浏览器', 'Stored in this browser')}</p>
+      </div>
     </details>
   </aside>
 
@@ -50,7 +64,7 @@ const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
 </div>
 
 <FavoriteDialog />
-<script is:inline type="module" src={`${base}/live/site-workspace.mjs?v=2`}></script>
+<script is:inline type="module" src={`${base}/live/site-workspace.mjs?v=3`}></script>
 <script is:inline type="module" src={`${base}/live/favorites.mjs?v=1`}></script>
 
 <style is:global>
@@ -113,7 +127,7 @@ const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
     font-variant-numeric: tabular-nums;
   }
   .workspace-panel .panel-body { padding: 0 .6rem .65rem; }
-  .workspace-panel textarea, .workspace-panel input {
+  .workspace-panel textarea, .workspace-panel input, .workspace-panel select {
     box-sizing: border-box;
     max-width: 100%;
     border: 1px solid var(--paper-line);
@@ -142,6 +156,38 @@ const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
     font-size: .72rem;
     line-height: 1.55;
   }
+  .workspace-panel .memo-list { display: grid; gap: .35rem; list-style: none; padding: 0; margin: 0 0 .45rem; }
+  .workspace-panel .memo-list:empty { margin: 0; }
+  .workspace-panel .memo-entry {
+    width: 100%;
+    padding: .32rem .43rem;
+    border-inline-start-width: 2px;
+    text-align: start;
+  }
+  .workspace-panel .memo-entry[data-priority="high"] { border-inline-start-color: var(--memo-urgent); }
+  .workspace-panel .memo-entry[data-priority="normal"] { border-inline-start-color: var(--paper-accent); }
+  .workspace-panel .memo-entry-content {
+    display: block;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+  }
+  .workspace-panel .memo-meta {
+    display: flex;
+    gap: .15rem .45rem;
+    flex-wrap: wrap;
+    margin-block-start: .15rem;
+    font-size: .7rem;
+    color: var(--paper-ink-soft);
+  }
+  .workspace-panel .memo-meta time { font-variant-numeric: tabular-nums; }
+  .workspace-panel .memo-meta [data-overdue], .workspace-panel .memo-entry[data-priority="high"] .memo-priority { color: var(--memo-urgent); }
+  .workspace-panel .memo-form { display: grid; gap: .18rem; margin-block-start: .4rem; }
+  .workspace-panel .memo-form label { margin-block-start: .22rem; color: var(--paper-ink-soft); }
+  .workspace-panel .memo-form input, .workspace-panel .memo-form select { min-inline-size: 0; width: 100%; }
+  .workspace-panel .memo-form .memo-remove { margin-inline-start: auto; color: var(--memo-urgent); }
+  .memo-rail { --memo-urgent: #8d252e; }
+  :root[data-theme='dark'] .memo-rail { --memo-urgent: #f1a6ae; }
   .workspace-panel .weather-list, .workspace-panel .place-results { list-style: none; padding: 0; margin: 0; }
   .workspace-panel .weather-list li, .workspace-panel .place-results li { padding-block: .4rem; border-top: 1px solid var(--paper-line); }
   .workspace-panel .weather-place, .workspace-panel .weather-line { display: flex; justify-content: space-between; align-items: baseline; gap: .35rem; }
