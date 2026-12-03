@@ -19,9 +19,9 @@ const checks: Record<string, { checkedAt: string }> = snapshot.checks;
 const topics = [
   ['learning', t('深度学习', 'Deep learning')], ['llm', t('大模型', 'Language models')], ['conditional', t('条件计算', 'Conditional computation')],
   ['moe', 'MoE'], ['early-exit', t('早退', 'Early exit')], ['audio', t('音频大模型', 'Audio models')], ['loop', t('Loop 模型', 'Looped models')],
+  ['voice-agent', 'Voice Agent'], ['speculative-decoding', 'Speculative Decoding'],
 ];
 const topicLabel = new Map(topics);
-topicLabel.set('voice-agent', 'Voice Agent');
 topicLabel.set('open-model', t('开源模型', 'Open models'));
 const dateLabel = (date: string, zone: string) => new Intl.DateTimeFormat(locale, {
   timeZone: zone, month: 'numeric', day: 'numeric',
@@ -78,7 +78,6 @@ function paperReading(item: Paper): Reading {
       <button type="button" data-value="xiaohongshu" aria-pressed="false">{t('小红书', 'Xiaohongshu')}</button>
       <button type="button" data-value="publisher" aria-pressed="false">{t('官方发布', 'Official releases')}</button>
       <button type="button" data-social-topic="open-model" aria-pressed="false">{t('开源模型', 'Open models')}</button>
-      <button type="button" data-social-topic="voice-agent" aria-pressed="false">Voice Agent</button>
     </div>
     <ul class="updates">
       {social.map((item, index) => {
@@ -106,7 +105,7 @@ function paperReading(item: Paper): Reading {
     <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
-      <p>{t('公众号按公开索引中的标题和短摘筛选。开源模型优先收录，也直接检查千问、DeepSeek、GLM 等官方模型目录。主题可与来源叠加筛选。小红书收录登记的公开原帖。', 'WeChat sources use public indexes. Open-model coverage includes verified model files from the official Qwen, DeepSeek, and GLM directories. Topic filters can be combined with sources. Xiaohongshu uses registered public posts.')}</p>
+      <p>{t('公众号按公开索引中的标题和短摘筛选，小红书收录登记的公开原帖，两者的采集规则均包含 Voice Agent。开源模型优先收录，也直接检查千问、DeepSeek、GLM 等官方模型目录。', 'WeChat uses public indexes, and Xiaohongshu uses registered public posts. Both are screened for Voice Agent topics. Open-model coverage also includes the official Qwen, DeepSeek, and GLM model directories.')}</p>
       <ul>
         {config.social.flatMap((source) => {
           const link = source.feed ?? ('url' in source && source.url);
@@ -123,18 +122,38 @@ function paperReading(item: Paper): Reading {
       </div>
       {lastCheck && <span class="muted">{t('最近检查', 'Last checked')} <time datetime={lastCheck}>{dateLabel(lastCheck, 'Asia/Shanghai')}</time></span>}
     </div>
-    <div class="filters" data-topic-filters role="group" aria-label={t('论文主题', 'Paper topics')} hidden>
-      <button type="button" data-value="all" aria-pressed="true">{t('全部', 'All')}</button>
-      {topics.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
-      <span class="custom-topics" data-custom-topics></span>
-    </div>
-    <form class="keyword-form" data-paper-search hidden>
-      <label for="reader-paper-keyword">{t('自定义词条', 'Custom term')}</label>
-      <div class="keyword-controls">
-        <input id="reader-paper-keyword" name="keyword" type="text" maxlength="80" placeholder={t('例如 speculative decoding', 'e.g. speculative decoding')} required />
-        <button type="submit">{t('添加并检索', 'Add and search')}</button>
+    <div class="paper-topic-controls" data-paper-topics hidden>
+      <div class="filters" data-topic-filters role="group" aria-label={t('论文主题', 'Paper topics')}>
+        <button type="button" class="paper-topic" data-value="all" aria-pressed="true">{t('全部', 'All')}</button>
+        <span class="paper-topic-group" data-default-topics>
+          {topics.map(([id, label]) => <button type="button" class="paper-topic" data-value={id} aria-pressed="false">{label}</button>)}
+        </span>
+        <span class="paper-topic-group" data-custom-topics></span>
       </div>
-    </form>
+      <button type="button" class="manage-topics" data-manage-topics aria-haspopup="dialog">{t('管理词条', 'Manage topics')}</button>
+    </div>
+    <dialog class="topic-dialog" data-topic-dialog aria-labelledby="manage-paper-topics-heading">
+      <header class="topic-dialog-header">
+        <h3 id="manage-paper-topics-heading">{t('管理词条', 'Manage topics')}</h3>
+        <button type="button" data-close-topic-dialog>{t('完成', 'Done')}</button>
+      </header>
+      <ul class="topic-settings-list" data-topic-settings-list aria-label={t('已添加词条', 'Available topics')}></ul>
+      <div class="topic-settings-feedback" hidden data-topic-feedback>
+        <span role="status" data-topic-feedback-text></span>
+        <button type="button" data-undo-topic>{t('撤销', 'Undo')}</button>
+      </div>
+      <form class="keyword-form" data-paper-search>
+        <label for="reader-paper-keyword">{t('添加词条', 'Add a topic')}</label>
+        <div class="keyword-controls">
+          <input id="reader-paper-keyword" name="keyword" type="text" maxlength="80" placeholder={t('例如 Test-time Scaling', 'e.g. Test-time Scaling')} required />
+          <select name="placement" aria-label={t('新词条类型', 'New topic type')}>
+            <option value="custom">{t('自定义', 'Custom')}</option>
+            <option value="default">{t('默认', 'Default')}</option>
+          </select>
+          <button type="submit">{t('添加并检索', 'Add and search')}</button>
+        </div>
+      </form>
+    </dialog>
     <p class="muted search-status" data-paper-status role="status" hidden></p>
     <ul class="updates" data-paper-results>
       {papers.map((item, index) => {
@@ -159,7 +178,7 @@ function paperReading(item: Paper): Reading {
     <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
-      <p>{t('日常收录显示 arXiv 美东公告日期。自定义检索在 DataCite 查询近 7 天创建的 DOI 记录，有公开日时显示公开日期。点击标题可打开 arXiv 原文，点「查看摘要」可展开要点。自定义词条保存在当前浏览器。', 'Scheduled results use the arXiv announcement date in US Eastern time. Custom searches look up DataCite records created in the past seven days and show the public date when available. Titles link to arXiv. Custom terms are stored in this browser.')}</p>
+      <p>{t('日常收录显示 arXiv 美东公告日期。自定义检索在 DataCite 查询近 7 天创建的 DOI 记录，有公开日时显示公开日期。点击标题可打开 arXiv 原文，点「查看摘要」可展开要点。词条设置保存在当前浏览器。', 'Scheduled results use the arXiv announcement date in US Eastern time. Custom searches look up DataCite records created in the past seven days and show the public date when available. Titles link to arXiv. Topic settings are stored in this browser.')}</p>
       <ul>
         {sources.map((source) => <li><a href={source.url}>{source.name}</a><span>{source.subject}</span></li>)}
       </ul>
@@ -167,7 +186,7 @@ function paperReading(item: Paper): Reading {
   </section>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=9`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=10`}></script>
 
 <style>
   .reader {
@@ -194,7 +213,7 @@ function paperReading(item: Paper): Reading {
   .section-heading p { margin: .28rem 0 0; }
   .section-heading p, .muted { color: var(--paper-ink-soft); font-size: .875rem; }
   .filters { display: flex; flex-wrap: wrap; gap: .4rem; margin-block-end: .75rem; }
-  .filters button, .more, .keyword-form button {
+  .filters button, .more, .keyword-form button, .manage-topics, .topic-dialog-header button, .reader :global(.paper-topic) {
     padding: .25rem .65rem;
     border: 1px solid var(--paper-line);
     border-radius: 6px;
@@ -204,27 +223,50 @@ function paperReading(item: Paper): Reading {
     font-size: .875rem;
     cursor: pointer;
   }
-  .filters button:hover, .more:hover, .keyword-form button:hover, .filters button[aria-pressed="true"] { background: var(--paper-control-hover); }
-  .filters button[aria-pressed="true"] { border-color: var(--paper-line-strong); color: var(--paper-accent); }
-  .custom-topics { display: contents; }
-  .keyword-chip { display: inline-flex; align-items: stretch; max-width: 100%; }
-  .keyword-chip button:first-child {
-    min-width: 0;
-    overflow-wrap: anywhere;
-    border-start-end-radius: 0;
-    border-end-end-radius: 0;
+  .filters button:hover, .more:hover, .keyword-form button:hover, .manage-topics:hover,
+  .topic-dialog-header button:hover, .reader :global(.paper-topic:hover),
+  .filters button[aria-pressed="true"], .reader :global(.paper-topic[aria-pressed="true"]) { background: var(--paper-control-hover); }
+  .filters button[aria-pressed="true"], .reader :global(.paper-topic[aria-pressed="true"]) {
+    border-color: var(--paper-line-strong); color: var(--paper-accent);
   }
-  .keyword-chip .delete-keyword {
-    border-start-start-radius: 0;
-    border-end-start-radius: 0;
-    border-inline-start: 0;
+  .paper-topic-controls { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .45rem .85rem; margin-block-end: .85rem; }
+  .paper-topic-controls .filters { flex: 1 1 25rem; margin: 0; }
+  .paper-topic-group { display: contents; }
+  .reader :global(.paper-topic) { max-width: 100%; overflow-wrap: anywhere; }
+  .reader :global(.paper-topic[data-placement="custom"]) { border-style: dashed; }
+  .manage-topics { color: var(--paper-accent); }
+  .topic-dialog {
+    box-sizing: border-box;
+    width: min(29rem, calc(100vw - 1.4rem));
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
+    background: var(--paper-bg);
+    color: var(--paper-ink);
+    border: 1px solid var(--paper-line-strong);
+    border-radius: .55rem;
+    padding: .85rem;
+    font: .9rem var(--font-body);
   }
-  .keyword-form { margin: .8rem 0 1rem; }
+  .topic-dialog::backdrop { background: rgb(13 20 16 / .46); }
+  .topic-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+  .topic-dialog-header h3 { margin: 0; font: 600 1.2rem var(--font-page-heading); }
+  .topic-settings-list { list-style: none; padding: 0; margin: .65rem 0 .45rem; }
+  .topic-settings-list :global(li) {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center;
+    gap: .4rem; padding-block: .32rem; border-bottom: 1px solid var(--paper-line);
+  }
+  .topic-settings-list :global(li span) { overflow-wrap: anywhere; }
+  .topic-settings-list :global(button), .topic-settings-feedback button {
+    border: 0; padding: .25rem .2rem; background: transparent; color: var(--paper-ink-soft);
+    font: inherit; font-size: .78rem; cursor: pointer;
+  }
+  .topic-settings-list :global(button:hover), .topic-settings-feedback button { color: var(--paper-accent); }
+  .topic-settings-feedback { display: flex; align-items: baseline; flex-wrap: wrap; gap: .45rem; color: var(--paper-ink-soft); font-size: .82rem; }
+  .keyword-form { border-top: 1px solid var(--paper-line); padding-top: .7rem; margin-top: .65rem; }
   .keyword-form label { display: block; margin-bottom: .32rem; font-size: .875rem; }
   .keyword-controls { display: flex; flex-wrap: wrap; gap: .4rem; }
-  .keyword-controls input {
+  .keyword-controls input, .keyword-controls select, .topic-settings-list :global(select) {
     box-sizing: border-box;
-    inline-size: min(22rem, 100%);
     padding: .32rem .55rem;
     border: 1px solid var(--paper-line);
     border-radius: 6px;
@@ -233,6 +275,7 @@ function paperReading(item: Paper): Reading {
     font: inherit;
     font-size: .875rem;
   }
+  .keyword-controls input { flex: 1 1 11rem; min-inline-size: 0; }
   .search-status { margin: .5rem 0; }
   .updates, .source-notes ul { margin: 0; padding: 0; list-style: none; }
   .dispatch + .dispatch { margin-block-start: clamp(2.25rem, 5vw, 3.5rem); }

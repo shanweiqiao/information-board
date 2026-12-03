@@ -27,11 +27,6 @@ TOPICS = json.loads((DATA / "reader-topics.json").read_text())
 ARXIV_ANNOUNCEMENT = "{http://arxiv.org/schemas/atom}announce_type"
 CORE_TOPICS = {"llm", "learning"}
 TOPIC_LIMIT = 12
-VOICE_AGENT = re.compile(
-    r"(?<![a-z0-9])(?:voice|speech)[\s-]+(?:ai[\s-]+)?agents?(?![a-z0-9])|"
-    r"qwen[\s-]+audio[\s-]+agents?(?![a-z0-9])|语音(?:对话|交互)?[\s-]*智能体|语音代理|语音[\s-]*agents?(?![a-z0-9])|"
-    r"实时语音(?:助手|交互|对话)|全双工语音", re.I,
-)
 MODEL_FAMILY = re.compile(
     r"qwen|千问|通义|deepseek|chatglm|glm[\s-]*\d|智谱|\bz\.ai\b|kimi|moonshot|minimax|stepfun|阶跃星辰|internlm|书生浦语", re.I,
 )
@@ -237,6 +232,7 @@ def stream_items(source, now, include_archive=False):
         tags = list(dict.fromkeys(title_tags + [tag for tag in detail_tags if tag not in CORE_TOPICS]))
         if "audio" in tags and not (
             "llm" in title_tags or "llm" in detail_tags
+            or "voice-agent" in tags
             or re.search(r"large[-\s](?:scale )?(?:speech|audio)|audio[\s-]language|spoken[\s-]language model", item["title"], re.I)
         ):
             tags.remove("audio")
@@ -369,8 +365,6 @@ def social_items(source, now):
         description = clean(item.get("description"))
         tags = list(dict.fromkeys(matching_topics(item["title"], description) + source.get("topics", [])))
         text = item["title"] + " " + description
-        if VOICE_AGENT.search(text) and "voice-agent" not in tags:
-            tags.append("voice-agent")
         title = item["title"]
         primary_model = MODEL_VERSION.search(title) or (
             MODEL_FAMILY.search(title) and WEIGHT_RELEASE.search(text) and not MODEL_MENTION_ONLY.search(title)

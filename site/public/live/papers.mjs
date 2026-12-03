@@ -1,14 +1,11 @@
 import { setReadingPoints } from './article-details.mjs?v=7';
 import { favoriteButton } from './favorites.mjs?v=1';
 import { t } from './language.mjs';
+import { fold, initPaperTopics } from './paper-topic-settings.mjs';
 
 const WEEK = 7 * 24 * 60 * 60 * 1000;
-const STORAGE_KEY = 'information-board:paper-filters:v1';
 const PAGE_SIZE = 20;
 const LOOKUP_LIMIT = 100;
-const normalize = (text) => text.normalize('NFKC').trim().replace(/\s+/g, ' ');
-const fold = (text) => normalize(text.toLowerCase().replace(/[‐‑‒–—−_-]+/g, ' '));
-const termKey = (text) => `custom:${fold(text)}`;
 const textOnly = (text = '') => text.replace(/<[^>]+>/g, ' ');
 const isoDate = (date) => new Date(date).toISOString().slice(0, 10);
 const recordTimeFormatter = new Intl.DateTimeFormat('en-GB', {
@@ -24,21 +21,13 @@ function formatPaperDate(paper) {
   return paper.publicDay ? date : `${date} ${recordTimeFormatter.format(paper.date)}`;
 }
 
-function readPreferences() {
-  try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY)) ?? {};
-  } catch {
-    return {};
-  }
-}
-
 function paperTopics(title, abstract, patterns) {
   const matches = (text) => Object.keys(patterns).filter((key) => patterns[key].test(text));
   const titleTags = matches(title);
   const abstractTags = matches(abstract);
   const tags = new Set([...titleTags, ...abstractTags.filter((tag) => !['llm', 'learning'].includes(tag))]);
   if (tags.has('audio') && !titleTags.includes('llm') && !abstractTags.includes('llm')
-    && !/large[-\s](?:scale )?(?:speech|audio)|audio[\s-]language|spoken[\s-]language model/i.test(title)) {
+    && !tags.has('voice-agent') && !/large[-\s](?:scale )?(?:speech|audio)|audio[\s-]language|spoken[\s-]language model/i.test(title)) {
     tags.delete('audio');
   }
   if (tags.has('early-exit')) tags.add('conditional');
@@ -134,15 +123,10 @@ function createPaperElement(paper, labels, template) {
 export function initPaperSearch(section) {
   const list = section.querySelector('[data-paper-results]');
   const summaryTemplate = section.querySelector('[data-paper-summary-template]');
-  const filters = section.querySelector('[data-topic-filters]');
-  const chips = section.querySelector('[data-custom-topics]');
-  const form = section.querySelector('[data-paper-search]');
-  const input = form.elements.namedItem('keyword');
   const empty = section.querySelector('[data-no-updates]');
   const more = section.querySelector('[data-more]');
   const status = section.querySelector('[data-paper-status]');
-  const labels = new Map([...filters.querySelectorAll('[data-value]:not([data-value="all"])')]
-    .map((button) => [button.dataset.value, button.textContent]));
+  const { labels, terms, selected } = initPaperTopics(section, refresh);
   const patterns = Object.fromEntries(Object.entries(JSON.parse(section.dataset.topicPatterns))
     .map(([key, pattern]) => [key, new RegExp(pattern, 'iu')]));
   const baseline = new Map([...list.querySelectorAll('[data-update]')].map((row) => {
@@ -154,12 +138,6 @@ export function initPaperSearch(section) {
       text: fold(title.textContent), topics: new Set(row.dataset.topics.split(' ')),
     }];
   }));
-  const preferences = readPreferences();
-  const savedTerms = Array.isArray(preferences.terms) ? preferences.terms : [];
-  const terms = new Map(savedTerms.filter((text) => typeof text === 'string' && normalize(text))
-    .map((text) => [termKey(text), normalize(text)]));
-  const selected = new Set((Array.isArray(preferences.selected) ? preferences.selected : [])
-    .filter((key) => labels.has(key) || terms.has(key)));
   let limit = PAGE_SIZE;
   let request;
   let query = '';
@@ -168,43 +146,8 @@ export function initPaperSearch(section) {
   let limited = false;
   let live = new Map();
 
-  filters.hidden = false;
-  form.hidden = false;
-
-  function save() {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({ terms: [...terms.values()], selected: [...selected] }));
-    } catch {
-      // Keep the current selection usable when storage is unavailable.
-    }
-  }
-
-  function renderChips() {
-    chips.replaceChildren();
-    for (const [key, label] of terms) {
-      const chip = document.createElement('span');
-      chip.className = 'keyword-chip';
-      const choose = document.createElement('button');
-      choose.type = 'button';
-      choose.dataset.value = key;
-      choose.textContent = label;
-      const remove = document.createElement('button');
-      remove.type = 'button';
-      remove.className = 'delete-keyword';
-      remove.dataset.delete = key;
-      remove.textContent = '×';
-      remove.setAttribute('aria-label', t(`删除词条 ${label}`, `Remove term ${label}`));
-      chip.append(choose, remove);
-      chips.append(chip);
-    }
-  }
-
   function render() {
     const now = Date.now();
-    for (const button of filters.querySelectorAll('[data-value]')) {
-      const key = button.dataset.value;
-      button.setAttribute('aria-pressed', String(key === 'all' ? !selected.size : selected.has(key)));
-    }
     const papers = [...baseline.values(), ...[...live.values()].filter((paper) => !baseline.has(paper.url))];
     const ordered = papers.sort((a, b) => b.date - a.date);
     let matches = 0;
@@ -232,7 +175,6 @@ export function initPaperSearch(section) {
   }
 
   function refresh(force = false) {
-    save();
     limit = PAGE_SIZE;
     const activeTerms = [...selected].filter((key) => terms.has(key)).sort().map((key) => terms.get(key));
     const nextQuery = JSON.stringify(activeTerms);
@@ -264,50 +206,10 @@ export function initPaperSearch(section) {
     });
   }
 
-  filters.addEventListener('click', (event) => {
-    const button = event.target.closest('button');
-    if (!button) return;
-    const key = button.dataset.value;
-    if (button.dataset.delete) {
-      terms.delete(button.dataset.delete);
-      selected.delete(button.dataset.delete);
-      renderChips();
-      input.focus();
-    } else if (key === 'all') {
-      selected.clear();
-    } else if (selected.has(key)) {
-      selected.delete(key);
-    } else {
-      selected.add(key);
-    }
-    refresh();
-  });
-
-  input.addEventListener('input', () => input.setCustomValidity(''));
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const label = normalize(input.value);
-    if (!label || !fold(label)) {
-      input.setCustomValidity(t('请输入关键词。', 'Enter a search term.'));
-      input.reportValidity();
-      return;
-    }
-    const builtIn = [...labels].find(([key, name]) => fold(name) === fold(label) || key === fold(label));
-    const key = builtIn?.[0] ?? termKey(label);
-    if (!builtIn && !terms.has(key)) {
-      terms.set(key, label);
-      renderChips();
-    }
-    selected.add(key);
-    input.value = '';
-    refresh(!builtIn);
-  });
-
   more.addEventListener('click', () => {
     limit += PAGE_SIZE;
     render();
   });
-  renderChips();
   refresh();
   return { render, dispose: () => request?.abort() };
 }
