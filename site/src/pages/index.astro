@@ -47,6 +47,20 @@ const publications = [
     url: 'https://doi.org/10.1109/ICASSP49660.2025.10890091',
   },
   {
+    title: 'Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation',
+    venue: 'Findings of ACL',
+    year: '2025',
+    role: '合作',
+    url: 'https://aclanthology.org/2025.findings-acl.75/',
+  },
+  {
+    title: 'HW-TSC 2024 Submission for the Quality Estimation Shared Task',
+    venue: 'WMT',
+    year: '2024',
+    role: '第一作者',
+    url: 'https://aclanthology.org/2024.wmt-1.39/',
+  },
+  {
     title: 'Early Exit Is a Natural Capability in Transformer-based Models',
     venue: 'arXiv',
     year: '2024',
@@ -87,7 +101,7 @@ const publications = [
         <About />
       </section>
     </Fragment>
-    <Fragment slot="navigation"><NavigationCard items={navigation} /></Fragment>
+    <Fragment slot="navigation">{navigation.length > 0 && <NavigationCard items={navigation} />}</Fragment>
     <Fragment slot="connect"><ConnectCard links={home.links} /></Fragment>
   </DashboardFlow>
 </BaseLayout>

@@ -48,9 +48,6 @@ export async function getSiteConfig(pathname = '/') {
           'My recent work covers data-constrained MoE upcycling, audio encoder fusion, and early exit in Transformers. I have contributed to public speech foundation models and WMT systems.',
         ],
       },
-      navigation: config.home.navigation.map((item) => item.href === '/ai-watch/' ? ({
-        ...item, title: 'AI Updates', subtitle: 'Public updates from OpenAI and Anthropic',
-      }) : item),
       links: config.home.links.map((item) => ({ ...item, label: item.label === '电子邮件' ? 'Email' : item.label })),
     },
   } satisfies typeof config;

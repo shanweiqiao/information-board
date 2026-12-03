@@ -113,8 +113,8 @@ export const projectDossiers: Record<string, ProjectDossier> = {
       { file: 'ming-benchmark', width: 1700, height: 531, caption: ['官方 Flash 模型卡的音频理解与推理评测对照。', 'Audio-understanding and reasoning benchmarks from the official Flash model card.'], source: 'https://huggingface.co/inclusionAI/Ming-3.0-audio-flash' },
     ],
     sources: [
-      { label: ['Flash 模型卡与部署配置', 'Flash model card and deployment profiles'], url: 'https://huggingface.co/inclusionAI/Ming-3.0-audio-flash' },
-      { label: ['Tiny 模型卡', 'Tiny model card'], url: 'https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny' },
+      { label: ['Ming-3.0-audio-flash 模型卡与部署配置', 'Ming-3.0-audio-flash model card and deployment profiles'], url: 'https://huggingface.co/inclusionAI/Ming-3.0-audio-flash' },
+      { label: ['Ming-3.0-audio-tiny 模型卡', 'Ming-3.0-audio-tiny model card'], url: 'https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny' },
     ],
   },
   'information-board': {

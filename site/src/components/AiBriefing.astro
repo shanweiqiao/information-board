@@ -2,9 +2,10 @@
 import snapshot from '../../../data/ai-briefing.json';
 import { languageText } from '../utils/site-language';
 import FavoriteButton from './FavoriteButton.astro';
+import AiAccess from './AiAccess.astro';
 
 const t = languageText(Astro.url.pathname);
-const { claude, benchmarks } = snapshot;
+const { benchmarks } = snapshot;
 const dateFormat = new Intl.DateTimeFormat(t('zh-CN', 'en'), {
   timeZone: 'Asia/Shanghai', year: 'numeric', month: 'short', day: 'numeric',
 });
@@ -22,38 +23,7 @@ const suites = [
 const providerName = { OpenAI: 'OpenAI', Google: 'Google · Gemini', Anthropic: 'Anthropic · Claude' };
 ---
 
-<section class="briefing" aria-labelledby="claude-access-heading">
-  <header class="briefing-heading">
-    <h2 id="claude-access-heading">{t('Claude Code 地区与账号安全', 'Claude Code availability and account safety')}</h2>
-    {claude.checkedAt && <span class="briefing-meta">{t('最近核验', 'Checked')} <time datetime={claude.checkedAt}>{formatDate(claude.checkedAt)}</time></span>}
-  </header>
-  <div class="access-card">
-    {claude.effectiveOn && <div class="access-meta">
-      <strong>{claude.mainlandSupported ? t('官方已列入中国大陆', 'Mainland China is listed') : t('中国大陆未列入支持地区', 'Mainland China is not listed')}</strong>
-      <span>{t('政策生效', 'Policy effective')} <time datetime={claude.effectiveOn}>{formatDate(claude.effectiveOn)}</time></span>
-    </div>}
-    <p>{t('Anthropic 的地区政策同时适用于 Claude Code、API 和授权云渠道。使用前请核对本人所在地区，以及企业注册地、总部和控制关系是否符合政策。', 'Anthropic’s region policy covers Claude Code, the API, and authorized cloud channels. Check eligibility for your physical location and, for organizations, their incorporation, headquarters, and ownership or control.')}</p>
-    <ul class="access-actions">
-      <li>
-        <strong>{t('地区政策', 'Regional policy')}</strong>
-        <span>{t('核对所在地是否在官方清单内。企业走 Bedrock、Google Cloud 或 Microsoft Foundry 也要核对地区和主体条件。', 'Check the official list for your location. Bedrock, Google Cloud, and Microsoft Foundry integrations remain subject to regional and organizational eligibility.')}</span>
-        <a href={claude.url ?? 'https://www.anthropic.com/legal/supported-regions'}>{t('官方支持地区', 'Supported regions')}</a>
-        {claude.url && <FavoriteButton url={claude.url} title={t('Claude Code 官方地区政策', 'Claude Code regional policy')} source="Anthropic" date={claude.effectiveOn} />}
-        <a href="https://code.claude.com/docs/en/third-party-integrations">{t('企业接入说明', 'Enterprise integrations')}</a>
-      </li>
-      <li>
-        <strong>{t('账号与凭据', 'Accounts and credentials')}</strong>
-        <span>{t('使用本人账号和真实资料，保管好登录凭据和 API 密钥。个人条款禁止共享账号或凭据。', 'Use your own account and accurate information. Keep your login credentials and API keys private. The consumer terms prohibit sharing accounts or credentials.')}</span>
-        <a href="https://www.anthropic.com/legal/consumer-terms">{t('个人账号条款', 'Consumer terms')}</a>
-      </li>
-      <li>
-        <strong>{t('停用与申诉', 'Suspensions and appeals')}</strong>
-        <span>{t('收到停用通知后，按官方说明提交申诉，并在申诉中提供账号和通知里要求的信息。', 'If your account is suspended, use the official appeal process and provide the information requested in the notice.')}</span>
-        <a href="https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals">{t('官方申诉入口', 'Official appeals')}</a>
-      </li>
-    </ul>
-  </div>
-</section>
+<AiAccess />
 
 <section class="briefing" aria-labelledby="model-comparison-heading">
   <header class="briefing-heading">
@@ -104,23 +74,8 @@ const providerName = { OpenAI: 'OpenAI', Google: 'Google · Gemini', Anthropic: 
   .briefing-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .35rem .9rem; margin-block-end: .55rem; }
   .briefing-heading h2 { font: 600 1.38rem var(--font-page-heading); }
   .briefing a { color: var(--paper-accent); }
-  .briefing-meta, .briefing-note, .access-meta span { color: var(--paper-ink-soft); font-size: .85rem; }
+  .briefing-meta, .briefing-note { color: var(--paper-ink-soft); font-size: .85rem; }
   .briefing-note { margin: .48rem 0; }
-  .access-card {
-    padding: .85rem;
-    border: 1px solid var(--paper-line);
-    border-radius: 8px;
-    background: linear-gradient(180deg, var(--paper-card-wash-top), var(--paper-card-wash-bottom));
-    font-size: .91rem;
-    line-height: 1.6;
-  }
-  .access-card p { margin: .45rem 0 .5rem; }
-  .access-meta { display: flex; flex-wrap: wrap; gap: .3rem .75rem; align-items: baseline; }
-  .access-actions { list-style: none; padding: 0; margin: 0; }
-  .access-actions li { border-block-start: 1px solid var(--paper-line); padding-block: .42rem; }
-  .access-actions li:last-child { padding-block-end: 0; }
-  .access-actions li > strong { display: inline-block; margin-inline-end: .5rem; }
-  .access-actions a { display: inline-block; margin-inline-end: .55rem; font-size: .82rem; }
   .benchmark-scroll { max-width: 100%; overflow-x: auto; scrollbar-width: thin; }
   .benchmark-table { width: 100%; min-width: 35rem; border-collapse: collapse; font-size: .88rem; line-height: 1.55; }
   .benchmark-table caption { padding-block: .42rem; text-align: start; color: var(--paper-ink-soft); font-size: .8rem; }

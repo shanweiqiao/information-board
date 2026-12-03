@@ -65,6 +65,7 @@ href = "/model-access/"
 
 [config.home]
 doing = []
+navigation = []
 
 [config.home.quote]
 text = ["该做的都做好，认真活着。"]
@@ -76,12 +77,6 @@ body = [
   "我在东北大学攻读计算机科学与技术博士学位，预计 2027 年 1 月毕业。研究方向包括语音大模型、条件计算和机器翻译。",
   "近期工作关注数据受限的 MoE Upcycling、多编码器融合和 Transformer 早退。我也参与过公开语音基础模型训练与 WMT 系统研发。",
 ]
-
-[[config.home.navigation]]
-icon = "compass"
-title = "AI 动态"
-subtitle = "OpenAI 与 Anthropic 的公开动态"
-href = "/ai-watch/"
 
 [[config.home.links]]
 label = "GitHub"

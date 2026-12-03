@@ -7,5 +7,5 @@ During my internship with the Ming foundation model team, I helped design pretra
 
 ## Resources
 
-- [Audio Flash](https://huggingface.co/inclusionAI/Ming-3.0-audio-flash)
-- [Audio Tiny](https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny)
+- [Ming-3.0-audio-flash](https://huggingface.co/inclusionAI/Ming-3.0-audio-flash)
+- [Ming-3.0-audio-tiny](https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny)

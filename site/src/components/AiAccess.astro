@@ -1,0 +1,126 @@
+---
+import snapshot from '../../../data/ai-briefing.json';
+import access from '../../../data/ai-access.json';
+import { languageText } from '../utils/site-language';
+import FavoriteButton from './FavoriteButton.astro';
+
+const t = languageText(Astro.url.pathname);
+const localized = (entry: string[]) => t(entry[0], entry[1]);
+const { claude, apiCosts } = snapshot;
+const categories = [
+  {
+    title: 'Claude Code',
+    items: access.claude,
+    note: t('在大陆可参考国内厂商提供的客户端接入指南，调用所选厂商的模型。', 'Mainland provider guides show how to use Claude Code with that provider’s models.')
+      + (claude.mainlandSupported === false ? t('Anthropic 的官方服务目前未将中国大陆列入支持清单。', ' Anthropic’s official services do not currently list mainland China as supported.') : ''),
+    link: { title: t('Anthropic 地区政策', 'Anthropic’s region policy'), url: claude.url },
+  },
+  {
+    title: 'Gemini',
+    items: access.gemini,
+    note: t('网页、API 与命令行分别核对。Google 的网页支持清单将中国大陆标为仅限 Workspace。Gemini API 的地区清单目前未列入中国大陆。', 'Check web, API, and terminal access separately. Google lists mainland China as Workspace-only for the web app. The Gemini API’s region list currently omits mainland China.'),
+    link: { title: t('Gemini API 可用地区', 'Gemini API supported regions'), url: access.geminiApiRegions },
+  },
+];
+const postKinds: Record<string, string> = {
+  guide: t('官方指南', 'Official guide'),
+  community: t('社区帖子', 'Community post'),
+  announcement: t('官方公告', 'Official announcement'),
+};
+const usd = new Intl.NumberFormat(t('zh-CN', 'en'), {
+  style: 'currency', currency: 'USD', minimumFractionDigits: 0, maximumFractionDigits: 2,
+});
+const money = (amount: number) => usd.format(amount);
+const cny = new Intl.NumberFormat(t('zh-CN', 'en'), {
+  style: 'currency', currency: 'CNY', currencyDisplay: 'narrowSymbol',
+});
+const sampleOutput = .2;
+const { offPeak, peak, model: domesticModel, checked: domesticChecked } = access.deepseekExample;
+const domestic = [offPeak, peak].map((price) => cny.format(price.input + sampleOutput * price.output));
+---
+
+<section class="access-section" id="claude-access-heading" aria-labelledby="china-access-heading">
+  <h2 id="china-access-heading">{t('国内使用参考', 'Using AI tools in mainland China')}</h2>
+  <div class="access-grid">
+    {categories.map(({ title, items, note, link }) => <article class="access-card">
+      <h3>{title}</h3>
+      <p>{note} <a href={link.url}>{link.title}</a></p>
+      <ul>
+        {items.map((item) => <li>
+          <span class="access-meta">{postKinds[item.kind]} · {item.source}{'date' in item && <> · <time datetime={item.date}>{'dateKind' in item && item.dateKind === 'checked' && t('复核于 ', 'Checked ')}{item.date}</time></>}</span>
+          <a class="post-title" href={item.url}>{localized(item.title)}</a>
+          <FavoriteButton url={item.url} title={localized(item.title)} source={item.source} summary={localized(item.summary)} date={'date' in item ? item.date : undefined} />
+          <p>{localized(item.summary)}</p>
+        </li>)}
+      </ul>
+    </article>)}
+  </div>
+</section>
+
+<section class="access-section" aria-labelledby="usage-costs-heading">
+  <h2 id="usage-costs-heading">{t('OpenAI、Claude 与 Gemini 使用成本', 'OpenAI, Claude, and Gemini costs')}</h2>
+  <div class="cost-group">
+    <h3>{t('个人订阅 · 美元/月', 'Individual subscriptions · USD/month')}</h3>
+    <span class="access-meta">{t('价格核验', 'Prices checked')} <time datetime={access.subscriptionsChecked}>{access.subscriptionsChecked}</time></span>
+    <div class="cost-scroll" role="region" aria-label={t('个人订阅价格表', 'Individual subscription prices')} tabindex="0">
+      <table>
+        <thead><tr><th scope="col">{t('产品', 'Product')}</th><th scope="col">{t('美国标价', 'US list price')}</th><th scope="col">{t('计费说明', 'Billing details')}</th></tr></thead>
+        <tbody>
+          {access.subscriptions.map((subscription) => <tr>
+            <th scope="row"><a href={subscription.url}>{subscription.product}</a></th>
+            <td><ul class="plans">{subscription.plans.map((plan) => <li><span>{plan.name}</span> <strong>{money(plan.monthly)}</strong></li>)}</ul></td>
+            <td>{localized(subscription.note)}</td>
+          </tr>)}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  {apiCosts?.models?.length > 0 && <div class="cost-group">
+    <h3>{t('模型 API · 美元/百万 token', 'Model API · USD/million tokens')}</h3>
+    <span class="access-meta">{t('最近核验', 'Checked')} <time datetime={apiCosts.checkedAt}>{apiCosts.checkedAt.slice(0, 10)}</time></span>
+    <div class="cost-scroll" role="region" aria-label={t('模型 API 价格表', 'Model API prices')} tabindex="0">
+      <table>
+        <thead><tr><th scope="col">{t('代表模型', 'Model')}</th><th scope="col">{t('输入', 'Input')}</th><th scope="col">{t('输出', 'Output')}</th><th scope="col">{t('100 万输入 + 20 万输出', '1M input + 200K output')}</th></tr></thead>
+        <tbody>
+          {apiCosts.models.map((model) => <tr>
+            <th scope="row"><a href={model.url}>{model.model}</a></th>
+            <td>{money(model.inputPrice)}</td>
+            <td>{money(model.outputPrice)}</td>
+            <td><strong>{money(model.inputPrice + sampleOutput * model.outputPrice)}</strong></td>
+          </tr>)}
+        </tbody>
+      </table>
+    </div>
+    <p class="cost-note">{t('估算按标准文本 API 费率。实际费用还取决于缓存、上下文长度、推理 token、工具调用和税费。', 'The estimate uses standard text API rates. Actual costs depend on caching, context length, reasoning tokens, tools, and taxes.')}</p>
+  </div>}
+  <p class="cost-note">{t(`国内示例，Claude Code 接入 ${domesticModel}，相同用量按未命中缓存计算，空闲时段约 ${domestic[0]}，高峰约 ${domestic[1]}。`, `For a mainland example, the same uncached usage with ${domesticModel} in Claude Code costs about ${domestic[0]} off-peak or ${domestic[1]} at peak.`)} <time datetime={domesticChecked}>{domesticChecked}</time> · <a href={access.deepseekPrices}>{t('DeepSeek API 价格', 'DeepSeek API pricing')}</a> · <a href={access.bailianPrices}>{t('百炼 Coding Plan', 'Alibaba Coding Plan')}</a> · <a href="https://workspace.google.com/pricing.html">{t('Workspace 席位价格', 'Workspace seat pricing')}</a></p>
+</section>
+
+<style>
+  .access-section { margin-block-start: clamp(2.1rem, 4vw, 3rem); scroll-margin-block-start: 5rem; }
+  .access-section > h2 { margin: 0 0 .7rem; font: 600 1.38rem var(--font-page-heading); }
+  .access-section a { color: var(--paper-accent); }
+  .access-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
+  .access-card { border: 1px solid var(--paper-line); border-radius: 8px; padding: .8rem; font-size: .88rem; line-height: 1.6; }
+  .access-card h3 { margin: 0; font: 600 1.05rem var(--font-page-heading); }
+  .access-card ul { list-style: none; padding: 0; margin: 0; }
+  .access-card li { border-block-start: 1px solid var(--paper-line); padding-block: .55rem; }
+  .access-card li:last-child { padding-block-end: 0; }
+  .access-card p { margin: .28rem 0 .45rem; }
+  .access-card li p { margin-block-end: 0; }
+  .access-meta { display: block; color: var(--paper-ink-soft); font-size: .77rem; line-height: 1.5; }
+  .post-title { font-weight: 600; margin-inline-end: .4rem; }
+  .cost-group { margin-block: 1.1rem; }
+  .cost-group h3 { display: inline-block; margin: 0 .55rem .4rem 0; font-size: .96rem; }
+  .cost-group > .access-meta { display: inline; }
+  .cost-scroll { overflow-x: auto; max-width: 100%; scrollbar-width: thin; }
+  .cost-scroll table { border-collapse: collapse; width: 100%; min-width: 28rem; font-size: .86rem; line-height: 1.6; }
+  .cost-scroll :is(th, td) { border-block-end: 1px solid var(--paper-line); text-align: start; padding: .38rem .55rem; vertical-align: top; }
+  .cost-scroll th:first-child { min-width: 9.5rem; }
+  .cost-scroll td { font-variant-numeric: tabular-nums; }
+  .cost-scroll thead { background: var(--paper-control); }
+  .plans { display: flex; flex-wrap: wrap; gap: .18rem .65rem; padding: 0; margin: 0; list-style: none; }
+  .plans li { white-space: nowrap; }
+  .cost-note { color: var(--paper-ink-soft); font-size: .82rem; margin: .5rem 0; }
+  @media (max-width: 46rem) { .access-grid { grid-template-columns: minmax(0, 1fr); } }
+</style>

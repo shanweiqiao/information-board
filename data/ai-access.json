@@ -1,0 +1,193 @@
+{
+  "subscriptionsChecked": "2026-12-03",
+  "subscriptions": [
+    {
+      "product": "ChatGPT / Codex",
+      "plans": [
+        {
+          "name": "Plus",
+          "monthly": 20
+        },
+        {
+          "name": "Pro",
+          "monthly": 100
+        },
+        {
+          "name": "Pro",
+          "monthly": 200
+        },
+        {
+          "name": "Pro",
+          "monthly": 500
+        }
+      ],
+      "note": [
+        "各档 Codex 配额和可用功能不同。",
+        "Codex features and usage limits vary by plan."
+      ],
+      "url": "https://chatgpt.com/pricing/"
+    },
+    {
+      "product": "Claude / Claude Code",
+      "plans": [
+        {
+          "name": "Pro",
+          "monthly": 20
+        },
+        {
+          "name": "Max",
+          "monthly": 100
+        },
+        {
+          "name": "Ultra",
+          "monthly": 200
+        }
+      ],
+      "note": [
+        "Pro 月付 $20，年付 $200。各档 Fable 用量规则不同。",
+        "Pro costs $20/month or $200/year. Fable allowances vary by plan."
+      ],
+      "url": "https://claude.com/pricing"
+    },
+    {
+      "product": "Gemini / Antigravity",
+      "plans": [
+        {
+          "name": "AI Plus",
+          "monthly": 4.99
+        },
+        {
+          "name": "AI Pro",
+          "monthly": 19.99
+        },
+        {
+          "name": "AI Ultra 5×",
+          "monthly": 99.99
+        },
+        {
+          "name": "AI Ultra 20×",
+          "monthly": 199.99
+        }
+      ],
+      "note": [
+        "个人订阅档位与 Antigravity 额度以各自说明为准。Workspace 单独按席位计费。",
+        "Antigravity allowances depend on the plan. Workspace is billed separately per seat."
+      ],
+      "url": "https://gemini.google/us/subscriptions/?hl=en"
+    }
+  ],
+  "claude": [
+    {
+      "title": [
+        "Claude Code 接入 DeepSeek",
+        "Use DeepSeek with Claude Code"
+      ],
+      "source": "DeepSeek",
+      "kind": "guide",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/claude_code/",
+      "summary": [
+        "按 DeepSeek 的官方接入说明配置客户端，模型调用和账单归 DeepSeek。",
+        "DeepSeek’s official setup guide configures Claude Code to use models and billing from DeepSeek."
+      ]
+    },
+    {
+      "title": [
+        "在 Claude Code 中使用阿里云百炼模型",
+        "Use Alibaba Cloud Model Studio with Claude Code"
+      ],
+      "source": "阿里云百炼",
+      "kind": "guide",
+      "url": "https://help.aliyun.com/zh/model-studio/claude-code",
+      "summary": [
+        "官方教程覆盖百炼 Coding Plan、CLI 和 IDE 的接入，列明适用模型与配置。",
+        "The provider guide covers Coding Plan setup, terminal and IDE integration, and compatible models."
+      ]
+    },
+    {
+      "title": [
+        "Claude Code 接入 DeepSeek 的配置与费用",
+        "Community walkthrough of DeepSeek setup and costs"
+      ],
+      "source": "牛学",
+      "kind": "community",
+      "date": "2026-11-30",
+      "url": "https://niuxue.org/guides/claude-code-with-deepseek/",
+      "summary": [
+        "作者记录了大陆环境下使用 DeepSeek 后端的配置和费用核对。实际账单可对照 DeepSeek 官网。",
+        "The author documents a mainland setup using DeepSeek and its cost checks. Refer to DeepSeek for current billing."
+      ],
+      "dateKind": "checked"
+    }
+  ],
+  "gemini": [
+    {
+      "title": [
+        "Gemini 网页版的中国大陆适用范围",
+        "Gemini web app eligibility in mainland China"
+      ],
+      "source": "Google 帮助中心",
+      "kind": "guide",
+      "url": "https://support.google.com/gemini/answer/13575153?hl=zh-Hans",
+      "summary": [
+        "Google 将中国大陆列为仅限 Workspace。可由组织管理员确认账号、版本与功能是否启用。",
+        "Google lists mainland China as Workspace-only for the web app. Check account, edition, and enablement with your administrator."
+      ]
+    },
+    {
+      "title": [
+        "Workspace 管理员如何开启 Gemini",
+        "Turn on Gemini for a Workspace organization"
+      ],
+      "source": "Google Workspace 帮助",
+      "kind": "guide",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-the-gemini-app-on-or-off",
+      "summary": [
+        "管理员在控制台核对 Gemini 应用的服务状态，并按组织权限为适用的成员启用。",
+        "Administrators can check the Gemini app’s service status and enable it for eligible members in the Admin console."
+      ]
+    },
+    {
+      "title": [
+        "中国大陆用户讨论 AI Studio 的 403 报错",
+        "Mainland user reports an AI Studio 403"
+      ],
+      "source": "Google AI Developers Forum",
+      "kind": "community",
+      "date": "2026-11-22",
+      "url": "https://discuss.ai.google.dev/t/ai-studio-generatecontent-http-403-caller-does-not-have-permission-despite-owner-role-and-direct-api-success/203841",
+      "summary": [
+        "发帖者说明了实际所在地及遇到的 AI Studio 权限错误。API 可用范围请以官方清单为准。",
+        "The thread describes an AI Studio permission error and the user’s location. The published region list governs API availability."
+      ]
+    },
+    {
+      "title": [
+        "Gemini CLI 个人账号迁移到 Antigravity CLI",
+        "Gemini CLI transition to Antigravity CLI for individuals"
+      ],
+      "source": "Google Gemini CLI",
+      "kind": "announcement",
+      "date": "2026-06-18",
+      "url": "https://github.com/google-gemini/gemini-cli/discussions/28017",
+      "summary": [
+        "Google 项目团队说明个人终端入口的迁移。命令行入口也有自己的账号和地区要求。",
+        "Google’s project team explains the move to Antigravity CLI for individuals. The CLI has its own account and regional eligibility."
+      ]
+    }
+  ],
+  "geminiApiRegions": "https://aistudio.google.com/docs/available-regions",
+  "deepseekPrices": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "bailianPrices": "https://help.aliyun.com/zh/model-studio/coding-plan",
+  "deepseekExample": {
+    "model": "DeepSeek V4 Pro",
+    "checked": "2026-12-03",
+    "offPeak": {
+      "input": 4.5,
+      "output": 13.5
+    },
+    "peak": {
+      "input": 9,
+      "output": 27
+    }
+  }
+}
