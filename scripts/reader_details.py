@@ -7,6 +7,10 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 SENTENCES = re.compile(r"(?<=[。！？])\s*|(?<=[.!?])\s+(?=[A-Z0-9“‘])")
 CONTENT_ORDER = {"公开正文摘编": 3, "官方发布摘编": 3, "公开来源摘编": 3, "论文摘要摘编": 2, "公开索引摘编": 1}
 ARXIV_LINKS = {"arxiv.org", "www.arxiv.org", "github.com", "huggingface.co", "doi.org", "aclanthology.org"}
+ARXIV_REFERENCE = re.compile(
+    r"https?://(?:(?:www\.)?arxiv\.org/(?:abs|html|pdf)/|doi\.org/10\.48550/arxiv\.)"
+    r"(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?(?![a-z0-9])", re.I,
+)
 
 UNRELATED_IMAGE = re.compile(
     r"二维码|关注公众号|作者(?:照片|头像)|本文作者|嘉宾照片|宣传海报|广告|"
@@ -103,6 +107,9 @@ def media(root, url, kind, title, show_images):
         if len(images) >= 2:
             break
     links = {}
+    if kind == "social":
+        paper_ids = list(dict.fromkeys(ARXIV_REFERENCE.findall(root.get_text(" ", strip=True))))
+        links.update((f"https://arxiv.org/abs/{paper_id}", "arXiv") for paper_id in paper_ids[:2])
     for node in root.select("a[href]"):
         href = https_url(url, node.get("href"))
         label = clip(node.get_text(" ", strip=True), 100)

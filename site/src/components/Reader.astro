@@ -5,7 +5,10 @@ import overseasTopics from '../../../data/reader-overseas-topics.json';
 import overseasBriefs from '../../../data/reader-overseas-briefs.json';
 import snapshot from '../../../data/reader.json';
 import topicPatterns from '../../../data/reader-topics.json';
+import citationTopics from '../../../data/reader-citation-topics.json';
+import technicalBriefs from '../../../data/reader-technical-briefs.json';
 import ReadingDetails from './ReadingDetails.astro';
+import type { Brief } from './TechnicalBrief.astro';
 import FavoriteButton from './FavoriteButton.astro';
 import { isEnglish, languageText, siteLink } from '../utils/site-language';
 
@@ -57,6 +60,7 @@ type OverseasBrief = {
   sourceTitle: string; scope: string; titleZh: string; summaryEn: string; summaryZh: string;
 };
 const briefs: Record<string, OverseasBrief> = overseasBriefs.items;
+const technicalByUrl: Record<string, Brief> = technicalBriefs.items;
 const overseasGroups = [
   ['company', t('厂商发布', 'Company updates')],
   ['research', t('研究者与实验室', 'Researchers & labs')],
@@ -70,6 +74,18 @@ function paperReading(item: Paper): Reading {
   return item.reading ?? {
     kind: '论文摘要摘编', points: [], images: [],
     links: [{ url: item.url.replace('/abs/', '/pdf/'), label: 'PDF' }],
+  };
+}
+function technicalFor(item: SocialEntry) {
+  const brief = technicalByUrl[item.url];
+  return brief?.sourceTitle === item.title ? brief : undefined;
+}
+function technicalReading(brief: Brief, reading?: Reading): Reading {
+  return {
+    kind: t('论文技术摘要', 'Technical paper summary'),
+    points: Object.values(brief.sections).map((section) => section[english ? 'en' : 'zh']),
+    images: reading?.images ?? [],
+    links: reading?.links?.filter((link) => link.url !== brief.paperUrl) ?? [],
   };
 }
 ---
@@ -100,14 +116,16 @@ function paperReading(item: Paper): Reading {
     <ul class="updates">
       {social.map((item, index) => {
         const source = socialSources.get(item.source)!;
+        const technical = technicalFor(item);
         return <li data-social-item data-platform={source.platform} data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} hidden={index >= 20}>
           <div class="update-meta">
             <span class="publication-time">{t('发布于', 'Published')} <time datetime={item.publishedDay ?? item.publishedAt}>{publicationDate(item.publishedAt, source.zone, !item.publishedDay)}</time></span>
             <span>{source.name}</span>
             {source.platform === 'wechat' && <span>{t('微信公众号', 'WeChat')}</span>}
             {source.platform === 'publisher' && <span>{t('官方发布', 'Official release')}</span>}
+            {technical && <span>{t('论文技术摘要', 'Technical paper summary')}</span>}
           </div>
-          <ReadingDetails title={item.title} url={item.url} label={item.title} reading={item.reading ?? (item.excerpt
+          <ReadingDetails title={item.title} url={item.url} label={item.title} technical={technical} reading={technical ? technicalReading(technical, item.reading) : item.reading ?? (item.excerpt
             ? { kind: '公开索引摘编', points: [item.excerpt], images: [], links: [] }
             : undefined)} />
           <a class="original-link" href={item.url}>{t('查看原文', 'Original post')}</a>
@@ -173,6 +191,7 @@ function paperReading(item: Paper): Reading {
         const discovery = source.group === 'discovery';
         const publisher = discovery ? new URL(item.url).hostname.replace(/^www\./, '') : source.name;
         const original = item.reading?.kind ? item.reading : undefined;
+        const technical = technicalFor(item);
         const translated = briefs[item.url]?.sourceTitle === item.title ? briefs[item.url] : undefined;
         const title = !english && translated ? translated.titleZh : item.title;
         const reading: Reading | undefined = translated ? {
@@ -192,8 +211,9 @@ function paperReading(item: Paper): Reading {
             <span class="publication-time">{discovery ? t('HN 收录于', 'Shared on HN') : t('发布于', 'Published')} <time datetime={item.publishedDay ?? item.publishedAt}>{publicationDate(item.publishedAt, source.zone, !item.publishedDay)}</time></span>
             <span>{publisher}</span>
             <span>{groupLabels.get(isX ? 'x' : source.group)}</span>
+            {technical && <span>{t('论文技术摘要', 'Technical paper summary')}</span>}
           </div>
-          <ReadingDetails title={item.title} url={item.url} label={title} originalTitle={title !== item.title ? item.title : undefined} reading={reading ?? (item.excerpt
+          <ReadingDetails title={item.title} url={item.url} label={title} originalTitle={title !== item.title ? item.title : undefined} technical={technical} reading={technical ? technicalReading(technical, original) : reading ?? (item.excerpt
             ? { kind: '公开来源摘编', points: [item.excerpt], images: [], links: [] }
             : undefined)} />
           <a class="original-link" href={item.url}>{isX ? t('查看 X 原帖', 'Original X post') : t('查看原文', 'Original post')}</a>
@@ -238,6 +258,13 @@ function paperReading(item: Paper): Reading {
         </span>
         <span class="paper-topic-group" data-custom-topics></span>
       </div>
+      <label class="paper-mode">{t('浏览方式', 'View')}
+        <select data-paper-mode>
+          <option value="latest">{t('最新论文', 'Latest papers')}</option>
+          <option value="cited">{t('高引用', 'Most cited')}</option>
+          <option value="growth">{t('近 30 天引用', 'Citations in 30 days')}</option>
+        </select>
+      </label>
       <button type="button" class="manage-topics" data-manage-topics aria-haspopup="dialog">{t('管理词条', 'Manage topics')}</button>
     </div>
     <dialog class="topic-dialog" data-topic-dialog aria-labelledby="manage-paper-topics-heading">
@@ -284,6 +311,12 @@ function paperReading(item: Paper): Reading {
     <template data-paper-summary-template><ReadingDetails /></template>
     <p class="muted" data-no-updates role="status" hidden={papers.length > 0}>{t('近一周没有同时符合所选词条的论文。', 'No papers from the past week match all selected terms.')}</p>
     <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
+    <div data-citation-results data-citation-topics={JSON.stringify(citationTopics)}
+      data-citation-index={`${base}/data/reader-paper-index.json`} hidden>
+      <p class="muted">{t('OpenAlex 每日复核默认主题。候选包括长期高引用论文和近半年获引较多的论文。近 30 天引用按这段时间发表的施引论文计数。机构来自论文署名。', 'Default topics refresh daily from OpenAlex. Candidates include highly cited papers overall and from the past six months. The 30-day metric counts citing papers published in that window. Affiliations come from the paper record.')}</p>
+      <p class="muted" role="status"></p>
+      <ul class="updates"></ul>
+    </div>
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
       <p>{t('日常收录显示 arXiv 美东公告日期。自定义检索在 DataCite 查询近 7 天创建的 DOI 记录，有公开日时显示公开日期。点击标题可打开 arXiv 原文，点「查看摘要」可展开要点。词条设置保存在当前浏览器。', 'Scheduled results use the arXiv announcement date in US Eastern time. Custom searches look up DataCite records created in the past seven days and show the public date when available. Titles link to arXiv. Topic settings are stored in this browser.')}</p>
@@ -294,7 +327,7 @@ function paperReading(item: Paper): Reading {
   </section>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=12`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=13`}></script>
 
 <style>
   .reader {
@@ -359,6 +392,16 @@ function paperReading(item: Paper): Reading {
   .recommendation-votes button[aria-pressed="true"] { color: var(--paper-accent); font-weight: 600; }
   .paper-topic-controls { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .45rem .85rem; margin-block-end: .85rem; }
   .paper-topic-controls .filters { flex: 1 1 25rem; margin: 0; }
+  .paper-mode { display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; }
+  .paper-mode select {
+    padding: .25rem .45rem; border: 1px solid var(--paper-line); border-radius: .35rem;
+    background: var(--paper-control); color: var(--paper-ink); font: inherit;
+  }
+  .reader :global(.impact-byline) { margin: .25rem 0; color: var(--paper-ink-soft); font-size: .83rem; }
+  .reader :global(.impact-author) { color: var(--paper-ink-soft); font-size: .83rem; }
+  .reader :global(.impact-author summary) { cursor: pointer; color: var(--paper-accent); }
+  .reader :global(.impact-recent-works ul) { margin: .35rem 0 0; padding-inline-start: 1rem; }
+  .reader :global(.impact-recent-works li) { padding-block: .15rem; border: 0; }
   .paper-topic-group { display: contents; }
   .reader :global(.paper-topic) { max-width: 100%; overflow-wrap: anywhere; }
   .reader :global(.paper-topic[data-placement="custom"]) { border-style: dashed; }

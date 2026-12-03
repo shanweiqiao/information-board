@@ -2,6 +2,7 @@ import { setReadingPoints } from './article-details.mjs?v=7';
 import { favoriteButton } from './favorites.mjs?v=1';
 import { t } from './language.mjs';
 import { fold, initPaperTopics } from './paper-topic-settings.mjs';
+import { initPaperImpact } from './paper-impact.mjs';
 
 const WEEK = 7 * 24 * 60 * 60 * 1000;
 const PAGE_SIZE = 20;
@@ -127,6 +128,7 @@ export function initPaperSearch(section) {
   const more = section.querySelector('[data-more]');
   const status = section.querySelector('[data-paper-status]');
   const { labels, terms, selected } = initPaperTopics(section, refresh);
+  const impact = initPaperImpact(section, { terms, selected }, refresh);
   const patterns = Object.fromEntries(Object.entries(JSON.parse(section.dataset.topicPatterns))
     .map(([key, pattern]) => [key, new RegExp(pattern, 'iu')]));
   const baseline = new Map([...list.querySelectorAll('[data-update]')].map((row) => {
@@ -147,6 +149,14 @@ export function initPaperSearch(section) {
   let live = new Map();
 
   function render() {
+    if (impact.isActive()) {
+      list.hidden = true;
+      empty.hidden = true;
+      more.hidden = true;
+      status.hidden = true;
+      return;
+    }
+    list.hidden = false;
     const now = Date.now();
     const papers = [...baseline.values(), ...[...live.values()].filter((paper) => !baseline.has(paper.url))];
     const ordered = papers.sort((a, b) => b.date - a.date);
@@ -176,6 +186,11 @@ export function initPaperSearch(section) {
 
   function refresh(force = false) {
     limit = PAGE_SIZE;
+    impact.refresh();
+    if (impact.isActive()) {
+      render();
+      return;
+    }
     const activeTerms = [...selected].filter((key) => terms.has(key)).sort().map((key) => terms.get(key));
     const nextQuery = JSON.stringify(activeTerms);
     if (nextQuery === query && !force) {
@@ -211,5 +226,5 @@ export function initPaperSearch(section) {
     render();
   });
   refresh();
-  return { render, dispose: () => request?.abort() };
+  return { render, dispose: () => { request?.abort(); impact.dispose(); } };
 }

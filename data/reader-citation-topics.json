@@ -1,0 +1,11 @@
+{
+  "learning": [["deep learning", "deep neural network", "deep neural networks"]],
+  "llm": [["large language model", "large language models", "LLM"]],
+  "conditional": [["conditional computation", "conditional computing", "adaptive computation", "dynamic inference", "adaptive computation time"]],
+  "moe": [["mixture of experts", "mixture-of-experts", "sparse experts", "Switch Transformers", "GShard", "Mixtral"]],
+  "early-exit": [["early exit", "early-exit", "early exiting", "layer skipping"], ["inference", "neural network", "neural networks", "transformer", "LLM"]],
+  "audio": [["audio language model", "audio language models", "speech language model", "spoken language model", "audio large language model", "speech large language model"]],
+  "loop": [["looped transformer", "looped transformers", "recurrent depth", "recurrent-depth", "looped language model", "test-time recurrence"], ["transformer", "transformers", "language model", "language models", "reasoning"]],
+  "voice-agent": [["voice agent", "voice agents", "speech agent", "speech-to-speech dialogue", "spoken dialogue agent", "real-time voice assistant"], ["large language model", "large language models", "speech model", "spoken dialogue model", "LLM", "generative AI"]],
+  "speculative-decoding": [["speculative decoding", "speculative sampling", "speculative generation"]]
+}

@@ -1,0 +1,53 @@
+{
+  "items": {
+    "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe": {
+      "sourceTitle": "比DSpark再提速40%！jetspec++让投机解码学会预判与自我修正",
+      "paperTitle": "JetSpec++: Foresight Parallel Drafting with Self Refinements",
+      "paperUrl": "https://arxiv.org/abs/2610.19792",
+      "projectUrl": "https://jetspec-project.github.io/jetspecpp-web/",
+      "model": "Codex",
+      "sections": {
+        "background": {
+          "zh": "投机解码先用较小的草稿模型并行提出多个 token，再由目标模型一次验证。端到端收益取决于每轮接受的 token 数，以及起草是否拖长每轮耗时。",
+          "en": "Speculative decoding proposes several tokens with a smaller draft model and verifies them in one target-model pass. End-to-end gains depend on the number accepted per round and how much latency drafting adds."
+        },
+        "motivation": {
+          "zh": "高质量草稿常依赖目标模型刚算出的隐藏状态，因而要等当前轮验证完成。并行生成的块也可能前后不一致，一处早期错误就会缩短可接受的前缀。",
+          "en": "High-quality drafters often wait for the target’s verified hidden states. Parallel drafts can also be inconsistent within a block, where one early error cuts short the accepted prefix."
+        },
+        "problem": {
+          "zh": "要在不知道当前块会接受多少 token、下一个锚点是什么的情况下，提前起草下一块，并以足够低的开销修正草稿。",
+          "en": "The challenge is to begin the next block before knowing the accepted prefix or next anchor token, and refine that draft within the available verification time."
+        },
+        "contribution": {
+          "zh": "前瞻模块用适配器和轻量解码器预测可能的验证结果与目标隐藏状态，提前缓存下一块草稿。它利用验证窗口，结合上下文刷新、锚点替换和 Jacobi 迭代修正块内 token。最终仍由目标模型验证，输出分布保持不变。",
+          "en": "A hidden-state adapter and lightweight decoder anticipate verification outcomes and cache possible next blocks. During verification, the drafter refreshes the context, replaces an anchor, and refines the block with Jacobi passes. Final target verification preserves the output distribution."
+        },
+        "results": {
+          "zh": "论文用 Qwen3-8B 和两张 GB200 做了 CUDA Graph 服务测试。相对 DSpark，GSM8K 为 1.54×、MATH-500 为 1.51×。相对自回归解码最高 7.45×，单请求最高 1,361 token/s。加速依赖验证窗口与硬件配置。",
+          "en": "In CUDA Graph serving with Qwen3-8B on two GB200 GPUs, the paper reports 1.54× over DSpark on GSM8K and 1.51× on MATH-500. It reaches up to 7.45× over autoregressive decoding and 1,361 tokens/s for one request. Gains depend on hardware and the verification window."
+        }
+      },
+      "authors": [
+        {
+          "name": "Zhaoxiang Feng",
+          "affiliation": "UC San Diego",
+          "profile": "https://openalex.org/A5138832604",
+          "works": [
+            { "title": "ARIMA: Reconstruction-Grounded Predictive Representation Learning for Symbolic Music", "url": "https://arxiv.org/abs/2607.10003" },
+            { "title": "JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting", "url": "https://arxiv.org/abs/2606.18394" }
+          ]
+        },
+        {
+          "name": "Lanxiang Hu",
+          "affiliation": "UC San Diego",
+          "profile": "https://snyhlx.github.io/",
+          "works": [
+            { "title": "JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting", "url": "https://arxiv.org/abs/2606.18394" },
+            { "title": "Fast and Accurate Causal Parallel Decoding using Jacobi Forcing", "url": "https://proceedings.mlr.press/v306/hu26aa.html" }
+          ]
+        }
+      ]
+    }
+  }
+}

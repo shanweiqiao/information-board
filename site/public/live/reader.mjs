@@ -1,4 +1,4 @@
-import { initPaperSearch } from './papers.mjs?v=10';
+import { initPaperSearch } from './papers.mjs?v=11';
 import { initArticleDetails } from './article-details.mjs?v=7';
 import { initOverseasRecommendations } from './overseas-recommendations.mjs?v=1';
 

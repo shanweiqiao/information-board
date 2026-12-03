@@ -24,20 +24,21 @@ if (process.env.GITHUB_ACTIONS === 'true') {
   const force = process.env.GITHUB_EVENT_NAME === 'workflow_dispatch' ? ['--force'] : [];
   const tasks = [
     { script: './update_reader.py', options: ['--ci'], label: 'Reading sources' },
-    { script: './update_models.py', options: [], label: 'Free model directory', snapshot: 'data/models.json' },
-    { script: './update_ai_briefing.py', options: [], label: 'AI briefing sources', snapshot: 'data/ai-briefing.json' },
-    { script: './update_overseas_briefs.py', options: [], label: 'Overseas summaries', snapshot: 'data/reader-overseas-briefs.json' },
+    { script: './update_models.py', options: [], label: 'Free model directory', snapshots: ['data/models.json'] },
+    { script: './update_ai_briefing.py', options: [], label: 'AI briefing sources', snapshots: ['data/ai-briefing.json'] },
+    { script: './update_paper_index.mjs', options: [], label: 'Paper citation index', command: process.execPath, snapshots: ['data/reader-paper-index.json'] },
+    { script: './update_overseas_briefs.py', options: [], label: 'Reading summaries', snapshots: ['data/reader-overseas-briefs.json', 'data/reader-technical-briefs.json'] },
   ];
-  const results = await Promise.allSettled(tasks.map(({ script, options }) => (
-    run('python3', [fileURLToPath(new URL(script, import.meta.url)), ...options,
+  const results = await Promise.allSettled(tasks.map(({ script, options, command = 'python3' }) => (
+    run(command, [fileURLToPath(new URL(script, import.meta.url)), ...options,
       ...(script === './update_overseas_briefs.py' ? [] : force)], { timeout: 150_000 })
   )));
   const snapshots = [];
   for (const [index, result] of results.entries()) {
-    const { label, snapshot } = tasks[index];
+    const { label, snapshots: outputs = [] } = tasks[index];
     if (result.status === 'fulfilled') {
       if (result.value.stdout.trim()) console.log(result.value.stdout.trim());
-      if (snapshot) snapshots.push(snapshot);
+      snapshots.push(...outputs);
     } else {
       console.warn(`${label} will be retried on the next scheduled run.`, result.reason.stderr || result.reason.message);
     }
