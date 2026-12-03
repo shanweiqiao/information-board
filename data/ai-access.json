@@ -2,7 +2,7 @@
   "subscriptionsChecked": "2026-12-03",
   "subscriptions": [
     {
-      "product": "ChatGPT / Codex",
+      "family": "GPT",
       "plans": [
         {
           "name": "Plus",
@@ -22,13 +22,13 @@
         }
       ],
       "note": [
-        "各档 Codex 配额和可用功能不同。",
-        "Codex features and usage limits vary by plan."
+        "通过 ChatGPT 订阅使用，模型和用量因档位而异。",
+        "Available through ChatGPT subscriptions, with model access and allowances depending on the plan."
       ],
       "url": "https://chatgpt.com/pricing/"
     },
     {
-      "product": "Claude / Claude Code",
+      "family": "Claude",
       "plans": [
         {
           "name": "Pro",
@@ -50,7 +50,7 @@
       "url": "https://claude.com/pricing"
     },
     {
-      "product": "Gemini / Antigravity",
+      "family": "Gemini",
       "plans": [
         {
           "name": "AI Plus",
@@ -70,53 +70,75 @@
         }
       ],
       "note": [
-        "个人订阅档位与 Antigravity 额度以各自说明为准。Workspace 单独按席位计费。",
-        "Antigravity allowances depend on the plan. Workspace is billed separately per seat."
+        "Google AI 个人订阅的模型与用量随档位变化。Workspace 按席位计费。",
+        "Google AI subscriptions vary in model access and allowances. Workspace is billed separately per seat."
       ],
       "url": "https://gemini.google/us/subscriptions/?hl=en"
     }
   ],
+  "claudeResearchChecked": "2026-12-03",
+  "claudeResearchNote": [
+    "本次搜索未核实到同时满足地区政策、模型身份和长期稳定性证据的大陆使用渠道。",
+    "This review found no mainland option with verified regional eligibility, model identity, and evidence of long-term reliability."
+  ],
   "claude": [
     {
       "title": [
-        "Claude Code 接入 DeepSeek",
-        "Use DeepSeek with Claude Code"
+        "Bedrock 上的 Claude Fable 5.2",
+        "Claude Fable 5.2 on Bedrock"
       ],
-      "source": "DeepSeek",
+      "source": "AWS",
       "kind": "guide",
-      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/agent_integrations/claude_code/",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html",
       "summary": [
-        "按 DeepSeek 的官方接入说明配置客户端，模型调用和账单归 DeepSeek。",
-        "DeepSeek’s official setup guide configures Claude Code to use models and billing from DeepSeek."
-      ]
-    },
-    {
-      "title": [
-        "在 Claude Code 中使用阿里云百炼模型",
-        "Use Alibaba Cloud Model Studio with Claude Code"
+        "官方模型卡列出了模型 ID、推理配置与可用区域。适用资格仍受 Claude 模型的地区政策约束。",
+        "The model card lists model IDs, inference profiles, and regions. Claude’s supported-regions policy still applies."
       ],
-      "source": "阿里云百炼",
-      "kind": "guide",
-      "url": "https://help.aliyun.com/zh/model-studio/claude-code",
-      "summary": [
-        "官方教程覆盖百炼 Coding Plan、CLI 和 IDE 的接入，列明适用模型与配置。",
-        "The provider guide covers Coding Plan setup, terminal and IDE integration, and compatible models."
-      ]
-    },
-    {
-      "title": [
-        "Claude Code 接入 DeepSeek 的配置与费用",
-        "Community walkthrough of DeepSeek setup and costs"
-      ],
-      "source": "牛学",
-      "kind": "community",
-      "date": "2026-11-30",
-      "url": "https://niuxue.org/guides/claude-code-with-deepseek/",
-      "summary": [
-        "作者记录了大陆环境下使用 DeepSeek 后端的配置和费用核对。实际账单可对照 DeepSeek 官网。",
-        "The author documents a mainland setup using DeepSeek and its cost checks. Refer to DeepSeek for current billing."
-      ],
+      "date": "2026-12-03",
       "dateKind": "checked"
+    },
+    {
+      "title": [
+        "Foundry 上的 Claude 模型与账单地区要求",
+        "Claude models and billing-region requirements on Foundry"
+      ],
+      "source": "Microsoft Learn",
+      "kind": "guide",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/how-to/use-foundry-models-claude",
+      "summary": [
+        "文档说明 Azure 账单账户须位于可购买 Claude 模型的国家或地区，并列出部署及订阅资格问题。",
+        "The guide requires an Azure billing account in an eligible country or region and documents deployment and subscription eligibility."
+      ],
+      "date": "2026-12-03",
+      "dateKind": "checked"
+    },
+    {
+      "title": [
+        "国内开发者讨论 Claude 模型 API 的接入资格",
+        "Mainland developers’ guide to Claude API eligibility"
+      ],
+      "source": "腾讯云开发者社区 · AI调研官",
+      "kind": "community",
+      "date": "2026-11-09",
+      "url": "https://cloud.tencent.com/developer/article/2779739",
+      "summary": [
+        "作者梳理官方 API、托管服务和第三方接口的差异，并给出核查模型版本、错误率和 P95 延迟的方法。地区资格以现行官方政策为准。",
+        "The author compares the direct API, managed services, and third-party endpoints and describes checking version identity, errors, and p95 latency. The current official policy governs eligibility."
+      ]
+    },
+    {
+      "title": [
+        "V2EX 用户讨论 Claude 的模型体验与使用中断",
+        "V2EX discussion of Claude model experience and interruptions"
+      ],
+      "source": "V2EX",
+      "kind": "community",
+      "date": "2026-11-27",
+      "url": "https://www.v2ex.com/t/1260233",
+      "summary": [
+        "用户讨论 Claude 在实际编程任务中的表现，以及账号或服务中断对日常使用的影响。帖子中的经历为个人自述。",
+        "Users share their experiences with Claude on coding tasks and the disruption caused by losing access. The experiences in the thread are self-reported."
+      ]
     }
   ],
   "gemini": [
@@ -159,35 +181,7 @@
         "发帖者说明了实际所在地及遇到的 AI Studio 权限错误。API 可用范围请以官方清单为准。",
         "The thread describes an AI Studio permission error and the user’s location. The published region list governs API availability."
       ]
-    },
-    {
-      "title": [
-        "Gemini CLI 个人账号迁移到 Antigravity CLI",
-        "Gemini CLI transition to Antigravity CLI for individuals"
-      ],
-      "source": "Google Gemini CLI",
-      "kind": "announcement",
-      "date": "2026-06-18",
-      "url": "https://github.com/google-gemini/gemini-cli/discussions/28017",
-      "summary": [
-        "Google 项目团队说明个人终端入口的迁移。命令行入口也有自己的账号和地区要求。",
-        "Google’s project team explains the move to Antigravity CLI for individuals. The CLI has its own account and regional eligibility."
-      ]
     }
   ],
-  "geminiApiRegions": "https://aistudio.google.com/docs/available-regions",
-  "deepseekPrices": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
-  "bailianPrices": "https://help.aliyun.com/zh/model-studio/coding-plan",
-  "deepseekExample": {
-    "model": "DeepSeek V4 Pro",
-    "checked": "2026-12-03",
-    "offPeak": {
-      "input": 4.5,
-      "output": 13.5
-    },
-    "peak": {
-      "input": 9,
-      "output": 27
-    }
-  }
+  "geminiApiRegions": "https://aistudio.google.com/docs/available-regions"
 }

@@ -20,7 +20,7 @@ const suites = [
   ['browser', t('浏览器操作', 'Browser use')],
   ['design', t('设计', 'Design')],
 ] as const;
-const providerName = { OpenAI: 'OpenAI', Google: 'Google · Gemini', Anthropic: 'Anthropic · Claude' };
+const modelFamily = { OpenAI: 'GPT', Google: 'Gemini', Anthropic: 'Claude' };
 ---
 
 <AiAccess />
@@ -30,7 +30,7 @@ const providerName = { OpenAI: 'OpenAI', Google: 'Google · Gemini', Anthropic: 
     <h2 id="model-comparison-heading">{t('模型性能对比', 'Model performance comparison')}</h2>
     {benchmarks.checkedAt && <span class="briefing-meta">{t('最近核验', 'Checked')} <time datetime={benchmarks.checkedAt}>{formatDate(benchmarks.checkedAt)}</time></span>}
   </header>
-  <p class="briefing-note">{t('同一批 LiveBench 2.0 任务的公开结果。每家主列展示综合得分最高的已评测配置，最后一行单独列出编程得分最高的配置。', 'Public results from one LiveBench 2.0 release. Main columns show each provider’s highest overall tested configuration. The last row shows its highest coding configuration.')}</p>
+  <p class="briefing-note">{t('同一批 LiveBench 2.0 任务的公开结果。每个模型系列展示综合得分最高的已评测配置，最后一行列出编程得分最高的配置。', 'Public results from one LiveBench 2.0 release. Each model family shows its highest overall tested configuration. The last row shows its highest coding configuration.')}</p>
   {benchmarks.providers?.length > 0 && <>
     <div class="benchmark-scroll" role="region" aria-label={t('可横向滚动的对比表', 'Scrollable comparison table')} tabindex="0">
       <table class="benchmark-table">
@@ -43,7 +43,7 @@ const providerName = { OpenAI: 'OpenAI', Google: 'Google · Gemini', Anthropic: 
           <tr>
             <th scope="col">{t('评测维度', 'Dimension')}</th>
             {benchmarks.providers.map(({ provider, overall }) => <th scope="col">
-              <span class="benchmark-provider">{providerName[provider as keyof typeof providerName] ?? provider}</span>
+              <span class="benchmark-provider">{modelFamily[provider as keyof typeof modelFamily] ?? overall.name}</span>
               <span class="benchmark-model">{overall.name}</span>
               {overall.effort && <span class="benchmark-effort">{t('推理档', 'Effort')} {overall.effort}</span>}
             </th>)}
