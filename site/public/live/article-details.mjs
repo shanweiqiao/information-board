@@ -16,11 +16,14 @@ function loadImages(panel) {
 export function setReadingPoints(panel, points, origin) {
   if (!points.length) return;
   const list = panel.querySelector('[data-reading-points]');
-  list.replaceChildren(...points.map((point) => {
-    const item = document.createElement('li');
-    item.textContent = point;
-    return item;
-  }));
+  if (list.matches('p')) list.textContent = points.join(' ');
+  else {
+    list.replaceChildren(...points.map((point) => {
+      const item = document.createElement('li');
+      item.textContent = point;
+      return item;
+    }));
+  }
   list.hidden = false;
   panel.querySelector('[data-reading-origin]').textContent = origin;
   panel.querySelector('[data-codex-export]').disabled = false;
@@ -35,7 +38,10 @@ export function initArticleDetails(root) {
     const button = event.target.closest('[data-codex-export]');
     if (!button) return;
     const panel = button.closest('[data-article-details]');
-    const points = [...panel.querySelectorAll('[data-reading-points] li')].map((item) => item.textContent);
+    const summary = panel.querySelector('[data-reading-points]');
+    const points = summary.matches('p')
+      ? summary.textContent.trim().match(/[\s\S]{1,600}/gu)?.slice(0, 5) ?? []
+      : [...summary.querySelectorAll('li')].map((item) => item.textContent);
     if (!points.length) return;
     const request = {
       version: 1,

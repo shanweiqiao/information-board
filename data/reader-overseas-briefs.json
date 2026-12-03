@@ -450,6 +450,22 @@
       "titleZh": "Databricks 如何加速 TB 级模型权重分发",
       "summaryEn": "Databricks traced a model-delivery bottleneck to the flow-control window of a shared HTTP/2 connection. Parallel connections and file replication raised transfer throughput from about 15 to 800 MB/s in its tests.",
       "summaryZh": "Databricks 将模型权重上传的瓶颈定位到共享 HTTP/2 连接的流量控制窗口。通过并行连接和文件复制，他们报告传输吞吐从约 15 MB/s 提升至约 800 MB/s。"
+    },
+    "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.1": {
+      "sourceKey": "6be24e00db284792d3c72b472cf18da06e6cef74f0995244ae34a57ab96bb9b3",
+      "sourceTitle": "livekit-agents@1.9.1",
+      "scope": "release",
+      "model": "Codex",
+      "titleZh": "LiveKit Agents 1.9.1：首 token 超时与音频决策",
+      "summaryEn": "LiveKit Agents 1.9.1 adds a first-token timeout for LLM failover and supports audio input for decision models.",
+      "summaryZh": "LiveKit Agents 1.9.1 支持在 LLM 无有效输出时超时切换，并允许决策模型直接分析音频。",
+      "pointsZh": [
+        "LLM 故障切换新增 first_token_timeout。如果提供商保持连接、却迟迟没有返回文本或工具调用，到时可切换到备用模型。恢复探测也适用，默认关闭。",
+        "决策模型可直接分析音频，补充转写无法保留的语气和情绪线索。Hume DecisionModel 支持 5 秒至 5 分钟的录音。",
+        "新增或更新多种语音与实时模型接入，包括 OpenAI GPT-Realtime 2.1、Fish Audio s3-pro 与 transcribe-stream-2，以及 Gemini 3.8 Flash TTS。",
+        "破坏性变更：Gradium STT 改由服务端结束话轮，应移除 vad_flush。此版本要求 livekit-api 和 livekit-protocol 至少为 2.0.1。",
+        "话轮检测现在会保留用户开口前 0.5 秒的音频，版本也改进了打断处理、实时重连和 GPT-Live 链路追踪。"
+      ]
     }
   }
 }

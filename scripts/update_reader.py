@@ -252,7 +252,7 @@ def stream_items(source, now, include_archive=False):
             matches[item["url"]] = {
                 "url": item["url"], "title": item["title"], "source": source["id"],
                 "publishedAt": stamp(item["published"]), "topics": tags,
-                "reading": paper_reading(item["url"], abstract),
+                "abstract": abstract, "reading": paper_reading(item["url"], abstract),
             }
     return list(matches.values())
 

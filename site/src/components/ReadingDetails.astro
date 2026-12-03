@@ -16,6 +16,8 @@ interface Props {
   label?: string;
   originalTitle?: string;
   technical?: Brief;
+  paragraph?: boolean;
+  originalAbstract?: string;
   reading?: {
     kind: string;
     points: string[];
@@ -23,18 +25,26 @@ interface Props {
     links: { url: string; label: string }[];
   };
 }
-const { title = '', url = '', label = t('查看摘要', 'View summary'), originalTitle, reading, technical } = Astro.props;
+const { title = '', url = '', label = t('查看摘要', 'View summary'), originalTitle, reading, technical, paragraph, originalAbstract } = Astro.props;
 ---
 
-<details class="article-details" data-article-details data-article-title={title} data-article-url={url}>
+<details class="article-details" data-article-details data-reading-paragraph={paragraph ? '' : undefined} data-article-title={title} data-article-url={url}>
   <summary>{label}</summary>
   <div class="article-body">
     {originalTitle && <p class="article-original-title">{t('原文标题', 'Original title')} · {originalTitle}</p>}
     {technical && <TechnicalBrief brief={technical} />}
     <p class="article-origin" data-reading-origin hidden={!!technical}>{reading?.points.length ? kindLabels[reading.kind] ?? reading.kind : t('暂未取得公开摘要。', 'No public summary is available.')}</p>
-    <ul class="article-points" data-reading-points hidden={!reading?.points.length || !!technical}>
-      {reading?.points.map((point) => <li>{point}</li>)}
-    </ul>
+    {paragraph ? (
+      <p class="article-points" data-reading-points hidden={!reading?.points.length || !!technical}>{reading?.points.join(' ')}</p>
+    ) : (
+      <ul class="article-points" data-reading-points hidden={!reading?.points.length || !!technical}>
+        {reading?.points.map((point) => <li>{point}</li>)}
+      </ul>
+    )}
+    {originalAbstract && <details class="paper-original-abstract">
+      <summary>{t('查看英文原摘要', 'View the original abstract')}</summary>
+      <p lang="en">{originalAbstract}</p>
+    </details>}
     {!!reading?.images.length && <div class="article-images">
       {reading.images.map((image) => (
         <figure>

@@ -1,4 +1,5 @@
 import { isEnglish, t } from './language.mjs';
+import { sharedWeatherPlaces, weatherPlacesLink } from './weather-places.mjs?v=1';
 
 const MEMO_KEY = 'information-board:memo:v2';
 const LEGACY_MEMO_KEY = 'information-board:memo:v1';
@@ -11,7 +12,12 @@ const ready = new WeakSet();
 const forecasts = new Map();
 const defaultPlaces = [
   { id: '2034937', name: '沈阳', region: '辽宁', latitude: 41.79222, longitude: 123.43278, timezone: 'Asia/Shanghai' },
+  { id: '1808926', name: '杭州', region: '浙江', latitude: 30.29365, longitude: 120.16142, timezone: 'Asia/Shanghai' },
 ];
+const englishCities = {
+  2034937: ['Shenyang', 'Liaoning'],
+  1808926: ['Hangzhou', 'Zhejiang'],
+};
 
 function readLocal(key) {
   try {
@@ -253,9 +259,9 @@ function mountWeather(panel) {
       const forecast = cached?.data;
       const placeRow = node('li');
       const header = node('div', '', 'weather-place');
-      const name = place.id === 'device' ? t('当前位置', 'My location')
-        : (isEnglish() && place.id === '2034937' ? 'Shenyang' : place.name);
-      const region = isEnglish() && place.id === '2034937' ? 'Liaoning' : place.region;
+      const localizedCity = isEnglish() && englishCities[place.id];
+      const name = place.id === 'device' ? t('当前位置', 'My location') : localizedCity?.[0] || place.name;
+      const region = localizedCity?.[1] || place.region;
       header.append(node('span', region ? `${name} · ${region}` : name), node('span', forecast ? `${Math.round(forecast.temperature_2m)}°C` : '—', 'weather-temperature'));
       const description = forecast
         ? `${weatherText(forecast.weather_code)}${t('，体感 ', ' · Feels like ')}${Math.round(forecast.apparent_temperature)}°C`
@@ -307,6 +313,59 @@ function mountWeather(panel) {
     render();
     updateWeather();
   }
+
+  const share = panel.querySelector('[data-share-weather-places]');
+  const shareInput = panel.querySelector('[data-weather-share-link]');
+  const importBox = panel.querySelector('[data-weather-import]');
+  let imported;
+
+  share.disabled = false;
+  share.addEventListener('click', async () => {
+    const link = weatherPlacesLink(share.dataset.shareWeatherPlaces, places);
+    shareInput.hidden = true;
+    if (!link) {
+      report(t('请先添加要复制的城市。', 'Add a city before sharing.'));
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(link);
+      report(t('链接已复制。在另一台设备打开并确认导入。', 'Link copied. Open it on another device and confirm the import.'));
+    } catch {
+      shareInput.value = link;
+      shareInput.hidden = false;
+      shareInput.focus();
+      shareInput.select();
+      report(t('请复制下方链接，在另一台设备打开。', 'Copy the link below and open it on another device.'));
+    }
+  });
+
+  function dismissImport() {
+    importBox.hidden = true;
+    imported = undefined;
+    history.replaceState(history.state, '', location.pathname + location.search);
+  }
+  function offerImport() {
+    try {
+      imported = sharedWeatherPlaces(location.hash);
+      importBox.hidden = !imported;
+      if (!imported) return;
+      panel.open = true;
+      importBox.querySelector('[data-weather-import-names]').textContent = imported.map(({ name }) => name).join(t('、', ', '));
+    } catch {
+      imported = undefined;
+      importBox.hidden = true;
+      panel.open = true;
+      report(t('这个地点链接无效。', 'This weather locations link is invalid.'));
+    }
+  }
+  importBox.querySelector('[data-weather-import-submit]').addEventListener('click', () => {
+    if (!imported) return;
+    places = [...new Map([...places, ...imported].map((place) => [place.id, place])).values()];
+    dismissImport();
+    commitPlaces();
+    share.focus();
+  });
+  importBox.querySelector('[data-weather-import-cancel]').addEventListener('click', dismissImport);
 
   function closeSearch() {
     currentSearch?.abort();
@@ -437,7 +496,7 @@ function mountWeather(panel) {
   render();
   updateClock();
   updateWeather();
-  return { updateClock, updateWeather };
+  return { updateClock, updateWeather, offerImport };
 }
 
 let latestPaused;
@@ -513,10 +572,14 @@ function mountWorkspace() {
     panel.open = desktop.matches;
     weather = mountWeather(panel);
   }
+  if (panel) weather?.offerImport();
 }
 
 mountWorkspace();
 document.addEventListener('astro:page-load', mountWorkspace);
+window.addEventListener('hashchange', () => {
+  if (weatherPanel?.isConnected) weather.offerImport();
+});
 reducedMotion.addEventListener('change', () => {
   if (latestPanel?.isConnected) latest?.syncButton();
 });

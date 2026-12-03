@@ -1,5 +1,5 @@
-import { initPaperSearch } from './papers.mjs?v=11';
-import { initArticleDetails } from './article-details.mjs?v=7';
+import { initPaperSearch } from './papers.mjs?v=12';
+import { initArticleDetails } from './article-details.mjs?v=8';
 import { initOverseasRecommendations } from './overseas-recommendations.mjs?v=1';
 
 const week = 7 * 24 * 60 * 60 * 1000;

@@ -1,7 +1,7 @@
 ---
 import FavoriteDialog from '../FavoriteDialog.astro';
 import LatestReading from './LatestReading.astro';
-import { languageText, isEnglish } from '../../utils/site-language';
+import { languageText, isEnglish, siteLink } from '../../utils/site-language';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const t = languageText(Astro.url.pathname);
 const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
@@ -57,6 +57,17 @@ const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
           <ul class="place-results" data-place-results></ul>
           <button class="text-button" type="button" data-cancel-search>{t('取消', 'Cancel')}</button>
         </form>
+        <div class="panel-actions">
+          <button type="button" data-share-weather-places={siteLink('/', locale === 'en')} disabled>{t('复制地点链接', 'Copy locations link')}</button>
+        </div>
+        <input class="weather-share-link" type="url" data-weather-share-link aria-label={t('地点链接', 'Locations link')} readonly hidden />
+        <div class="weather-import" data-weather-import hidden>
+          <p class="panel-status">{t('将这些城市添加到此设备？', 'Add these cities on this device?')} <span data-weather-import-names></span></p>
+          <div class="panel-actions">
+            <button type="button" data-weather-import-submit>{t('导入地点', 'Import locations')}</button>
+            <button type="button" class="text-button" data-weather-import-cancel>{t('取消', 'Cancel')}</button>
+          </div>
+        </div>
         <a class="weather-source" href="https://open-meteo.com/">{t('天气资料 Open-Meteo', 'Weather by Open-Meteo')}</a>
       </div>
     </details>
@@ -66,7 +77,7 @@ const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
 </div>
 
 <FavoriteDialog />
-<script is:inline type="module" src={`${base}/live/site-workspace.mjs?v=4`}></script>
+<script is:inline type="module" src={`${base}/live/site-workspace.mjs?v=6`}></script>
 <script is:inline type="module" src={`${base}/live/favorites.mjs?v=1`}></script>
 
 <style is:global>
@@ -207,6 +218,8 @@ const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
   }
   .workspace-panel [data-place-search] { margin-block-start: .55rem; }
   .workspace-panel .search-fields input { width: 100%; }
+  .workspace-panel .weather-share-link { width: 100%; margin-block-start: .35rem; }
+  .workspace-panel .weather-import { border-block-start: 1px solid var(--paper-line); margin-block-start: .4rem; padding-block-start: .35rem; }
   .workspace-panel .place-results button { text-align: start; overflow-wrap: anywhere; }
   .workspace-panel .weather-source {
     display: inline-block;

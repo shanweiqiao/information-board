@@ -1,4 +1,4 @@
-import { setReadingPoints } from './article-details.mjs?v=7';
+import { setReadingPoints } from './article-details.mjs?v=8';
 import { favoriteButton } from './favorites.mjs?v=1';
 import { t } from './language.mjs';
 import { fold, initPaperTopics } from './paper-topic-settings.mjs';
@@ -80,8 +80,8 @@ async function findPapers(terms, patterns, signal) {
 
 function applyAbstract(details, abstract) {
   if (!abstract || !details.querySelector('[data-reading-points]').hidden) return;
-  const sentences = abstract.trim().replace(/\s+/g, ' ').split(/(?<=[.!?])\s+(?=[A-Z0-9])/).slice(0, 3);
-  setReadingPoints(details, sentences.map((text) => text.length > 210 ? `${text.slice(0, 209)}…` : text), t('论文摘要摘编 · arXiv DOI', 'Highlights from the abstract · arXiv DOI'));
+  const paragraph = abstract.trim().replace(/\s+/g, ' ');
+  setReadingPoints(details, [paragraph], t('论文摘要 · 英文原文', 'Abstract · arXiv DOI'));
 }
 
 function createPaperElement(paper, labels, template) {

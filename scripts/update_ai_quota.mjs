@@ -27,7 +27,7 @@ if (process.env.GITHUB_ACTIONS === 'true') {
     { script: './update_models.py', options: [], label: 'Free model directory', snapshots: ['data/models.json'] },
     { script: './update_ai_briefing.py', options: [], label: 'AI briefing sources', snapshots: ['data/ai-briefing.json'] },
     { script: './update_paper_index.mjs', options: [], label: 'Paper citation index', command: process.execPath, snapshots: ['data/reader-paper-index.json'] },
-    { script: './update_overseas_briefs.py', options: [], label: 'Reading summaries', snapshots: ['data/reader-overseas-briefs.json', 'data/reader-technical-briefs.json'] },
+    { script: './update_overseas_briefs.py', options: [], label: 'Reading summaries', snapshots: ['data/reader-overseas-briefs.json', 'data/reader-technical-briefs.json', 'data/reader-paper-abstracts.json'] },
   ];
   const results = await Promise.allSettled(tasks.map(({ script, options, command = 'python3' }) => (
     run(command, [fileURLToPath(new URL(script, import.meta.url)), ...options,

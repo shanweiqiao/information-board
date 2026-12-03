@@ -2,6 +2,7 @@ import config from '../../../data/reader-sources.json';
 import overseasConfig from '../../../data/reader-overseas-sources.json';
 import overseasBriefs from '../../../data/reader-overseas-briefs.json';
 import snapshot from '../../../data/reader.json';
+import paperAbstracts from '../../../data/reader-paper-abstracts.json';
 
 type OverseasBrief = {
   sourceTitle: string;
@@ -9,6 +10,7 @@ type OverseasBrief = {
   titleZh: string;
   summaryEn: string;
   summaryZh: string;
+  pointsZh?: string[];
 };
 
 export const paperSources = config.stream;
@@ -21,6 +23,16 @@ const briefs: Record<string, OverseasBrief> = overseasBriefs.items;
 export function overseasBrief(item: { url: string; title: string }) {
   const brief = briefs[item.url];
   return brief?.sourceTitle === item.title ? brief : undefined;
+}
+
+const abstracts: Record<string, { sourceTitle: string; abstractZh: string; abstractEn: string }> = paperAbstracts.items;
+
+export function paperAbstract(item: { url: string; title: string; abstract?: string }) {
+  const saved = abstracts[item.url];
+  const direct = item.abstract?.trim().replace(/\s+/g, ' ');
+  const original = direct || (saved?.sourceTitle === item.title ? saved.abstractEn : undefined);
+  return { original, translation: saved?.sourceTitle === item.title && saved.abstractEn === original
+    ? saved.abstractZh : undefined };
 }
 
 export function recentReaderEntries(now = Date.now()) {

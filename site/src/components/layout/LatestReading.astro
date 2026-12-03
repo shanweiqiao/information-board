@@ -21,7 +21,8 @@ type LatestEntry = {
 const candidates: LatestEntry[] = [
   ...entries.social.map((item) => {
     const source = socialSources.get(item.source)!;
-    return { ...item, sourceLabel: source.name, zone: source.zone, group: 'social' as const };
+    return { ...item, displayTitle: english ? undefined : overseasBrief(item)?.titleZh,
+      sourceLabel: source.name, zone: source.zone, group: 'social' as const };
   }),
   ...entries.overseas.map((item) => {
     const source = overseasSources.get(item.source)!;

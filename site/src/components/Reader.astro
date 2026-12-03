@@ -9,7 +9,7 @@ import ReadingDetails from './ReadingDetails.astro';
 import type { Brief } from './TechnicalBrief.astro';
 import FavoriteButton from './FavoriteButton.astro';
 import Icon from './Icon.astro';
-import { overseasBrief, overseasSources, paperSourceById, paperSources, readerChecks, recentReaderEntries, socialSources } from '../data/reader';
+import { overseasBrief, overseasSources, paperAbstract, paperSourceById, paperSources, readerChecks, recentReaderEntries, socialSources } from '../data/reader';
 import { isEnglish, languageText, siteLink } from '../utils/site-language';
 
 const english = isEnglish(Astro.url.pathname);
@@ -17,7 +17,7 @@ const t = languageText(Astro.url.pathname);
 const locale = english ? 'en' : 'zh-CN';
 
 type Reading = NonNullable<import('astro/types').ComponentProps<typeof ReadingDetails>['reading']>;
-type Paper = { url: string; title: string; source: string; publishedAt: string; firstSeenAt: string; topics: string[]; reading?: Reading };
+type Paper = { url: string; title: string; source: string; publishedAt: string; firstSeenAt: string; topics: string[]; abstract?: string; reading?: Reading };
 type SocialEntry = Paper & { excerpt: string; publishedDay?: string; discussionId?: string };
 const sources = paperSources;
 const sourceById = paperSourceById;
@@ -59,11 +59,16 @@ const overseasGroups = [
 ];
 const groupLabels = new Map(overseasGroups);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-function paperReading(item: Paper): Reading {
-  return item.reading ?? {
+function paperReading(item: Paper, abstract: ReturnType<typeof paperAbstract>): Reading {
+  const reading = item.reading ?? {
     kind: '论文摘要摘编', points: [], images: [],
     links: [{ url: item.url.replace('/abs/', '/pdf/'), label: 'PDF' }],
   };
+  const displayed = english ? abstract.original : abstract.translation ?? abstract.original;
+  if (displayed) return { ...reading, points: [displayed], kind: english
+    ? 'Abstract'
+    : abstract.translation ? '论文摘要 · 中文译文' : '论文摘要 · 英文原文' };
+  return { ...reading, points: reading.points.length ? [reading.points.join(' ')] : [] };
 }
 function technicalFor(item: SocialEntry) {
   const brief = technicalByUrl[item.url];
@@ -106,6 +111,12 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
       {social.map((item, index) => {
         const source = socialSources.get(item.source)!;
         const technical = technicalFor(item);
+        const translated = !english && source.platform === 'publisher' ? overseasBrief(item) : undefined;
+        const title = translated?.titleZh ?? item.title;
+        const reading = translated ? {
+          kind: '官方发布 · 中文要点', points: translated.pointsZh ?? [translated.summaryZh],
+          images: item.reading?.images ?? [], links: item.reading?.links ?? [],
+        } : item.reading;
         return <li data-social-item data-platform={source.platform} data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} hidden={index >= 20}>
           <div class="update-meta">
             <span class="publication-time">{t('发布于', 'Published')} <time datetime={item.publishedDay ?? item.publishedAt}>{publicationDate(item.publishedAt, source.zone, !item.publishedDay)}</time></span>
@@ -114,12 +125,14 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
             {source.platform === 'publisher' && <span>{t('官方发布', 'Official release')}</span>}
             {technical && <span>{t('论文技术摘要', 'Technical paper summary')}</span>}
           </div>
-          <ReadingDetails title={item.title} url={item.url} label={item.title} technical={technical} reading={technical ? technicalReading(technical, item.reading) : item.reading ?? (item.excerpt
+          <ReadingDetails title={item.title} url={item.url} label={title}
+            originalTitle={title !== item.title ? item.title : undefined} technical={technical}
+            reading={technical ? technicalReading(technical, reading) : reading ?? (item.excerpt
             ? { kind: '公开索引摘编', points: [item.excerpt], images: [], links: [] }
             : undefined)} />
           <a class="original-link" href={item.url}>{t('查看原文', 'Original post')}</a>
-          <FavoriteButton url={item.url} title={item.title} source={source.name} date={item.publishedDay ?? item.publishedAt}
-            summary={item.reading?.points.join(' ') || item.excerpt} />
+          <FavoriteButton url={item.url} title={title} source={source.name} date={item.publishedDay ?? item.publishedAt}
+            summary={reading?.points.join(' ') || item.excerpt} />
           <div class="update-tags" aria-label={t('主题', 'Topics')}>
             {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
           </div>
@@ -286,6 +299,8 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
     <ul class="updates" data-paper-results>
       {papers.map((item, index) => {
         const source = sourceById.get(item.source)!;
+        const abstract = paperAbstract(item);
+        const reading = paperReading(item, abstract);
         return <li data-update data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} data-published={item.publishedAt} hidden={index >= 20}>
           <div class="update-meta">
             <span class="publication-time">{t('公告日期', 'Announcement date')} <time datetime={calendarDay(item.publishedAt, source.zone)}>{publicationDate(item.publishedAt, source.zone)}</time></span>
@@ -293,15 +308,16 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
           </div>
           <a class="update-title" href={item.url}>{item.title}</a>
           <FavoriteButton url={item.url} title={item.title} source="arXiv" date={calendarDay(item.publishedAt, source.zone)}
-            summary={item.reading?.points.join(' ')} />
-          <ReadingDetails title={item.title} url={item.url} reading={paperReading(item)} />
+            summary={reading.points.join(' ')} />
+          <ReadingDetails title={item.title} url={item.url} reading={reading} paragraph
+            originalAbstract={!english && abstract.translation ? abstract.original : undefined} />
           <div class="update-tags" aria-label={t('主题', 'Topics')}>
             {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
           </div>
         </li>;
       })}
     </ul>
-    <template data-paper-summary-template><ReadingDetails /></template>
+    <template data-paper-summary-template><ReadingDetails paragraph /></template>
     <p class="muted" data-no-updates role="status" hidden={papers.length > 0}>{t('近一周没有同时符合所选词条的论文。', 'No papers from the past week match all selected terms.')}</p>
     <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
     <div data-citation-results data-citation-topics={JSON.stringify(citationTopics)}
@@ -320,7 +336,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
   </section>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=13`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=14`}></script>
 
 <style>
   .reader {
@@ -489,6 +505,16 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
   .reader :global(.article-origin) { margin: .15rem 0 .4rem; color: var(--paper-ink-soft); font-size: .8rem; }
   .reader :global(.article-points) { padding-inline-start: 1.1rem; margin: .3rem 0; font-size: .9rem; line-height: 1.6; }
   .reader :global(.article-points li) { padding-block: .15rem; border: 0; }
+  .reader :global(p.article-points),
+  .reader :global(.paper-original-abstract p) {
+    padding-inline-start: 0;
+    white-space: normal;
+    word-break: normal;
+    overflow-wrap: break-word;
+    text-align: start;
+  }
+  .reader :global(.paper-original-abstract) { margin-block: .45rem; font-size: .85rem; line-height: 1.6; }
+  .reader :global(.paper-original-abstract summary) { cursor: pointer; color: var(--paper-accent); }
   .reader :global(.article-images) {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
