@@ -230,5 +230,12 @@
     "url": "https://x.com/jackclarkSF",
     "account": "jackclarkSF",
     "relevant": true
+  },
+  {
+    "id": "hn-discovery",
+    "name": "Hacker News",
+    "zone": "America/Los_Angeles",
+    "group": "discovery",
+    "url": "https://news.ycombinator.com/"
   }
 ]

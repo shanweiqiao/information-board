@@ -387,6 +387,69 @@
       "titleZh": "llama.cpp 与 AMD 发布本地推理跑分面板",
       "summaryEn": "The public dashboard compares prompt processing and text generation across llama.cpp builds, model quantizations and AMD Ryzen or Radeon hardware.",
       "summaryZh": "llama.cpp 与 AMD 公开了性能面板，可按构建版本、量化方式和 Ryzen 或 Radeon 硬件比较提示词处理与文本生成速度。"
+    },
+    "https://heyatom.ai/": {
+      "sourceKey": "1c58e171265c1793f9ac5d31c7041acfe6d720b90d5d9acd5281e7d70e6a3097",
+      "sourceTitle": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "HeyAtom 用语音调用编程智能体",
+      "summaryEn": "HeyAtom links macOS dictation and meeting notes with coding agents, allowing users to give coding tasks to an agent by voice.",
+      "summaryZh": "HeyAtom 把 macOS 上的语音听写、会议笔记和编程智能体接在一起，用户可以直接用语音向智能体交代编程任务。"
+    },
+    "https://tierwyn.dev/": {
+      "sourceKey": "237d2e8dcc191be78ad9f95cac61889e3330ba08b53055370f1eb504d1a90742",
+      "sourceTitle": "Show HN: Tierwyn – A meta-harness for your coding agents",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "Tierwyn 在一个界面调度多个编程智能体",
+      "summaryEn": "Tierwyn provides a browser interface for multiple coding agents, with task delegation, remote execution hosts, scheduling, and voice controls.",
+      "summaryZh": "Tierwyn 在浏览器中集中管理多个编程智能体，提供任务委派、远程主机、定时任务和语音控制。"
+    },
+    "https://machinelearningmastery.com/llm-inference-engineering-roadmap/": {
+      "sourceKey": "25bd5d833ef4f3ec3bc929430aa604bb4f7cd6328d8332db3cf3832fd1c5e407",
+      "sourceTitle": "LLM Inference Engineering Roadmap",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "LLM 推理工程路线图",
+      "summaryEn": "The guide traces GPU serving through prefill and decode, then explains how batching, KV caching, quantization, and speculative decoding affect latency and throughput.",
+      "summaryZh": "文章从 GPU 上的预填充和解码讲起，说明批处理、KV 缓存、量化和投机解码如何影响延迟与吞吐。"
+    },
+    "https://bitilia.com/blog/how-a-language-model-decides-what-a-word-means/": {
+      "sourceKey": "687ecad3388ed26caffaa94e8e63976c7453b8bb5f06450c35d74ff558f174ec",
+      "sourceTitle": "How does a language model decide what a word means?",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "语言模型如何判断词语的含义？",
+      "summaryEn": "An interactive walkthrough uses vectors and a 3D demo to explain how a language model represents and compares words in context.",
+      "summaryZh": "文章用向量运算和可交互的 3D 演示，解释语言模型如何表示词语，并根据上下文比较它们的含义。"
+    },
+    "https://github.com/massdriver-cloud/iac-bench": {
+      "sourceKey": "87430f00c1b212b58e9f68f85d126d46b8e901f8e93d115d4787c248c5d48bb9",
+      "sourceTitle": "Show HN: Iac-bench – a benchmarking framework for LLMs on OpenTofu generation",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "Iac-bench 评估大模型生成 OpenTofu 模块的能力",
+      "summaryEn": "This benchmark evaluates generated OpenTofu modules using execution and plan checks, with a separate judged component for maintainability. The repository publishes the scoring criteria and results.",
+      "summaryZh": "这套基准通过运行 OpenTofu 和检查执行计划来评估大模型生成的模块，另有一组评分考查可维护性。项目公开了评分规则和结果。"
+    },
+    "https://github.com/l8w8/videos/tree/main/2026/002-m5-ultra-mtp-engine-updates": {
+      "sourceKey": "5d169107ad7140ce13b4ed237065c61241a5649743b0ab4f203426f3b21733af",
+      "sourceTitle": "Speculative Decoding (MTP) on Mac Studio M5 Ultra 512GB: +63% vs. JSON Collapse",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "在 Mac Studio M5 Ultra 上测试 MTP 投机解码",
+      "summaryEn": "The experiment measures speculative decoding on a 512 GB Mac Studio. The repository provides benchmark scripts and raw data for examining speed and structured-output behavior under the tested configuration.",
+      "summaryZh": "实验在 512 GB 的 Mac Studio 上测试投机解码。仓库提供脚本和原始数据，可用于核查该配置下的速度和结构化输出表现。"
+    },
+    "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster": {
+      "sourceKey": "4f4cbf7f6d95ad441279db70ead4c8bade066793e106d2efbca485a6984b72c7",
+      "sourceTitle": "We ship terabyte LLM models 50x faster",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "Databricks 如何加速 TB 级模型权重分发",
+      "summaryEn": "Databricks traced a model-delivery bottleneck to the flow-control window of a shared HTTP/2 connection. Parallel connections and file replication raised transfer throughput from about 15 to 800 MB/s in its tests.",
+      "summaryZh": "Databricks 将模型权重上传的瓶颈定位到共享 HTTP/2 连接的流量控制窗口。通过并行连接和文件复制，他们报告传输吞吐从约 15 MB/s 提升至约 800 MB/s。"
     }
   }
 }

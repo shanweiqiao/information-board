@@ -1,10 +1,11 @@
 import { initPaperSearch } from './papers.mjs?v=10';
 import { initArticleDetails } from './article-details.mjs?v=7';
+import { initOverseasRecommendations } from './overseas-recommendations.mjs?v=1';
 
 const week = 7 * 24 * 60 * 60 * 1000;
 const initialized = new WeakSet();
 
-function initSocialList(section, pageSize = 20, platformParam = 'platform') {
+function initSocialList(section, pageSize = 20, platformParam = 'platform', recommendations) {
   const items = [...section.querySelectorAll('[data-social-item]')];
   const filters = section.querySelector('[data-social-filters]');
   const platforms = [...filters.querySelectorAll('button[data-value]')];
@@ -16,18 +17,39 @@ function initSocialList(section, pageSize = 20, platformParam = 'platform') {
   let selection = platforms.find((button) => button.dataset.value === search.get(platformParam))?.dataset.value ?? 'all';
   const selectedTopics = new Set(search.getAll('topic').filter((topic) =>
     topics.some((button) => button.dataset.socialTopic === topic)));
+  const topicSelect = recommendations?.topic;
+  if (topicSelect && [...topicSelect.options].some(({ value }) => value === search.get('overseas-topic'))) {
+    topicSelect.value = search.get('overseas-topic');
+  }
   let limit = pageSize;
 
   function render() {
     const now = Date.now();
-    let count = 0;
-    for (const item of items) {
+    const matches = items.filter((item) => {
       const active = Date.parse(item.dataset.firstSeen) + week > now;
       const platformMatch = selection === 'all' || item.dataset.platform.split(' ').includes(selection);
       const articleTopics = item.dataset.topics.split(' ');
-      const topicMatch = [...selectedTopics].every((topic) => articleTopics.includes(topic));
-      item.hidden = !(active && platformMatch && topicMatch && count++ < limit);
+      const topicMatch = [...selectedTopics].every((topic) => articleTopics.includes(topic))
+        && (!topicSelect?.value || articleTopics.includes(topicSelect.value));
+      return active && platformMatch && topicMatch;
+    });
+    const ranked = recommendations ? recommendations.rank(matches, now) : matches;
+    const shown = ranked.slice(0, limit);
+    const visible = new Set(shown);
+    for (const item of items) item.hidden = !visible.has(item);
+    if (recommendations && shown.length) {
+      const list = shown[0].parentElement;
+      const focused = document.activeElement;
+      let current = list.firstElementChild;
+      for (const item of shown) {
+        if (item === current) current = current.nextElementSibling;
+        else list.insertBefore(item, current);
+      }
+      if (list.contains(focused) && focused !== document.activeElement && !focused.closest('[hidden]')) {
+        focused.focus({ preventScroll: true });
+      }
     }
+    const count = matches.length;
     empty.hidden = count > 0;
     if (!count) empty.textContent = selection === 'xiaohongshu' && !selectedTopics.size ? empty.dataset.xhsEmpty : defaultEmpty;
     more.hidden = count <= limit;
@@ -55,6 +77,11 @@ function initSocialList(section, pageSize = 20, platformParam = 'platform') {
     limit += pageSize;
     render();
   });
+  topicSelect?.addEventListener('change', () => {
+    limit = pageSize;
+    render();
+  });
+  recommendations?.start(render);
   render();
   return render;
 }
@@ -69,7 +96,7 @@ function initReader() {
   const papers = paperList?.matches('[data-topic-patterns]') ? initPaperSearch(paperList) : null;
   const renderSocial = socialList && initSocialList(socialList);
   const overseas = root.querySelector('[data-overseas-list]');
-  const renderOverseas = overseas && initSocialList(overseas, 12, 'overseas');
+  const renderOverseas = overseas && initSocialList(overseas, 12, 'overseas', initOverseasRecommendations(overseas));
   const timer = setInterval(() => {
     papers?.render();
     renderSocial?.();

@@ -379,6 +379,10 @@
     "x-clark": {
       "localDay": "2026-12-03",
       "checkedAt": "2026-12-03T08:04:28Z"
+    },
+    "hn-discovery": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:47:59Z"
     }
   },
   "stream": [
@@ -3666,6 +3670,28 @@
       "firstSeenAt": "2026-12-03T07:01:48Z"
     },
     {
+      "source": "hn-discovery",
+      "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+      "title": "We ship terabyte LLM models 50x faster",
+      "publishedAt": "2026-12-03T03:56:19Z",
+      "discussionId": "50740540",
+      "topics": [
+        "llm",
+        "inference"
+      ],
+      "excerpt": "Databricks traced a model-delivery bottleneck to the flow-control window of a sh…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Databricks traced a model-delivery bottleneck to the flow-control window of a shared HTTP/2 connection.",
+          "Parallel connections and file replication raised transfer throughput from about 15 to 800 MB/s in its tests."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T08:47:59Z"
+    },
+    {
       "source": "x-openai",
       "url": "https://x.com/OpenAI/status/2128337212819357795",
       "title": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition…",
@@ -3721,6 +3747,29 @@
       "firstSeenAt": "2026-12-03T07:01:48Z"
     },
     {
+      "source": "hn-discovery",
+      "url": "https://heyatom.ai/",
+      "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+      "publishedAt": "2026-12-03T01:53:54Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm",
+        "voice-agent"
+      ],
+      "excerpt": "HeyAtom links macOS dictation and meeting notes with coding agents, allowing use…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "HeyAtom links macOS dictation and meeting notes with coding agents, allowing users to give coding tasks to an agent by voice."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50739595",
+      "firstSeenAt": "2026-12-03T08:47:59Z"
+    },
+    {
       "source": "x-openai",
       "url": "https://x.com/OpenAI/status/2128275305320399293",
       "title": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings Op…",
@@ -3742,6 +3791,29 @@
         ]
       },
       "firstSeenAt": "2026-12-03T07:01:48Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://tierwyn.dev/",
+      "title": "Show HN: Tierwyn – A meta-harness for your coding agents",
+      "publishedAt": "2026-12-02T22:46:10Z",
+      "topics": [
+        "audio",
+        "llm",
+        "coding-agent",
+        "agents"
+      ],
+      "excerpt": "Tierwyn provides a browser interface for multiple coding agents, with task deleg…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Tierwyn provides a browser interface for multiple coding agents, with task delegation, remote execution hosts, scheduling, and voice controls."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50737612",
+      "firstSeenAt": "2026-12-03T08:47:59Z"
     },
     {
       "source": "x-raschka",
@@ -3791,7 +3863,9 @@
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "title": "The demand for frontier intelligence",
       "publishedAt": "2026-12-02T20:00:00Z",
-      "topics": [],
+      "topics": [
+        "reasoning"
+      ],
       "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models…",
       "reading": {
         "kind": "公开来源摘编",
@@ -3920,7 +3994,9 @@
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "publishedAt": "2026-12-02T15:59:23Z",
       "topics": [
-        "learning"
+        "learning",
+        "training",
+        "agents"
       ],
       "excerpt": "",
       "reading": {},
@@ -3931,7 +4007,10 @@
       "url": "https://sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html",
       "title": "Amazon Ergo 1.1T Architecture Notes",
       "publishedAt": "2026-12-02T15:22:00Z",
-      "topics": [],
+      "topics": [
+        "reasoning",
+        "open-model"
+      ],
       "excerpt": "A quick note on Amazon Ergo's open-weight release, benchmark ranking, and archit…",
       "reading": {
         "kind": "公开来源摘编",
@@ -3973,7 +4052,8 @@
       "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
       "publishedAt": "2026-12-02T10:46:44Z",
       "topics": [
-        "speculative-decoding"
+        "speculative-decoding",
+        "inference"
       ],
       "excerpt": "",
       "reading": {},
@@ -3994,7 +4074,9 @@
       "url": "https://mistral.ai/news/glm-5-4/",
       "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
       "publishedAt": "2026-12-02T05:19:19Z",
-      "topics": [],
+      "topics": [
+        "reasoning"
+      ],
       "excerpt": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input suppo…",
       "reading": {
         "kind": "公开来源摘编",
@@ -4005,6 +4087,28 @@
         "links": []
       },
       "firstSeenAt": "2026-12-03T07:00:13Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://machinelearningmastery.com/llm-inference-engineering-roadmap/",
+      "title": "LLM Inference Engineering Roadmap",
+      "publishedAt": "2026-12-02T01:09:39Z",
+      "topics": [
+        "llm",
+        "inference",
+        "speculative-decoding"
+      ],
+      "excerpt": "The guide traces GPU serving through prefill and decode, then explains how batch…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "The guide traces GPU serving through prefill and decode, then explains how batching, KV caching, quantization, and speculative decoding affect latency and throughput."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50723665",
+      "firstSeenAt": "2026-12-03T08:47:59Z"
     },
     {
       "source": "openai-blog",
@@ -4234,7 +4338,10 @@
       "url": "https://x.com/MistralAI/status/2127701393465311549",
       "title": "Voxtral Small 24B ranks #1 among open-source models on Voice Arena's Entity Benchmark, leading on names, emails…",
       "publishedAt": "2026-12-01T09:48:37Z",
-      "topics": [],
+      "topics": [
+        "reasoning",
+        "open-model"
+      ],
       "excerpt": "Voxtral Small 24B ranks #1 among open-source models on Voice Arena's Entity Benc…",
       "reading": {
         "kind": "公开来源摘编",
@@ -4283,11 +4390,33 @@
       "firstSeenAt": "2026-12-03T07:01:48Z"
     },
     {
+      "source": "hn-discovery",
+      "url": "https://bitilia.com/blog/how-a-language-model-decides-what-a-word-means/",
+      "title": "How does a language model decide what a word means?",
+      "publishedAt": "2026-11-30T19:37:37Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "An interactive walkthrough uses vectors and a 3D demo to explain how a language…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "An interactive walkthrough uses vectors and a 3D demo to explain how a language model represents and compares words in context."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50704947",
+      "firstSeenAt": "2026-12-03T08:47:59Z"
+    },
+    {
       "source": "deepmind-blog",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "title": "How agents are reshaping software engineering",
       "publishedAt": "2026-11-30T17:00:00Z",
-      "topics": [],
+      "topics": [
+        "agents"
+      ],
       "excerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 ar…",
       "reading": {
         "kind": "公开来源摘编",
@@ -4300,12 +4429,35 @@
       "firstSeenAt": "2026-12-03T07:00:13Z"
     },
     {
+      "source": "hn-discovery",
+      "url": "https://github.com/massdriver-cloud/iac-bench",
+      "title": "Show HN: Iac-bench – a benchmarking framework for LLMs on OpenTofu generation",
+      "publishedAt": "2026-11-30T16:02:11Z",
+      "topics": [
+        "llm",
+        "reasoning"
+      ],
+      "excerpt": "This benchmark evaluates generated OpenTofu modules using execution and plan che…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "This benchmark evaluates generated OpenTofu modules using execution and plan checks, with a separate judged component for maintainability.",
+          "The repository publishes the scoring criteria and results."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50701553",
+      "firstSeenAt": "2026-12-03T08:47:59Z"
+    },
+    {
       "source": "hf-blog",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "publishedAt": "2026-11-30T15:10:01Z",
       "topics": [
-        "llm"
+        "llm",
+        "multimodal"
       ],
       "excerpt": "",
       "reading": {},
@@ -4316,7 +4468,10 @@
       "url": "https://x.com/MistralAI/status/2127405079850271079",
       "title": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and…",
       "publishedAt": "2026-11-30T14:11:10Z",
-      "topics": [],
+      "topics": [
+        "open-model",
+        "multimodal"
+      ],
       "excerpt": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model…",
       "reading": {
         "kind": "公开来源摘编",
@@ -4361,7 +4516,10 @@
       "url": "https://mistral.ai/news/mistral-multimodal-embed/",
       "title": "Introducing Mistral Multimodal Embed",
       "publishedAt": "2026-11-30T12:00:18Z",
-      "topics": [],
+      "topics": [
+        "open-model",
+        "multimodal"
+      ],
       "excerpt": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying imag…",
       "reading": {
         "kind": "公开来源摘编",
@@ -4443,7 +4601,9 @@
       "url": "https://x.com/MistralAI/status/2126964391413252367",
       "title": "nobody: your agent in prod at 3am: crashes silently. Managed Agents are built for that part. In this video, @me…",
       "publishedAt": "2026-11-29T09:00:02Z",
-      "topics": [],
+      "topics": [
+        "agents"
+      ],
       "excerpt": "nobody: your agent in prod at 3am: crashes silently. Managed Agents are built fo…",
       "reading": {
         "kind": "公开来源摘编",
@@ -4465,6 +4625,30 @@
         ]
       },
       "firstSeenAt": "2026-12-03T07:01:48Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/l8w8/videos/tree/main/2026/002-m5-ultra-mtp-engine-updates",
+      "title": "Speculative Decoding (MTP) on Mac Studio M5 Ultra 512GB: +63% vs. JSON Collapse",
+      "publishedAt": "2026-11-27T17:26:52Z",
+      "topics": [
+        "speculative-decoding",
+        "inference",
+        "llm",
+        "reasoning"
+      ],
+      "excerpt": "The experiment measures speculative decoding on a 512 GB Mac Studio. The reposit…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "The experiment measures speculative decoding on a 512 GB Mac Studio.",
+          "The repository provides benchmark scripts and raw data for examining speed and structured-output behavior under the tested configuration."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50669338",
+      "firstSeenAt": "2026-12-03T08:47:59Z"
     },
     {
       "source": "x-lawzero",
@@ -4499,7 +4683,10 @@
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "publishedAt": "2026-11-26T11:37:17Z",
-      "topics": [],
+      "topics": [
+        "inference",
+        "reasoning"
+      ],
       "excerpt": "",
       "reading": {},
       "firstSeenAt": "2026-12-03T07:01:48Z"

@@ -1,6 +1,7 @@
 ---
 import config from '../../../data/reader-sources.json';
 import overseasConfig from '../../../data/reader-overseas-sources.json';
+import overseasTopics from '../../../data/reader-overseas-topics.json';
 import overseasBriefs from '../../../data/reader-overseas-briefs.json';
 import snapshot from '../../../data/reader.json';
 import topicPatterns from '../../../data/reader-topics.json';
@@ -14,7 +15,7 @@ const locale = english ? 'en' : 'zh-CN';
 
 type Reading = NonNullable<import('astro/types').ComponentProps<typeof ReadingDetails>['reading']>;
 type Paper = { url: string; title: string; source: string; publishedAt: string; firstSeenAt: string; topics: string[]; reading?: Reading };
-type SocialEntry = Paper & { excerpt: string; publishedDay?: string };
+type SocialEntry = Paper & { excerpt: string; publishedDay?: string; discussionId?: string };
 const sources = config.stream;
 const sourceById = new Map(sources.map((source) => [source.id, source]));
 const checks: Record<string, { checkedAt: string }> = snapshot.checks;
@@ -24,7 +25,7 @@ const topics = [
   ['voice-agent', 'Voice Agent'], ['speculative-decoding', 'Speculative Decoding'],
 ];
 const topicLabel = new Map(topics);
-topicLabel.set('open-model', t('开源模型', 'Open models'));
+for (const [id, labels] of Object.entries(overseasTopics)) topicLabel.set(id, t(labels.zh, labels.en));
 const dateLabel = (date: string, zone: string) => new Intl.DateTimeFormat(locale, {
   timeZone: zone, month: 'numeric', day: 'numeric',
 }).format(new Date(date));
@@ -61,6 +62,7 @@ const overseasGroups = [
   ['research', t('研究者与实验室', 'Researchers & labs')],
   ['blog', t('技术博客', 'Technical blogs')],
   ['x', t('X 原帖', 'X posts')],
+  ['discovery', t('探索', 'Discovery')],
 ];
 const groupLabels = new Map(overseasGroups);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -149,14 +151,27 @@ function paperReading(item: Paper): Reading {
         <a href="https://x.com/drfeifei" aria-label={t('李飞飞的 X 主页', 'Fei-Fei Li on X')}>X</a>
       </li>
     </ul>
-    <div class="filters" data-social-filters role="group" aria-label={t('海外消息来源', 'Overseas sources')} hidden>
-      <button type="button" data-value="all" aria-pressed="true">{t('全部', 'All')}</button>
-      {overseasGroups.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
+    <div data-social-filters hidden>
+      <div class="filters" role="group" aria-label={t('海外消息来源', 'Overseas sources')}>
+        <button type="button" data-value="all" aria-pressed="true">{t('全部', 'All')}</button>
+        {overseasGroups.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
+      </div>
+      <div class="recommendation-controls">
+        <label>{t('主题', 'Topic')}
+          <select data-overseas-topic>
+            <option value="">{t('全部主题', 'All topics')}</option>
+            {[...topicLabel].map(([id, label]) => <option value={id}>{label}</option>)}
+          </select>
+        </label>
+        <p>{t('综合发布时间和兴趣排序。赞与不赞只保存在当前浏览器。', 'Ranked by recency and your interests. Votes stay in this browser.')}</p>
+      </div>
     </div>
     <ul class="updates">
       {overseas.map((item, index) => {
         const source = overseasSources.get(item.source)!;
         const isX = 'account' in source;
+        const discovery = source.group === 'discovery';
+        const publisher = discovery ? new URL(item.url).hostname.replace(/^www\./, '') : source.name;
         const original = item.reading?.kind ? item.reading : undefined;
         const translated = briefs[item.url]?.sourceTitle === item.title ? briefs[item.url] : undefined;
         const title = !english && translated ? translated.titleZh : item.title;
@@ -170,18 +185,25 @@ function paperReading(item: Paper): Reading {
           images: original?.images ?? [],
           links: original?.links ?? [],
         } : original;
-        return <li data-social-item data-platform={isX ? source.group + ' x' : source.group} data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} hidden={index >= 12}>
+        return <li data-social-item data-platform={isX ? source.group + ' x' : source.group}
+          data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} data-published={item.publishedAt}
+          data-overseas-id={item.url} data-overseas-publisher={publisher} data-discovery={discovery ? '' : undefined} hidden={index >= 12}>
           <div class="update-meta">
-            <span class="publication-time">{t('发布于', 'Published')} <time datetime={item.publishedDay ?? item.publishedAt}>{publicationDate(item.publishedAt, source.zone, !item.publishedDay)}</time></span>
-            <span>{source.name}</span>
+            <span class="publication-time">{discovery ? t('HN 收录于', 'Shared on HN') : t('发布于', 'Published')} <time datetime={item.publishedDay ?? item.publishedAt}>{publicationDate(item.publishedAt, source.zone, !item.publishedDay)}</time></span>
+            <span>{publisher}</span>
             <span>{groupLabels.get(isX ? 'x' : source.group)}</span>
           </div>
           <ReadingDetails title={item.title} url={item.url} label={title} originalTitle={title !== item.title ? item.title : undefined} reading={reading ?? (item.excerpt
             ? { kind: '公开来源摘编', points: [item.excerpt], images: [], links: [] }
             : undefined)} />
           <a class="original-link" href={item.url}>{isX ? t('查看 X 原帖', 'Original X post') : t('查看原文', 'Original post')}</a>
-          <FavoriteButton url={item.url} title={title} source={source.name} date={item.publishedDay ?? item.publishedAt}
+          {discovery && item.discussionId && <a class="original-link" href={`https://news.ycombinator.com/item?id=${item.discussionId}`}>{t('HN 讨论', 'HN discussion')}</a>}
+          <FavoriteButton url={item.url} title={title} source={publisher} date={item.publishedDay ?? item.publishedAt}
             summary={reading?.points.join(' ') || item.excerpt} />
+          <span class="recommendation-votes" role="group" aria-label={t('推荐反馈', 'Recommendation feedback')}>
+            <button type="button" data-overseas-vote="1" aria-pressed="false" title={t('多推荐相近文章', 'Show more similar stories')}>{t('赞', 'Like')}</button>
+            <button type="button" data-overseas-vote="-1" aria-pressed="false" title={t('少推荐相近文章', 'Show fewer similar stories')}>{t('不赞', 'Dislike')}</button>
+          </span>
           {item.topics.length > 0 && <div class="update-tags" aria-label={t('主题', 'Topics')}>
             {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
           </div>}
@@ -193,6 +215,7 @@ function paperReading(item: Paper): Reading {
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
       <p>{t('公开博客与发布页按来源当地时间每日更新。X 区收录指定账号的公开原帖，索引中的候选帖会经 X 官方接口核验。每条自首次收录起保留 7 天。', 'Public blogs and newsrooms refresh daily in each source’s time zone. The X feed follows selected public accounts and verifies posts discovered through an index with X. Items stay for seven days after collection.')}</p>
+      <p>{t('探索从 Hacker News 每日抽取固定订阅之外的 LLM 文章，展示原文和讨论。', 'Discovery samples LLM stories outside the regular feeds from Hacker News each day, with links to the original and the discussion.')}</p>
       <p>{t('标题与摘要由模型翻译为简体中文，可展开摘要并对照原文。', 'A local language model summarizes the public source. The Chinese view also shows translated headlines and summaries.')}</p>
       <ul>
         {overseasConfig.map((source) => <li><a href={source.url}>{'account' in source ? source.name + ' · X' : source.name}</a></li>)}
@@ -271,7 +294,7 @@ function paperReading(item: Paper): Reading {
   </section>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=11`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=12`}></script>
 
 <style>
   .reader {
@@ -314,6 +337,26 @@ function paperReading(item: Paper): Reading {
   .filters button[aria-pressed="true"], .reader :global(.paper-topic[aria-pressed="true"]) {
     border-color: var(--paper-line-strong); color: var(--paper-accent);
   }
+  .recommendation-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .8rem; margin-bottom: .75rem; }
+  .recommendation-controls label { display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; }
+  .recommendation-controls p { margin: 0; font-size: .8rem; color: var(--paper-ink-soft); }
+  .recommendation-votes { display: inline-flex; flex-wrap: wrap; gap: .3rem; margin-inline-start: .35rem; }
+  [data-overseas-list]:not([data-overseas-ready]) .recommendation-votes { display: none; }
+  .recommendation-controls select, .recommendation-votes button {
+    padding: .23rem .48rem;
+    border: 1px solid var(--paper-line);
+    border-radius: .35rem;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    font: inherit;
+    font-size: .8rem;
+    cursor: pointer;
+  }
+  .recommendation-votes button:hover, .recommendation-votes button[aria-pressed="true"] {
+    border-color: var(--paper-line-strong);
+    background: var(--paper-control-hover);
+  }
+  .recommendation-votes button[aria-pressed="true"] { color: var(--paper-accent); font-weight: 600; }
   .paper-topic-controls { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .45rem .85rem; margin-block-end: .85rem; }
   .paper-topic-controls .filters { flex: 1 1 25rem; margin: 0; }
   .paper-topic-group { display: contents; }

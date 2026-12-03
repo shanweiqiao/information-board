@@ -25,6 +25,7 @@ WEEK = timedelta(days=7)
 ATOM = "{http://www.w3.org/2005/Atom}"
 TOPICS = json.loads((DATA / "reader-topics.json").read_text())
 OVERSEAS = json.loads((DATA / "reader-overseas-sources.json").read_text())
+OVERSEAS_TOPICS = json.loads((DATA / "reader-overseas-topics.json").read_text())
 ARXIV_ANNOUNCEMENT = "{http://arxiv.org/schemas/atom}announce_type"
 CORE_TOPICS = {"llm", "learning"}
 TOPIC_LIMIT = 12
@@ -415,7 +416,15 @@ def overseas_items(source, now, known_urls=frozenset()):
     from reader_details import social_reading
     from reader_overseas import indexed_x_items, newsroom_items, x_profile_items
 
-    if source.get("feed"):
+    discovery = source["group"] == "discovery"
+    if discovery:
+        from reader_discovery import hn_items
+
+        configured_hosts = {urlsplit(entry["url"]).hostname.removeprefix("www.")
+                            for entry in OVERSEAS if entry["group"] != "discovery"}
+        items = hn_items(source, now, known_urls, configured_hosts, fetch=fetch, date=date,
+                         clean=clean, canonical=canonical, key_for=overseas_key)
+    elif source.get("feed"):
         items = feed_items(source)
     elif source.get("account"):
         try:
@@ -440,16 +449,29 @@ def overseas_items(source, now, known_urls=frozenset()):
         description = clean(item.get("description"))
         if source.get("relevant") and not OVERSEAS_RESEARCH.search(title + " " + description):
             continue
+        topics = overseas_topics(title, description)
+        if discovery and "llm" not in topics:
+            topics.append("llm")
         record = {
             "source": source["id"], "url": url, "title": title, "publishedAt": stamp(item["published"]),
-            "topics": matching_topics(title, description),
+            "topics": topics,
             "excerpt": excerpt(description),
             "reading": social_reading(url, item.get("description", ""), title=title, preview_kind="公开来源摘编"),
         }
         if item.get("publishedDay"):
             record["publishedDay"] = item["publishedDay"]
+        if discovery:
+            record["discussionId"] = item["discussionId"]
         matches.setdefault(key, record)
-    return sorted(matches.values(), key=lambda item: item["publishedAt"], reverse=True)[:5]
+    return sorted(matches.values(), key=lambda item: item["publishedAt"], reverse=True)
+
+
+def overseas_topics(title, description, previous=()):
+    material = title + " " + description
+    return list(dict.fromkeys([
+        *previous, *matching_topics(title, description),
+        *(term for term, topic in OVERSEAS_TOPICS.items() if re.search(topic["pattern"], material, re.I)),
+    ]))
 
 
 def due(source, checks, now, force):
@@ -532,7 +554,8 @@ def update(config, previous, now, force=False):
 
     overseas_sources = {source["id"] for source in OVERSEAS}
     overseas = {
-        key: item for item in previous.get("overseas", [])
+        key: {**item, "topics": overseas_topics(item["title"], item.get("excerpt", ""), item["topics"])}
+        for item in previous.get("overseas", [])
         if item["source"] in overseas_sources and (key := overseas_key(item["url"]))
         and within_week(date(item["firstSeenAt"]), now)
     }
@@ -580,10 +603,14 @@ def update(config, previous, now, force=False):
                         key = overseas_key(item["url"]) if section == "overseas" else item["url"]
                     seen = table.get(key)
                     if seen:
+                        if section == "overseas" and source["group"] == "discovery":
+                            continue
                         item["firstSeenAt"] = seen["firstSeenAt"]
                         item["topics"] = list(dict.fromkeys(seen["topics"] + item["topics"]))
-                        item["source"] = seen["source"]
-                        if seen["publishedAt"] < item["publishedAt"]:
+                        promoted = section == "overseas" and bool(seen.get("discussionId"))
+                        if not promoted:
+                            item["source"] = seen["source"]
+                        if not promoted and seen["publishedAt"] < item["publishedAt"]:
                             item["publishedAt"] = seen["publishedAt"]
                             if seen.get("publishedDay"):
                                 item["publishedDay"] = seen["publishedDay"]
