@@ -163,7 +163,9 @@ function paperReading(item: Paper): Reading {
         const reading: Reading | undefined = translated ? {
           kind: translated.scope === 'headline'
             ? t('模型摘要（仅据标题）', 'Model summary (headline only)')
-            : t('模型摘要 · 中文译文', 'Model-generated summary'),
+            : translated.scope === 'excerpt'
+              ? t('模型摘要 · 中文译文（基于公开摘录）', 'Model-generated summary (public excerpt)')
+              : t('模型摘要 · 中文译文', 'Model-generated summary'),
           points: [english ? translated.summaryEn : translated.summaryZh],
           images: original?.images ?? [],
           links: original?.links ?? [],
