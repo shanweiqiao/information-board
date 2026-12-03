@@ -1,4 +1,5 @@
 {
+  "model": "Qwen3-1.7B",
   "items": {
     "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe": {
       "sourceTitle": "比DSpark再提速40%！jetspec++让投机解码学会预判与自我修正",
@@ -34,8 +35,14 @@
           "affiliation": "UC San Diego",
           "profile": "https://openalex.org/A5138832604",
           "works": [
-            { "title": "ARIMA: Reconstruction-Grounded Predictive Representation Learning for Symbolic Music", "url": "https://arxiv.org/abs/2607.10003" },
-            { "title": "JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting", "url": "https://arxiv.org/abs/2606.18394" }
+            {
+              "title": "ARIMA: Reconstruction-Grounded Predictive Representation Learning for Symbolic Music",
+              "url": "https://arxiv.org/abs/2607.10003"
+            },
+            {
+              "title": "JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting",
+              "url": "https://arxiv.org/abs/2606.18394"
+            }
           ]
         },
         {
@@ -43,11 +50,41 @@
           "affiliation": "UC San Diego",
           "profile": "https://snyhlx.github.io/",
           "works": [
-            { "title": "JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting", "url": "https://arxiv.org/abs/2606.18394" },
-            { "title": "Fast and Accurate Causal Parallel Decoding using Jacobi Forcing", "url": "https://proceedings.mlr.press/v306/hu26aa.html" }
+            {
+              "title": "JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting",
+              "url": "https://arxiv.org/abs/2606.18394"
+            },
+            {
+              "title": "Fast and Accurate Causal Parallel Decoding using Jacobi Forcing",
+              "url": "https://proceedings.mlr.press/v306/hu26aa.html"
+            }
           ]
         }
       ]
+    },
+    "https://qwenaudio.github.io/qwen-audio-jev/": {
+      "sourceTitle": "Qwen-Audio-Jev 公开模型权重与代码，技术报告更新至 v3",
+      "paperTitle": "Qwen-Audio-Jev: A Unified Interface for Audio Decisions",
+      "paperUrl": "https://arxiv.org/abs/2610.21614",
+      "model": "Qwen3-1.7B",
+      "sections": {
+        "background": {
+          "zh": "大型音频语言模型（LALMs）在音频理解方面取得了显著进展，但自回归文本生成在需要频繁选择、判断和评分的高吞吐场景中引入了计算开销和延迟。",
+          "en": "Large audio language models (LALMs) have made substantial progress in audio understanding, but autoregressive text generation introduces computational overhead and latency in high-throughput applications that require frequent selection, judgment, and scoring."
+        },
+        "motivation": {
+          "zh": "为了解决高吞吐场景中频繁选择、判断和评分带来的计算开销和延迟问题，提出Qwen-Audio-Jev。",
+          "en": "To address the computational overhead and latency in high-throughput applications requiring frequent selection, judgment, and scoring, Qwen-Audio-Jev is introduced."
+        },
+        "problem": {
+          "zh": "自回归文本生成在高吞吐场景中引入计算开销和延迟，限制了模型在频繁决策任务中的应用。",
+          "en": "Autoregressive text generation introduces computational overhead and latency in high-throughput applications that require frequent selection, judgment, and scoring."
+        },
+        "contribution": {
+          "zh": "提出Qwen-Audio-Jev，通过引入专用决策头和统一决策原语，提升音频决策的准确性和效率。",
+          "en": "Qwen-Audio-Jev introduces a dedicated decision head and unifies decision primitives (Choice, Noul, Score) to enhance audio decision accuracy and efficiency."
+        }
+      }
     }
   }
 }

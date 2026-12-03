@@ -1750,6 +1750,1791 @@
           "date": "2026-01-12"
         }
       ]
+    },
+    "A5012536010": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7241956378",
+          "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+          "url": "https://arxiv.org/abs/2611.41820",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "W7235182825",
+          "title": "Matching two-dimensional statistics does not certify three-dimensional transport in battery electrodes",
+          "url": "https://arxiv.org/abs/2611.20121",
+          "date": "2026-11-15"
+        },
+        {
+          "id": "W7225988620",
+          "title": "Cooperative Learning of Shared Latent Dynamics for Distributed Online Optimization",
+          "url": "https://arxiv.org/abs/2611.15953",
+          "date": "2026-11-11"
+        },
+        {
+          "id": "W7223837659",
+          "title": "Efficient Proof Generation for Lean Statements with Multiple Candidate Answers",
+          "url": "https://arxiv.org/abs/2610.34490",
+          "date": "2026-10-25"
+        }
+      ]
+    },
+    "A5091771290": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7236649242",
+          "title": "Branched-Chain α-Keto Acid Mitochondrial Uptake Regulates Fatty Acid Metabolism in Adipose Tissue",
+          "url": "https://doi.org/10.64898/2026.11.15.766772",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    "A5004759214": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5100344604": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7225108377",
+          "title": "Causal Modeling of Misinformation Diffusion via LLM-based Counterfactual Reasoning",
+          "url": "https://doi.org/10.1145/3799682.3840798",
+          "date": "2026-11-06"
+        },
+        {
+          "id": "W7220705408",
+          "title": "Flash-OPD: Fast On-Policy Distillation",
+          "url": "https://arxiv.org/abs/2610.06105",
+          "date": "2026-10-05"
+        },
+        {
+          "id": "W7220869556",
+          "title": "You Changed Your Mind, The Model Didn't: Demystifying Intent in Multi-Turn Dialogue",
+          "url": "https://arxiv.org/abs/2610.06496",
+          "date": "2026-10-05"
+        },
+        {
+          "id": "W7131428585",
+          "title": "Test-Time Learning of Causal Structure from Interventional Data",
+          "url": "https://arxiv.org/abs/2602.19131",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    "A5070015743": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7163739381",
+          "title": "Multimodal artificial intelligence prediction of abiraterone efficacy in two STAMPEDE phase III trials of nonmetastatic very high-risk prostate cancer",
+          "url": "https://doi.org/10.1016/j.annonc.2026.05.708",
+          "date": "2026-06-06"
+        },
+        {
+          "id": "W7116671298",
+          "title": "Development and Validation of a Multimodal Artificial Intelligence–derived Digital Pathology–based Biomarker Predicting Metastasis Among Patients with Biochemical Recurrence After Radical Prostatectomy in NRG/RTOG Trials",
+          "url": "https://doi.org/10.1016/j.eururo.2025.12.007",
+          "date": "2025-12-22"
+        }
+      ]
+    },
+    "A5058572131": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7223136115",
+          "title": "ORBIT: Autoregressive Time Series Generation via Next Frequency-Band Prediction",
+          "url": "https://arxiv.org/abs/2610.27000",
+          "date": "2026-10-19"
+        },
+        {
+          "id": "W7220715652",
+          "title": "GRAM: Correcting Frozen Time-Series Foundation Models via Graph-Retrieved Amplitude Memory",
+          "url": "https://arxiv.org/abs/2610.04827",
+          "date": "2026-10-04"
+        },
+        {
+          "id": "W4417077702",
+          "title": "DAG: A Dual Correlation Network for Time Series Forecasting with Exogenous Variables",
+          "url": "https://arxiv.org/abs/2509.14933",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7127290096",
+          "title": "SEER: Transformer-based Robust Time Series Forecasting via Automated Patch Enhancement and Replacement",
+          "url": "https://arxiv.org/abs/2602.00589",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    "A5070687203": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W3095138361",
+          "title": "Deep Learning for Individual Heterogeneity*",
+          "url": "https://arxiv.org/abs/2010.14694",
+          "date": "2026-11-20"
+        },
+        {
+          "id": "W7212038303",
+          "title": "Robust A/B Decisions",
+          "url": "https://arxiv.org/abs/2609.07633",
+          "date": "2026-09-07"
+        }
+      ]
+    },
+    "A5070358274": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W4321648656",
+          "title": "From Paintbrush to Pixel: A Review of Deep Neural Networks in AI-Generated Art",
+          "url": "https://arxiv.org/abs/2302.10913",
+          "date": "2026-07-10"
+        },
+        {
+          "id": "W7153304723",
+          "title": "Personalizing Text-to-Image Generation to Individual Taste",
+          "url": "https://arxiv.org/abs/2604.07427",
+          "date": "2026-04-08"
+        },
+        {
+          "id": "W7117962072",
+          "title": "Have Large Vision-Language Models Mastered Art History?",
+          "url": "https://arxiv.org/abs/2409.03521",
+          "date": "2026-01-02"
+        }
+      ]
+    },
+    "A5078446912": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5008809634": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7241997805",
+          "title": "Learned but Not Read: A Representation Readout Mismatch in Parallel Scanpath Prediction",
+          "url": "https://arxiv.org/abs/2611.40100",
+          "date": "2026-11-29"
+        },
+        {
+          "id": "W7241569930",
+          "title": "Generative Video Anonymization: Whole-Body Identity Suppression with Scene and Action Preservation",
+          "url": "https://arxiv.org/abs/2611.37582",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "W7233321684",
+          "title": "\"Made You Look?\": A Failure Case of Sustained Monocular Gaze Guidance in 3D VR Visual Search",
+          "url": "https://doi.org/10.1145/3822517.3848703",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "W7223008112",
+          "title": "PRIMA: Pose Refined Inductive Motion Adapter for Zero Shot Social Bodily Behavior Recognition",
+          "url": "https://arxiv.org/abs/2610.25482",
+          "date": "2026-11-09"
+        }
+      ]
+    },
+    "A5103230101": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5030935953": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7239746841",
+          "title": "Comparison of Immune Cell Interferon-Gamma Responses Versus Antibody Responses Against Influenza in a Community Cohort Study in Tropical Singapore",
+          "url": "https://doi.org/10.3390/vaccines14121022",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "W4415272061",
+          "title": "Big Bird: Resilient Privacy Budgeting Across Untrusted Web Domains",
+          "url": "https://arxiv.org/abs/2506.05290",
+          "date": "2026-09-28"
+        },
+        {
+          "id": "W7212015262",
+          "title": "Associations of age, COVID-19 vaccination, and SARS-CoV-2 infection history with health-related quality of life in a community-based longitudinal cohort in Singapore",
+          "url": "https://doi.org/10.1016/j.jiph.2026.103359",
+          "date": "2026-09-09"
+        },
+        {
+          "id": "W7160280681",
+          "title": "CityOS: Privacy Architecture for Urban Sensing",
+          "url": "https://arxiv.org/abs/2605.02886",
+          "date": "2026-05-04"
+        }
+      ]
+    },
+    "A5101257955": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7125861034",
+          "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
+          "url": "https://arxiv.org/abs/2601.18734",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W4414596715",
+          "title": "Inpainting-Guided Policy Optimization for Diffusion Large Language Models",
+          "url": "https://arxiv.org/abs/2509.10396",
+          "date": "2026-04-20"
+        },
+        {
+          "id": "W4417100850",
+          "title": "SPG: Sandwiched Policy Gradient for Masked Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2510.09541",
+          "date": "2026-04-20"
+        }
+      ]
+    },
+    "A5074826581": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7226001501",
+          "title": "The Market Is the Reward: Design Markets, Not Just Traders for Human-AI Collective Intelligence",
+          "url": "https://arxiv.org/abs/2611.14564",
+          "date": "2026-11-07"
+        },
+        {
+          "id": "W7225334639",
+          "title": "LLMs Don't Know What They Know: Benchmarking Temporal Self-Knowledge for Financial Backtesting",
+          "url": "https://arxiv.org/abs/2611.06808",
+          "date": "2026-11-04"
+        },
+        {
+          "id": "W7129757468",
+          "title": "Evaluating LLMs in Finance Requires Explicit Bias Consideration",
+          "url": "https://arxiv.org/abs/2602.14233",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7214794245",
+          "title": "FinAutoRubric: Expert-Guided Automatic Rubric Generation for Evaluating Financial Research Agents",
+          "url": "https://arxiv.org/abs/2609.35744",
+          "date": "2026-09-28"
+        }
+      ]
+    },
+    "A5061339425": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7117266368",
+          "title": "Laser-induced streaking of megaelectronvolt electrons in a liquid medium",
+          "url": "https://doi.org/10.1038/s41566-026-02044-5",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "W7207802088",
+          "title": "Rapid Mapping of Photocathode Quantum Efficiency: A Magnetized Electron Beam Imaging Approach",
+          "url": "https://arxiv.org/abs/2609.02070",
+          "date": "2026-09-02"
+        },
+        {
+          "id": "W7172278209",
+          "title": "Z-shaped double-bend-achromat beamline for high-repetition-rate, ultrashort and ultrastable electron bunches driven by a very-high-frequency electron gun",
+          "url": "https://doi.org/10.1016/j.nima.2026.171909",
+          "date": "2026-08-03"
+        },
+        {
+          "id": "W7163513315",
+          "title": "Cesium telluride photocathode preparation with a multilayer deposition method",
+          "url": "https://doi.org/10.1016/j.nima.2026.171721",
+          "date": "2026-06-04"
+        }
+      ]
+    },
+    "A5055592366": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7161720661",
+          "title": "Multi-large language model systems exhibit robust semantic collapse",
+          "url": "https://arxiv.org/abs/2605.17193",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "W4406272922",
+          "title": "Emergence of polarization in networks of large language model agents",
+          "url": "https://arxiv.org/abs/2501.05171",
+          "date": "2026-10-08"
+        },
+        {
+          "id": "W7220899659",
+          "title": "VETTA: Coordinating Turn- and Token-Level Credit Assignment for Multi-Turn LLM Agents",
+          "url": "https://arxiv.org/abs/2610.08402",
+          "date": "2026-10-06"
+        },
+        {
+          "id": "W7163906931",
+          "title": "DyCon: Dynamic Reasoning Control via Evolving Difficulty Modeling",
+          "url": "https://arxiv.org/abs/2606.07108",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    "A5132782270": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W4416249188",
+          "title": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
+          "url": "https://arxiv.org/abs/2407.00079",
+          "date": "2026-08-17"
+        },
+        {
+          "id": "W7154723983",
+          "title": "Prefill-as-a-Service: KVCache of Next-Generation Models Could Go Cross-Datacenter",
+          "url": "https://arxiv.org/abs/2604.15039",
+          "date": "2026-04-16"
+        },
+        {
+          "id": "W7148446660",
+          "title": "TENT: A Declarative Slice Spraying Engine for Performant and Resilient Data Movement in Disaggregated LLM Serving",
+          "url": "https://arxiv.org/abs/2604.00368",
+          "date": "2026-04-01"
+        }
+      ]
+    },
+    "A5053699306": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7154505894",
+          "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+          "url": "https://arxiv.org/abs/2604.13016",
+          "date": "2026-11-01"
+        },
+        {
+          "id": "W7223180145",
+          "title": "Metabolic Profiling, Antioxidant Activity, and Mechanistic Insights of Chicory from Northern and Southern China: Integrating Metabolomics, Machine Learning, Molecular Docking, Molecular Dynamics Simulations, and In Vitro Assays",
+          "url": "https://doi.org/10.3390/molecules31203790",
+          "date": "2026-10-21"
+        },
+        {
+          "id": "W7147587598",
+          "title": "Latent diffusion-based image reconstruction for near-infrared spectral tomography",
+          "url": "https://doi.org/10.1364/boe.583183",
+          "date": "2026-04-10"
+        },
+        {
+          "id": "W7125473050",
+          "title": "Feasibility-guaranteed analytical mars landing guidance in hazardous terrains with disturbances",
+          "url": "https://doi.org/10.1016/j.actaastro.2026.01.053",
+          "date": "2026-01-23"
+        }
+      ]
+    },
+    "A5086198262": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7222601090",
+          "title": "Defining and Generating Compositional Structure",
+          "url": "https://arxiv.org/abs/2610.20922",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "W7239862720",
+          "title": "Chain-of-Thought Is Not Explainability",
+          "url": "https://arxiv.org/abs/2611.31271",
+          "date": "2026-11-08"
+        },
+        {
+          "id": "W7225388602",
+          "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety",
+          "url": "https://arxiv.org/abs/2611.08438",
+          "date": "2026-11-05"
+        },
+        {
+          "id": "W4416453581",
+          "title": "Structure-Aligned Protein Language Model",
+          "url": "https://arxiv.org/abs/2505.16896",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    "A5043473089": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5049203448": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W4414687708",
+          "title": "An open vision-language model for diverse medical applications",
+          "url": "https://arxiv.org/abs/2507.05201",
+          "date": "2026-10-01"
+        },
+        {
+          "id": "W7167604932",
+          "title": "Gemma 4 Technical Report",
+          "url": "https://arxiv.org/abs/2607.02770",
+          "date": "2026-07-02"
+        }
+      ]
+    },
+    "A5108267272": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7125931475",
+          "title": "AC2-VLA: Action-Context-Aware Adaptive Computation in Vision-Language-Action Models for Efficient Robotic Manipulation",
+          "url": "https://arxiv.org/abs/2601.19634",
+          "date": "2026-09-01"
+        },
+        {
+          "id": "W7206162046",
+          "title": "Spatiotemporal Analysis of Acute Aortic Syndrome in Jiangsu, China From Medical Record Front Page Registry",
+          "url": "https://doi.org/10.1016/j.jacasi.2026.07.021",
+          "date": "2026-09-01"
+        },
+        {
+          "id": "W7172252785",
+          "title": "ActFovea: Runtime Safeguarding for VLA Policies via Spatiotemporal Visual-Action Consistency",
+          "url": "https://arxiv.org/abs/2607.29169",
+          "date": "2026-07-31"
+        }
+      ]
+    },
+    "A5054079306": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7221537823",
+          "title": "Quantity or quality? The impact of data elements on green innovation: empirical evidence from Chinese listed firms",
+          "url": "https://doi.org/10.1016/j.eap.2026.10.029",
+          "date": "2026-10-12"
+        },
+        {
+          "id": "W7126229854",
+          "title": "PRISM: Distribution-free Adaptive Computation of Matrix Functions for Accelerating Neural Network Training",
+          "url": "https://arxiv.org/abs/2601.22137",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7212311049",
+          "title": "A machine-checked proof of the Dong-Yang classification of optimal (n,4) binary codes for BSCs",
+          "url": "https://arxiv.org/abs/2609.10579",
+          "date": "2026-09-05"
+        },
+        {
+          "id": "W7204176029",
+          "title": "Linear Network Coding for Sum All-Reduce over Ring Networks",
+          "url": "https://arxiv.org/abs/2611.21190",
+          "date": "2026-06-01"
+        }
+      ]
+    },
+    "A5026167547": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7154133354",
+          "title": "CT-1: Vision-Language-Camera Models Transfer Spatial Reasoning Knowledge to Camera-Controllable Video Generation",
+          "url": "https://arxiv.org/abs/2604.09201",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "W7225868627",
+          "title": "Preserving Geometric Fidelity in Efficient Transformer-Based PDE Solvers",
+          "url": "https://doi.org/10.1145/3767308.3836157",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "W7225868890",
+          "title": "DART: Difficulty-Aware Adaptive Reasoning for Music Information Retrieval",
+          "url": "https://doi.org/10.1145/3767308.3836150",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "W7166653394",
+          "title": "Seeing Touch from Motion: A Unified Modality-Aware Visuo-Tactile Policy with Tactile Motion Correlation",
+          "url": "https://arxiv.org/abs/2606.29941",
+          "date": "2026-10-03"
+        }
+      ]
+    },
+    "A5128261556": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7225382828",
+          "title": "Shaping & Monitoring Models through their Internal Representations",
+          "url": "https://arxiv.org/abs/2611.07071",
+          "date": "2026-11-04"
+        },
+        {
+          "id": "W7222434817",
+          "title": "Causal Analysis of Robot Foundation Models Enables Efficiency Gains",
+          "url": "https://arxiv.org/abs/2610.20750",
+          "date": "2026-10-14"
+        },
+        {
+          "id": "W7222622366",
+          "title": "A Phenomenology of Neural Geometry in Vision-Language-Action Models",
+          "url": "https://arxiv.org/abs/2610.20840",
+          "date": "2026-10-14"
+        },
+        {
+          "id": "W7222646007",
+          "title": "Multi-Dimensional Featurizers Yield Fine-Grained Steering and Data Shaping in Robot Foundation Models",
+          "url": "https://arxiv.org/abs/2610.20767",
+          "date": "2026-10-14"
+        }
+      ]
+    },
+    "A5021878400": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5138543773": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7203864523",
+          "title": "Casualty-Directed Repair: Closing the Damage Loop on Sequential Weight Edits",
+          "url": "https://doi.org/10.5281/zenodo.22020835",
+          "date": "2026-08-20"
+        },
+        {
+          "id": "W7203907354",
+          "title": "Weight Endpoint Continuity: Lineage-Consistent Correlation and Aligned Update Geometry in Public Tensors",
+          "url": "https://doi.org/10.5281/zenodo.22020967",
+          "date": "2026-08-20"
+        },
+        {
+          "id": "W7203939408",
+          "title": "The Three Levers of QAT: A Mechanism Taxonomy for Quantization-Aware Robustness, and What a Passive Lattice Does Not Buy",
+          "url": "https://doi.org/10.5281/zenodo.22020908",
+          "date": "2026-08-20"
+        },
+        {
+          "id": "W7202160473",
+          "title": "A Causal Map of a Decision: Evidence, Goal, and the Compilation Zone in a Language-Model Agent",
+          "url": "https://doi.org/10.5281/zenodo.21881954",
+          "date": "2026-08-11"
+        }
+      ]
+    },
+    "A5007823097": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5083358660": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7224103613",
+          "title": "Timestral",
+          "url": "https://arxiv.org/abs/2610.37585",
+          "date": "2026-10-27"
+        },
+        {
+          "id": "W7172527983",
+          "title": "Soft Guidance Starts to Outperform CoT Prompting as LLMs Improve",
+          "url": "https://arxiv.org/abs/2608.03550",
+          "date": "2026-08-04"
+        },
+        {
+          "id": "W7171739582",
+          "title": "Shieldstral",
+          "url": "https://arxiv.org/abs/2607.25857",
+          "date": "2026-07-28"
+        },
+        {
+          "id": "W7170658200",
+          "title": "Robostral Navigate",
+          "url": "https://arxiv.org/abs/2607.20785",
+          "date": "2026-07-22"
+        }
+      ]
+    },
+    "A5089063294": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7165551488",
+          "title": "Genomic Analysis of Ocular Pseudomonas aeruginosa Isolates: Insights From a Predominantly Asian, Multi-Regional Dataset",
+          "url": "https://doi.org/10.1167/iovs.67.6.41",
+          "date": "2026-06-22"
+        },
+        {
+          "id": "W7164561808",
+          "title": "Token Expand-Merge: Training-Free Token Compression for Vision-Language-Action Models",
+          "url": "https://arxiv.org/abs/2512.09927",
+          "date": "2026-06-12"
+        },
+        {
+          "id": "W7163016886",
+          "title": "The Impact of Green Finance on Corporate Carbon Performance",
+          "url": "https://doi.org/10.54254/2754-1169/2026.lh34103",
+          "date": "2026-06-01"
+        },
+        {
+          "id": "W7162857582",
+          "title": "Ultra-narrow linewidth measurement of laser based on mutation particle swarm optimization of Voigt spectrum iteration process",
+          "url": "https://doi.org/10.1016/j.optlastec.2026.115643",
+          "date": "2026-05-30"
+        }
+      ]
+    },
+    "A5093670579": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7213595079",
+          "title": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression",
+          "url": "https://arxiv.org/abs/2609.19969",
+          "date": "2026-09-17"
+        },
+        {
+          "id": "W7165385035",
+          "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+          "url": "https://arxiv.org/abs/2606.19348",
+          "date": "2026-04-26"
+        },
+        {
+          "id": "W7118065228",
+          "title": "Fast radio bursts are discharge phenomena of space debris within the solar system",
+          "url": "https://doi.org/10.13140/rg.2.2.34696.69120",
+          "date": "2026-01-01"
+        }
+      ]
+    },
+    "A5019074722": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7167854203",
+          "title": "Scaling Mixture-of-Experts Video Pretraining for Embodied Intelligence",
+          "url": "https://arxiv.org/abs/2607.07675",
+          "date": "2026-07-08"
+        },
+        {
+          "id": "W7167668292",
+          "title": "From Foundation to Application: Improving VLA Models in Practice",
+          "url": "https://arxiv.org/abs/2607.06403",
+          "date": "2026-07-07"
+        },
+        {
+          "id": "W7126064400",
+          "title": "Advancing Open-source World Models",
+          "url": "https://arxiv.org/abs/2601.20540",
+          "date": "2026-01-28"
+        },
+        {
+          "id": "W7125832496",
+          "title": "A Pragmatic VLA Foundation Model",
+          "url": "https://arxiv.org/abs/2601.18692",
+          "date": "2026-01-26"
+        }
+      ]
+    },
+    "A5121312028": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7164944187",
+          "title": "Nemotron 3 Ultra: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning",
+          "url": "https://arxiv.org/abs/2606.15007",
+          "date": "2026-06-12"
+        },
+        {
+          "id": "W7163380451",
+          "title": "Cosmos 3: Omnimodal World Models for Physical AI",
+          "url": "https://arxiv.org/abs/2606.02800",
+          "date": "2026-06-01"
+        },
+        {
+          "id": "W7157559812",
+          "title": "Nemotron 3 Nano Omni: Efficient and Open Multimodal Intelligence",
+          "url": "https://arxiv.org/abs/2604.24954",
+          "date": "2026-04-27"
+        },
+        {
+          "id": "W7154499146",
+          "title": "Nemotron 3 Super: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning",
+          "url": "https://arxiv.org/abs/2604.12374",
+          "date": "2026-04-14"
+        }
+      ]
+    },
+    "A5059813206": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7224099781",
+          "title": "Machine Learning-Enhanced Solid-State Nanopore Analysis for Single-Molecule Discrimination of Albumin and Aptamer-Bound Glycated Albumin Complexes",
+          "url": "https://doi.org/10.1021/acsomega.6c09079",
+          "date": "2026-10-28"
+        }
+      ]
+    },
+    "A5125765902": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7118409140",
+          "title": "HFedMoE: Resource-Aware Heterogeneous Federated Learning With Mixture-of-Experts",
+          "url": "https://arxiv.org/abs/2601.00583",
+          "date": "2026-08-18"
+        },
+        {
+          "id": "W7164917657",
+          "title": "Conflict-Aware Federated Fine-Tuning of Large Language Models with Mixture-of-Experts",
+          "url": "https://arxiv.org/abs/2606.15625",
+          "date": "2026-08-01"
+        },
+        {
+          "id": "W7140215383",
+          "title": "Federated Mixture-of-Experts Alignment on Mobile Edge Networks under Data Heterogeneity",
+          "url": "https://arxiv.org/abs/2603.21276",
+          "date": "2026-03-22"
+        }
+      ]
+    },
+    "A5007976782": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7224751515",
+          "title": "Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI",
+          "url": "https://arxiv.org/abs/2610.38095",
+          "date": "2026-10-28"
+        },
+        {
+          "id": "W7125788182",
+          "title": "LatentMoE: Toward Optimal Accuracy per FLOP and Parameter in Mixture of Experts",
+          "url": "https://arxiv.org/abs/2601.18089",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7164944187",
+          "title": "Nemotron 3 Ultra: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning",
+          "url": "https://arxiv.org/abs/2606.15007",
+          "date": "2026-06-12"
+        },
+        {
+          "id": "W7158591890",
+          "title": "Accelerating RL Post-Training Rollouts via System-Integrated Speculative Decoding",
+          "url": "https://arxiv.org/abs/2604.26779",
+          "date": "2026-04-29"
+        }
+      ]
+    },
+    "A5031013766": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7235853265",
+          "title": "DNeo: Your Parallel Draft Model Needs Better Target Feature Encoding",
+          "url": "https://arxiv.org/abs/2611.21925",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "W7211913042",
+          "title": "Don't Drop Dropout: Optimizing Layer Sparsity for Efficient LLM Training and Inference",
+          "url": "https://arxiv.org/abs/2609.05275",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7208751619",
+          "title": "Unlocking Lossless Speedups in LLMs via Discrete Diffusion",
+          "url": "https://arxiv.org/abs/2609.04010",
+          "date": "2026-09-03"
+        },
+        {
+          "id": "W7203669468",
+          "title": "Gated Recurrent Transformers: Expressive Depth through Recurrent Modulation",
+          "url": "https://arxiv.org/abs/2608.15062",
+          "date": "2026-08-15"
+        }
+      ]
+    },
+    "A5110367147": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7239435703",
+          "title": "A two-stage digital predistortion method based on generalized advanced neural network with multiple states",
+          "url": "https://doi.org/10.23919/jcc.fa.2023-0360.202610",
+          "date": "2026-10-01"
+        },
+        {
+          "id": "W7239610870",
+          "title": "Route, Dont Guess: Adaptive Interaction Strategy Selection for Agentic Product Search",
+          "url": "https://openalex.org/W7239610870",
+          "date": "2026-08-28"
+        },
+        {
+          "id": "W7171779010",
+          "title": "Improving Item Discoverability in e-Commerce Search via Related Intent Generation",
+          "url": "https://arxiv.org/abs/2607.27172",
+          "date": "2026-07-29"
+        },
+        {
+          "id": "W4417347807",
+          "title": "Textual Bayes: Quantifying Prompt Uncertainty in LLM-Based Systems",
+          "url": "https://arxiv.org/abs/2506.10060",
+          "date": "2026-04-20"
+        }
+      ]
+    },
+    "A5074508950": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7117140353",
+          "title": "MemEvolve: Meta-Evolution of Agent Memory Systems",
+          "url": "https://arxiv.org/abs/2512.18746",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7238651217",
+          "title": "EVOLVING ROLLOUTS: Harnessing Historical Experience for Web Agent Evolution in Reinforcement Learning",
+          "url": "https://openalex.org/W7238651217",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7238662535",
+          "title": "TreePO: Enhancing Policy Efficacy and Inference Efficiency with Tree Modeling",
+          "url": "https://openalex.org/W7238662535",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7204450245",
+          "title": "JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution",
+          "url": "https://arxiv.org/abs/2608.25593",
+          "date": "2026-08-26"
+        }
+      ]
+    },
+    "A5114950458": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7224821686",
+          "title": "MAServeBench: Benchmarking Multi-Agent LLM Serving Systems with Hierarchical Collaboration Workloads",
+          "url": "https://arxiv.org/abs/2610.40293",
+          "date": "2026-10-29"
+        },
+        {
+          "id": "W7131862339",
+          "title": "DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation",
+          "url": "https://arxiv.org/abs/2602.22896",
+          "date": "2026-07-26"
+        },
+        {
+          "id": "W7133241435",
+          "title": "KEEP: A KV-Cache-Centric Memory Management System for Efficient Embodied Planning",
+          "url": "https://arxiv.org/abs/2602.23592",
+          "date": "2026-07-26"
+        },
+        {
+          "id": "W7168380537",
+          "title": "EagleVLA: Towards Onboard Real-Time Robot Control via Foresight-Aligned Asynchronous Inference",
+          "url": "https://arxiv.org/abs/2607.12659",
+          "date": "2026-07-14"
+        }
+      ]
+    },
+    "A5107496335": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7241941275",
+          "title": "Vision Transformers Through the Looking Glass: Seeing at Pixel Resolution with Frozen Weights",
+          "url": "https://arxiv.org/abs/2611.41047",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "W7239881463",
+          "title": "Train What You Run: Probabilistic Convolutions for Learning Token Compaction in State Space Models",
+          "url": "https://arxiv.org/abs/2611.33009",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "W7240086861",
+          "title": "Same Tokenizer, Better Tokens: Choosing Image Tokens by MAP Inference",
+          "url": "https://arxiv.org/abs/2611.33261",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "W7221527223",
+          "title": "READ: Reading the Selective Scan for Faithful Video Attribution",
+          "url": "https://arxiv.org/abs/2610.13776",
+          "date": "2026-10-09"
+        }
+      ]
+    },
+    "A5049130978": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7241949901",
+          "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+          "url": "https://arxiv.org/abs/2611.41819",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "W7241623505",
+          "title": "REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank",
+          "url": "https://arxiv.org/abs/2611.37705",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "W7127618712",
+          "title": "FlexRank: Nested Low-Rank Knowledge Decomposition for Adaptive Model Deployment",
+          "url": "https://arxiv.org/abs/2602.02680",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7128353775",
+          "title": "MoSE: Mixture of Slimmable Experts for Efficient and Adaptive Language Models",
+          "url": "https://arxiv.org/abs/2602.06154",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    "A5144207320": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7225895956",
+          "title": "LLM-As-A-Judge for Automated Model Governance: A Review of Methods, Biases, and Release-Gating Practices",
+          "url": "https://doi.org/10.56201/wjimt.v8.no6.2024.pg185.216",
+          "date": "2026-11-12"
+        },
+        {
+          "id": "W7225896015",
+          "title": "Securing Agentic AI Enterprise Workflows Against Prompt Injection Tool Poisoning Memory Manipulation and Excessive Agency Threats",
+          "url": "https://doi.org/10.56201/wjimt.v8.no6.2024.pg217.248",
+          "date": "2026-11-12"
+        },
+        {
+          "id": "W7220415487",
+          "title": "On-Device Multimodal Small Language Models for Privacy- Preserving Edge Intelligence Through Quantization Pruning Distillation and Energy-Efficient Inference",
+          "url": "https://doi.org/10.56201/wjimt.v9.no12.2025.pg271.302",
+          "date": "2026-10-05"
+        },
+        {
+          "id": "W7213538558",
+          "title": "Automated Validation in Embedded IoT Development: A Review of Continuous Integration and Delivery across the Fidelity Ladder",
+          "url": "https://doi.org/10.9734/jerr/2026/v28i92005",
+          "date": "2026-09-18"
+        }
+      ]
+    },
+    "A5006420137": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W4414749952",
+          "title": "Confidence-Gated Training for Efficient Early-Exit Neural Networks",
+          "url": "https://arxiv.org/abs/2509.17885",
+          "date": "2026-08-13"
+        }
+      ]
+    },
+    "A5004493260": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7130733177",
+          "title": "WS-GRPO: Weakly-Supervised Group-Relative Policy Optimization for Rollout-Efficient Reasoning",
+          "url": "https://arxiv.org/abs/2602.17025",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7160401225",
+          "title": "Generate, Filter, Control, Replay: A Comprehensive Survey of Rollout Strategies for LLM Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2605.02913",
+          "date": "2026-09-01"
+        },
+        {
+          "id": "W7169861284",
+          "title": "Can We Break LLMs Out of Self-Loops? Fine-Grained Reasoning Control with Activation Steering",
+          "url": "https://arxiv.org/abs/2607.18100",
+          "date": "2026-07-20"
+        },
+        {
+          "id": "W7170060879",
+          "title": "RRPO: Reference-Relative Policy Optimization with Stratified Conditional Rollouts",
+          "url": "https://arxiv.org/abs/2607.18470",
+          "date": "2026-07-20"
+        }
+      ]
+    },
+    "A5100379388": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5030042334": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7242004796",
+          "title": "Where You Put It Matters: Characterizing Positional Sensitivity in Large Audio Language Models",
+          "url": "https://arxiv.org/abs/2611.41267",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "W7223809010",
+          "title": "Omni-InteractScope: Benchmarking Proactive and Agentic Interaction in Continuous Omnimodal Streams",
+          "url": "https://arxiv.org/abs/2610.35439",
+          "date": "2026-10-26"
+        },
+        {
+          "id": "W7223320658",
+          "title": "Beyond Watching and Searching: Benchmarking Agents for Video-centered Deep Research Reports",
+          "url": "https://arxiv.org/abs/2610.31158",
+          "date": "2026-10-22"
+        },
+        {
+          "id": "W7220915037",
+          "title": "VisionWeave: Weaving Elastic Visual Representations as a Native Capability of MLLMs",
+          "url": "https://arxiv.org/abs/2610.07987",
+          "date": "2026-10-06"
+        }
+      ]
+    },
+    "A5017946811": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W4414972757",
+          "title": "AURA Score: A Metric for Holistic Audio Question Answering Evaluation",
+          "url": "https://arxiv.org/abs/2510.04934",
+          "date": "2026-09-27"
+        },
+        {
+          "id": "W7204453739",
+          "title": "TurnBench: A Multi-Domain Benchmark for Turn-Taking Dynamics in Spoken Dialogue",
+          "url": "https://arxiv.org/abs/2608.25218",
+          "date": "2026-08-25"
+        },
+        {
+          "id": "W7165526320",
+          "title": "Penetration Testing for Websites using LLM",
+          "url": "https://doi.org/10.51583/ijltemas.2026.150500244",
+          "date": "2026-06-22"
+        },
+        {
+          "id": "W7137806403",
+          "title": "MMAU-Pro: A Challenging and Comprehensive Benchmark for Holistic Evaluation of Audio General Intelligence",
+          "url": "https://arxiv.org/abs/2508.13992",
+          "date": "2026-03-14"
+        }
+      ]
+    },
+    "A5033408639": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W4417516740",
+          "title": "Multi-Domain Audio Question Answering Benchmark toward Acoustic Content Reasoning",
+          "url": "https://arxiv.org/abs/2505.07365",
+          "date": "2026-04-21"
+        },
+        {
+          "id": "W4415257508",
+          "title": "UALM: Unified Audio Language Model for Understanding, Generation and Reasoning",
+          "url": "https://arxiv.org/abs/2510.12000",
+          "date": "2026-04-20"
+        },
+        {
+          "id": "W4416238822",
+          "title": "Music Flamingo: Scaling Music Understanding in Audio Language Models",
+          "url": "https://arxiv.org/abs/2511.10289",
+          "date": "2026-04-20"
+        },
+        {
+          "id": "W7155075445",
+          "title": "Video-Robin: Autoregressive Diffusion Planning for Intent-Grounded Video-to-Music Generation",
+          "url": "https://arxiv.org/abs/2604.17656",
+          "date": "2026-04-19"
+        }
+      ]
+    },
+    "A5057885012": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7235764972",
+          "title": "Set-Level Cross-Tissue and Longitudinal Transportability of Discovery-Defined DNA Methylation Regions from Social Anxiety Disorder: A Cross-Cohort Analysis",
+          "url": "https://doi.org/10.3390/epigenomes10040074",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "W4406880159",
+          "title": "Audio-Language Models for Audio-Centric Tasks: A Systematic Survey",
+          "url": "https://arxiv.org/abs/2501.15177",
+          "date": "2026-10-29"
+        }
+      ]
+    },
+    "A5042062740": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7216163007",
+          "title": "RMS-AQA: A Two-Stage Spatial Audio Question Answering Benchmark for Real-World Domestic Environments",
+          "url": "https://arxiv.org/abs/2610.00935",
+          "date": "2026-10-01"
+        },
+        {
+          "id": "W7169795710",
+          "title": "Audio-Visual Flamingo: Open Audio-Visual Intelligence for Long and Complex Videos",
+          "url": "https://arxiv.org/abs/2607.16107",
+          "date": "2026-07-17"
+        },
+        {
+          "id": "W7167612392",
+          "title": "Unified Audio Intelligence Without Regressing on Text Intelligence",
+          "url": "https://arxiv.org/abs/2607.05196",
+          "date": "2026-07-06"
+        },
+        {
+          "id": "W7163380451",
+          "title": "Cosmos 3: Omnimodal World Models for Physical AI",
+          "url": "https://arxiv.org/abs/2606.02800",
+          "date": "2026-06-01"
+        }
+      ]
+    },
+    "A5102948137": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W4414808792",
+          "title": "Hearing the Order: Investigating Position Bias in Large Audio-Language Models",
+          "url": "https://arxiv.org/abs/2510.00628",
+          "date": "2026-09-27"
+        },
+        {
+          "id": "W7125748999",
+          "title": "Emotion-LLaMAv2 and MMEVerse: A New Framework and Benchmark for Multimodal Emotion Understanding",
+          "url": "https://arxiv.org/abs/2601.16449",
+          "date": "2026-01-23"
+        }
+      ]
+    },
+    "A5121253912": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7117261200",
+          "title": "MMEDIT: A Unified Framework for Multi-Type Audio Editing via Audio Language Model",
+          "url": "https://arxiv.org/abs/2512.20339",
+          "date": "2026-07-01"
+        }
+      ]
+    },
+    "A5104037991": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7154480479",
+          "title": "SpotSound: Enhancing Large Audio-Language Models with Fine-Grained Temporal Grounding",
+          "url": "https://arxiv.org/abs/2604.13023",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "W7162761140",
+          "title": "Long-memory and cyclical link prediction in temporal social networks",
+          "url": "https://doi.org/10.1007/s13278-026-01640-1",
+          "date": "2026-08-18"
+        },
+        {
+          "id": "W7168220847",
+          "title": "When Single-Scale Betti Counts Are Not Enough: Ring Statistics for Structured Network Populations",
+          "url": "https://doi.org/10.3390/math14142520",
+          "date": "2026-07-13"
+        },
+        {
+          "id": "W7130581269",
+          "title": "Knowledge-enhanced pretraining for vision-language pathology foundation model on cancer diagnosis",
+          "url": "https://arxiv.org/abs/2412.13126",
+          "date": "2026-02-19"
+        }
+      ]
+    },
+    "A5003972879": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5129656549": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7138252020",
+          "title": "Causal Tracing of Audio-Text Fusion in Large Audio Language Models",
+          "url": "https://arxiv.org/abs/2603.13768",
+          "date": "2026-09-27"
+        },
+        {
+          "id": "W7140171548",
+          "title": "TiCo: Time-Controllable Spoken Dialogue Model",
+          "url": "https://arxiv.org/abs/2603.22267",
+          "date": "2026-03-23"
+        }
+      ]
+    },
+    "A5049400969": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7224122670",
+          "title": "Heads of Security: Learned Attention Gates Improve Prompt Injection Robustness",
+          "url": "https://arxiv.org/abs/2610.37657",
+          "date": "2026-10-27"
+        },
+        {
+          "id": "W7221770213",
+          "title": "A Sense of Proprioception in Language Models",
+          "url": "https://arxiv.org/abs/2610.17495",
+          "date": "2026-10-12"
+        },
+        {
+          "id": "W7117738325",
+          "title": "Training AI Co-Scientists Using Rubric Rewards",
+          "url": "https://arxiv.org/abs/2512.23707",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7117999666",
+          "title": "Scaling Open-Ended Reasoning to Predict the Future",
+          "url": "https://arxiv.org/abs/2512.25070",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    "A5100325590": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7234589652",
+          "title": "Integrating ecosystem services and cultural heritage for sustainable corridor network planning: a multi-model approach in western Henan, China",
+          "url": "https://doi.org/10.1007/s10668-026-08296-z",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "W7236077021",
+          "title": "An Ultra‐Wideband Aperture‐Coupled Magneto‐Electric Dipole Antenna With Enhanced Gain",
+          "url": "https://doi.org/10.1002/mop.70721",
+          "date": "2026-11-01"
+        },
+        {
+          "id": "W7223236827",
+          "title": "Machine learning assisted multi-objective optimisation and multi-criteria decision analysis ranking for sustainable ready-mixed concrete mix design",
+          "url": "https://doi.org/10.1680/jmacr.26.00037",
+          "date": "2026-10-21"
+        },
+        {
+          "id": "W7238764909",
+          "title": "Action-Conditioned Knowledge Retrieval for C-to-Java Learning",
+          "url": "https://doi.org/10.1109/icmeim71950.2026.11782526",
+          "date": "2026-09-01"
+        }
+      ]
+    },
+    "A5073176511": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7225727480",
+          "title": "KiteNorm: Variance Regularisation for Stable and Scalable Post-LN Transformers",
+          "url": "https://arxiv.org/abs/2611.12729",
+          "date": "2026-11-09"
+        },
+        {
+          "id": "W7165031142",
+          "title": "Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers",
+          "url": "https://arxiv.org/abs/2606.18206",
+          "date": "2026-06-16"
+        },
+        {
+          "id": "W4416598188",
+          "title": "Selective Rotary Position Embedding",
+          "url": "https://arxiv.org/abs/2511.17388",
+          "date": "2026-04-20"
+        }
+      ]
+    },
+    "A5066076737": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5101765987": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7242001585",
+          "title": "HalluWord: A Benchmark for Word-Level Detection of Self-Generated Hallucinations in Vision-Language Models",
+          "url": "https://arxiv.org/abs/2611.40884",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "W7242012692",
+          "title": "GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies",
+          "url": "https://arxiv.org/abs/2611.39395",
+          "date": "2026-11-29"
+        },
+        {
+          "id": "W7225385089",
+          "title": "BiGrounder: Bidirectional Training Unlocks the Potential of GUI Grounding",
+          "url": "https://arxiv.org/abs/2611.07765",
+          "date": "2026-11-05"
+        },
+        {
+          "id": "W7223085458",
+          "title": "Cache Engineering for Agents",
+          "url": "https://arxiv.org/abs/2610.28577",
+          "date": "2026-10-20"
+        }
+      ]
+    },
+    "A5091199866": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7154180940",
+          "title": "ELT: Elastic Looped Transformers for Visual Generation",
+          "url": "https://arxiv.org/abs/2604.09168",
+          "date": "2026-09-16"
+        }
+      ]
+    },
+    "A5149399982": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7206177337",
+          "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
+          "url": "https://arxiv.org/abs/2609.01343",
+          "date": "2026-09-01"
+        },
+        {
+          "id": "W7206192636",
+          "title": "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?",
+          "url": "https://arxiv.org/abs/2609.01437",
+          "date": "2026-09-01"
+        }
+      ]
+    },
+    "A5115595174": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7155523974",
+          "title": "Design and application of an intelligent bridge launching system based on PLC cluster control and a digital integrated platform",
+          "url": "https://doi.org/10.1117/12.3114255",
+          "date": "2026-04-24"
+        }
+      ]
+    },
+    "A5060036625": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7224090929",
+          "title": "Jiao-Tai-Wan improves pancreatic β cell function by regulating ferroptosis via the Nrf2/NQO1 signaling pathway",
+          "url": "https://doi.org/10.4239/wjd.124007",
+          "date": "2026-10-28"
+        },
+        {
+          "id": "W7154162177",
+          "title": "Hyperoside attenuates diabetic nephropathy by activating the Nrf2/SLC7A11/GPX4 axis to restrain ferroptosis",
+          "url": "https://doi.org/10.4239/wjd.v17.i4.114679",
+          "date": "2026-04-15"
+        },
+        {
+          "id": "W7127360948",
+          "title": "From Performers to Creators: Understanding Retired Women's Perceptions of Technology-Enhanced Dance Performance",
+          "url": "https://arxiv.org/abs/2602.00481",
+          "date": "2026-04-13"
+        },
+        {
+          "id": "W7153778575",
+          "title": "\"Like Having Family Nearby\": An LLM-Powered Family-Resembling Avatar for offering Psychological Support and Training Guidance during Stroke Rehabilitation",
+          "url": "https://doi.org/10.1145/3772363.3798321",
+          "date": "2026-04-13"
+        }
+      ]
+    },
+    "A5108832334": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7169794564",
+          "title": "Looped Latent Attention: Cross-Loop KV Compression for Looped Transformers",
+          "url": "https://arxiv.org/abs/2607.15456",
+          "date": "2026-07-16"
+        }
+      ]
+    },
+    "A5128710294": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7134899528",
+          "title": "DuplexCascade: Full-Duplex Speech-to-Speech Dialogue with VAD-Free Cascaded ASR-LLM-TTS Pipeline and Micro-Turn Optimization",
+          "url": "https://arxiv.org/abs/2603.09180",
+          "date": "2026-03-10"
+        }
+      ]
+    },
+    "A5012790743": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7129562100",
+          "title": "What Happens When Reviewers Receive AI Feedback in Their Reviews?",
+          "url": "https://arxiv.org/abs/2602.13817",
+          "date": "2026-04-13"
+        },
+        {
+          "id": "W4399597383",
+          "title": "TouchAI: Exploring human–AI perceptual alignment in touch through language model representations",
+          "url": "https://arxiv.org/abs/2406.06587",
+          "date": "2026-02-20"
+        }
+      ]
+    },
+    "A5002196140": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7220943695",
+          "title": "Integrating Remote Presence Virtual Care into Medical Education in Canada",
+          "url": "https://doi.org/10.1016/j.mcpdig.2026.100426",
+          "date": "2026-10-08"
+        },
+        {
+          "id": "W7214193413",
+          "title": "From scanner to scalpel: adapting IDEAL for accountable AI in radiology and image-guided neurosurgery",
+          "url": "https://doi.org/10.3389/fradi.2026.1979076",
+          "date": "2026-09-24"
+        },
+        {
+          "id": "W7203950249",
+          "title": "After harm involving AI: reconstructing human–AI clinical system performance",
+          "url": "https://doi.org/10.1177/01410768261479489",
+          "date": "2026-08-20"
+        },
+        {
+          "id": "W7165166412",
+          "title": "ReXGroundingCT: A 3D Chest CT Dataset for Segmentation of Findings from Free-Text Reports",
+          "url": "https://arxiv.org/abs/2507.22030",
+          "date": "2026-06-18"
+        }
+      ]
+    },
+    "A5090320425": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7138316890",
+          "title": "$τ$-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains",
+          "url": "https://arxiv.org/abs/2603.13686",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7214781712",
+          "title": "mu-bench: A Multilingual Utterance Transcription Benchmark",
+          "url": "https://arxiv.org/abs/2609.32082",
+          "date": "2026-09-25"
+        },
+        {
+          "id": "W7214900448",
+          "title": "$τ$-Multilingual: Benchmarking Voice Agents Across Languages",
+          "url": "https://arxiv.org/abs/2609.35820",
+          "date": "2026-09-21"
+        },
+        {
+          "id": "W7213371868",
+          "title": "$τ$-Elicitation: Benchmarking multi-turn entity extraction in voice agents",
+          "url": "https://arxiv.org/abs/2609.13602",
+          "date": "2026-09-11"
+        }
+      ]
+    },
+    "A5135925491": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7165373555",
+          "title": "IHBench: Evaluating Post-Interruption Recovery in Voice Agents with Structured Workflows",
+          "url": "https://arxiv.org/abs/2606.19595",
+          "date": "2026-06-17"
+        },
+        {
+          "id": "W7164884022",
+          "title": "INSTRUCT-FD: Can Your Full-Duplex Speech System Follow Turn-Taking Instructions?",
+          "url": "https://arxiv.org/abs/2607.20460",
+          "date": "2026-05-15"
+        },
+        {
+          "id": "W7160931152",
+          "title": "ProactBench: Beyond What The User Asked For",
+          "url": "https://arxiv.org/abs/2605.09228",
+          "date": "2026-05-09"
+        }
+      ]
+    },
+    "A5128913995": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7221828453",
+          "title": "Window Size Matters: Benchmarking Voice Activity Detectors in Noise",
+          "url": "https://arxiv.org/abs/2610.14607",
+          "date": "2026-10-10"
+        },
+        {
+          "id": "W7204227414",
+          "title": "Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight",
+          "url": "https://arxiv.org/abs/2608.24314",
+          "date": "2026-08-25"
+        },
+        {
+          "id": "W7135094946",
+          "title": "When Fine-Tuning Fails and when it Generalises: Role of Data Diversity and Mixed Training in LLM-based TTS",
+          "url": "https://arxiv.org/abs/2603.10904",
+          "date": "2026-03-11"
+        },
+        {
+          "id": "W7134972928",
+          "title": "MM-tau-p$^2$: Persona-Adaptive Prompting for Robust Multi-Modal Agent Evaluation in Dual-Control Settings",
+          "url": "https://arxiv.org/abs/2603.09643",
+          "date": "2026-03-10"
+        }
+      ]
+    },
+    "A5003826475": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7154235644",
+          "title": "Generative UI: LLMs are Effective UI Generators",
+          "url": "https://arxiv.org/abs/2604.09577",
+          "date": "2026-02-24"
+        },
+        {
+          "id": "W7116063285",
+          "title": "Prompt Repetition Improves Non-Reasoning LLMs",
+          "url": "https://arxiv.org/abs/2512.14982",
+          "date": "2025-12-17"
+        }
+      ]
+    },
+    "A5133849897": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7154695734",
+          "title": "From Reactive to Proactive: Assessing the Proactivity of Voice Agents via ProVoice-Bench",
+          "url": "https://arxiv.org/abs/2604.15037",
+          "date": "2026-09-27"
+        },
+        {
+          "id": "W7154743832",
+          "title": "P300-mediated H3K56la delactylation promotes copper-induced steroidogenesis disorders in human ovarian granulosa cells",
+          "url": "https://doi.org/10.1016/j.jhazmat.2026.142132",
+          "date": "2026-04-17"
+        },
+        {
+          "id": "W7154744550",
+          "title": "Green tea polyphenols inhibit the progression of colorectal cancer, the holistic mechanisms revealed by network pharmacology",
+          "url": "https://doi.org/10.1016/j.jff.2026.107293",
+          "date": "2026-04-17"
+        }
+      ]
+    },
+    "A5069546450": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7235965132",
+          "title": "Can Decision Models Replace LLMs in Real-World Contact Center Classification and Judging Tasks?",
+          "url": "https://arxiv.org/abs/2611.22949",
+          "date": "2026-11-17"
+        },
+        {
+          "id": "W7161276830",
+          "title": "From Text to Voice: A Reproducible and Verifiable Framework for Evaluating Tool Calling LLM Agents",
+          "url": "https://arxiv.org/abs/2605.15104",
+          "date": "2026-11-01"
+        },
+        {
+          "id": "W7221823289",
+          "title": "Evaluating LLMs as Agentic Workflow Executors in Real-World Customer Support Skills",
+          "url": "https://arxiv.org/abs/2610.14346",
+          "date": "2026-10-09"
+        },
+        {
+          "id": "W7214179972",
+          "title": "Can One Adapted Model Do It All? Fine-Tuning Strategy Selection for Customer Support LLMs",
+          "url": "https://arxiv.org/abs/2609.27262",
+          "date": "2026-09-23"
+        }
+      ]
+    },
+    "A5033866959": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5100688624": {
+      "checkedAt": "2026-12-03",
+      "works": []
+    },
+    "A5103220384": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7220693474",
+          "title": "OpticalRec: Unified Optical Vision-Language Representation for Multimodal Recommendation",
+          "url": "https://arxiv.org/abs/2610.05432",
+          "date": "2026-10-04"
+        },
+        {
+          "id": "W7214716274",
+          "title": "Coding Agent Memory Post-training: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2609.34422",
+          "date": "2026-09-28"
+        },
+        {
+          "id": "W7202167007",
+          "title": "ComboShoppingBench: Evaluating LLM Agents for Budget-Constrained Basket Shopping with Coupons",
+          "url": "https://arxiv.org/abs/2608.09282",
+          "date": "2026-08-10"
+        },
+        {
+          "id": "W7164051659",
+          "title": "Optical Reasoning: Rethinking Images as an Expressive Reasoning Medium Beyond Text",
+          "url": "https://arxiv.org/abs/2606.09585",
+          "date": "2026-06-08"
+        }
+      ]
+    },
+    "A5125115803": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7128006584",
+          "title": "DFlash: Block Diffusion for Flash Speculative Decoding",
+          "url": "https://arxiv.org/abs/2602.06036",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7165055335",
+          "title": "Looped World Models",
+          "url": "https://arxiv.org/abs/2606.18208",
+          "date": "2026-06-16"
+        },
+        {
+          "id": "W7128024358",
+          "title": "KV-CoRE: Benchmarking Data-Dependent Low-Rank Compressibility of KV-Caches in LLMs",
+          "url": "https://arxiv.org/abs/2602.05929",
+          "date": "2026-02-05"
+        },
+        {
+          "id": "W7128094515",
+          "title": "ERNIE 5.0 Technical Report",
+          "url": "https://arxiv.org/abs/2602.04705",
+          "date": "2026-02-04"
+        }
+      ]
+    },
+    "A5019326844": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7226025228",
+          "title": "Performance-Aware Scheduling and Resource Allocation for Large-Scale Structural Simulations",
+          "url": "https://doi.org/10.62051/np19jp25",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "W7225715286",
+          "title": "Semantic complexity estimation and price-based multi-agent negotiation reduce tail latency and energy in edge-cloud generative inference",
+          "url": "https://doi.org/10.1038/s41598-026-79625-5",
+          "date": "2026-11-10"
+        },
+        {
+          "id": "W7225418046",
+          "title": "Adaptive Edge-Cloud Data Scheduling forUrban Infrastructure Inspection Systems",
+          "url": "https://doi.org/10.71465/jgs84",
+          "date": "2026-10-29"
+        },
+        {
+          "id": "W7172512493",
+          "title": "Neuro-symbolic constraint verification for LLM-driven internet finance transaction execution",
+          "url": "https://doi.org/10.1038/s41598-026-65233-w",
+          "date": "2026-08-06"
+        }
+      ]
+    },
+    "A5133563910": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7240067783",
+          "title": "Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach",
+          "url": "https://arxiv.org/abs/2611.34092",
+          "date": "2026-11-25"
+        },
+        {
+          "id": "W7224751515",
+          "title": "Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI",
+          "url": "https://arxiv.org/abs/2610.38095",
+          "date": "2026-10-28"
+        },
+        {
+          "id": "W7223379597",
+          "title": "RIFT: KV Cache Compression for Draft Models with Complementary Compressibility Training",
+          "url": "https://arxiv.org/abs/2610.31098",
+          "date": "2026-10-22"
+        },
+        {
+          "id": "W7154242594",
+          "title": "SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding",
+          "url": "https://arxiv.org/abs/2604.09557",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    "A5127830269": {
+      "checkedAt": "2026-12-03",
+      "works": [
+        {
+          "id": "W7133220763",
+          "title": "LK Losses: Direct Acceptance Rate Optimization for Speculative Decoding",
+          "url": "https://arxiv.org/abs/2602.23881",
+          "date": "2026-09-29"
+        },
+        {
+          "id": "W7160911738",
+          "title": "SlimSpec: Low-Rank Draft LM-Head for Accelerated Speculative Decoding",
+          "url": "https://arxiv.org/abs/2605.10453",
+          "date": "2026-05-11"
+        }
+      ]
     }
   }
 }
