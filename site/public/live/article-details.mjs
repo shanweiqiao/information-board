@@ -1,0 +1,73 @@
+const MAX_RESULT_BYTES = 16_384;
+
+export function setReadingPoints(panel, points, origin) {
+  if (!points.length) return;
+  const list = panel.querySelector('[data-reading-points]');
+  list.replaceChildren(...points.map((point) => {
+    const item = document.createElement('li');
+    item.textContent = point;
+    return item;
+  }));
+  list.hidden = false;
+  panel.querySelector('[data-reading-origin]').textContent = origin;
+  panel.querySelector('[data-codex-export]').disabled = false;
+}
+
+export function initArticleDetails(root) {
+  root.addEventListener('toggle', (event) => {
+    const panel = event.target;
+    if (!panel.matches('[data-article-details][open]')) return;
+    for (const picture of panel.querySelectorAll('img[data-reading-image]:not([src])')) {
+      picture.addEventListener('error', () => {
+        picture.hidden = true;
+        picture.nextElementSibling.hidden = false;
+      }, { once: true });
+      picture.src = picture.dataset.readingImage;
+    }
+  }, true);
+  root.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-codex-export]');
+    if (!button) return;
+    const panel = button.closest('[data-article-details]');
+    const points = [...panel.querySelectorAll('[data-reading-points] li')].map((item) => item.textContent);
+    if (!points.length) return;
+    const request = {
+      version: 1,
+      url: panel.dataset.articleUrl,
+      title: panel.dataset.articleTitle,
+      origin: panel.querySelector('[data-reading-origin]').textContent,
+      points,
+    };
+    const blob = new Blob([JSON.stringify(request, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'reading-codex-request.json';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+
+  root.addEventListener('change', async (event) => {
+    const input = event.target.closest('[data-codex-import]');
+    const file = input?.files[0];
+    if (!file) return;
+    input.value = '';
+    const panel = input.closest('[data-article-details]');
+    const status = panel.querySelector('[data-codex-status]');
+    const result = panel.querySelector('[data-codex-result]');
+    status.hidden = false;
+    try {
+      if (file.size > MAX_RESULT_BYTES) throw new Error('size');
+      const data = JSON.parse(await file.text());
+      if (data.version !== 1 || data.url !== panel.dataset.articleUrl
+          || typeof data.summary !== 'string' || !data.summary.trim() || data.summary.length > 6000) {
+        throw new Error('result');
+      }
+      result.textContent = data.summary.trim();
+      result.hidden = false;
+      status.textContent = 'Codex 摘要 · 已在当前页面导入';
+    } catch {
+      status.textContent = '无法导入。请选择为这篇文章生成的 Codex 摘要文件。';
+    }
+  });
+}

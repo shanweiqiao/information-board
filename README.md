@@ -5,6 +5,7 @@
 - [个人主页](https://shanweiqiao.github.io/information-board/)
 - [AI 研究与模型动态](https://shanweiqiao.github.io/information-board/ai-watch/)
 - [阅读与订阅](https://shanweiqiao.github.io/information-board/reading/)
+- [大模型接入](https://shanweiqiao.github.io/information-board/model-access/)
 - [长期书架](https://shanweiqiao.github.io/information-board/bookshelf/)
 
 额度区只发布经过 X 官方嵌入接口核验的机构账号和团队负责人原帖。公开索引用于发现新帖，页面会标明自动重置、预告和可兑换的重置次数。网页首屏使用已核验快照，打开后异步检查。
@@ -25,9 +26,17 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 阅读采集复用仓库的 GitHub Actions 定时任务。任务在每个来源跨过当地午夜后的首次运行中刷新该来源。采集失败的来源在下次轮询重试，成功的来源当天跳过。手动运行工作流时会立即采集。网页使用静态快照。
 
+文章条目提供公开正文、论文摘要或订阅索引的短摘。可取得的配图和相关链接随快照保存，图片在展开条目后加载。原文链接始终保留。
+
+## 大模型接入
+
+[模型接口目录](data/model-providers.json)每日通过同一工作流核验官方来源，并从 OpenRouter 的公开模型接口收录零费率的免费文本模型。
+
+阅读页支持导出条目，配合[本机脚本](site/public/tools/reading-codex.py)生成摘要并导回该条目。每次运行在独立临时目录使用 Codex CLI 的官方设备授权。授权文件会随临时目录清理，公开站点及工作流无需 Codex 凭证。
+
 ## 本地构建
 
-1. 在仓库根目录运行 `python -m pip install beautifulsoup4==4.13.5`，然后运行 `python scripts/update_ai_news.py`、`node scripts/update_ai_quota.mjs` 和 `python scripts/update_reader.py --force` 更新快照。
+1. 在仓库根目录运行 `python -m pip install beautifulsoup4==4.13.5`，然后运行 `python scripts/update_ai_news.py`、`node scripts/update_ai_quota.mjs`、`python scripts/update_reader.py --force` 和 `python scripts/update_models.py --force` 更新快照。
 2. 在 `site/` 运行 `bun install --frozen-lockfile --ignore-scripts` 和 `node node_modules/.bin/astro build`。Node 需满足 Navfolio 的版本要求。
 
 Navfolio 的许可证保存在 [site/LICENSE](site/LICENSE)，主题组件的许可证保存在 [site/LICENSE-theme-default](site/LICENSE-theme-default)。

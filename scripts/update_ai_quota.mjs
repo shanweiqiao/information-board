@@ -20,13 +20,21 @@ await writeFile(`${output}.tmp`, `${JSON.stringify(quota, null, 2)}\n`);
 await rename(`${output}.tmp`, output);
 
 if (process.env.GITHUB_ACTIONS === 'true') {
-  const reader = fileURLToPath(new URL('./update_reader.py', import.meta.url));
-  const args = [reader, '--ci'];
-  if (process.env.GITHUB_EVENT_NAME === 'workflow_dispatch') args.push('--force');
-  try {
-    const { stdout } = await promisify(execFile)('python3', args, { timeout: 150_000 });
-    if (stdout.trim()) console.log(stdout.trim());
-  } catch (error) {
-    console.warn('Reading sources will be retried on the next scheduled run.', error.stderr || error.message);
+  const run = promisify(execFile);
+  const force = process.env.GITHUB_EVENT_NAME === 'workflow_dispatch' ? ['--force'] : [];
+  const tasks = [
+    { script: './update_reader.py', options: ['--ci'], label: 'Reading sources' },
+    { script: './update_models.py', options: [], label: 'Free model directory' },
+  ];
+  const results = await Promise.allSettled(tasks.map(({ script, options }) => (
+    run('python3', [fileURLToPath(new URL(script, import.meta.url)), ...options, ...force], { timeout: 150_000 })
+  )));
+  for (const [index, result] of results.entries()) {
+    if (result.status === 'fulfilled') {
+      if (result.value.stdout.trim()) console.log(result.value.stdout.trim());
+    } else {
+      console.warn(`${tasks[index].label} will be retried on the next scheduled run.`, result.reason.stderr || result.reason.message);
+    }
   }
+  if (results[1].status === 'fulfilled') await run('git', ['add', '--', 'data/models.json']);
 }

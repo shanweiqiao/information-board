@@ -1,0 +1,45 @@
+[
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "offer": "可调用 :free 模型或使用 openrouter/free 自动路由。免费请求有每日和每分钟上限。",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "access": "https://openrouter.ai/keys",
+    "docs": "https://openrouter.ai/collections/free-models/",
+    "check": "https://openrouter.ai/api/v1/models",
+    "zone": "America/Los_Angeles"
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini Developer API",
+    "offer": "部分 Gemini 文本与多模态模型提供免费额度。可用型号、地区和额度以账号页面为准。",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+    "access": "https://aistudio.google.com/api-keys",
+    "docs": "https://ai.google.dev/gemini-api/docs/pricing",
+    "check": "https://ai.google.dev/gemini-api/docs/pricing",
+    "markers": ["Free", "Free input"],
+    "zone": "America/Los_Angeles"
+  },
+  {
+    "id": "groq",
+    "name": "GroqCloud",
+    "offer": "免费账户可调用额度表中的文本模型，限额按模型和账户计划计算。",
+    "endpoint": "https://api.groq.com/openai/v1/chat/completions",
+    "access": "https://console.groq.com/keys",
+    "docs": "https://console.groq.com/docs/rate-limits",
+    "check": "https://console.groq.com/docs/rate-limits",
+    "markers": ["Free Plan", "Rate Limits"],
+    "zone": "America/Los_Angeles"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare Workers AI",
+    "offer": "Workers AI 提供每日免费 Neurons 额度。REST API 需要 Cloudflare 账号 ID 和 API Token。",
+    "endpoint": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}",
+    "access": "https://dash.cloudflare.com/",
+    "docs": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "check": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "markers": ["10,000 Neurons", "free"],
+    "zone": "America/Los_Angeles"
+  }
+]

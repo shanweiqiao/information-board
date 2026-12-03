@@ -15,7 +15,7 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
@@ -38,9 +38,20 @@ def clean(value):
     return " ".join(unescape(text).split())
 
 
-def fetch(url):
+def fetch(url, same_site=None):
     request = Request(url, headers={"User-Agent": "PersonalReadingBoard/1.0"})
-    with urlopen(request, timeout=12) as response:
+    open_request = urlopen
+    if same_site:
+        class ArticleRedirect(HTTPRedirectHandler):
+            def redirect_request(self, req, fp, code, msg, headers, newurl):
+                target = urlsplit(newurl)
+                if (target.scheme != "https" or target.hostname not in same_site
+                        or target.username or target.password or target.port):
+                    raise ValueError("article redirect leaves its source")
+                return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+        open_request = build_opener(ArticleRedirect()).open
+    with open_request(request, timeout=12) as response:
         content = response.read(8_000_001)
         if len(content) > 8_000_000:
             raise ValueError("response exceeds 8 MB")
@@ -191,6 +202,8 @@ def arxiv_paper(url):
 
 
 def stream_items(source, now, include_archive=False):
+    from reader_details import paper_reading
+
     items = list(feed_items(source))
     archive = archive_items(source, now) if include_archive else ()
     matches = {}
@@ -201,6 +214,7 @@ def stream_items(source, now, include_archive=False):
             continue
         title_tags = matching_topics(item["title"])
         abstract = clean(item.get("description", ""))
+        abstract = re.sub(r"^arXiv:.*?\bAbstract:\s*", "", abstract, count=1, flags=re.I)
         detail_tags = matching_topics("", abstract)
         tags = list(dict.fromkeys(title_tags + [tag for tag in detail_tags if tag not in CORE_TOPICS]))
         if "audio" in tags and not (
@@ -214,6 +228,7 @@ def stream_items(source, now, include_archive=False):
             matches[item["url"]] = {
                 "url": item["url"], "title": item["title"], "source": source["id"],
                 "publishedAt": stamp(item["published"]), "topics": tags,
+                "reading": paper_reading(item["url"], abstract),
             }
     return list(matches.values())
 
@@ -253,6 +268,8 @@ def excerpt(text):
 
 
 def social_items(source, now):
+    from reader_details import social_reading
+
     if source["platform"] == "wechat":
         items = feed_items(source)
     else:
@@ -289,6 +306,7 @@ def social_items(source, now):
             matches.append({
                 "source": source["id"], "url": raw_url, "title": clean(item["title"]),
                 "publishedAt": stamp(item["published"]), "topics": tags, "excerpt": excerpt(description),
+                "reading": social_reading(raw_url, item.get("description", "")),
             })
     matches.sort(key=lambda item: item["publishedAt"], reverse=True)
     # Limit new candidates without shortening the lifetime of already collected posts.
@@ -309,6 +327,49 @@ def configured_sources(config):
     social = [(source, "social") for source in config.get("social", [])
               if source.get("feed") or source.get("posts")]
     return library + papers + social
+
+
+def enrich_articles(papers, social, checked_sources):
+    if not checked_sources:
+        return
+    from reader_details import merge_reading, paper_reading, social_reading
+
+    def enrich(item, section):
+        url = item["url"]
+        try:
+            if section == "stream":
+                html_url = url.replace("/abs/", "/html/")
+                notes = {}
+                try:
+                    document, final = fetch(html_url, {"arxiv.org"})
+                    if urlsplit(final).path.startswith("/html/"):
+                        notes = paper_reading(url, html_url=final, document=document)
+                except (OSError, ValueError):
+                    pass
+                if notes.get("points") or (item.get("reading") or {}).get("points"):
+                    return notes
+                document, _ = fetch(url, {"arxiv.org"})
+                return merge_reading(notes, paper_reading(url, document=document))
+            document, final = fetch(url, {"mp.weixin.qq.com", "www.xiaohongshu.com", "xiaohongshu.com"})
+            if not social_key(final):
+                return {}
+            return social_reading(url, "", document)
+        except (OSError, ValueError):
+            return {}
+
+    article_tasks = []
+    for section, items, count in (("stream", papers, 12), ("social", social, 18)):
+        candidates = [item for item in items if item["source"] in checked_sources
+                      and (item.get("reading") or {}).get("kind") != "公开正文摘编"
+                      and (section == "social" or not (item.get("reading") or {}).get("images"))]
+        candidates.sort(key=lambda item: (
+            not (item.get("reading") or {}).get("points"), item["publishedAt"],
+        ), reverse=True)
+        article_tasks.extend((item, section) for item in candidates[:count])
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for (item, _), notes in zip(article_tasks, pool.map(lambda task: enrich(*task), article_tasks)):
+            if notes:
+                item["reading"] = merge_reading(item.get("reading"), notes)
 
 
 def update(config, previous, now, force=False):
@@ -345,6 +406,7 @@ def update(config, previous, now, force=False):
             return source, section, None
 
     tasks = [task for task in sources if due(task[0], checks, now, force)]
+    checked_sources = set()
     with ThreadPoolExecutor(max_workers=10) as pool:
         for source, section, fresh in pool.map(collect, tasks):
             if fresh is None:
@@ -358,6 +420,9 @@ def update(config, previous, now, force=False):
                 if fresh:
                     catalog[sid] = fresh
             else:
+                from reader_details import merge_reading
+
+                checked_sources.add(sid)
                 table = stream if section == "stream" else social
                 for item in fresh:
                     key = item["url"] if section == "stream" else social_key(item["url"])
@@ -367,14 +432,17 @@ def update(config, previous, now, force=False):
                         item["topics"] = list(dict.fromkeys(seen["topics"] + item["topics"]))
                         item["source"] = seen["source"]
                         item["publishedAt"] = min(seen["publishedAt"], item["publishedAt"])
+                        item["reading"] = merge_reading(seen.get("reading"), item.get("reading"))
                     else:
                         item["firstSeenAt"] = stamp(now)
                     table[key] = item
             print(f"{sid}: {len(fresh)} items", flush=True)
 
+    papers = limit_by_topic(stream.values())
+    enrich_articles(papers, social.values(), checked_sources)
     return {
         "catalog": catalog, "checks": checks,
-        "stream": limit_by_topic(stream.values()),
+        "stream": papers,
         "social": sorted(social.values(), key=lambda item: item["publishedAt"], reverse=True),
     }
 

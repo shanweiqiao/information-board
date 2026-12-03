@@ -52,6 +52,10 @@ label = "阅读与订阅"
 href = "/reading/"
 
 [[config.topNav.links]]
+label = "大模型接入"
+href = "/model-access/"
+
+[[config.topNav.links]]
 label = "长期书架"
 href = "/bookshelf/"
 

@@ -154,83 +154,83 @@
   "checks": {
     "spaces": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:00Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "lil-log": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "ahead-of-ai": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "jay-alammar": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "quanta": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "one-universe": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "hylee": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:00Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "stronger-by-science": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "meal-prep-manual": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "arxiv-cl": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "arxiv-lg": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "arxiv-sd": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "arxiv-as": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "wechat-frontier": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:00Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:00Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:00Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:00Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:00Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:00Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T02:25:00Z"
+      "checkedAt": "2026-12-03T03:46:51Z"
     }
   },
   "stream": [
@@ -244,6 +244,50 @@
         "learning",
         "moe"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients.",
+          "Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler.",
+          "We introduce sequence-level score centering (SeqSC) , which cancels this drift for sequence-level RL by subtracting each token’s expected weighted score."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.02448v1/html-figures/headline.png",
+            "caption": "Figure 1: SeqSC stabilizes sequence-level RL, improves evaluation accuracy, and reduces 30B MoE training…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02448v1/html-figures/limit16.png",
+            "caption": "Figure 2: Sequence ratios break token-level SC, and post-hoc bounds prevent prefix centering. (a) Normal…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02448",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02448",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02448v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02448v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2512.02556",
+            "label": "https://arxiv.org/abs/2512.02556"
+          },
+          {
+            "url": "https://github.com/flashinfer-ai/flashinfer/pull/4401",
+            "label": "https://github.com/flashinfer-ai/flashinfer/pull/4401"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -254,6 +298,50 @@
       "topics": [
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy.",
+          "Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts.",
+          "We introduce LLM-as-Environment , a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.02437v1/figures/career-validation-fidelity.png",
+            "caption": "Figure 10: Cropped views of the fidelity form , showing the state changes and the direction and magnitud…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02437v1/figures/career-interface-policy.png",
+            "caption": "Figure 11: Policy-ranking interface (one full comparison screen). The rater sees the student and their g…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02437",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02437",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02437v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02437v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/cchoi1/fuzzy-decision-bench",
+            "label": "https://github.com/cchoi1/fuzzy-decision-bench"
+          },
+          {
+            "url": "https://arxiv.org/abs/1103.4601",
+            "label": "https://arxiv.org/abs/1103.4601"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -265,6 +353,50 @@
         "llm",
         "loop"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state.",
+          "Analyzing the resulting state-space dynamics, we find that standard autoregressive LLMs implicitly perform latent reasoning: their trajectories closely mimic descent over error basins.",
+          "We find trajectories to be relatively stable, quickly recovering their descent path after off-policy perturbations."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.02425v1/figures/vae_architecture/fig_vae_arch_legend_flipped.png",
+            "caption": "Figure 1: The KV-cache VAE. Top: the frozen model answers a question, denoted by the prompt q q , and wr…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02425v1/figures/rebuttal/fig_kv_step_math.png",
+            "caption": "Figure 2: State S t S_{t} (Eq. 1 ) and transition (Eq. 2 ) of a trajectory in our dynamical system visua…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02425",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02425",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02425v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02425v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2607.22925",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2505.05410",
+            "label": "Link"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -275,6 +407,41 @@
       "topics": [
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Predict-then-optimize maps a forecast to a decision, and the",
+          "lowest prediction loss does not always yield the lowest decision cost.",
+          "decision-relevant context arrives as text, such as news, customer reviews, and"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02419",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02419",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02419v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02419v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2402.10172",
+            "label": "https://arxiv.org/abs/2402.10172"
+          },
+          {
+            "url": "https://arxiv.org/abs/2309.17322",
+            "label": "https://arxiv.org/abs/2309.17322"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -285,6 +452,46 @@
       "topics": [
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation.",
+          "We introduce 48LawsBench , which operationalizes Robert Greene’s The 48 Laws of Power – a distillation of three millennia of power seeking – to systematically evaluate whether LLMs act as harmful Machiavellian…",
+          "Our results show that reducing harmful strategic advice need not come at the expense of effective goal-directed assistance."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.02409v1/48laws-main-figure_v13_compressed.png",
+            "caption": "Figure 2: Overview of the 48LawsBench benchmark and the mitigation strategies."
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02409",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02409",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02409v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02409v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/spcl/48LawsBench",
+            "label": "https://github.com/spcl/48LawsBench"
+          },
+          {
+            "url": "https://arxiv.org/abs/2607.02770",
+            "label": "https://arxiv.org/abs/2607.02770"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -295,6 +502,50 @@
       "topics": [
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Background: Alzheimer’s disease (AD) is a growing global health burden, yet established diagnostic pathways, which combine cognitive testing, neuroimaging, and fluid biomarkers, remain invasive, costly, or of…",
+          "Picture-description speech offers a low-cost, non-invasive window onto early cognitive and linguistic change, but the high-performing models applied to it are typically opaque, limiting clinical interpretabili…",
+          "We investigate whether pragmatic and temporal-acoustic markers derived from “Cookie Theft” picture descriptions can support interpretable AD classification."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.02381v1/FeatureExtractionPipeline.png",
+            "caption": "Figure 1: Sentence–image alignment and text–audio (forced) alignment pipeline used to derive pragmatic a…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02381v1/subimages_visualization.png",
+            "caption": "Figure 2: Element and action based subimages from the original Cookie Theft picture"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02381",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02381",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02381v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02381v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2408.00714",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2308.07933",
+            "label": "Link"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -305,6 +556,46 @@
       "topics": [
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "The efficiency of decoder-only LLMs is routinely improved by making attention cheaper per token: reducing KV-cache size, restricting the receptive field, or replacing the attention operator.",
+          "All of these leave the number of tokens flowing through the network unchanged, so the FFNs and the token-wise projections continue to scale with full sequence length, and in most cases the attention cost does…",
+          "We show that neither is necessary: a single normalization-projection module between the embedding layer and an otherwise unchanged transformer trunk suffices to pretrain a decoder-only LLM that operates native…"
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.02368v1/token_the_cosine_similarity.png",
+            "caption": "Figure 7: Cosine similarity between compressed embeddings as a function of position within a block, for…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02368",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02368",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02368v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02368v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+            "label": "https://github.com/EleutherAI/lm-evaluation-harness"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02368v1/__stdout.txt",
+            "label": "view the build logs"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -315,6 +606,21 @@
       "topics": [
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Even when every supporting passage is in context, language models sometimes leave multi-hop questions unanswered, claiming information is missing, listing steps they never carry out, or staying vague.We call t…",
+          "We investigate SER in Llama-3.1-8B-Instruct on MUSIQUE through its internal state before it answers.",
+          "We find that SER is visible before the model writes, as this direction predicts SER on new questions and steering along it raises SER far more than a random direction of the same size."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02348",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -325,6 +631,21 @@
       "topics": [
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Equivariant diffusion models are widely used to generate three-dimensional molecular structures because they respect the rotational symmetry of molecular geometry.",
+          "Two properties of chiral molecules remain difficult for them: the relative configuration of stereocenters, which sparse message passing struggles to keep consistent across a structure, and the enantiomeric rat…",
+          "We introduce learned handed frames (LHF), which condition an equivariant denoiser on a learned right-handed orthonormal frame represented by three ordered auxiliary nodes connected to every atom."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02346",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -335,6 +656,21 @@
       "topics": [
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Distances are the raw material of nearest-neighbour search, clustering, kernel methods and graph-based learning, yet the Euclidean distance between two data points can be badly misleading when the data lie on…",
+          "The object that tells us how to measure lengths and angles \\emph{locally}, at each sample, is the Riemannian metric tensor.",
+          "We present Geodesic Tensor Diffusion (GTD), a simple and scalable algorithm that estimates this tensor at every point of a dataset."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02345",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -345,6 +681,21 @@
       "topics": [
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications.",
+          "However, their practical reliability depends not only on detecting adversarial inputs, but also on preserving legitimate requests across heterogeneous data distributions.",
+          "This paper investigates this challenge through AETHON, a deterministic pre-inference middleware combining rule-based detection with a calibrated TF-IDF/logistic-regression classifier."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02318",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -355,6 +706,21 @@
       "topics": [
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Understanding why gradient-based training of neural networks learns to extract signal and ignore noise remains a central open problem in deep learning theory.",
+          "We take a step toward this goal by analyzing the gradient-flow dynamics of two-layer ReLU convolutional networks with sum-pooling, trained on the exponential or logistic loss for binary classification from a s…",
+          "Each input consists of one signal patch and some noise patches; the signal patches of the two classes lie in two well-separated, nearly antipodal cones, so that the label-signed signal patches share a common a…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02304",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -365,6 +731,21 @@
       "topics": [
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Large Language Models (LLMs) have recently been shown to be excellent generators of tabular synthetic data for small training datasets through in-context learning.",
+          "We propose the String Likelihood Ratio Attack (String-LRA), a no-box MIA that targets string memorization and perturbation in LLM-generated tabular data.",
+          "In ablations, we find that String-LRA is insensitive to hyperparameters, needs only a small reference sample to achieve most of its advantage and runs in about a second of CPU time, is model agnostic, and, at…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02259",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -375,6 +756,21 @@
       "topics": [
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "User simulators for training and evaluating LLM-based conversational agents must perform well off-policy (i.e., when facing novel agents).",
+          "Recent work has argued that explicitly modeling user latent state can improve simulator fidelity and off-policy robustness, but treating that state as a latent variable in LLM-based user simulation faces chall…",
+          "Consequently, latent-state simulation has generally been approached heuristically."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02238",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -385,6 +781,21 @@
       "topics": [
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Large-scale pretraining has enabled foundation models to acquire transferable generative capabilities.",
+          "We present Lattice, a family of tabular foundation models designed as the predictive core of general-purpose predictive systems.",
+          "For broader applications, we introduce the Predictive Harness, which maps domain-specific problems to a unified context-query prediction interface and converts predictions into application-specific outputs or…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02229",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -395,6 +806,21 @@
       "topics": [
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Separable physics-informed neural networks (SPINNs) represent a PDE solution as a low-rank sum of products of one-dimensional networks.",
+          "Standard SPINNs minimize pointwise residuals, differentiating each network to the full order of the equation.",
+          "Here we introduce an ultra-weak formulation for $d$-dimensional SPINNs."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02184",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -405,6 +831,21 @@
       "topics": [
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Many Graph Neural Network (GNN) explainers select influential subgraphs for local predictions, but do not show which patterns the GNN uses across a class.",
+          "Logic-based explanations address this with logical rules over combinations of subgraph patterns (motifs).",
+          "We propose a Logic Gate Graph Neural Network (LGGNN) that uses discrete logic gates during training and inference."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02147",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -416,6 +857,21 @@
         "llm",
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Reinforcement learning for large language models draws its rollouts from an inference engine that runs older weights at lower precision than the trainer, so every update is off-policy.",
+          "Existing corrections each repair one failure and expose another: truncated importance sampling slows learning under quantized rollouts, score centering over-sharpens the policy late in training, and trust regi…",
+          "We show that these failures are the uncontrolled terms of a single bias decomposition, and that the mismatch behind them has two kinds that call for different tools: a lag, which a weight refresh removes, and…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02058",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -427,6 +883,21 @@
         "llm",
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Masked diffusion large language models (dLLMs) have advanced rapidly and now perform competitively with autoregressive (AR) models.",
+          "We show that naively adapting gradient ascent (GA) and negative preference optimization (NPO) by replacing the intractable likelihood with its evidence lower bound (ELBO) fails to achieve selective forgetting.",
+          "Building on these findings, we propose SATU (Self-Anchored Generation-Trajectory Unlearning), which aligns unlearning updates with the model's generation trajectory and uses the predictions of a frozen copy of…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02055",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -437,6 +908,21 @@
       "topics": [
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Reward-based alignment has become a key technique for improving diffusion and flow models.",
+          "Existing reward models, however, operate on decoded images and recent latent reward models remain tightly coupled to specific generators, requiring repeated large-scale preference training for each diffusion a…",
+          "Consequently, latent reward evaluation has yet to become a reusable infrastructure for alignment."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02052",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -447,6 +933,21 @@
       "topics": [
         "audio"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Large-scale mined parallel speech corpora are crucial for end-to-end speech-to-speech translation (S2ST), but frequently contain global mismatches and local omissions that degrade S2ST performance but are not…",
+          "We decompose paired-speech alignment into two complementary likelihood-based criteria over discrete target units.",
+          "The grounding score (GS) measures the likelihood gain from source conditioning over a target-only unit language model, while the source dependence score (SDS) aggregates the lower-tail likelihood change caused…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.02017",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -457,6 +958,21 @@
       "topics": [
         "moe"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Self-speculative decoding accelerates large language model inference with a low-cost drafter derived from the target model, avoiding separate training, storage, and deployment.",
+          "Existing methods mainly target dense models and skip whole layers or modules, underusing the expert-level sparsity of mixture-of-experts models.",
+          "We present RIVET, a training-free and lossless self-speculative decoding framework for MoE LLMs."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01990",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:34:32Z"
     },
     {
@@ -467,6 +983,21 @@
       "topics": [
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Reference-based super-resolution (RefSR) restores a low-quality (LQ) image with an auxiliary reference image.",
+          "In practice, references are often retrieved and vary in relevance, and some are unrelated distractors.",
+          "Existing RefSR methods handle such references poorly: they gain little from relevant references, even from the ground truth itself, and irrelevant references degrade the diffusion-based ones."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01952",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -477,6 +1008,21 @@
       "topics": [
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Trace reconstruction is a central challenge in DNA data storage, where the original DNA strand is recovered from multiple noisy reads affected by insertions, deletions, and substitutions.",
+          "In this work, we introduce DART, a diffusion and autoregressive framework for DNA trace reconstruction.",
+          "The results show that DART consistently achieves lower reconstruction error than existing alignment-based and deep-learning baselines, with particularly strong improvements under low-coverage and high-error co…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01768",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -487,6 +1033,21 @@
       "topics": [
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "The classification of 3D objects remains a foundational challenge in computer vision, traditionally approached through single-modality representations such as native point clouds or view-based 2D projections.",
+          "However, single-modality approaches possess inherent structural limitations.",
+          "3D-only methods, preserve precise spatial geometry, but often struggle with sparse data and high computational cost."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01763",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -497,6 +1058,21 @@
       "topics": [
         "audio"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Existing speech understanding systems rely on either implicit speech perception or query-agnostic speech perception, lacking the consideration of the relationship between perception and reasoning.",
+          "What to perceive depends on the reasoning, while reasoning builds upon perceived information.",
+          "To address this issue, we propose Query-oriented and Reasoning-aware Perception Optimization (QRPO), a reinforcement learning algorithm that trains a Perceiver to first determine what should be perceived for a…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01740",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -508,6 +1084,21 @@
         "moe",
         "conditional"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Whether the experts of sparse Mixture-of-Experts (MoE) language models specialize by domain is debated.",
+          "We study OLMoE-1B-7B with disjoint biomedical, legal and general-text corpora, using two saliency scores, activation rate and REAP.",
+          "We test layer-wise routing divergence against a resampled noise floor, prune experts by domain at ratios from 2% to 50%, and ablate routing-defined expert groups against matched controls."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01722",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -518,6 +1109,21 @@
       "topics": [
         "loop"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Large language models (LLMs) trained on chain of thoughts (CoT) of simpler problems often struggle with harder problems that require extrapolating familiar reasoning steps to longer horizons.",
+          "We propose to address both challenges by training models to reason implicitly from incomplete CoTs.",
+          "Concretely, we introduce step dropout (SeDo), which trains models on both complete CoTs and CoTs with randomly omitted steps."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01625",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -528,6 +1134,21 @@
       "topics": [
         "audio"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Modern neural speech systems bind a strong generator to its jointly trained acoustic decoder.",
+          "We ask whether a strictly frozen speech generator can instead drive an independently pretrained, frozen neural acoustic decoder through a tiny learned interface, without retraining either endpoint.",
+          "We show that a compact feedforward temporal bridge (no attention, diffusion, or recurrence, and at most one frame / 80 ms of lookahead) suffices to map free-running generative trajectories across heterogeneous…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01594",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -539,6 +1160,21 @@
         "audio",
         "moe"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Traditional Automatic Speech Recognition (ASR) focuses primarily on verbatim transcription, limiting its ability to support text normalization, disfluency removal, dialect translation, and contextual adaptatio…",
+          "We introduce Generative Speech Recognition (GSR), an instruction-following, audio-grounded paradigm with four progressive levels: Verbatim Transcription, Normalized Reformulation, Semantic Reformulation, and S…",
+          "Based on GSR, we present Xing-Audio4.0-ASR, a unified speech foundation model integrating a speech encoder, a Mixture-of-Experts (MoE) adapter, a CTC auxiliary branch, and a pretrained Large Language Model (LL…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01575",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -550,6 +1186,21 @@
         "audio",
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "We propose LlaSep, an autoregressive approach for speaker separation.",
+          "LlaSep uses discrete audio tokens with a causal language model to generatively separate mixed speech signals.",
+          "Unlike existing methods that rely on continuous spectral representations and task-specific components our system operates entirely in the discrete token domain."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01470",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -561,6 +1212,21 @@
         "llm",
         "audio"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Leveraging large language models (LLMs) as backbones and extending them to speech is a common way to develop speech language models (SLMs), yet effectively transferring the capabilities of LLMs to SLMs remains…",
+          "To address this issue, we first define the layer-wise evolution of hidden representations as the depth-wise reasoning trajectory, which characterizes how models transform and understand inputs in the hidden sp…",
+          "We then propose to align such trajectories between LLMs and SLMs to reduce the modality gap."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01443",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -571,6 +1237,21 @@
       "topics": [
         "moe"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Mixture-of-Experts (MoE) architectures increase model capacity while activating only a subset of parameters for each token.",
+          "LatentMoE revisits this design by moving expert computation and communication to a lower-dimensional latent space, but its factorized expert path can become unstable at large scale.",
+          "We observe that LatentMoE's effective expert weights are low-rank matrix products with factors shared across experts."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01316",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -582,6 +1263,21 @@
         "audio",
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "A transcript preserves a speaker's words but omits the hesitation, stress or shift in tone that makes a different reply appropriate.",
+          "In on-policy distillation from text-only language models to speech language models (SLMs), a transcript-only teacher's KL objective penalises conditional mutual information between the student's reply and the…",
+          "We introduce Shared-Note On-Policy Distillation (\\snopd{}), a two-stage method."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01296",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -594,6 +1290,21 @@
         "early-exit",
         "conditional"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Mapping a convolutional neural network that exceeds the RRAM crossbar capacity normally requires replacing weights between layers, so repeated program-and-verify operations can dominate inference.",
+          "We present a reprogramming-free framework that stores one shared basis bank in a single small RRAM crossbar and digitally combines its outputs with layer-specific coefficients to realize all convolutional laye…",
+          "The results show that the proposed framework consistently restores inference accuracy to at least 96% of the variation-free quantized inference accuracy across all evaluated configurations and variation levels…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01290",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -604,6 +1315,21 @@
       "topics": [
         "moe"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Training a large model across many machines is often limited by how much those machines can talk to each other.",
+          "Low-communication methods such as DiLoCo let each worker train on its own for many steps and only then average what the workers have learned.",
+          "Mixture-of-Experts (MoE) models look like a risky fit for this: each token visits only a few experts, so workers might drift apart in which experts they use, and averaging might upset load balance and expert r…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01273",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -615,6 +1341,21 @@
         "llm",
         "audio"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Large language models (LLMs) are aligned through instruction tuning, preference optimization, and other post-training techniques intended to align their behavior with human values and safety policies.",
+          "These techniques aim to make models refuse requests for harmful content.",
+          "In this work, we introduce CulturaVerse, the first multilingual attack framework to evaluate robustness of LLM safety alignment using culturally grounded figurative transformations across Indian languages."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01116",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -626,6 +1367,21 @@
         "audio",
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Pure spoken language models are trained on discrete units from self-supervised speech encoders without text.",
+          "Syllable-scale units have recently reduced sequence lengths and bitrates of spoken language models, while showing strong syntactic modeling performance.",
+          "However, current unsupervised syllable boundaries still fall short of oracle alignments."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.01115",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -637,6 +1393,21 @@
         "moe",
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Mixture of Experts (MoE) language models route tokens to a subset of experts, but it is not yet clear whether routing follows the meaning of the text or what the model does with it.",
+          "To investigate this, we identified and tested four common functions a model can perform when working on a problem - reading, reasoning, writing, and tool use - across two domains, mathematics (math) and progra…",
+          "We ran Qwen3-30B-A3B on 400 problems under each of the four functions, generating 1,600 traces."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.00738",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -647,6 +1418,21 @@
       "topics": [
         "audio"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "We present LFM3, the third generation of Liquid Foundation Models: a family of natively multimodal models designed to run on phones, laptops, robots, and other edge devices.",
+          "The first release contains six 2B-class models built on a single pre-trained backbone: models for local agents, vision, speech, joint audio-visual understanding, and fast decisions in pipelines.",
+          "We used automated hardware-in-the-loop search to design the backbone together with three new multimodal components."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2612.00514",
+            "label": "PDF"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:27:56Z"
     },
     {
@@ -657,6 +1443,50 @@
       "topics": [
         "moe"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3–10% of them per token.",
+          "Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventually plateau.",
+          "We introduce Repr-MoE , which grounds the generator in pretrained visual knowledge, either by aligning the denoiser’s intermediate features with a frozen vision encoder or by generating in a semantic latent sp…"
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.41781v1/fig3_class_routing.png",
+            "caption": "Figure 3: A semantically strong representation lets experts specialize. PixelDiT-B/16 MoEs with N = 256…"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.41781v1/c2i_visual_main.png",
+            "caption": "Figure 7: Visual results of Repr-MoE on class-conditional generation. ImageNet 256 × 256 256{\\times}256…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.41781",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.41781",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.41781v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.41781v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/black-forest-labs/flux",
+            "label": "https://github.com/black-forest-labs/flux"
+          },
+          {
+            "url": "https://github.com/QwenLM/Qwen-Image-2.1",
+            "label": "https://github.com/QwenLM/Qwen-Image-2.1"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -669,6 +1499,50 @@
         "llm",
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Personalized federated fine-tuning of large language models calls for adaptation to heterogeneous client tasks together with reliable uncertainty estimates under limited local data.",
+          "Existing personalized federated low-rank adaptation (LoRA) methods expose only a single level of cross-client locality, average the LoRA factors A A and B B identically despite their structural asymmetry, and…",
+          "To address these limitations, we propose FLAME , a F ederated L aplace- A ligned M ixture of E xperts whose three design choices are each grounded in the geometry of the learned parameter space."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.41732v1/figres/FLAME_flowchart_HD_cropped.png",
+            "caption": "Figure 2: Overview of FLAME. Clients first perform a local warmup and upload their local LoRA factors to…"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.41732v1/figres/FLAME_METHOD_COMPARSION_FINAL.png",
+            "caption": "Figure 3: Comparison of personalized federated LoRA methods. FedAvg uses a single global adapter shared…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.41732",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.41732",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.41732v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.41732v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.41732v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:34:32Z"
     },
     {
@@ -679,6 +1553,50 @@
       "topics": [
         "loop"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Multimodal transformers usually pass every token through the same blocks the same number of times.",
+          "Mixture-of-Transformers relaxes this by giving each modality its own weights, yet all modalities still share one depth.",
+          "Combining the two, we introduce Mixture of Looped Modalities (MoLo) , a generative transformer that unties depth across modalities by reusing each modality’s core weights on its own depth grid, while joint att…"
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.41582v1/fig-cover.png",
+            "caption": "Figure 1: MoLo unties depth across modalities. (a) A dense transformer shares weights and depth. (b) MoT…"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.41582v1/fig-training-sources.png",
+            "caption": "Figure 3: Training captions are two to ten times longer than COCO’s references, so MoLo writes captions…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.41582",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.41582",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.41582v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.41582v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2410.13720",
+            "label": "https://arxiv.org/abs/2410.13720"
+          },
+          {
+            "url": "https://arxiv.org/abs/2501.03575",
+            "label": "https://arxiv.org/abs/2501.03575"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:34:32Z"
     },
     {
@@ -689,6 +1607,41 @@
       "topics": [
         "moe"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Public blockchains expose transaction graphs but hide real-world identity, leaving Virtual Asset Service Providers (VASPs) with fragmented views of anti-money-laundering (AML) risk.",
+          "Standard federated aggregation treats participants as globally interchangeable even though their expertise is address- and typology-dependent.",
+          "We introduce AEGIS , an auditable federated mixture of experts for illicit-address screening."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.41303",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.41303",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.41303v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.41303v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://doi.org/10.1109/SP.2015.14",
+            "label": "https://doi.org/10.1109/SP.2015.14"
+          },
+          {
+            "url": "https://doi.org/10.48550/arXiv.2601.17935",
+            "label": "https://doi.org/10.48550/arXiv.2601.17935"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:34:32Z"
     },
     {
@@ -700,6 +1653,46 @@
         "audio",
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Multi-audio reasoning requires large audio-language models to compare recordings presented sequentially, making input position a potential confound in evaluation.",
+          "Ideally, model judgments should depend on acoustic content rather than where a recording appears, yet serialization inevitably changes its position and surrounding context.",
+          "We study this positional sensitivity with balanced permutations that vary recording order while keeping the comparison problem and correct answer identifier fixed."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.41267v1/task_position_profiles.png",
+            "caption": "Figure 2: Accuracy at each position minus the task mean (pp). Blue is below the mean; orange is above."
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.41267",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.41267",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.41267v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.41267v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.41267v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -710,6 +1703,46 @@
       "topics": [
         "moe"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "The acoustic diversity of universal sound separation (USS) calls for models that balance capacity and computational cost.",
+          "We propose TF-MoE-USS with two complementary contributions.",
+          "Second, we introduce event-supervised mixture-level routing, which uses source-event labels to guide expert selection during training and complements acoustic routing with mixture-level semantic information."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.39830v1/routing_class_conditioned_modified.png",
+            "caption": "Figure 2: Class-conditioned shifts in expert load relative to global means on 2,048 three-source mixture…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.39830",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.39830",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.39830v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.39830v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2509.20969",
+            "label": "Link"
+          },
+          {
+            "url": "https://doi.org/10.1109/waspaa.2019.8937253",
+            "label": "Link"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -721,6 +1754,41 @@
         "loop",
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Looped Transformers offer a promising way to scale computational depth at a fixed parameter count, yet their key–value (KV) cache grows linearly with recursion depth under standard attention.",
+          "Since different recursions process the same sequence, their KV representations may encode much of the same information, alongside information specific to each recursion.",
+          "Based on these findings, we propose Token-Anchored Latent Attention (TALA) , which derives a single base latent from each token’s initial representation, shares it across all layers and recursions, and complem…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.39694",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.39694",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.39694v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.39694v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/ddshif/TALA",
+            "label": "https://github.com/ddshif/TALA"
+          },
+          {
+            "url": "https://aclanthology.org/2023.emnlp-main.298/",
+            "label": "https://aclanthology.org/2023.emnlp-main.298/"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -731,6 +1799,50 @@
       "topics": [
         "moe"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Continual segmentation is essential in dynamic clinical environments, where models must adapt to evolving imaging protocols and anatomical targets without forgetting previously learned knowledge.",
+          "In continual settings, embedding Mixture-of-Experts (MoE) modules into the Segment Anything Model (SAM) decoder enables scalable capacity expansion without fine-tuning the backbone.",
+          "To address challenges of expert allocation imbalance and catastrophic forgetting, we propose ROTE, a ROuting–TimEscale framework for continual segmentation with MoE-augmented SAM."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.39687v1/issues.png",
+            "caption": "Figure 1 : (a) SAM-based continual segmentation requires updating the SAM backbone, compromising general…"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.39687v1/methods.png",
+            "caption": "Figure 2 : (a) Expert allocation imbalance: the gate quickly concentrates routing weights on a few exper…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.39687",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.39687",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.39687v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.39687v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/PerceptionComputingLab/ROTE",
+            "label": "https://github.com/PerceptionComputingLab/ROTE"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.39687v1/__stdout.txt",
+            "label": "view the build logs"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -742,6 +1854,41 @@
         "loop",
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Looped Transformers increase the computational depth of language models by repeatedly applying shared layers.",
+          "However, standard looped Transformers rely on hidden-state updates to guide subsequent attention reads, leaving the next retrieval goal implicit.",
+          "In this paper, we introduce Moment-Tilted Attention (MoTA), which uses the same attention weights to retrieve content and write a compact target for the next loop."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.39477",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.39477",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.39477v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.39477v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2502.02737",
+            "label": "Link"
+          },
+          {
+            "url": "https://aclanthology.org/N19-1245/",
+            "label": "Link"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -752,6 +1899,46 @@
       "topics": [
         "loop"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "On devices with limited memory, models increasingly gain capability by iterating rather than by growing.",
+          "We find that a model’s intelligence per joule on a device rests on the energy, count and correctness of its iterations, and that a few iterations on the device reveal all three.",
+          "Building on these findings, we propose FirstLight 1 1 1 We will release the tooling and benchmark upon publication. , a simple procedure for deploying one looped model across many devices: it measures the mode…"
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.39471v1/hero.png",
+            "caption": "Figure 1. The same weights fill 54, 18 or 29 of a Sudoku’s 54 blank cells correctly, depending on where…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.39471",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.39471",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.39471v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.39471v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://doi.org/10.1145/3779212.3790161",
+            "label": "doi: 10.1145/3779212.3790161"
+          },
+          {
+            "url": "https://doi.org/10.18653/v1/2023.emnlp-main.98",
+            "label": "doi: 10.18653/v1/2023.emnlp-main.98"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T12:34:32Z"
     },
     {
@@ -763,6 +1950,50 @@
         "loop",
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Looped transformers iteratively refine token representations in the hidden space, providing a promising way for latent reasoning.",
+          "However, the test-time scaling of looped transformers is limited by the overthinking issue: the performance first peaks and then drops with the growth of loop iterations.",
+          "To address these issues, we propose Rectifying Latent Dynamics (RLD), an explicit regulation approach comprising three components: 1) Recurrent Depth Modulator to inject recurrence depth signal and dynamically…"
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.37814v1/intro_2.png",
+            "caption": "Figure 1 : (a) Problem Formulation: Looped transformers tend to have a large update in the first loop it…"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.37814v1/trajectories_combined.png",
+            "caption": "Figure 2 : Trajectory Visualization of Different Tasks. We plot the trace of tokens from various tasks u…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.37814",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.37814",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.37814v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.37814v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://aclanthology.org/2020.acl-main.421/",
+            "label": "Link"
+          },
+          {
+            "url": "https://doi.org/10.48550/arXiv.1607.06450",
+            "label": "Link"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -774,6 +2005,41 @@
         "loop",
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Looped language models refine predictions through repeated hidden-state updates, but serial loops make inference costly.",
+          "Can the effect of many loops be recovered with far fewer?",
+          "We propose a paradigm in which a lightweight predictor uses the first native loop’s output to estimate the final state, or the penultimate state followed by a final native loop to improve agreement with full-l…"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.37142",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.37142",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.37142v2",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.37142v2",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/Machine-learning-and-complex-systems/Towards-One-Loop-Inference-for-Looped-Language-Models",
+            "label": "GitHub repository"
+          },
+          {
+            "url": "https://arxiv.org/abs/1909.01377",
+            "label": "Link"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -785,6 +2051,50 @@
         "audio",
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "TTS-synthesized speech has become a common source of supervision for fine-tuning speech language models.",
+          "However, this kind of TTS-synthetic SFT treats TTS models only as offline teachers and provides no feedback on the student’s online generation, leaving the student’s on-policy acoustic errors such as flattened…",
+          "We propose TAPD , a TTS-guided acoustic policy distillation framework that uses a frozen controllable TTS model as a lightweight acoustic teacher for speech LLM (student) post-training."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.36091v1/method_5.png",
+            "caption": "Figure 2: Overview of TAPD. A frozen controllable TTS teacher scores cumulative speech prefixes generate…"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.36091v1/wrong_case.png",
+            "caption": "Figure 3: Token-level teacher NLL for a simulated pronunciation error, showing a localized increase arou…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.36091",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.36091",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.36091v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.36091v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.36091v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -796,6 +2106,41 @@
         "loop",
         "learning"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Looped Transformers repeatedly apply shared layers or blocks to evolving hidden representations, enabling deeper computation without a proportional increase in model size and, in some architectures, flexible i…",
+          "In this paper, we present a unified analysis of looped Transformers for language modeling and NLP along three complementary design axes: architecture, training, and inference.",
+          "Building on these findings, we propose a framework for selecting and evaluating looped Transformers under application-specific constraints and illustrate its use through two deployment scenarios."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.35712",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.35712",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.35712v2",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.35712v2",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/ngocdaobao/Awesome-Looped-Transformers",
+            "label": "https://github.com/ngocdaobao/Awesome-Looped-Transformers"
+          },
+          {
+            "url": "https://doi.org/10.18653/v1/2023.emnlp-main.298",
+            "label": "GQA: Training generalized multi-query transformer models from multi-head checkpoints"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -807,6 +2152,50 @@
         "loop",
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Recurrent-depth language models generate each token by iterating a shared block of layers until its hidden state converges.",
+          "We show that where the iteration starts is a second, independent lever.",
+          "A token’s fixed point is predictable from the state at which the previous token stopped, after a learned change of coordinates, and we introduce FlyingStart , a linear warm start that is fitted in closed form…"
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.34492v1/tokmain.png",
+            "caption": "Figure 6: FlyingStart moves each token’s exit earlier and keeps which tokens are hard. Relative distance…"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.34492v1/tokmap.png",
+            "caption": "Figure 8: FlyingStart moves each token’s exit earlier and keeps which tokens are hard. Relative distance…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.34492",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.34492",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.34492v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.34492v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.34492v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -817,6 +2206,41 @@
       "topics": [
         "loop"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops.",
+          "In this paper, we show that shallow loops can be also predictive of several future tokens and leverage this to drastically accelerate the inference of looped language models.",
+          "To that end, we present Floodgates , a simple self-speculative decoding method that appends a block of mask tokens as a suffix and learns via low-rank adaptation to draft these tokens in parallel."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.33896",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.33896",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.33896v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.33896v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/MisakiTaro0414/floodgates",
+            "label": "https://github.com/MisakiTaro0414/floodgates"
+          },
+          {
+            "url": "https://github.com/apoorvumang/prompt-lookup-decoding",
+            "label": "https://github.com/apoorvumang/prompt-lookup-decoding"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     },
     {
@@ -828,6 +2252,50 @@
         "loop",
         "llm"
       ],
+      "reading": {
+        "kind": "论文摘要摘编",
+        "points": [
+          "A looped language model repeatedly applies the same block to its hidden state",
+          "before predicting each token.",
+          "The number of passes is its recurrent depth ."
+        ],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2611.33468v1/sections/figures/motivation-reweighting.png",
+            "caption": "Figure 1: Recurrence revises predictive preference. At a fixed prefix, successive recurrent passes redis…"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.33468v1/sections/figures/framework.jpg",
+            "caption": "Figure 2: Preference write-back. (a) The frozen model generates one greedy continuation per prompt at te…"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://arxiv.org/pdf/2611.33468",
+            "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.33468",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2611.33468v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.33468v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://aclanthology.org/2023.emnlp-main.67/",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2510.04871",
+            "label": "Link"
+          }
+        ]
+      },
       "firstSeenAt": "2026-12-02T13:07:40Z"
     }
   ],
@@ -841,6 +2309,19 @@
         "llm"
       ],
       "excerpt": "DeepMind 在 12 月 1 日放出 CellGemma，一张工作站显卡就能跑。它要回答的是一件具体的事：一个细胞碰上药、免疫信号，或者一次基因改动，哪些…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "DeepMind 在 12 月 1 日放出 CellGemma，一张工作站显卡就能跑。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/NNRB91r8oSXFP9pt50pibVEic2fpj7P3BR4eel82Wo9EDdjepl9rOtsokS7x62rXVRxqwR6nmFGHZrImOHYFR8YEHLMLvIPMJv1Jicq7PY42sQ/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-03T02:25:00Z"
     },
     {
@@ -853,6 +2334,19 @@
         "learning"
       ],
       "excerpt": "编辑｜陈陈、Panda国产大模型与国产算力的协同，正在从模型适配走向生产级验证。就在昨晚，DeepSeek 正式开源 DeepInfer 在华为昇腾平台上的生产…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "就在昨晚，DeepSeek 正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码，覆盖核心算子、通信与内存管理"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/5L8bhP5dIqH557dib95oHJTZs6PfnZqs1BxGbeYpuwH1UjxCwFf710Vhq5F3L2DFQkNzjxk2dnRichXiaibGY3TiaJLJSNFmibqn4YtPvbwe9S0v0/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-03T02:25:00Z"
     },
     {
@@ -865,6 +2359,19 @@
         "learning"
       ],
       "excerpt": "本文第一作者郑轩宇为可灵 AI Kling-Keye 视频理解组 Tech Leader、多模态大模型算法专家，为 Keye-VL 系列核心贡献者，研究方向聚焦…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "本文第一作者郑轩宇为可灵 AI Kling-Keye 视频理解组 Tech Leader、多模态大模型算法专家，为 Keye-VL 系列核心贡献者，研究方向聚…"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/5L8bhP5dIqGMSwzfVAHcCUWA7DfY5lP7P3dfvEKia22vSnWtBaxor0FNOAFclJiaaId51MH9iatTA2CsYAaGpFLI52EGMNfC8v8RWaEUlSWyEM/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-03T02:25:00Z"
     },
     {
@@ -876,6 +2383,19 @@
         "moe"
       ],
       "excerpt": "Amazon 以开放权重发布 1.1 万亿参数混合专家模型 Ergo，主打企业 agent 与软件开发，即日在 Bedrock 与 Kiro 可用；OpenAI…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "Amazon 以开放权重发布 1.1 万亿参数混合专家模型 Ergo，主打企业 agent 与软件开发，即日在 Bedrock 与 Kiro 可用；OpenA…"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/UibyxhuYSuFZjjX8j2DRkJiaxbLULruc1Iw8vBOdyxhPPVQRqoAtibRNNGO80g9uCHNSlcpj9lfdSj6R1ubibCy8q7H0BkzbBTqdTe2JibucEnz8/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-03T02:25:00Z"
     },
     {
@@ -888,6 +2408,19 @@
         "learning"
       ],
       "excerpt": "作者 | 王璟尧，阿里云智能集团 / 高级技术专家 编辑 | 宇琪 审核 | Kitty 策划 | AICon 全球人工智能开发与应用大会 大模型能力的快速提升…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "作者 | 王璟尧，阿里云智能集团 / 高级技术专家 编辑 | 宇琪 审核 | Kitty 策划 | AICon 全球人工智能开发与应用大会 大模型能力的快速提…"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/lYDricib2fsm7ITMQKsJ3IORibV8bWHXicic3fabVuuzaI0JyiaGY7XiccSSEg169S3uFUAicEQzZdZNrsMsvBX7ibIXZdiazw8Fkne2fyBA2GNY9mYFc/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
@@ -899,6 +2432,19 @@
         "loop"
       ],
       "excerpt": "把同一层再跑一遍，听着像不加参数就换来的深度。LoopTitan 把这件事拆开测了。存下来的参数是 1.3B，训练 50 亿 token，优化器用 Muon。整…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "存下来的参数是 1.3B，训练 50 亿 token，优化器用 Muon。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSXpbJW1novTG4sgg2wBhMic8tjbcInMlwoj1cOuCVmbicUv9VYcLNsNnicN9QMjjmy7oeg05akVtEaqpQ8cpXic7azibiaQrSPQ8qI50/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:20:54Z"
     },
     {
@@ -911,6 +2457,19 @@
         "learning"
       ],
       "excerpt": "编辑｜Panda2026 年末，海外头部云厂商的算力资本开支已达数千亿美元量级，市场对投入产出的担忧随之升温。而一线基座模型的预训练算力成本动辄数千万乃至上亿美…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "而一线基座模型的预训练算力成本动辄数千万乃至上亿美元，让许多企业对自研望而却步。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/5L8bhP5dIqHKibHVWsszCGauOB1W4s8zFRKLT1hlKFNzJ5etRmIjeUWkvib6ib5N9tAkhpuPqxy7CBEVX3hnUVhpuSPDiadOnVjicMZbxeQTbDWQ/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
@@ -922,6 +2481,19 @@
         "llm"
       ],
       "excerpt": "今年 6 月，DeepSeek 发布了 DSpark。近期，腾讯又发布了 DSpine。投机解码（speculative decoding）的研究正在收敛：并行…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "今年 6 月，DeepSeek 发布了 DSpark。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/5L8bhP5dIqFSdeHLhnBOtibjOHDHe2WGh9EcUTticDfxfD8aIf5ibUiaSW2II4WhTHgMbBkq1Pg1u4Y0BCJSmqSBsicnMn687d2SsAyd39OBICrE/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
@@ -934,6 +2506,19 @@
         "learning"
       ],
       "excerpt": "CCAI20262026年12月5日—6日，由中国人工智能学会主办的2026中国人工智能大会（CCAI）暨全国人工智能学院院长（系主任）年会即将在成都空港国际会…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "CCAI20262026年12月5日—6日，由中国人工智能学会主办的2026中国人工智能大会（CCAI）暨全国人工智能学院院长（系主任）年会即将在成都空港国际…"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/GshX88czoMCz5Gv5tghfQD7CEzvffy9xwibh4qKAoQDW4viaWxLEddibxmu7z5yCmDvywYFbibVuncsdjuIHrStx6eKfUjhvWxhWrKO283BQSiaE/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:20:54Z"
     },
     {
@@ -946,6 +2531,19 @@
         "learning"
       ],
       "excerpt": "在大模型推理的显存账本里，最为人熟知的两项是权重和 KV Cache。线性注意力（Linear Attention）改写了后者：它把历史信息压缩进一个固定大小的…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "在大模型推理的显存账本里，最为人熟知的两项是权重和 KV Cache。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/5L8bhP5dIqElmWJgAMTCu78JkauO1nibq59BfSOFK0nzWBgZGhztzr7ulcBTniaxDbWDTdrbyic1ZTSuWwFicyLkDqWxbFdZSibYyUDPvel4zuxg/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
@@ -957,6 +2555,19 @@
         "llm"
       ],
       "excerpt": "开发者 Alexey Fateev 最近把 Qwen3-0.6B 装进了一套自己写的操作系统。系统启动后，屏幕上直接出现 asm-llm>，敲一句问题，千问就在…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "开发者 Alexey Fateev 最近把 Qwen3-0.6B 装进了一套自己写的操作系统。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/QsOstc0fpvkLF1TaPVTAbiaLUad052iaYqCnX212g68HWGx0PwdvMNrbVnFKib6O88yzLiaWNhulwLaCWJVZ7Zk68jbaXsnBjdGN8icWdzVlFUvM/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:20:54Z"
     },
     {
@@ -969,6 +2580,19 @@
         "learning"
       ],
       "excerpt": "在我们日常生活中，需要力的操作是无处不在的。比如拧螺丝、插 U 盘的时候，很多判断靠的不是眼睛，而是手上的感觉，需要通过阻力来感知螺纹的咬合状态和插头的对齐位置…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "比如拧螺丝、插 U 盘的时候，很多判断靠的不是眼睛，而是手上的感觉，需要通过阻力来感知螺纹的咬合状态和插头的对齐位置。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/5L8bhP5dIqFm0xynffvaCz2miarKZ1ckLsM3fpiaGrnwk4sU7ECDa8kpoMRibYLIRCarKabkWqe8HRlEqhHQP14mHoLIvV4vwibm1zicNMuS9vTs/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
@@ -981,6 +2605,19 @@
         "learning"
       ],
       "excerpt": "中国电信人工智能科技（北京）把星辰 4.1 预览版放到了 Hugging Face。训练用 8192 张昇腾 910C，框架是 MindSpore。总参数 28…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "中国电信人工智能科技（北京）把星辰 4.1 预览版放到了 Hugging Face。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSVVl05JFL8P4VnQlBLVXj5QBxvVfULM2P3xWeQWyjlfQFZJoLR0BL04X38KVnHbNibBCUCXuA4ICwA6cK2gCibayllib45wY3B4Po/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:20:54Z"
     },
     {
@@ -992,6 +2629,19 @@
         "llm"
       ],
       "excerpt": "整理 | 傅宇琪、飞野编辑｜四月英伟达暂停向东南亚四国出货服务器，戴尔、超微电脑已通知买家；DeepSeek 新增增值电信业务；OpenAI 反诉苹果窃密硬件，…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "整理 | 傅宇琪、飞野编辑｜四月英伟达暂停向东南亚四国出货服务器，戴尔、超微电脑已通知买家；DeepSeek 新增增值电信业务；OpenAI 反诉苹果窃密硬件…"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/lYDricib2fsm6ywtNpR6LLFGySoRQV0IZwuGmToAEVUwxBdthBwdvltKib33hKLuDUHFKRvCI4oumSsF7o0qibfzpicmFQHZKvPdWQQLH9TmQ1qY/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
@@ -1004,6 +2654,19 @@
         "learning"
       ],
       "excerpt": "作者 | 于曦 原生 4K 生图落地桌面，统一内存正在成为这类图像大模型适配本地运行的优选底座。MiniMax H3-Image 开源后热度走高，优势十分突出：…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "作者 | 于曦 原生 4K 生图落地桌面，统一内存正在成为这类图像大模型适配本地运行的优选底座。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/lYDricib2fsm7mzeT9a0iboC3aFuTkKTky1bmzWnG7lVpHdMy6gRPMeKOTwCjyTRGXK8ZVib0eXnWojOZcNp4uTFdqAicRibqs2tx7hjTJicNLK150/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
@@ -1028,6 +2691,19 @@
         "learning"
       ],
       "excerpt": "CCAI20262026年12月5日—6日，由中国人工智能学会主办的2026中国人工智能大会（CCAI）暨全国人工智能学院院长（系主任）年会即将在成都空港国际会…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "CCAI20262026年12月5日—6日，由中国人工智能学会主办的2026中国人工智能大会（CCAI）暨全国人工智能学院院长（系主任）年会即将在成都空港国际…"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/GshX88czoMDnUyMd27IoBQgxicF1TaWTibBFUuVdVGskrtcV77MCGDlf1jrygBmqB8jB6sDuyLJsXWVbqCYF85y1x2O8O0mPO2UwyKkrTCe50/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:20:54Z"
     },
     {
@@ -1039,6 +2715,19 @@
         "moe"
       ],
       "excerpt": "11 月 26 日，今天值得关注的项目覆盖模型推理、电商理解、多模态检索和视觉生成：Lucebox 为循环式 MoE 模型提供优化量化版本，腾讯开放面向电商与证…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "11 月 26 日，今天值得关注的项目覆盖模型推理、电商理解、多模态检索和视觉生成：Lucebox 为循环式 MoE 模型提供优化量化版本，腾讯开放面向电商与…"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/UibyxhuYSuFbxic0ibaJCaHAwqCjZs4kB2CfhPONyxn9BnbvSicPjk9HBuZawq3qqNfibTAmFN3z1Gg78pshJOJ5EPfVsf6dys3E3icz5rkQC4M00/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:20:54Z"
     },
     {
@@ -1051,6 +2740,19 @@
         "learning"
       ],
       "excerpt": "Yandex 把 AliceAI-Foundation-80B-A3B-Base 放上了 Hugging Face，Apache 2.0，从头训，而不是从某个开…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "Yandex 把 AliceAI-Foundation-80B-A3B-Base 放上了 Hugging Face，Apache 2.0，从头训，而不是从某个…"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/NNRB91r8oSXcd1Y7O1dD4ZJ3ADSKf7h028VKWPAPaATx6Gia5J31a505mREkqoZlYxialKv4aQ8jV5TarU41RrPmBVMaypzG5h2t7dJ9ECx9I/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
       "firstSeenAt": "2026-12-02T13:20:54Z"
     }
   ]

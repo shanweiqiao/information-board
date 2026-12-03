@@ -2,9 +2,11 @@
 import config from '../../../data/reader-sources.json';
 import snapshot from '../../../data/reader.json';
 import topicPatterns from '../../../data/reader-topics.json';
+import ReadingDetails from './ReadingDetails.astro';
 
-type SocialEntry = { source: string; url: string; title: string; publishedAt: string; firstSeenAt: string; topics: string[]; excerpt: string };
-type Paper = { url: string; title: string; source: string; publishedAt: string; firstSeenAt: string; topics: string[] };
+type Reading = NonNullable<import('astro/types').ComponentProps<typeof ReadingDetails>['reading']>;
+type Paper = { url: string; title: string; source: string; publishedAt: string; firstSeenAt: string; topics: string[]; reading?: Reading };
+type SocialEntry = Paper & { excerpt: string };
 const sources = config.stream;
 const sourceById = new Map(sources.map((source) => [source.id, source]));
 const checks: Record<string, { checkedAt: string }> = snapshot.checks;
@@ -26,6 +28,12 @@ const socialSources = new Map(config.social.map((source) => [source.id, source])
 const social = ((snapshot.social ?? []) as SocialEntry[]).filter((item) =>
   socialSources.has(item.source) && Date.parse(item.firstSeenAt) > cutoff);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+function paperReading(item: Paper): Reading {
+  return item.reading ?? {
+    kind: '论文摘要摘编', points: [], images: [],
+    links: [{ url: item.url.replace('/abs/', '/pdf/'), label: 'PDF' }],
+  };
+}
 ---
 
 <main class="reader" data-reader>
@@ -33,7 +41,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <div class="archive-header-main"><h1 class="archive-title">阅读与订阅</h1></div>
     <div class="archive-copy">
       <p class="archive-subtitle">公众号、小红书与最新 arXiv 论文。</p>
-      <p class="archive-note"><a href="#reader-papers-heading">跳到最新论文</a></p>
+      <p class="archive-note"><a href="#reader-papers-heading">跳到最新论文</a> · <a href={`${base}/model-access/#codex`}>Codex 摘要授权</a></p>
     </div>
   </header>
 
@@ -41,7 +49,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <div class="section-heading">
       <div>
         <h2 id="reader-social-heading">公众号与小红书</h2>
-        <p>按关注的研究主题收录。展开标题读短摘，每条自首次收录起保留 7 天。</p>
+        <p>按关注的研究主题收录。展开条目可看要点、配图和相关链接，每条自首次收录起保留 7 天。</p>
       </div>
     </div>
     <div class="filters" data-social-filters role="group" aria-label="文章平台" hidden>
@@ -58,11 +66,10 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
             <span>{source.name}</span>
             {source.platform === 'wechat' && <span>微信公众号</span>}
           </div>
-          <details class="article-details">
-            <summary class="update-title">{item.title}</summary>
-            {item.excerpt && <p>{item.excerpt}</p>}
-            <a href={item.url}>查看原文</a>
-          </details>
+          <ReadingDetails title={item.title} url={item.url} label={item.title} reading={item.reading ?? (item.excerpt
+            ? { kind: '公开索引摘编', points: [item.excerpt], images: [], links: [] }
+            : undefined)} />
+          <a class="original-link" href={item.url}>查看原文</a>
           <div class="update-tags" aria-label="主题">
             {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
           </div>
@@ -109,17 +116,19 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
             <span>arXiv · {source.subject}</span>
           </div>
           <a class="update-title" href={item.url}>{item.title}</a>
+          <ReadingDetails title={item.title} url={item.url} reading={paperReading(item)} />
           <div class="update-tags" aria-label="主题">
             {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
           </div>
         </li>;
       })}
     </ul>
+    <template data-paper-summary-template><ReadingDetails /></template>
     <p class="muted" data-no-updates role="status" hidden={papers.length > 0}>近一周没有同时符合所选词条的论文。</p>
     <button class="more" type="button" data-more hidden>加载更多</button>
     <details class="source-notes">
       <summary>来源与收录方式</summary>
-      <p>日常收录来自 arXiv 学科列表和 RSS。自定义词条即时查询 arXiv 向 DataCite 登记的论文标题和摘要，按 DOI 登记日期取近 7 天。点击标题可打开 arXiv 原文。自定义词条保存在当前浏览器。</p>
+      <p>日常收录来自 arXiv 学科列表和 RSS。自定义词条即时查询 arXiv 向 DataCite 登记的论文标题和摘要，按 DOI 登记日期取近 7 天。点击标题可打开 arXiv 原文，点「查看摘要」可展开要点。自定义词条保存在当前浏览器。</p>
       <ul>
         {sources.map((source) => <li><a href={source.url}>{source.name}</a><span>{source.subject}</span></li>)}
       </ul>
@@ -127,7 +136,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   </section>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=3`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=4`}></script>
 
 <style>
   .reader {
@@ -203,9 +212,49 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   .update-meta time { min-width: 3.6rem; font-variant-numeric: tabular-nums; }
   .update-title { display: inline-block; margin: .2rem 0; font-weight: 600; line-height: 1.5; }
   .update-tags span { color: var(--paper-accent); }
-  .article-details summary { display: list-item; cursor: pointer; }
-  .article-details p { margin: .25rem 0; color: var(--paper-ink-soft); line-height: 1.6; }
-  .article-details a { display: inline-block; margin-block-end: .35rem; color: var(--paper-accent); }
+  .reader :global(.article-details > summary) { cursor: pointer; font-size: .88rem; color: var(--paper-accent); }
+  .reader [data-social-item] :global(.article-details > summary) {
+    margin: .2rem 0; color: var(--paper-ink); font-size: 1rem; font-weight: 600;
+  }
+  .original-link { display: inline-block; color: var(--paper-accent) !important; font-size: .8rem; margin-block: .2rem; }
+  .reader :global(.article-body) {
+    border-inline-start: 2px solid var(--paper-line);
+    padding: .2rem .8rem .4rem;
+    margin-block: .45rem;
+  }
+  .reader :global(.article-origin) { margin: .15rem 0 .4rem; color: var(--paper-ink-soft); font-size: .8rem; }
+  .reader :global(.article-points) { padding-inline-start: 1.1rem; margin: .3rem 0; font-size: .9rem; line-height: 1.6; }
+  .reader :global(.article-points li) { padding-block: .15rem; border: 0; }
+  .reader :global(.article-images) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: .65rem;
+    margin-block: .7rem;
+  }
+  .reader :global(.article-images figure) { margin: 0; }
+  .reader :global(.article-images img) {
+    display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain;
+    border: 1px solid var(--paper-line); border-radius: .35rem; background: var(--paper-control);
+  }
+  .reader :global(.article-images figcaption) { font-size: .77rem; color: var(--paper-ink-soft); margin-top: .2rem; }
+  .reader :global(.article-links), .reader :global(.article-actions) {
+    display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .65rem; margin-block: .45rem; font-size: .8rem;
+  }
+  .reader :global(.article-links a) { color: var(--paper-accent); text-decoration: underline; }
+  .reader :global(.article-actions button), .reader :global(.article-actions label) {
+    border: 1px solid var(--paper-line);
+    border-radius: .35rem;
+    padding: .2rem .45rem;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    cursor: pointer;
+    font: inherit;
+  }
+  .reader :global(.article-actions label) { position: relative; }
+  .reader :global(.article-actions input) { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
+  .reader :global(.article-actions label:focus-within) { outline: 2px solid var(--paper-accent); }
+  .reader :global(.article-actions button:disabled) { display: none; }
+  .reader :global(.article-codex) { font-size: .9rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
   #reader-social-heading, #reader-papers-heading { scroll-margin-top: 5rem; }
   .more { margin-top: .9rem; }
   .source-notes { margin-block-start: 1.3rem; color: var(--paper-ink-soft); font-size: .8rem; }

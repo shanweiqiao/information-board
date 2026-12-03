@@ -1,0 +1,60 @@
+{
+  "openrouter": {
+    "localDay": "2026-12-02",
+    "checkedAt": "2026-12-03T03:41:24Z",
+    "models": [
+      {
+        "id": "baidu/ernie-5.5-flash-preview:free",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:free",
+        "name": "Google: Gemma 4 26B A4B  (free)"
+      },
+      {
+        "id": "google/gemma-4-31b-it:free",
+        "name": "Google: Gemma 4 31B (free)"
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free",
+        "name": "LiquidAI: LFM3-1.7B (free)"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "name": "NVIDIA: Nemotron 3 Nano Omni (free)"
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "NVIDIA: Nemotron 3 Ultra (free)"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "name": "NVIDIA: Nemotron 3.5 Lightning (free)"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)"
+      },
+      {
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free)"
+      },
+      {
+        "id": "scaledown/toolcall:free",
+        "name": "ScaleDown: Toolcall (free)"
+      }
+    ]
+  },
+  "gemini": {
+    "localDay": "2026-12-02",
+    "checkedAt": "2026-12-03T03:41:24Z"
+  },
+  "groq": {
+    "localDay": "2026-12-02",
+    "checkedAt": "2026-12-03T03:41:24Z"
+  },
+  "cloudflare": {
+    "localDay": "2026-12-02",
+    "checkedAt": "2026-12-03T03:41:24Z"
+  }
+}

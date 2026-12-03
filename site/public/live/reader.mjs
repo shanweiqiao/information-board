@@ -1,4 +1,5 @@
-import { initPaperSearch } from './papers.mjs';
+import { initPaperSearch } from './papers.mjs?v=4';
+import { initArticleDetails } from './article-details.mjs';
 
 const week = 7 * 24 * 60 * 60 * 1000;
 const pageSize = 20;
@@ -58,6 +59,7 @@ function initReader() {
   const root = document.querySelector('[data-reader]');
   if (!root || initialized.has(root)) return;
   initialized.add(root);
+  initArticleDetails(root);
   const paperList = root.querySelector('[data-paper-list]');
   const socialList = root.querySelector('[data-social-list]');
   const papers = paperList?.matches('[data-topic-patterns]') ? initPaperSearch(paperList) : null;

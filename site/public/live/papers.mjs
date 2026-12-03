@@ -1,3 +1,5 @@
+import { setReadingPoints } from './article-details.mjs';
+
 const WEEK = 7 * 24 * 60 * 60 * 1000;
 const STORAGE_KEY = 'information-board:paper-filters:v1';
 const PAGE_SIZE = 20;
@@ -60,14 +62,20 @@ async function findPapers(terms, patterns, signal) {
     const abstract = (attributes.descriptions ?? []).filter((d) => d.descriptionType === 'Abstract')
       .map((d) => textOnly(d.description)).join(' ');
     papers.push({
-      url: `https://arxiv.org/abs/${id}`, title, date, expires: date + WEEK,
+      url: `https://arxiv.org/abs/${id}`, title, abstract, date, expires: date + WEEK,
       text: fold(`${title} ${abstract}`), topics: paperTopics(title, abstract, patterns),
     });
   }
   return { papers, limited: result.meta?.total > LOOKUP_LIMIT };
 }
 
-function createPaperElement(paper, labels) {
+function applyAbstract(details, abstract) {
+  if (!abstract || !details.querySelector('[data-reading-points]').hidden) return;
+  const sentences = abstract.trim().replace(/\s+/g, ' ').split(/(?<=[.!?])\s+(?=[A-Z0-9])/).slice(0, 3);
+  setReadingPoints(details, sentences.map((text) => text.length > 210 ? `${text.slice(0, 209)}…` : text), '论文摘要摘编 · arXiv DOI');
+}
+
+function createPaperElement(paper, labels, template) {
   const row = document.createElement('li');
   row.dataset.update = '';
   row.dataset.topics = [...paper.topics].join(' ');
@@ -93,12 +101,17 @@ function createPaperElement(paper, labels) {
     label.textContent = labels.get(key);
     tags.append(label);
   }
-  row.append(metadata, title, tags);
+  const details = template.content.firstElementChild.cloneNode(true);
+  details.dataset.articleUrl = paper.url;
+  details.dataset.articleTitle = paper.title;
+  applyAbstract(details, paper.abstract);
+  row.append(metadata, title, details, tags);
   return row;
 }
 
 export function initPaperSearch(section) {
   const list = section.querySelector('[data-paper-results]');
+  const summaryTemplate = section.querySelector('[data-paper-summary-template]');
   const filters = section.querySelector('[data-topic-filters]');
   const chips = section.querySelector('[data-custom-topics]');
   const form = section.querySelector('[data-paper-search]');
@@ -179,7 +192,8 @@ export function initPaperSearch(section) {
       const includesAll = [...selected].every((key) => terms.has(key)
         ? (lookedUp ?? paper).text.includes(key.slice('custom:'.length))
         : paper.topics.has(key));
-      paper.row ??= createPaperElement(paper, labels);
+      paper.row ??= createPaperElement(paper, labels, summaryTemplate);
+      if (lookedUp) applyAbstract(paper.row.querySelector('[data-article-details]'), lookedUp.abstract);
       paper.row.hidden = !(paper.expires > now && includesAll && matches++ < limit);
       rows.push(paper.row);
     }
