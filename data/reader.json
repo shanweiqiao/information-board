@@ -165,44 +165,44 @@
       "checkedAt": "2026-12-03T03:46:51Z"
     },
     "jay-alammar": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T05:04:50Z"
     },
     "quanta": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T05:04:50Z"
     },
     "one-universe": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T05:04:50Z"
     },
     "hylee": {
       "localDay": "2026-12-03",
       "checkedAt": "2026-12-03T03:46:51Z"
     },
     "stronger-by-science": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T05:04:50Z"
     },
     "meal-prep-manual": {
       "localDay": "2026-12-02",
       "checkedAt": "2026-12-03T03:46:51Z"
     },
     "arxiv-cl": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T05:04:50Z"
     },
     "arxiv-lg": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T05:04:50Z"
     },
     "arxiv-sd": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T05:04:50Z"
     },
     "arxiv-as": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T05:04:50Z"
     },
     "wechat-frontier": {
       "localDay": "2026-12-03",
@@ -609,8 +609,8 @@
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
-          "Even when every supporting passage is in context, language models sometimes leave multi-hop questions unanswered, claiming information is missing, listing steps they never carry out, or staying vague.We call t…",
-          "We investigate SER in Llama-3.1-8B-Instruct on MUSIQUE through its internal state before it answers.",
+          "Even when every supporting passage is in context, language models sometimes leave multi-hop questions unanswered, claiming information is missing, listing steps they never carry out, or staying vague.",
+          "We call this behavior soft evasive refusal (SER).",
           "We find that SER is visible before the model writes, as this direction predicts SER on new questions and steering along it raises SER far more than a random direction of the same size."
         ],
         "images": [],
@@ -618,6 +618,26 @@
           {
             "url": "https://arxiv.org/pdf/2612.02348",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02348",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02348v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02348v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/jiujiubuhejiu/Evasive-refusal",
+            "label": "https://github.com/jiujiubuhejiu/Evasive-refusal"
+          },
+          {
+            "url": "https://aclanthology.org/2024.emnlp-main.781/",
+            "label": "Link"
           }
         ]
       },
@@ -643,6 +663,26 @@
           {
             "url": "https://arxiv.org/pdf/2612.02346",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02346",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02346v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02346v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2110.04383",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2209.15571",
+            "label": "Link"
           }
         ]
       },
@@ -659,15 +699,44 @@
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
-          "Distances are the raw material of nearest-neighbour search, clustering, kernel methods and graph-based learning, yet the Euclidean distance between two data points can be badly misleading when the data lie on…",
-          "The object that tells us how to measure lengths and angles \\emph{locally}, at each sample, is the Riemannian metric tensor.",
-          "We present Geodesic Tensor Diffusion (GTD), a simple and scalable algorithm that estimates this tensor at every point of a dataset."
+          "Distances are the raw material of nearest-neighbour search, clustering, kernel methods",
+          "and graph-based learning, yet the Euclidean distance between two data points can be badly",
+          "We present Geodesic Diffusion Tensor (GDT), a simple and scalable algorithm that estimates this tensor at every point of a dataset."
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.02345v2/fig_motivation.png",
+            "caption": "Figure 1: Why we need local rulers. (a) On the Swiss roll, two points on adjacent layers are close in ℝ…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02345v2/fig_pipeline.png",
+            "caption": "Figure 3: GDT on a folded spiral with strongly non-uniform density ( n = 9000 n=9000 , k = 15 k=15 , ban…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.02345",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02345",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02345v2",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02345v2",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/alexandrelevada/GDTML",
+            "label": "https://github.com/alexandrelevada/GDTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2606.06329",
+            "label": "Link"
           }
         ]
       },
@@ -686,13 +755,33 @@
         "points": [
           "Pre-inference defenses provide a lightweight and model-agnostic approach to mitigating prompt injection attacks in Large Language Model (LLM) applications.",
           "However, their practical reliability depends not only on detecting adversarial inputs, but also on preserving legitimate requests across heterogeneous data distributions.",
-          "This paper investigates this challenge through AETHON, a deterministic pre-inference middleware combining rule-based detection with a calibrated TF-IDF/logistic-regression classifier."
+          "This paper investigates this challenge through AETHON , a deterministic pre-inference middleware combining rule-based detection with a calibrated TF–IDF/logistic-regression classifier."
         ],
         "images": [],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.02318",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02318",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02318v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02318v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/leobrusc/aethon_repo",
+            "label": "https://github.com/leobrusc/aethon_repo"
+          },
+          {
+            "url": "https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M",
+            "label": "https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M"
           }
         ]
       },
@@ -718,6 +807,26 @@
           {
             "url": "https://arxiv.org/pdf/2612.02304",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02304",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02304v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02304v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02304v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
           }
         ]
       },
@@ -735,7 +844,7 @@
         "kind": "论文摘要摘编",
         "points": [
           "Large Language Models (LLMs) have recently been shown to be excellent generators of tabular synthetic data for small training datasets through in-context learning.",
-          "We propose the String Likelihood Ratio Attack (String-LRA), a no-box MIA that targets string memorization and perturbation in LLM-generated tabular data.",
+          "We propose the String Likelihood Ratio Attack ( String-LRA ), a no-box MIA that targets string memorization and perturbation in LLM-generated tabular data.",
           "In ablations, we find that String-LRA is insensitive to hyperparameters, needs only a small reference sample to achieve most of its advantage and runs in about a second of CPU time, is model agnostic, and, at…"
         ],
         "images": [],
@@ -743,6 +852,26 @@
           {
             "url": "https://arxiv.org/pdf/2612.02259",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02259",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02259v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02259v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://doi.org/XXXXXXX.XXXXXXX",
+            "label": "XXXXXXX.XXXXXXX"
+          },
+          {
+            "url": "https://arxiv.org/abs/2507.17066",
+            "label": "https://arxiv.org/abs/2507.17066"
           }
         ]
       },
@@ -761,13 +890,33 @@
         "points": [
           "User simulators for training and evaluating LLM-based conversational agents must perform well off-policy (i.e., when facing novel agents).",
           "Recent work has argued that explicitly modeling user latent state can improve simulator fidelity and off-policy robustness, but treating that state as a latent variable in LLM-based user simulation faces chall…",
-          "Consequently, latent-state simulation has generally been approached heuristically."
+          "unidentifiability given observational data."
         ],
         "images": [],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.02238",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02238",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02238v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02238v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://aclanthology.org/2025.emnlp-main.1786/",
+            "label": "Link"
+          },
+          {
+            "url": "https://aclanthology.org/2023.emnlp-main.621/",
+            "label": "Link"
           }
         ]
       },
@@ -788,11 +937,40 @@
           "We present Lattice, a family of tabular foundation models designed as the predictive core of general-purpose predictive systems.",
           "For broader applications, we introduce the Predictive Harness, which maps domain-specific problems to a unified context-query prediction interface and converts predictions into application-specific outputs or…"
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.02229v1/framework-fig2-context-ellipsis.png",
+            "caption": "Figure 2: From tabular foundation models to general-purpose predictive systems. The left panel illustrat…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02229v1/figure4-synthetic-prior-unboxed.png",
+            "caption": "Figure 4: Overview of the Graph-SCM synthetic prior for pretraining. Each synthetic task samples dataset…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.02229",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02229",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02229v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02229v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/hachure-ai/Lattice",
+            "label": "GitHub"
+          },
+          {
+            "url": "https://huggingface.co/hachure-ai/Lattice",
+            "label": "Hugging Face"
           }
         ]
       },
@@ -811,13 +989,42 @@
         "points": [
           "Separable physics-informed neural networks (SPINNs) represent a PDE solution as a low-rank sum of products of one-dimensional networks.",
           "Standard SPINNs minimize pointwise residuals, differentiating each network to the full order of the equation.",
-          "Here we introduce an ultra-weak formulation for $d$-dimensional SPINNs."
+          "Here we introduce an ultra-weak formulation for d d -dimensional SPINNs."
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.02184v1/figures/fig1_theory_2panel.png",
+            "caption": "Figure 1: Checks of the two collocation failure mechanisms. (a) Normalized spectral energy of a two-hidd…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02184v1/figures/fig2_all8_benchmarks.png",
+            "caption": "Figure 2: Relative L 2 L^{2} errors across all eight problems (mean ± \\pm std over three initializations…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.02184",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02184",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02184v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02184v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/brunopjacob/ultra-weak-spinn",
+            "label": "https://github.com/brunopjacob/ultra-weak-spinn"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02184v1/__stdout.txt",
+            "label": "view the build logs"
           }
         ]
       },
@@ -843,6 +1050,26 @@
           {
             "url": "https://arxiv.org/pdf/2612.02147",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02147",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02147v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02147v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/ligerlac/torchlogix",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02147v1/__stdout.txt",
+            "label": "view the build logs"
           }
         ]
       },
@@ -860,15 +1087,35 @@
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
-          "Reinforcement learning for large language models draws its rollouts from an inference engine that runs older weights at lower precision than the trainer, so every update is off-policy.",
-          "Existing corrections each repair one failure and expose another: truncated importance sampling slows learning under quantized rollouts, score centering over-sharpens the policy late in training, and trust regi…",
-          "We show that these failures are the uncontrolled terms of a single bias decomposition, and that the mismatch behind them has two kinds that call for different tools: a lag, which a weight refresh removes, and…"
+          "Reinforcement learning for large language models draws its rollouts from an inference engine that runs older weights",
+          "at lower precision than the trainer, so every update is off-policy.",
+          "We show that these failures are"
         ],
         "images": [],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.02058",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02058",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.02058v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02058v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02058v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
           }
         ]
       },
@@ -2138,161 +2385,6 @@
           {
             "url": "https://doi.org/10.18653/v1/2023.emnlp-main.298",
             "label": "GQA: Training generalized multi-query transformer models from multi-head checkpoints"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-02T13:07:40Z"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34492",
-      "title": "FlyingStart: Learned Cross-Token Warm Starts for Fixed-Point Decoding in Recurrent-Depth Language Models",
-      "source": "arxiv-cl",
-      "publishedAt": "2026-11-26T05:00:00Z",
-      "topics": [
-        "loop",
-        "llm"
-      ],
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "Recurrent-depth language models generate each token by iterating a shared block of layers until its hidden state converges.",
-          "We show that where the iteration starts is a second, independent lever.",
-          "A token’s fixed point is predictable from the state at which the previous token stopped, after a learned change of coordinates, and we introduce FlyingStart , a linear warm start that is fitted in closed form…"
-        ],
-        "images": [
-          {
-            "url": "https://arxiv.org/html/2611.34492v1/tokmain.png",
-            "caption": "Figure 6: FlyingStart moves each token’s exit earlier and keeps which tokens are hard. Relative distance…"
-          },
-          {
-            "url": "https://arxiv.org/html/2611.34492v1/tokmap.png",
-            "caption": "Figure 8: FlyingStart moves each token’s exit earlier and keeps which tokens are hard. Relative distance…"
-          }
-        ],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2611.34492",
-            "label": "PDF"
-          },
-          {
-            "url": "https://arxiv.org/html/2611.34492",
-            "label": "arXiv HTML"
-          },
-          {
-            "url": "https://arxiv.org/abs/2611.34492v1",
-            "label": "Back to Abstract"
-          },
-          {
-            "url": "https://arxiv.org/pdf/2611.34492v1",
-            "label": "Download PDF"
-          },
-          {
-            "url": "https://arxiv.org/html/2611.34492v1/__stdout.txt",
-            "label": "view the build logs"
-          },
-          {
-            "url": "https://github.com/arXiv/html_feedback/issues",
-            "label": "the following issues"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-02T13:07:40Z"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.33896",
-      "title": "Looped Models are Fast Multi-Token Predictors",
-      "source": "arxiv-cl",
-      "publishedAt": "2026-11-26T05:00:00Z",
-      "topics": [
-        "loop"
-      ],
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops.",
-          "In this paper, we show that shallow loops can be also predictive of several future tokens and leverage this to drastically accelerate the inference of looped language models.",
-          "To that end, we present Floodgates , a simple self-speculative decoding method that appends a block of mask tokens as a suffix and learns via low-rank adaptation to draft these tokens in parallel."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2611.33896",
-            "label": "PDF"
-          },
-          {
-            "url": "https://arxiv.org/html/2611.33896",
-            "label": "arXiv HTML"
-          },
-          {
-            "url": "https://arxiv.org/abs/2611.33896v1",
-            "label": "Back to Abstract"
-          },
-          {
-            "url": "https://arxiv.org/pdf/2611.33896v1",
-            "label": "Download PDF"
-          },
-          {
-            "url": "https://github.com/MisakiTaro0414/floodgates",
-            "label": "https://github.com/MisakiTaro0414/floodgates"
-          },
-          {
-            "url": "https://github.com/apoorvumang/prompt-lookup-decoding",
-            "label": "https://github.com/apoorvumang/prompt-lookup-decoding"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-02T13:07:40Z"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.33468",
-      "title": "Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models",
-      "source": "arxiv-cl",
-      "publishedAt": "2026-11-26T05:00:00Z",
-      "topics": [
-        "loop",
-        "llm"
-      ],
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "A looped language model repeatedly applies the same block to its hidden state",
-          "before predicting each token.",
-          "The number of passes is its recurrent depth ."
-        ],
-        "images": [
-          {
-            "url": "https://arxiv.org/html/2611.33468v1/sections/figures/motivation-reweighting.png",
-            "caption": "Figure 1: Recurrence revises predictive preference. At a fixed prefix, successive recurrent passes redis…"
-          },
-          {
-            "url": "https://arxiv.org/html/2611.33468v1/sections/figures/framework.jpg",
-            "caption": "Figure 2: Preference write-back. (a) The frozen model generates one greedy continuation per prompt at te…"
-          }
-        ],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2611.33468",
-            "label": "PDF"
-          },
-          {
-            "url": "https://arxiv.org/html/2611.33468",
-            "label": "arXiv HTML"
-          },
-          {
-            "url": "https://arxiv.org/abs/2611.33468v1",
-            "label": "Back to Abstract"
-          },
-          {
-            "url": "https://arxiv.org/pdf/2611.33468v1",
-            "label": "Download PDF"
-          },
-          {
-            "url": "https://aclanthology.org/2023.emnlp-main.67/",
-            "label": "Link"
-          },
-          {
-            "url": "https://arxiv.org/abs/2510.04871",
-            "label": "Link"
           }
         ]
       },
