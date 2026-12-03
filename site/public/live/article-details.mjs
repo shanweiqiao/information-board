@@ -1,4 +1,15 @@
 const MAX_RESULT_BYTES = 16_384;
+const OPEN_ARTICLE = '[data-article-details][open]';
+
+function loadImages(panel) {
+  for (const picture of panel.querySelectorAll('img[data-reading-image]:not([src])')) {
+    picture.addEventListener('error', () => {
+      picture.hidden = true;
+      picture.nextElementSibling.hidden = false;
+    }, { once: true });
+    picture.src = picture.dataset.readingImage;
+  }
+}
 
 export function setReadingPoints(panel, points, origin) {
   if (!points.length) return;
@@ -15,16 +26,9 @@ export function setReadingPoints(panel, points, origin) {
 
 export function initArticleDetails(root) {
   root.addEventListener('toggle', (event) => {
-    const panel = event.target;
-    if (!panel.matches('[data-article-details][open]')) return;
-    for (const picture of panel.querySelectorAll('img[data-reading-image]:not([src])')) {
-      picture.addEventListener('error', () => {
-        picture.hidden = true;
-        picture.nextElementSibling.hidden = false;
-      }, { once: true });
-      picture.src = picture.dataset.readingImage;
-    }
+    if (event.target.matches(OPEN_ARTICLE)) loadImages(event.target);
   }, true);
+  root.querySelectorAll(OPEN_ARTICLE).forEach(loadImages);
   root.addEventListener('click', (event) => {
     const button = event.target.closest('[data-codex-export]');
     if (!button) return;
@@ -70,4 +74,5 @@ export function initArticleDetails(root) {
       status.textContent = '无法导入。请选择为这篇文章生成的 Codex 摘要文件。';
     }
   });
+  root.dataset.readerReady = '';
 }

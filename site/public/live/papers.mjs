@@ -1,4 +1,4 @@
-import { setReadingPoints } from './article-details.mjs';
+import { setReadingPoints } from './article-details.mjs?v=5';
 
 const WEEK = 7 * 24 * 60 * 60 * 1000;
 const STORAGE_KEY = 'information-board:paper-filters:v1';

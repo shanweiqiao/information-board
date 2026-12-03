@@ -136,7 +136,7 @@ function paperReading(item: Paper): Reading {
   </section>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=4`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=5`}></script>
 
 <style>
   .reader {
@@ -254,6 +254,7 @@ function paperReading(item: Paper): Reading {
   .reader :global(.article-actions input) { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
   .reader :global(.article-actions label:focus-within) { outline: 2px solid var(--paper-accent); }
   .reader :global(.article-actions button:disabled) { display: none; }
+  .reader:not([data-reader-ready]) :global(.article-actions) { display: none; }
   .reader :global(.article-codex) { font-size: .9rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
   #reader-social-heading, #reader-papers-heading { scroll-margin-top: 5rem; }
   .more { margin-top: .9rem; }
