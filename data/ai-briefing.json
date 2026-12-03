@@ -4,7 +4,8 @@
     "effectiveOn": "2026-11-12",
     "mainlandSupported": false,
     "changedAt": "2026-12-03T07:32:40+00:00",
-    "checkedAt": "2026-12-03T07:34:26+00:00"
+    "checkedAt": "2026-12-03T07:38:01+00:00",
+    "localDay": "2026-12-02"
   },
   "benchmarks": {
     "url": "https://livebench.ai/",
@@ -88,6 +89,7 @@
       }
     ],
     "changedAt": "2026-12-03T07:34:26+00:00",
-    "checkedAt": "2026-12-03T07:34:26+00:00"
+    "checkedAt": "2026-12-03T07:38:01+00:00",
+    "localDay": "2026-12-03"
   }
 }
