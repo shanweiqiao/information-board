@@ -11,32 +11,44 @@ const { home, profile, site } = await getSiteConfig();
 const publications = [
   {
     title: 'SPRI: SVD-Partitioned Residual Initialization for Data-Constrained MoE Upcycling in Speech-to-Text Translation',
-    venue: 'EMNLP 2026 · 第一作者',
+    venue: 'EMNLP',
+    year: '2026',
+    role: '第一作者',
     url: 'https://aclanthology.org/2026.emnlp-main.2047/',
   },
   {
     title: 'When Scaling Fails: Mitigating Audio Perception Decay of LALMs via Multi-Step Perception-Aware Reasoning',
-    venue: 'EMNLP 2026 · 合作',
+    venue: 'EMNLP',
+    year: '2026',
+    role: '合作',
     url: 'https://aclanthology.org/2026.emnlp-main.495/',
   },
   {
     title: 'Enhancing Speech Large Language Models with Prompt-Aware Mixture of Audio Encoders',
-    venue: 'EMNLP 2025 · 第一作者',
+    venue: 'EMNLP',
+    year: '2025',
+    role: '第一作者',
     url: 'https://aclanthology.org/2025.emnlp-main.974/',
   },
   {
     title: 'Optimizing Speech Multi-View Feature Fusion through Conditional Computation',
-    venue: 'ICASSP 2025 · 第一作者',
+    venue: 'ICASSP',
+    year: '2025',
+    role: '第一作者',
     url: 'https://doi.org/10.1109/ICASSP49660.2025.10890091',
   },
   {
     title: 'Early Exit Is a Natural Capability in Transformer-based Models',
-    venue: 'arXiv 2024 · 第一作者',
+    venue: 'arXiv',
+    year: '2024',
+    role: '第一作者',
     url: 'https://arxiv.org/abs/2412.01455',
   },
   {
     title: 'PartialFormer: Modeling Part Instead of Whole for Machine Translation',
-    venue: 'Findings of ACL 2024 · 合作',
+    venue: 'Findings of ACL',
+    year: '2024',
+    role: '合作',
     url: 'https://aclanthology.org/2024.findings-acl.434/',
   },
 ];
@@ -54,7 +66,9 @@ const publications = [
           {publications.map((paper) => (
             <li>
               <a href={paper.url} lang="en">{paper.title}</a>
-              <span>{paper.venue}</span>
+              <span lang="en">{paper.venue}</span>
+              <time datetime={paper.year}>{paper.year}</time>
+              <span>{paper.role}</span>
             </li>
           ))}
         </ul>
@@ -67,15 +81,25 @@ const publications = [
 
 <style>
   .featured-publications {
+    container-type: inline-size;
+    width: 100%;
     border-top: 1px solid var(--paper-line);
     padding-block: 1.5rem;
   }
   .featured-publications h2 { font-size: 1rem; margin: 0 0 .75rem; }
-  .featured-publications ul { list-style: none; padding: 0; margin: 0; }
+  .featured-publications ul {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content max-content max-content;
+    column-gap: .85rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
   .featured-publications li {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: .75rem;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    row-gap: .2rem;
     align-items: baseline;
     padding-block: .65rem;
     border-bottom: 1px solid var(--paper-line);
@@ -83,8 +107,10 @@ const publications = [
     line-height: 1.55;
   }
   .featured-publications li a { color: var(--paper-ink); overflow-wrap: anywhere; }
-  .featured-publications li span { color: var(--paper-ink-soft); font-size: .875rem; }
-  @media (max-width: 620px) {
-    .featured-publications li { grid-template-columns: minmax(0, 1fr); gap: .2rem; }
+  .featured-publications li :is(span, time) { color: var(--paper-ink-soft); font-size: .875rem; }
+  .featured-publications li time { font-variant-numeric: tabular-nums; }
+  @container (max-width: 30rem) {
+    .featured-publications ul { grid-template-columns: max-content max-content minmax(0, 1fr); }
+    .featured-publications li a { grid-column: 1 / -1; }
   }
 </style>

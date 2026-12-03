@@ -58,7 +58,7 @@ def fetch(url, same_site=None):
         return content, response.url
 
 
-def date(value):
+def date(value, assume_zone=timezone.utc):
     if not value:
         return None
     try:
@@ -68,7 +68,7 @@ def date(value):
             result = parsedate_to_datetime(value)
         except (ValueError, TypeError):
             return None
-    return result.replace(tzinfo=result.tzinfo or timezone.utc).astimezone(timezone.utc)
+    return result.replace(tzinfo=result.tzinfo or assume_zone).astimezone(timezone.utc)
 
 
 def stamp(value):
@@ -273,9 +273,11 @@ def social_items(source, now):
     if source["platform"] == "wechat":
         items = feed_items(source)
     else:
+        zone = ZoneInfo(source["zone"])
         items = ({
             "title": post["title"], "description": post.get("excerpt", ""),
-            "url": post["url"], "published": date(post.get("publishedAt")),
+            "url": post["url"], "published": date(post.get("publishedAt"), zone),
+            "publishedDay": post["publishedAt"] if re.fullmatch(r"\d{4}-\d{2}-\d{2}", post.get("publishedAt") or "") else None,
         } for post in source.get("posts", []))
     matches = []
     for item in items:
@@ -303,11 +305,14 @@ def social_items(source, now):
         if "early-exit" in tags and "conditional" not in tags:
             tags.append("conditional")
         if tags:
-            matches.append({
+            record = {
                 "source": source["id"], "url": raw_url, "title": clean(item["title"]),
                 "publishedAt": stamp(item["published"]), "topics": tags, "excerpt": excerpt(description),
                 "reading": social_reading(raw_url, item.get("description", "")),
-            })
+            }
+            if item.get("publishedDay"):
+                record["publishedDay"] = item["publishedDay"]
+            matches.append(record)
     matches.sort(key=lambda item: item["publishedAt"], reverse=True)
     # Limit new candidates without shortening the lifetime of already collected posts.
     specialist = {"conditional", "moe", "early-exit", "audio", "loop"}
@@ -431,7 +436,12 @@ def update(config, previous, now, force=False):
                         item["firstSeenAt"] = seen["firstSeenAt"]
                         item["topics"] = list(dict.fromkeys(seen["topics"] + item["topics"]))
                         item["source"] = seen["source"]
-                        item["publishedAt"] = min(seen["publishedAt"], item["publishedAt"])
+                        if seen["publishedAt"] < item["publishedAt"]:
+                            item["publishedAt"] = seen["publishedAt"]
+                            if seen.get("publishedDay"):
+                                item["publishedDay"] = seen["publishedDay"]
+                            else:
+                                item.pop("publishedDay", None)
                         item["reading"] = merge_reading(seen.get("reading"), item.get("reading"))
                     else:
                         item["firstSeenAt"] = stamp(now)

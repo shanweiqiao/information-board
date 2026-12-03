@@ -9,6 +9,16 @@ const fold = (text) => normalize(text.toLowerCase().replace(/[‐‑‒–—−
 const termKey = (text) => `custom:${fold(text)}`;
 const textOnly = (text = '') => text.replace(/<[^>]+>/g, ' ');
 const isoDate = (date) => new Date(date).toISOString().slice(0, 10);
+const publicDayFormatter = new Intl.DateTimeFormat('zh-CN', {
+  timeZone: 'UTC', dateStyle: 'long',
+});
+const recordDayFormatter = new Intl.DateTimeFormat('zh-CN', {
+  timeZone: 'Asia/Shanghai', dateStyle: 'long',
+});
+const recordTimeFormatter = new Intl.DateTimeFormat('en-GB', {
+  timeZone: 'Asia/Shanghai',
+  hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZoneName: 'shortOffset',
+});
 
 function readPreferences() {
   try {
@@ -44,7 +54,7 @@ async function findPapers(terms, patterns, signal) {
     query: ['prefix:10.48550', `created:[${earliest} TO ${isoDate(now)}]`, ...clauses].join(' AND '),
     sort: '-created',
     'page[size]': LOOKUP_LIMIT,
-    'fields[dois]': 'doi,titles,descriptions,created',
+    'fields[dois]': 'doi,titles,descriptions,created,published,dates',
   });
   const response = await fetch(url, {
     cache: 'no-store',
@@ -61,8 +71,13 @@ async function findPapers(terms, patterns, signal) {
     if (!id || !title || !(date > now - WEEK && date <= now)) continue;
     const abstract = (attributes.descriptions ?? []).filter((d) => d.descriptionType === 'Abstract')
       .map((d) => textOnly(d.description)).join(' ');
+    const publicDay = [attributes.published, ...(attributes.dates ?? [])
+      .filter(({ dateType }) => dateType === 'Issued' || dateType === 'Available')
+      .map(({ date }) => date)]
+      .find((value) => /^\d{4}-\d{2}-\d{2}(?:$|T)/.test(value) && Number.isFinite(Date.parse(value)))
+      ?.slice(0, 10);
     papers.push({
-      url: `https://arxiv.org/abs/${id}`, title, abstract, date, expires: date + WEEK,
+      url: `https://arxiv.org/abs/${id}`, title, abstract, date, publicDay, expires: date + WEEK,
       text: fold(`${title} ${abstract}`), topics: paperTopics(title, abstract, patterns),
     });
   }
@@ -81,14 +96,17 @@ function createPaperElement(paper, labels, template) {
   row.dataset.topics = [...paper.topics].join(' ');
   const metadata = document.createElement('div');
   metadata.className = 'update-meta';
+  const publication = document.createElement('span');
+  publication.className = 'publication-time';
   const time = document.createElement('time');
-  time.dateTime = new Date(paper.date).toISOString();
-  time.textContent = new Intl.DateTimeFormat('zh-CN', {
-    timeZone: 'America/New_York', month: 'numeric', day: 'numeric',
-  }).format(paper.date);
+  time.dateTime = paper.publicDay ?? new Date(paper.date).toISOString();
+  time.textContent = paper.publicDay
+    ? publicDayFormatter.format(new Date(paper.publicDay))
+    : `${recordDayFormatter.format(paper.date)} ${recordTimeFormatter.format(paper.date)}`;
+  publication.append(paper.publicDay ? '公开日期 ' : 'DOI 记录创建于 ', time);
   const source = document.createElement('span');
   source.textContent = 'arXiv · DOI 检索';
-  metadata.append(time, source);
+  metadata.append(publication, source);
   const title = document.createElement('a');
   title.className = 'update-title';
   title.href = paper.url;

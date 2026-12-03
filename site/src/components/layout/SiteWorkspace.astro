@@ -49,13 +49,14 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 <style is:global>
   .site-workspace {
+    --workspace-rail-width: clamp(12rem, 16vw, 16rem);
     box-sizing: border-box;
     display: grid;
     grid-template-areas: "memo content weather";
-    grid-template-columns: clamp(10rem, 13vw, 13rem) minmax(0, 1fr) clamp(10rem, 13vw, 13rem);
+    grid-template-columns: var(--workspace-rail-width) minmax(0, 1fr) var(--workspace-rail-width);
     align-items: start;
     gap: .45rem;
-    width: min(100%, calc(var(--layout-shell-width, 72rem) + 28rem));
+    width: min(100%, calc(var(--layout-shell-width, 72rem) + 34rem));
     margin-inline: auto;
     padding-inline: clamp(.75rem, 1.3vw, 1.4rem);
   }
