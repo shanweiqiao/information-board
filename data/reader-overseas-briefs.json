@@ -374,10 +374,10 @@
       "sourceKey": "bd99b472771a181d457d2924c04614802a5e1dc1cd859728005f140ba31eaa00",
       "sourceTitle": "LawZero is heading to @NeurIPSConf 2026 in Sydney 🇦🇺 Members of our research and talent teams will be present a…",
       "scope": "excerpt",
-      "model": "Qwen3-1.7B",
-      "summaryEn": "LawZero is attending NeurIPSConf 2026 in Sydney, Booth 53, to discuss its mission and open roles.",
-      "titleZh": "LawZero将参加2026年NeurIPSConf悉尼分论坛",
-      "summaryZh": "LawZero将参加2026年NeurIPSConf悉尼分论坛，展示其使命和开放职位。"
+      "model": "Qwen3-1.7B, reviewed with Codex",
+      "summaryEn": "LawZero said its team would be at booth 53 at NeurIPS 2026 in Sydney to discuss its alignment research, safe-by-design AI work, and open roles.",
+      "titleZh": "LawZero 将在悉尼 NeurIPS 2026 介绍 AI 对齐研究",
+      "summaryZh": "LawZero 表示，团队将在悉尼 NeurIPS 2026 的 53 号展位介绍对齐研究、安全设计工作和招聘岗位。"
     },
     "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
       "sourceKey": "5755754a84a382998ac5364d8caff340580d8b40aef01edd3a885ed3360b806f",
