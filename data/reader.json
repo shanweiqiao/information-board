@@ -157,8 +157,8 @@
       "checkedAt": "2026-12-03T07:01:48Z"
     },
     "lil-log": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "ahead-of-ai": {
       "localDay": "2026-12-03",
@@ -241,12 +241,12 @@
       "checkedAt": "2026-12-03T07:01:48Z"
     },
     "livekit-agents-releases": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "pipecat-releases": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "wechat-qbitai": {
       "localDay": "2026-12-03",
@@ -277,12 +277,12 @@
       "checkedAt": "2026-12-03T07:01:48Z"
     },
     "openai-blog": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:06:07Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "anthropic-blog": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:06:07Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-03",
@@ -293,52 +293,52 @@
       "checkedAt": "2026-12-03T07:06:07Z"
     },
     "worldlabs-blog": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:06:07Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "bengio-blog": {
       "localDay": "2026-12-03",
       "checkedAt": "2026-12-03T07:06:07Z"
     },
     "epoch-blog": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:06:07Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "hf-blog": {
       "localDay": "2026-12-03",
       "checkedAt": "2026-12-03T07:06:07Z"
     },
     "simon-blog": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:06:07Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "karpathy-blog": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:06:07Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "lilian-blog": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:06:07Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "raschka-blog": {
       "localDay": "2026-12-03",
       "checkedAt": "2026-12-03T07:06:07Z"
     },
     "fei-fei-blog": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:10:28Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "clark-blog": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:10:28Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "x-openai": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:10:28Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "x-anthropic": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:10:28Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "x-deepmind": {
       "localDay": "2026-12-03",
@@ -357,16 +357,16 @@
       "checkedAt": "2026-12-03T07:10:28Z"
     },
     "x-fei-fei": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:10:28Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "x-worldlabs": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:10:28Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "x-karpathy": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:10:28Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     },
     "x-lecun": {
       "localDay": "2026-12-03",
@@ -377,8 +377,8 @@
       "checkedAt": "2026-12-03T07:10:28Z"
     },
     "x-clark": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T07:10:28Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T08:04:28Z"
     }
   },
   "stream": [

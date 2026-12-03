@@ -371,12 +371,13 @@
       "summaryZh": "Mistral 分享了 Managed Agents 的演示，以智能体在生产环境中发生静默故障为引子。"
     },
     "https://x.com/LawZero_/status/2126023221552275532": {
+      "sourceKey": "bd99b472771a181d457d2924c04614802a5e1dc1cd859728005f140ba31eaa00",
       "sourceTitle": "LawZero is heading to @NeurIPSConf 2026 in Sydney 🇦🇺 Members of our research and talent teams will be present a…",
       "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "LawZero 将在悉尼 NeurIPS 2026 介绍 AI 对齐工作",
-      "summaryEn": "LawZero said its research and talent teams would attend NeurIPS 2026 in Sydney to discuss alignment, safe-by-design AI and open roles.",
-      "summaryZh": "LawZero 表示，研究和招聘团队会参加悉尼 NeurIPS 2026，介绍对齐研究、安全设计路线及招聘岗位。"
+      "model": "Qwen3-1.7B",
+      "summaryEn": "LawZero is attending NeurIPSConf 2026 in Sydney, Booth 53, to discuss its mission and open roles.",
+      "titleZh": "LawZero将参加2026年NeurIPSConf悉尼分论坛",
+      "summaryZh": "LawZero将参加2026年NeurIPSConf悉尼分论坛，展示其使命和开放职位。"
     },
     "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
       "sourceKey": "5755754a84a382998ac5364d8caff340580d8b40aef01edd3a885ed3360b806f",
