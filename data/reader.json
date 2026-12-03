@@ -275,6 +275,54 @@
     "glm-models": {
       "localDay": "2026-12-03",
       "checkedAt": "2026-12-03T07:01:48Z"
+    },
+    "openai-blog": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "anthropic-blog": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "deepmind-blog": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "mistral-blog": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "worldlabs-blog": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "bengio-blog": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "epoch-blog": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "hf-blog": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "simon-blog": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "karpathy-blog": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "lilian-blog": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "raschka-blog": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:06:07Z"
     }
   },
   "stream": [
