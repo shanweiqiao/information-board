@@ -323,6 +323,62 @@
     "raschka-blog": {
       "localDay": "2026-12-03",
       "checkedAt": "2026-12-03T07:06:07Z"
+    },
+    "fei-fei-blog": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "clark-blog": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-openai": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-anthropic": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-deepmind": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-mistral": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-bengio": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-lawzero": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-fei-fei": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-worldlabs": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-karpathy": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-lecun": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-raschka": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T07:10:28Z"
+    },
+    "x-clark": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T07:10:28Z"
     }
   },
   "stream": [
