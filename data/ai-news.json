@@ -4,7 +4,7 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-03T09:02:40+00:00",
+      "checkedAt": "2026-12-03T09:10:04+00:00",
       "items": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -59,7 +59,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-03T09:02:40+00:00",
+      "checkedAt": "2026-12-03T09:10:04+00:00",
       "items": [
         {
           "title": "Introducing GPT-6.2 Astra and Sol",
@@ -150,7 +150,7 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-03T09:02:40+00:00",
+      "checkedAt": "2026-12-03T09:10:04+00:00",
       "items": [
         {
           "title": "Wellbeing and AI use: A study of 2,000 Claude users",
@@ -241,7 +241,7 @@
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-03T09:02:40+00:00",
+      "checkedAt": "2026-12-03T09:10:04+00:00",
       "items": [
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
