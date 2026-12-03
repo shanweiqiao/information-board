@@ -12,6 +12,7 @@ interface Props {
   title?: string;
   url?: string;
   label?: string;
+  originalTitle?: string;
   reading?: {
     kind: string;
     points: string[];
@@ -19,12 +20,13 @@ interface Props {
     links: { url: string; label: string }[];
   };
 }
-const { title = '', url = '', label = t('查看摘要', 'View summary'), reading } = Astro.props;
+const { title = '', url = '', label = t('查看摘要', 'View summary'), originalTitle, reading } = Astro.props;
 ---
 
 <details class="article-details" data-article-details data-article-title={title} data-article-url={url}>
   <summary>{label}</summary>
   <div class="article-body">
+    {originalTitle && <p class="article-original-title">{t('原文标题', 'Original title')} · {originalTitle}</p>}
     <p class="article-origin" data-reading-origin>{reading?.points.length ? kindLabels[reading.kind] ?? reading.kind : t('暂未取得公开摘要。', 'No public summary is available.')}</p>
     <ul class="article-points" data-reading-points hidden={!reading?.points.length}>
       {reading?.points.map((point) => <li>{point}</li>)}

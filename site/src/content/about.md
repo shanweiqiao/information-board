@@ -6,9 +6,9 @@ date: 2026-12-03
 
 ## 教育背景
 
-- <span class="career-date"><time datetime="2021-09">2021.09</time>–至今</span> <span class="career-description">东北大学计算机科学与技术博士研究生。</span>
-- <span class="career-date"><time datetime="2019-09">2019.09</time>–<time datetime="2021-06">2021.06</time></span> <span class="career-description">东北大学计算机科学与技术硕士阶段。</span>
-- <span class="career-date"><time datetime="2014-09">2014.09</time>–<time datetime="2018-06">2018.06</time></span> <span class="career-description">安徽大学物联网工程本科。</span>
+- <span class="career-date"><time datetime="2021-09">2021.09</time>–至今</span> <span class="career-description">**东北大学 · 计算机科学与工程学院**。计算机科学与技术博士研究生，自然语言处理方向，聚焦语音大模型、端到端语音翻译，以及混合专家（MoE）与条件计算。</span>
+- <span class="career-date"><time datetime="2019-09">2019.09</time>–<time datetime="2021-06">2021.06</time></span> <span class="career-description">**东北大学 · 计算机科学与工程学院**。计算机科学与技术硕士，研究方向为自然语言处理与神经机器翻译，参与 [NiuTrans WMT20 日译英评测](https://aclanthology.org/2020.wmt-1.37/)。</span>
+- <span class="career-date"><time datetime="2014-09">2014.09</time>–<time datetime="2018-06">2018.06</time></span> <span class="career-description">**安徽大学 · 电子信息工程学院**。物联网工程专业，学士。</span>
 
 ## 研究与实习
 

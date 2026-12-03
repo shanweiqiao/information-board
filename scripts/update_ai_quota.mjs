@@ -26,9 +26,11 @@ if (process.env.GITHUB_ACTIONS === 'true') {
     { script: './update_reader.py', options: ['--ci'], label: 'Reading sources' },
     { script: './update_models.py', options: [], label: 'Free model directory', snapshot: 'data/models.json' },
     { script: './update_ai_briefing.py', options: [], label: 'AI briefing sources', snapshot: 'data/ai-briefing.json' },
+    { script: './update_overseas_briefs.py', options: [], label: 'Overseas summaries', snapshot: 'data/reader-overseas-briefs.json' },
   ];
   const results = await Promise.allSettled(tasks.map(({ script, options }) => (
-    run('python3', [fileURLToPath(new URL(script, import.meta.url)), ...options, ...force], { timeout: 150_000 })
+    run('python3', [fileURLToPath(new URL(script, import.meta.url)), ...options,
+      ...(script === './update_overseas_briefs.py' ? [] : force)], { timeout: 150_000 })
   )));
   const snapshots = [];
   for (const [index, result] of results.entries()) {

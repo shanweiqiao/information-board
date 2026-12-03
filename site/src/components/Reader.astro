@@ -1,6 +1,7 @@
 ---
 import config from '../../../data/reader-sources.json';
 import overseasConfig from '../../../data/reader-overseas-sources.json';
+import overseasBriefs from '../../../data/reader-overseas-briefs.json';
 import snapshot from '../../../data/reader.json';
 import topicPatterns from '../../../data/reader-topics.json';
 import ReadingDetails from './ReadingDetails.astro';
@@ -51,6 +52,10 @@ const social = ((snapshot.social ?? []) as SocialEntry[]).filter((item) =>
 const overseasSources = new Map(overseasConfig.map((source) => [source.id, source]));
 const overseas = ((snapshot.overseas ?? []) as SocialEntry[]).filter((item) =>
   overseasSources.has(item.source) && Date.parse(item.firstSeenAt) > cutoff);
+type OverseasBrief = {
+  sourceTitle: string; scope: string; titleZh: string; summaryEn: string; summaryZh: string;
+};
+const briefs: Record<string, OverseasBrief> = overseasBriefs.items;
 const overseasGroups = [
   ['company', t('厂商发布', 'Company updates')],
   ['research', t('研究者与实验室', 'Researchers & labs')],
@@ -152,18 +157,28 @@ function paperReading(item: Paper): Reading {
       {overseas.map((item, index) => {
         const source = overseasSources.get(item.source)!;
         const isX = 'account' in source;
-        const reading = item.reading?.kind ? item.reading : undefined;
+        const original = item.reading?.kind ? item.reading : undefined;
+        const translated = briefs[item.url]?.sourceTitle === item.title ? briefs[item.url] : undefined;
+        const title = !english && translated ? translated.titleZh : item.title;
+        const reading: Reading | undefined = translated ? {
+          kind: translated.scope === 'headline'
+            ? t('模型摘要（仅据标题）', 'Model summary (headline only)')
+            : t('模型摘要 · 中文译文', 'Model-generated summary'),
+          points: [english ? translated.summaryEn : translated.summaryZh],
+          images: original?.images ?? [],
+          links: original?.links ?? [],
+        } : original;
         return <li data-social-item data-platform={isX ? source.group + ' x' : source.group} data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} hidden={index >= 12}>
           <div class="update-meta">
             <span class="publication-time">{t('发布于', 'Published')} <time datetime={item.publishedDay ?? item.publishedAt}>{publicationDate(item.publishedAt, source.zone, !item.publishedDay)}</time></span>
             <span>{source.name}</span>
             <span>{groupLabels.get(isX ? 'x' : source.group)}</span>
           </div>
-          <ReadingDetails title={item.title} url={item.url} label={item.title} reading={reading ?? (item.excerpt
+          <ReadingDetails title={item.title} url={item.url} label={title} originalTitle={title !== item.title ? item.title : undefined} reading={reading ?? (item.excerpt
             ? { kind: '公开来源摘编', points: [item.excerpt], images: [], links: [] }
             : undefined)} />
           <a class="original-link" href={item.url}>{isX ? t('查看 X 原帖', 'Original X post') : t('查看原文', 'Original post')}</a>
-          <FavoriteButton url={item.url} title={item.title} source={source.name} date={item.publishedDay ?? item.publishedAt}
+          <FavoriteButton url={item.url} title={title} source={source.name} date={item.publishedDay ?? item.publishedAt}
             summary={reading?.points.join(' ') || item.excerpt} />
           {item.topics.length > 0 && <div class="update-tags" aria-label={t('主题', 'Topics')}>
             {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
@@ -176,6 +191,7 @@ function paperReading(item: Paper): Reading {
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
       <p>{t('公开博客与发布页按来源当地时间每日更新。X 区收录指定账号的公开原帖，索引中的候选帖会经 X 官方接口核验。每条自首次收录起保留 7 天。', 'Public blogs and newsrooms refresh daily in each source’s time zone. The X feed follows selected public accounts and verifies posts discovered through an index with X. Items stay for seven days after collection.')}</p>
+      <p>{t('标题与摘要由模型翻译为简体中文，可展开摘要并对照原文。', 'A local language model summarizes the public source. The Chinese view also shows translated headlines and summaries.')}</p>
       <ul>
         {overseasConfig.map((source) => <li><a href={source.url}>{'account' in source ? source.name + ' · X' : source.name}</a></li>)}
       </ul>
@@ -370,6 +386,12 @@ function paperReading(item: Paper): Reading {
     border-inline-start: 2px solid var(--paper-line);
     padding: .2rem .8rem .4rem;
     margin-block: .45rem;
+  }
+  .reader :global(.article-original-title) {
+    margin: .4rem 0 .2rem;
+    color: var(--paper-ink-soft);
+    font-size: .8rem;
+    overflow-wrap: anywhere;
   }
   .reader :global(.article-origin) { margin: .15rem 0 .4rem; color: var(--paper-ink-soft); font-size: .8rem; }
   .reader :global(.article-points) { padding-inline-start: 1.1rem; margin: .3rem 0; font-size: .9rem; line-height: 1.6; }

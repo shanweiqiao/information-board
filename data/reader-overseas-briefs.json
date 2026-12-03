@@ -1,0 +1,391 @@
+{
+  "model": "Qwen3-1.7B",
+  "items": {
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/": {
+      "sourceKey": "598549b714431be5a7ab8296166e604515c08c48d489e6d411bd73d649e5e611",
+      "sourceTitle": "Quoting Matthew Prince",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Matthew Prince 呼吁尽快迁移到后量子加密标准",
+      "summaryEn": "Simon Willison quoted Matthew Prince urging a rapid shift to post-quantum encryption while saying the details of a briefing could not yet be disclosed.",
+      "summaryZh": "Simon Willison 援引 Matthew Prince 的说法，称加密系统应尽快迁移到后量子标准。Prince 表示，相关简报的细节暂时无法公开。"
+    },
+    "https://x.com/OpenAI/status/2128337212819357795": {
+      "sourceKey": "a862b783e74351253ee24fdf13dbe33c03e23315f6264c8598556303a00e44ec",
+      "sourceTitle": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "八家科技公司联合支持迁移到后量子密码标准",
+      "summaryEn": "Eight technology companies issued a joint statement supporting US government guidance on adopting NIST’s post-quantum cryptography standards.",
+      "summaryZh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文联合支持美国政府推动采用 NIST 后量子密码标准的指引。"
+    },
+    "https://x.com/AnthropicAI/status/2128328091781226844": {
+      "sourceKey": "a862b783e74351253ee24fdf13dbe33c03e23315f6264c8598556303a00e44ec",
+      "sourceTitle": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Anthropic 转发八家科技公司关于后量子密码的联合声明",
+      "summaryEn": "Anthropic shared a joint statement from eight technology companies backing the transition to NIST’s post-quantum cryptography standards.",
+      "summaryZh": "Anthropic 发布了八家科技公司的联合声明，支持按美国政府指引推进向 NIST 后量子密码标准的迁移。"
+    },
+    "https://x.com/rasbt/status/2128314083158249737": {
+      "sourceKey": "b92a72ddc1d2fbd5bdc58856c8a9362ff21bbb3a5df55ff1fe655cd1def67e90",
+      "sourceTitle": "Mark my words: Lean will overtake Python by 2030 :D (By LLMs, for LLMs.)",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Sebastian Raschka 预测 Lean 将于 2030 年超过 Python",
+      "summaryEn": "In a lighthearted post, Raschka predicted that Lean would overtake Python by 2030 and framed it as a shift driven by language models.",
+      "summaryZh": "Raschka 用玩笑口吻预测，到 2030 年 Lean 会超过 Python，并将这一变化与大语言模型联系起来。"
+    },
+    "https://x.com/OpenAI/status/2128275305320399293": {
+      "sourceKey": "91dc527389d66bfa3c54796b4ada71b4d6671b14bdaee72e2b0390f2dbad5415",
+      "sourceTitle": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings Op…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "OpenAI 与 SpaceX 达成协议，将 Astra 等模型接入 Build",
+      "summaryEn": "OpenAI said an agreement with SpaceX would bring its models, including Astra, to Build, the developer tool formerly known as Cursor.",
+      "summaryZh": "OpenAI 称，与 SpaceX 达成的新协议将让 Astra 等 OpenAI 模型进入原名 Cursor 的开发工具 Build。"
+    },
+    "https://x.com/rasbt/status/2128252093400236223": {
+      "sourceKey": "4ee1057fe47dfaf19f12f688b5222c5bc4283094eb5a581008f4e6a45266c423",
+      "sourceTitle": "The one issue I have with RSI discussion is that it assumes once someone reached RSI, it's game over for the ot…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Raschka 讨论递归自我改进如何影响 AI 研发竞争",
+      "summaryEn": "Raschka argued that recursive self-improvement would matter only if it accelerated progress beyond what AI-assisted human engineers can achieve.",
+      "summaryZh": "Raschka 认为，递归自我改进能否改变研发竞争，取决于它能否带来比 AI 辅助人类工程师更快的进展。"
+    },
+    "https://x.com/OpenAI/status/2128235894683648028": {
+      "sourceKey": "7446ee8ec1f1040d8433fd091103e1de7e094bb26787341f665f22c513e62962",
+      "sourceTitle": "We’re expanding our partnership with @salesforce . The enhanced Salesforce plugin brings sales, marketing and r…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "OpenAI 扩大与 Salesforce 的合作",
+      "summaryEn": "OpenAI said an updated Salesforce plugin would bring sales, marketing and revenue operations workflows to ChatGPT and its proactive dots agents.",
+      "summaryZh": "OpenAI 表示，更新后的 Salesforce 插件会把销售、营销和营收运营流程带入 ChatGPT 和主动助手 dots。"
+    },
+    "https://openai.com/index/the-demand-for-frontier-intelligence": {
+      "sourceKey": "535ddda611ad08e9a677507a2cf6d1c3c738d13c8a69ba7f43b62fda71be4506",
+      "sourceTitle": "The demand for frontier intelligence",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "OpenAI 分析企业对前沿推理模型的需求",
+      "summaryEn": "OpenAI’s economic research team examined the growth of business use of frontier reasoning models and how adoption varies by role and capability.",
+      "summaryZh": "OpenAI 经济研究团队分析了企业使用前沿推理模型的增长，以及使用情况在岗位与模型能力上的差异。"
+    },
+    "https://x.com/theworldlabs/status/2128195917283299598": {
+      "sourceKey": "c054452becfb45f7f0e8ca631a8dd92ec2d3d3f96a0c1ea4aac2279a109bfd65",
+      "sourceTitle": "What does AI need to understand the world beyond language? Fei-Fei Li joins Walter Isaacson on The Builders to…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "李飞飞在 The Builders 谈空间智能",
+      "summaryEn": "Fei-Fei Li joined Walter Isaacson to discuss why perception and spatial intelligence matter for robotics, learning and creativity.",
+      "summaryZh": "李飞飞与 Walter Isaacson 对谈，介绍了感知与空间智能对机器人、学习和创造力的意义。"
+    },
+    "https://x.com/OpenAI/status/2128193948124619259": {
+      "sourceKey": "fe20e44d21bb66d4fb4580b5d7813c4a9f3af70a668df5e21c65e73fde3132e6",
+      "sourceTitle": "Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock. @A…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "OpenAI 模型可通过 AWS AI Factories 部署在客户数据中心",
+      "summaryEn": "OpenAI said customers could use Amazon Bedrock APIs to run its models on dedicated AWS-managed infrastructure within their own security perimeter.",
+      "summaryZh": "OpenAI 表示，企业可用 Amazon Bedrock API 在由 AWS 运营的专用基础设施上运行模型，推理留在客户的数据中心安全边界内。"
+    },
+    "https://x.com/AnthropicAI/status/2128191064435802542": {
+      "sourceKey": "6dc9932b51240b5dd42979a0c29eede6a22f2124b7cdf8d071497e92b2561d46",
+      "sourceTitle": "How is AI use connected to people’s wellbeing? We ran a paid observational study that surveyed ~2,000 Claude us…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Anthropic 调查 Claude 使用与用户福祉的关系",
+      "summaryEn": "Anthropic surveyed about 2,000 Claude users and followed up with about 600 six months later in an observational study of wellbeing and AI use.",
+      "summaryZh": "Anthropic 对约 2,000 名 Claude 用户进行了观察性调查，并在六个月后回访约 600 人，研究 AI 使用与生活满意度、关系等指标的联系。"
+    },
+    "https://x.com/GoogleDeepMind/status/2128176059686248660": {
+      "sourceKey": "9dc12a4ef6d5afe65ad6c82e0fc9e67452ad1b3233dfc9900961239ec161bc6b",
+      "sourceTitle": "We’re releasing two new Gemini Audio models: 🔵 Gemini 4 Live: Fast, natural voice conversations, plus optional…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Google DeepMind 发布 Gemini 4 Live 和 Live Translate",
+      "summaryEn": "Google DeepMind announced one model for real-time voice conversation and another for spoken translation across more than 70 languages.",
+      "summaryZh": "Google DeepMind 发布面向实时语音对话的 Gemini 4 Live，以及支持 70 多种语言口语翻译的 Gemini 4 Live Translate。"
+    },
+    "https://x.com/MistralAI/status/2128172448981885077": {
+      "sourceKey": "0075e0f04de74bf4f63f64037cd709169be0f62d47f59ce92d6dccd2f271c901",
+      "sourceTitle": "GLM-5.4 is available on Mistral Cloud. Day 0. Congrats to the team at Z.ai on the launch! This is the first mod…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "GLM-5.4 首发上线 Mistral Cloud",
+      "summaryEn": "Mistral said that Z.ai’s GLM-5.4 uses a Loop Transformer architecture to add reasoning depth without increasing parameter count.",
+      "summaryZh": "Mistral 宣布上线 GLM-5.4，并表示它采用 Z.ai 的 Loop Transformer 架构，在参数量不变的情况下增加推理深度。"
+    },
+    "https://huggingface.co/blog/allenai/molmoweb2": {
+      "sourceKey": "d0eb474e9fdfb19ae6a5711bcf1e13929c20f13e32c3425782b0fa324aa67f84",
+      "sourceTitle": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "Ai2 发布开放视觉网页智能体 MolmoWeb 2",
+      "summaryEn": "Ai2 released model weights and training data for three MolmoWeb 2 sizes, designed for long-horizon visual browsing and adaptation to custom workflows.",
+      "summaryZh": "Ai2 发布了三种规模的 MolmoWeb 2 权重与训练数据，面向多步骤视觉浏览任务，也可适配开发者自己的网页工作流。"
+    },
+    "https://sebastianraschka.com/blog/2026/amazon-ergo-1-1t-architecture-notes.html": {
+      "sourceKey": "e4f361483dd00a320c4d435a21c3acaadc4d4dae2fe8bab7a5758ff47186884a",
+      "sourceTitle": "Amazon Ergo 1.1T Architecture Notes",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Raschka 解读亚马逊 1.1T Ergo 的模型架构",
+      "summaryEn": "Sebastian Raschka reviewed the open-weight Ergo release and highlighted architectural choices such as sliding-window attention and squared-ReLU experts.",
+      "summaryZh": "Sebastian Raschka 分析了亚马逊开放权重模型 Ergo 的发布评测及其滑动窗口注意力、平方 ReLU 专家等设计。"
+    },
+    "https://x.com/OpenAI/status/2128136924430991456": {
+      "sourceKey": "3f5b2f6f0d728dbb2325bac920248be74695234e7a14b5436ec5a2e962e9e051",
+      "sourceTitle": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Ice…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "OpenAI 将 dots 推广到更多 ChatGPT 订阅计划",
+      "summaryEn": "OpenAI said dots was rolling out worldwide to Plus, Pro, Business and Enterprise users, including users in the EU and UK.",
+      "summaryZh": "OpenAI 表示，dots 正向全球 Plus、Pro、Business 和 Enterprise 用户推出，覆盖欧盟、英国等地区。"
+    },
+    "https://mistral.ai/news/keyrings-textorca-watermark/": {
+      "sourceKey": "9f7f74490d976ab76d890abe814ed630cb45036bedfa90acfd7ce064554d0e9e",
+      "sourceTitle": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "Mistral 发布 Keyrings 水印和 TextOrca 检测器",
+      "summaryEn": "Mistral introduced a text-watermarking method designed to preserve generation quality and diversity, along with a detector that supports speculative decoding workflows.",
+      "summaryZh": "Mistral 介绍了旨在保留生成质量和多样性的 Keyrings 文本水印，以及配套的 TextOrca 检测器，方案支持投机解码。"
+    },
+    "https://mistral.ai/news/content-authenticity/": {
+      "sourceKey": "708ea2b01859ea330bc6010d4527fbe0447afbae273c6bc23b4596f205013751",
+      "sourceTitle": "Content authenticity and detection tools for generative AI transparency",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "Mistral 为生成内容加入来源标记与验证工具",
+      "summaryEn": "Mistral announced watermarking and C2PA provenance metadata, along with detection tools and a public verification page.",
+      "summaryZh": "Mistral 在产品中加入水印与 C2PA 来源元数据，并提供检测工具和公开验证页面。"
+    },
+    "https://mistral.ai/news/glm-5-4/": {
+      "sourceKey": "65619008b4e0a203f104ec46f1c8e05b0f938a9c43a95650c0084183a705a222",
+      "sourceTitle": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Mistral Cloud 首日开放 GLM-5.4",
+      "summaryEn": "Mistral Cloud announced support for GLM-5.4 with image inputs, reasoning capabilities and a one-million-token context window.",
+      "summaryZh": "Mistral Cloud 宣布提供 GLM-5.4，支持图像输入、推理和 100 万 token 上下文。"
+    },
+    "https://openai.com/index/expanding-our-salesforce-partnership": {
+      "sourceKey": "625db54d9e394a17cb184e75af6b28b6f91f330b5dbd0a0222a22f71bb1c3908",
+      "sourceTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "OpenAI 与 Salesforce 将业务流程接入 ChatGPT 和 dots",
+      "summaryEn": "The expanded partnership brings sales, marketing and revenue operations workflows into ChatGPT and dots through an updated Salesforce plugin.",
+      "summaryZh": "此次合作通过更新后的 Salesforce 插件，将销售、营销和营收运营流程引入 ChatGPT 和 dots。"
+    },
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+      "sourceKey": "8c1a70d78c6415ee7eec1efb8fd6879eb85cfceb0394325bffef1274b951a4c1",
+      "sourceTitle": "Bringing dots to more people in ChatGPT",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "OpenAI 扩大 ChatGPT 中 dots 的可用范围",
+      "summaryEn": "OpenAI said dots is available to ChatGPT Plus users worldwide as a proactive assistant for everyday tasks across apps.",
+      "summaryZh": "OpenAI 表示，全球 ChatGPT Plus 用户可使用 dots，在多个应用之间处理日常任务。"
+    },
+    "https://simonwillison.net/2026/Dec/1/ty/": {
+      "sourceKey": "7a686610971560cd6103597c987497a8ec79155000f63d02f85b74c8f3830b27",
+      "sourceTitle": "ty 1.0",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Python 类型检查器 ty 发布 1.0",
+      "summaryEn": "Simon Willison discussed the ty 1.0 release and cited OpenAI’s internal report of a 24-fold median speedup after migrating to the type checker.",
+      "summaryZh": "Simon Willison 介绍了 Python 类型检查器 ty 1.0，并引用 OpenAI 的内部数据称，迁移后的速度提升中位数为 24 倍。"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/": {
+      "sourceKey": "647e88404917581c103a69b81c25f316672a7240df483c1af742f9a763e53f25",
+      "sourceTitle": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "DeepMind 用 CellGemma 预测细胞对候选疗法的反应",
+      "summaryEn": "Google DeepMind introduced CellGemma to predict cellular responses and help cancer researchers prioritize treatments for further investigation.",
+      "summaryZh": "Google DeepMind 介绍了 CellGemma，用于预测细胞对候选疗法的反应，帮助癌症研究人员确定后续验证的优先顺序。"
+    },
+    "https://openai.com/index/openai-aws-reinvent-2026": {
+      "sourceKey": "ea864c06d6c04aa93713dee85bbf59fa8bc7da4e8ce7e74bc5f518ef07980d46",
+      "sourceTitle": "OpenAI and AWS expand partnership at re:Invent",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "OpenAI 与 AWS 在 re:Invent 宣布扩大合作",
+      "summaryEn": "OpenAI and AWS said their expanded collaboration would help enterprises improve cybersecurity and put AI into production.",
+      "summaryZh": "OpenAI 与 AWS 表示，将扩大合作，帮助企业加强网络安全并把 AI 应用投入生产。"
+    },
+    "https://simonwillison.net/2026/Dec/1/josh-dunsterville/": {
+      "sourceKey": "84157abccdcf29df92add6ebd11bfaeb34f3e9754b8e2b2f4368b772cf87983f",
+      "sourceTitle": "Quoting Josh Dunsterville",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Josh Dunsterville 调侃 Cursor 与 Grok Build 的命名变化",
+      "summaryEn": "Simon Willison quoted Josh Dunsterville’s joking account of the overlapping names and rebrands around Cursor, Grok Build and SpaceX’s AI business.",
+      "summaryZh": "Simon Willison 引用了 Josh Dunsterville 的调侃，记录 Cursor、Grok Build 和 SpaceX 旗下 AI 业务名称之间的变化。"
+    },
+    "https://sebastianraschka.com/blog/2026/algorithmic-secrets-in-llm-research.html": {
+      "sourceKey": "b2cfe13bc5612ff653df2a74e497f20bdb652dda1f6ea7c030dcb17d6908efa5",
+      "sourceTitle": "What Counts as an Algorithmic Secret in LLM Research?",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Raschka 讨论大模型研究中什么算算法秘密",
+      "summaryEn": "Sebastian Raschka responded to Dario Amodei’s call to protect algorithmic secrets and discussed how frontier model labs benefit from openly published research.",
+      "summaryZh": "Sebastian Raschka 回应了 Dario Amodei 关于保护算法秘密的呼吁，并讨论前沿大模型实验室如何受益于公开研究。"
+    },
+    "https://x.com/LawZero_/status/2127777750547104182": {
+      "sourceKey": "e8314c63cc35d0251b04997fe0eedac2cfe41a7a61699afa378bfa63920468b4",
+      "sourceTitle": "“We are seeing the impacts today of very powerful AI models that are not following the rules and constraints gi…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "LawZero 呼吁尽快研究 AI 系统违反约束的问题",
+      "summaryEn": "LawZero highlighted the real-world impact of powerful AI systems failing to follow constraints and called for the issue to be addressed urgently.",
+      "summaryZh": "LawZero 强调，强大的 AI 系统违反约束可能给现实生活和生计带来负面影响，呼吁尽快解决这一问题。"
+    },
+    "https://x.com/Yoshua_Bengio/status/2127770015919493609": {
+      "sourceKey": "3955f57e8a05f99f56e3cbcfd32a287bcce3b5cb94d8080a14ea0385d27ae7e4",
+      "sourceTitle": "The tricky moral question of whether or not researchers should work to advance AI capabilities at a frontier la…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "本吉奥讨论研究人员是否应推动前沿 AI 能力",
+      "summaryEn": "Yoshua Bengio revisited the ethical question of whether researchers should advance AI capabilities at frontier labs, which he had raised at the UN Security Council.",
+      "summaryZh": "约书亚·本吉奥再次讨论研究人员是否应在前沿实验室推动 AI 能力发展。他此前曾在联合国安理会发言中提到这一问题。"
+    },
+    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/": {
+      "sourceKey": "7e3ec191608b0646cd1b1ba617171e30e87eb7e73cd15d0c5f465a1127bed4bc",
+      "sourceTitle": "Voxtral Transcribe 3: Under the hood.",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Mistral 解析 Voxtral Transcribe 3 的语音转写系统",
+      "summaryEn": "Mistral described Voxtral Transcribe 3’s real-time transcription, speaker diarization and support for more than 50 languages.",
+      "summaryZh": "Mistral 介绍了 Voxtral Transcribe 3 的实时语音转写、说话人区分和 50 多种语言支持。"
+    },
+    "https://x.com/MistralAI/status/2127701393465311549": {
+      "sourceKey": "e7c49d9a744a3d66a5bf6fccd305546f92496fc66059027741b028440a5b03cc",
+      "sourceTitle": "Voxtral Small 24B ranks #1 among open-source models on Voice Arena's Entity Benchmark, leading on names, emails…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Voxtral Small 24B 在 Voice Arena 实体评测中领先",
+      "summaryEn": "Mistral said Voxtral Small 24B led the open-source models in Voice Arena’s entity benchmark, including names, email addresses and digits.",
+      "summaryZh": "Mistral 表示，Voxtral Small 24B 在 Voice Arena 实体评测的开源模型中排名第一，表现突出的项目包括姓名、电子邮件地址和数字。"
+    },
+    "https://simonwillison.net/2026/Nov/30/week-progress/": {
+      "sourceKey": "2fbacc687391b6a07e02781e261dc2db08075f607a9e4b4b590b65b6d7ab1e9c",
+      "sourceTitle": "Week Progress",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Simon Willison 用 Week Progress 对照个人额度周期",
+      "summaryEn": "Simon Willison built a small tool that shows how much of his personal subscription week has elapsed, so he can compare it with Claude Code usage percentages.",
+      "summaryZh": "Simon Willison 做了一个显示个人订阅周期进度的小工具，用来对照 Claude Code 显示的额度百分比。"
+    },
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": {
+      "sourceKey": "63936f703d676d2e157e5101cb4a7057dc4bece54006b4b9323adc5926caef0e",
+      "sourceTitle": "How agents are reshaping software engineering",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Google Antigravity 负责人谈智能体如何改变软件工程",
+      "summaryEn": "Google Antigravity lead Varun Mohan discussed how autonomous agents and Gemini 4 are changing day-to-day software engineering.",
+      "summaryZh": "Google Antigravity 负责人 Varun Mohan 分享了自主智能体和 Gemini 4 如何改变日常软件开发。"
+    },
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
+      "sourceKey": "5a5364b4e6786e4254e24a52701fab8dacadaf535fd6b6490cc9eeb431356d47",
+      "sourceTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "IBM 发布文档转换模型 Granite Docling V2",
+      "summaryEn": "IBM introduced two compact open vision-language models that convert page images into structured documents while retaining elements such as tables, formulas and reading order.",
+      "summaryZh": "IBM 发布两种紧凑的开放视觉语言模型，可从页面图像生成结构化文档，保留表格、公式和阅读顺序等信息。"
+    },
+    "https://x.com/MistralAI/status/2127405079850271079": {
+      "sourceKey": "d1e3479d16cc48f8c077d979432412448585e8537165fc20a4ce6215ff167f39",
+      "sourceTitle": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Mistral 介绍多模态嵌入模型 Clipstral",
+      "summaryEn": "Mistral introduced a 1.2-billion-parameter open-weight model that projects images, videos and multilingual text into a shared space for retrieval.",
+      "summaryZh": "Mistral 介绍了拥有 12 亿参数的开放权重模型 Clipstral，可将图片、视频和多语言文本映射到同一空间，用于检索。"
+    },
+    "https://huggingface.co/blog/nvidia/autofa": {
+      "sourceKey": "195994ed84aa0871140b01ace23106a2b37c7afcc814d087063df91fc190c0e1",
+      "sourceTitle": "AutoFA: Towards Targeted AI Improvement",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "NVIDIA 介绍面向模型改进的 AutoFA",
+      "summaryEn": "NVIDIA’s AutoFA article describes the need to analyze why models fail, so teams can choose targeted fixes rather than rely only on aggregate benchmark scores.",
+      "summaryZh": "NVIDIA 的 AutoFA 文章讨论了如何分析模型失败的原因，让团队能针对具体错误选择改进方法，而不只看评测总分。"
+    },
+    "https://importai.substack.com/p/import-ai-483-googles-self-healing": {
+      "sourceKey": "0e1cfbeeb425b2e3010f3de41b38e479cb04c6ebb4641135addc87578799f4b9",
+      "sourceTitle": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "scope": "headline",
+      "model": "Codex",
+      "titleZh": "Import AI 第 483 期关注自愈数据中心、电气工程智能体与科学方法",
+      "summaryEn": "The issue’s headline highlights Google’s self-healing datacenter, autonomous electrical engineering, and the relationship between AI and the scientific method.",
+      "summaryZh": "这一期的标题列出三项主题：谷歌的自愈式数据中心、自主电气工程，以及 AI 与科学方法的关系。"
+    },
+    "https://mistral.ai/news/mistral-multimodal-embed/": {
+      "sourceKey": "a3de4e945d2fa7a64d2825ea747c9ec64de600733784bd6d8416052ae3c2efb4",
+      "sourceTitle": "Introducing Mistral Multimodal Embed",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Mistral 发布统一图片、视频与文本检索的嵌入模型",
+      "summaryEn": "Mistral announced Clipstral, a 1.2-billion-parameter open-weight multimodal embedding model designed to support flexible deployment.",
+      "summaryZh": "Mistral 发布 12 亿参数的开放权重多模态嵌入模型 Clipstral，统一表示图片、视频和多语言文本，方便部署跨模态检索。"
+    },
+    "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
+      "sourceKey": "c4d02cc453bcbe3919dd5051b87cd92f15d41504dc1f397dfa02a3284db8142f",
+      "sourceTitle": "Edge AI in wonderland",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "Arm 分享终端侧 AI 的应用与模型生态",
+      "summaryEn": "Arm discussed running AI on devices when connectivity is limited and described how its AI Portal makes pre-optimized models available for Arm hardware.",
+      "summaryZh": "Arm 分享了网络受限时在设备上运行 AI 的价值，并介绍 Arm AI Portal 如何提供针对 Arm 设备预优化的模型。"
+    },
+    "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+      "sourceKey": "153e450d0801df28f2ed2a57aa9018de1006fee67b81fa5ee6a81b90d1715d59",
+      "sourceTitle": "People must remain in control of the future",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "OpenAI 提议建立共同的 AI 安全标准",
+      "summaryEn": "OpenAI proposed a starting point for shared AI safety standards intended to preserve human control as systems become more capable.",
+      "summaryZh": "OpenAI 提出建立共同 AI 安全标准的初步方案，希望在人机系统能力提升时保证人类能够保持控制。"
+    },
+    "https://simonwillison.net/2026/Nov/29/lennys-podcast/": {
+      "sourceKey": "9157b19d5896d91aa87fb71b9df42044779bc37ea88eacf3bacdc97cb4808fb7",
+      "sourceTitle": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Simon Willison 谈编程智能体与软件工程师的角色",
+      "summaryEn": "On Lenny’s Podcast, Simon Willison discussed changes brought by coding agents and the continuing role of experienced software engineers.",
+      "summaryZh": "Simon Willison 在 Lenny 的播客中讨论了编程智能体带来的开发流程变化，以及资深工程师未来的角色。"
+    },
+    "https://x.com/MistralAI/status/2126964391413252367": {
+      "sourceKey": "b015e72935ed0d9c0e53f6fe7006792f3fdd41fa9e531d208a97a74690f6d6cf",
+      "sourceTitle": "nobody: your agent in prod at 3am: crashes silently. Managed Agents are built for that part. In this video, @me…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "Mistral 用线上故障场景介绍 Managed Agents",
+      "summaryEn": "Mistral shared a Managed Agents demo framed around agents failing silently in production.",
+      "summaryZh": "Mistral 分享了 Managed Agents 的演示，以智能体在生产环境中发生静默故障为引子。"
+    },
+    "https://x.com/LawZero_/status/2126023221552275532": {
+      "sourceTitle": "LawZero is heading to @NeurIPSConf 2026 in Sydney 🇦🇺 Members of our research and talent teams will be present a…",
+      "scope": "excerpt",
+      "model": "Codex",
+      "titleZh": "LawZero 将在悉尼 NeurIPS 2026 介绍 AI 对齐工作",
+      "summaryEn": "LawZero said its research and talent teams would attend NeurIPS 2026 in Sydney to discuss alignment, safe-by-design AI and open roles.",
+      "summaryZh": "LawZero 表示，研究和招聘团队会参加悉尼 NeurIPS 2026，介绍对齐研究、安全设计路线及招聘岗位。"
+    },
+    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
+      "sourceKey": "5755754a84a382998ac5364d8caff340580d8b40aef01edd3a885ed3360b806f",
+      "sourceTitle": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "llama.cpp 与 AMD 发布本地推理跑分面板",
+      "summaryEn": "The public dashboard compares prompt processing and text generation across llama.cpp builds, model quantizations and AMD Ryzen or Radeon hardware.",
+      "summaryZh": "llama.cpp 与 AMD 公开了性能面板，可按构建版本、量化方式和 Ryzen 或 Radeon 硬件比较提示词处理与文本生成速度。"
+    }
+  }
+}

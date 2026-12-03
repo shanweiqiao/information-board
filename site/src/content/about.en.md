@@ -1,8 +1,8 @@
 ## Education
 
-- <span class="career-date"><time datetime="2021-09">2021.09</time>–Present</span> <span class="career-description">PhD candidate in Computer Science and Technology, Northeastern University, China.</span>
-- <span class="career-date"><time datetime="2019-09">2019.09</time>–<time datetime="2021-06">2021.06</time></span> <span class="career-description">Master’s study in Computer Science and Technology, Northeastern University, China.</span>
-- <span class="career-date"><time datetime="2014-09">2014.09</time>–<time datetime="2018-06">2018.06</time></span> <span class="career-description">Bachelor’s degree in Internet of Things Engineering, Anhui University.</span>
+- <span class="career-date"><time datetime="2021-09">2021.09</time>–Present</span> <span class="career-description">**Northeastern University, School of Computer Science and Engineering.** PhD candidate in Computer Science and Technology, specializing in natural language processing. Research focuses on speech language models, end-to-end speech translation, and mixture-of-experts and conditional computation.</span>
+- <span class="career-date"><time datetime="2019-09">2019.09</time>–<time datetime="2021-06">2021.06</time></span> <span class="career-description">**Northeastern University, School of Computer Science and Engineering.** Master’s in Computer Science and Technology, focusing on natural language processing and neural machine translation. Contributed to [the NiuTrans WMT20 Japanese-to-English evaluation](https://aclanthology.org/2020.wmt-1.37/).</span>
+- <span class="career-date"><time datetime="2014-09">2014.09</time>–<time datetime="2018-06">2018.06</time></span> <span class="career-description">**Anhui University, School of Electronics and Information Engineering.** Bachelor’s in Internet of Things Engineering.</span>
 
 ## Research and internships
 
