@@ -37,6 +37,7 @@ export async function getSiteConfig(pathname = '/') {
     profile: {
       ...config.profile, name: 'Weiqiao Shan', handle: '单韦乔',
       role: 'PhD candidate in Computer Science and Technology, Northeastern University',
+      affiliation: 'Ant Group · Ming Audio Team',
     },
     home: {
       ...config.home,

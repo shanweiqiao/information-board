@@ -381,6 +381,7 @@ const siteConfig = defineCollection({
       name: z.string(),
       handle: z.string(),
       role: z.string(),
+      affiliation: z.string().optional(),
       email: z.union([z.email(), z.literal('')]),
       website: z.url(),
       github: z.url(),

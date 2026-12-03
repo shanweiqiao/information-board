@@ -10,6 +10,7 @@ import technicalBriefs from '../../../data/reader-technical-briefs.json';
 import ReadingDetails from './ReadingDetails.astro';
 import type { Brief } from './TechnicalBrief.astro';
 import FavoriteButton from './FavoriteButton.astro';
+import Icon from './Icon.astro';
 import { isEnglish, languageText, siteLink } from '../utils/site-language';
 
 const english = isEnglish(Astro.url.pathname);
@@ -221,8 +222,12 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
           <FavoriteButton url={item.url} title={title} source={publisher} date={item.publishedDay ?? item.publishedAt}
             summary={reading?.points.join(' ') || item.excerpt} />
           <span class="recommendation-votes" role="group" aria-label={t('推荐反馈', 'Recommendation feedback')}>
-            <button type="button" data-overseas-vote="1" aria-pressed="false" title={t('多推荐相近文章', 'Show more similar stories')}>{t('赞', 'Like')}</button>
-            <button type="button" data-overseas-vote="-1" aria-pressed="false" title={t('少推荐相近文章', 'Show fewer similar stories')}>{t('不赞', 'Dislike')}</button>
+            <button type="button" data-overseas-vote="1" aria-pressed="false" aria-label={t('赞', 'Like')}>
+              <Icon name="thumbs-up" size={16} />
+            </button>
+            <button type="button" data-overseas-vote="-1" aria-pressed="false" aria-label={t('不赞', 'Dislike')}>
+              <Icon name="thumbs-down" size={16} />
+            </button>
           </span>
           {item.topics.length > 0 && <div class="update-tags" aria-label={t('主题', 'Topics')}>
             {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
@@ -373,7 +378,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
   .recommendation-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .8rem; margin-bottom: .75rem; }
   .recommendation-controls label { display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; }
   .recommendation-controls p { margin: 0; font-size: .8rem; color: var(--paper-ink-soft); }
-  .recommendation-votes { display: inline-flex; flex-wrap: wrap; gap: .3rem; margin-inline-start: .35rem; }
+  .recommendation-votes { display: inline-flex; gap: .3rem; margin-inline-start: .35rem; vertical-align: middle; }
   [data-overseas-list]:not([data-overseas-ready]) .recommendation-votes { display: none; }
   .recommendation-controls select, .recommendation-votes button {
     padding: .23rem .48rem;
@@ -389,7 +394,19 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
     border-color: var(--paper-line-strong);
     background: var(--paper-control-hover);
   }
-  .recommendation-votes button[aria-pressed="true"] { color: var(--paper-accent); font-weight: 600; }
+  .recommendation-votes button {
+    display: inline-grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+  }
+  .recommendation-votes button[aria-pressed="true"] {
+    color: var(--paper-accent);
+    border-color: var(--paper-accent);
+    box-shadow: inset 0 0 0 1px var(--paper-accent);
+  }
+  .recommendation-votes button:focus-visible { outline: 2px solid var(--paper-accent); outline-offset: 2px; }
   .paper-topic-controls { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .45rem .85rem; margin-block-end: .85rem; }
   .paper-topic-controls .filters { flex: 1 1 25rem; margin: 0; }
   .paper-mode { display: inline-flex; align-items: center; gap: .35rem; font-size: .8rem; }

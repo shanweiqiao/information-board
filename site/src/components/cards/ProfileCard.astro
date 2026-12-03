@@ -6,6 +6,7 @@ interface Profile {
   name: string;
   handle: string;
   role: string;
+  affiliation?: string;
   email: string;
   website: string;
   avatar: string;
@@ -31,7 +32,10 @@ const avatar = profile.avatar.startsWith('/') ? `${base}${profile.avatar}` : pro
   <div class="profile-heading">
     <h1>{profile.name}</h1>
     <p>{profile.handle}</p>
-    <span><Icon name="sparkle" /> {profile.role}</span>
+    <div class="profile-details">
+      <span><Icon name="sparkle" /> {profile.role}</span>
+      {profile.affiliation && <span class="profile-affiliation"><Icon name="building" /> {profile.affiliation}</span>}
+    </div>
   </div>
 </article>
 
@@ -77,7 +81,13 @@ const avatar = profile.avatar.startsWith('/') ? `${base}${profile.avatar}` : pro
     font-size: 0.94rem;
   }
 
-  .profile-heading span {
+  .profile-details {
+    display: grid;
+    justify-items: end;
+    gap: 6px;
+  }
+
+  .profile-details span {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -110,7 +120,11 @@ const avatar = profile.avatar.startsWith('/') ? `${base}${profile.avatar}` : pro
       margin-left: auto;
     }
 
-    .profile-heading span {
+    .profile-details {
+      justify-items: center;
+    }
+
+    .profile-details span {
       justify-content: center;
     }
   }
