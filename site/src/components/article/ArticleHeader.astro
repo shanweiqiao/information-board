@@ -15,6 +15,8 @@ interface Props {
   description?: string;
   date?: Date;
   datePrecision?: 'day' | 'month';
+  hideArchiveMetadata?: boolean;
+  hideReadingStats?: boolean;
   wordCount: number;
   readingTime: string;
   tags?: TagLink[];
@@ -34,6 +36,8 @@ const {
   description,
   date,
   datePrecision,
+  hideArchiveMetadata = false,
+  hideReadingStats = false,
   wordCount,
   readingTime,
   tags = [],
@@ -70,11 +74,11 @@ const wordCountLabel = ui.article.wordCount(wordCount);
     isArchiveHeader ? (
       <>
         <div class="archive-heading archive-header-main">
-          <p class="archive-kicker">{kicker}</p>
+          {!hideArchiveMetadata && <p class="archive-kicker">{kicker}</p>}
           <h1 class="archive-title" data-pagefind-meta="title">
             {title}
           </h1>
-          <div class="meta-line" aria-label={ui.article.metadata}>
+          {!hideArchiveMetadata && <div class="meta-line" aria-label={ui.article.metadata}>
             {date && (
               <MetadataItem kind="date" separated={false}>
                 <FormattedDate date={date} precision={datePrecision} />
@@ -94,7 +98,7 @@ const wordCountLabel = ui.article.wordCount(wordCount);
                 ))}
               </MetadataItem>
             )}
-          </div>
+          </div>}
           {hasGroups && (
             <div class="group-meta-line" aria-label={ui.article.groups}>
               {hasCategories && (
@@ -144,10 +148,12 @@ const wordCountLabel = ui.article.wordCount(wordCount);
               <FormattedDate date={date} precision={datePrecision} />
             </MetadataItem>
           )}
-          <MetadataItem kind="words" separated={Boolean(date)}>
-            {wordCountLabel}
-          </MetadataItem>
-          <MetadataItem kind="reading">{readingTime}</MetadataItem>
+          {!hideReadingStats && <>
+            <MetadataItem kind="words" separated={Boolean(date)}>
+              {wordCountLabel}
+            </MetadataItem>
+            <MetadataItem kind="reading">{readingTime}</MetadataItem>
+          </>}
           {showPageView && <PageView pathname={pathname} />}
           {hasTags && (
             <MetadataItem kind="tags" class="tag-list">

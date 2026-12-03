@@ -56,6 +56,8 @@ interface Props {
   description?: string;
   date?: Date;
   datePrecision?: 'day' | 'month';
+  hideArchiveMetadata?: boolean;
+  hideReadingStats?: boolean;
   heroImage?: ImageMetadata | string;
   showHeroImage?: boolean;
   tags?: string[];
@@ -163,6 +165,8 @@ const hasSidebar = shouldRenderSidebar && hasToc;
             description={description}
             date={date}
             datePrecision={props.datePrecision}
+            hideArchiveMetadata={props.hideArchiveMetadata}
+            hideReadingStats={props.hideReadingStats}
             wordCount={wordCount}
             readingTime={readingTime}
             tags={tagLinks}

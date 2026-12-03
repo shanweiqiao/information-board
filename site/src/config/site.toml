@@ -44,7 +44,7 @@ label = "项目"
 module = "projects"
 
 [[config.topNav.links]]
-label = "AI 研究与模型动态"
+label = "AI 动态"
 href = "/ai-watch/"
 
 [[config.topNav.links]]
@@ -52,7 +52,7 @@ label = "阅读与订阅"
 href = "/reading/"
 
 [[config.topNav.links]]
-label = "长期书架"
+label = "爱好"
 href = "/bookshelf/"
 
 [[config.topNav.links]]
@@ -79,7 +79,7 @@ body = [
 
 [[config.home.navigation]]
 icon = "compass"
-title = "AI 研究与模型动态"
+title = "AI 动态"
 subtitle = "OpenAI 与 Anthropic 的公开动态"
 href = "/ai-watch/"
 

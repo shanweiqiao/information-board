@@ -1,6 +1,7 @@
 ---
 import { getCollection, getEntry, render } from 'astro:content';
 import BlogArticle from '../../layouts/BlogArticle.astro';
+import ProjectDossier from '../../components/ProjectDossier.astro';
 import { isEnglish } from '../../utils/site-language';
 import { projectText } from '../../data/project-text';
 
@@ -28,9 +29,11 @@ const localized = translation ? {
 
 <BlogArticle
   post={localized}
-  datePrecision="month"
+  datePrecision={project.data.datePrecision}
+  hideReadingStats
   headings={headings}
   sidebar={{ enable: false, ...project.data.sidebar }}
 >
   <Content />
+  <ProjectDossier id={project.id} />
 </BlogArticle>

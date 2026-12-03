@@ -2,9 +2,10 @@
 title: "PartialFormer · 参数高效机器翻译"
 description: "以多组小型前馈网络结合注意力建模，研究更高效的 Transformer 机器翻译架构。"
 date: "2024-08-01"
+datePrecision: month
 icon: "layers-3"
 categories: ["研究项目"]
-tags: ["Transformer", "机器翻译", "ACL Findings"]
+tags: ["Findings of ACL 2024", "Transformer", "机器翻译", "参数效率"]
 authors: [{"name": "单韦乔 · 合作作者"}]
 links: [{"label": "论文", "href": "https://aclanthology.org/2024.findings-acl.434/", "kind": "website"}]
 ---

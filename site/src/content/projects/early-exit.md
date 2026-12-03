@@ -4,7 +4,7 @@ description: "研究提前退出如何出现在 Transformer 中，以及联合�
 date: "2024-12-02"
 icon: "layers-3"
 categories: ["研究项目"]
-tags: ["Early Exit", "高效推理", "arXiv"]
+tags: ["arXiv 2024", "Early Exit", "高效推理", "Transformer", "联合优化"]
 authors: [{"name": "单韦乔 · 第一作者"}]
 links: [{"label": "论文", "href": "https://arxiv.org/abs/2412.01455", "kind": "website"}]
 ---

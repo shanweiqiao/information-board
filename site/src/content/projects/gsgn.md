@@ -4,7 +4,7 @@ description: "通过梯度敏感门控动态融合频率特征和离散语音单
 date: "2025-04-06"
 icon: "code-2"
 categories: ["研究项目"]
-tags: ["条件计算", "特征融合", "ICASSP 2025"]
+tags: ["ICASSP 2025", "条件计算", "特征融合", "语音翻译", "MuST-C"]
 authors: [{"name": "单韦乔 · 第一作者"}]
 links: [{"label": "论文", "href": "https://doi.org/10.1109/ICASSP49660.2025.10890091", "kind": "website"}, {"label": "代码", "href": "https://github.com/shanweiqiao/GSGN", "kind": "github"}]
 ---

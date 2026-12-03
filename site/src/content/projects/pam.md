@@ -2,9 +2,10 @@
 title: "PaM · 提示感知的音频编码器混合"
 description: "由任务提示动态选择和融合音频编码器，让一个语音大模型支持多种理解任务。"
 date: "2025-11-01"
+datePrecision: month
 icon: "layers-3"
 categories: ["研究项目"]
-tags: ["语音大模型", "动态路由", "EMNLP 2025"]
+tags: ["EMNLP 2025", "语音大模型", "动态路由", "多编码器", "音频理解"]
 authors: [{"name": "单韦乔 · 第一作者"}]
 links: [{"label": "论文", "href": "https://aclanthology.org/2025.emnlp-main.974/", "kind": "website"}, {"label": "代码", "href": "https://github.com/shanweiqiao/PaM", "kind": "github"}]
 ---

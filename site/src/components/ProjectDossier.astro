@@ -1,0 +1,69 @@
+---
+import { projectDossiers } from '../data/project-dossiers';
+import { isEnglish, languageText, siteLink } from '../utils/site-language';
+
+const { id } = Astro.props as { id: string };
+const dossier = projectDossiers[id];
+const t = languageText(Astro.url.pathname);
+const language = isEnglish(Astro.url.pathname) ? 1 : 0;
+---
+{dossier && <div class="project-dossier">
+  <section aria-labelledby="project-method">
+    <h2 id="project-method">{t('结构与方法', 'Architecture and method')}</h2>
+    <p>{dossier.method[language]}</p>
+    {dossier.figures?.slice(0, 1).map((figure) => (
+      <figure>
+        <a href={siteLink(`/images/projects/${figure.file}.webp`)} target="_blank" rel="noopener noreferrer">
+          <img src={siteLink(`/images/projects/${figure.file}.webp`)} alt={figure.caption[language]} width={figure.width} height={figure.height} loading="lazy" decoding="async" />
+        </a>
+        <figcaption>{figure.caption[language]} <a href={figure.source}>{t('原图来源', 'Figure source')}</a></figcaption>
+      </figure>
+    ))}
+    {dossier.flow && <ol class="project-flow" aria-label={t('系统流程', 'System pipeline')}>
+      {dossier.flow.map((step) => <li>{step[language]}</li>)}
+    </ol>}
+  </section>
+  <section aria-labelledby="project-configuration">
+    <h2 id="project-configuration">{t('配置与实验', 'Configuration and evaluation')}</h2>
+    <ul>{dossier.setup.map((item) => <li>{item[language]}</li>)}</ul>
+  </section>
+  <section aria-labelledby="project-results">
+    <h2 id="project-results">{t(id === 'information-board' ? '运行与加载' : '实验结果', id === 'information-board' ? 'Runtime and loading' : 'Results')}</h2>
+    <ul>{dossier.results.map((result) => <li>{result[language]}</li>)}</ul>
+    {dossier.figures?.slice(1).map((figure) => (
+      <figure>
+        <a href={siteLink(`/images/projects/${figure.file}.webp`)} target="_blank" rel="noopener noreferrer">
+          <img src={siteLink(`/images/projects/${figure.file}.webp`)} alt={figure.caption[language]} width={figure.width} height={figure.height} loading="lazy" decoding="async" />
+        </a>
+        <figcaption>{figure.caption[language]} <a href={figure.source}>{t('原图来源', 'Figure source')}</a></figcaption>
+      </figure>
+    ))}
+    <p class="dossier-sources">{dossier.sources.map(({ label, url }) => <a href={url}>{label[language]}</a>)}</p>
+  </section>
+</div>}
+<style>
+  .project-dossier { margin-block: 1.25rem 1.65rem; }
+  .project-dossier section + section { margin-top: 1.2rem; }
+  .project-dossier figure { margin: .75rem 0 1.05rem; }
+  .project-dossier img { display: block; max-width: 100%; height: auto; background: #fff; border-radius: .3rem; }
+  .project-dossier figcaption, .project-dossier .dossier-sources { color: var(--paper-ink-soft); font-size: .85rem; }
+  .dossier-sources { display: flex; flex-wrap: wrap; gap: .35rem .85rem; }
+  .project-flow {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    gap: .65rem;
+    padding: 0;
+    list-style: none;
+    counter-reset: process;
+  }
+  .project-flow li {
+    counter-increment: process;
+    min-width: 0;
+    padding: .58rem;
+    border: 1px solid var(--paper-line);
+    border-radius: .4rem;
+    background: var(--paper-control);
+    font-size: .86rem;
+  }
+  .project-flow li::before { content: counter(process) ". "; color: var(--paper-accent); font-weight: 650; }
+</style>

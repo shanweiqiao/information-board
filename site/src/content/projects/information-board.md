@@ -4,7 +4,7 @@ description: "结合 GitHub Pages 与 GitHub Actions，整理公开研究动态�
 date: "2026-12-02"
 icon: "globe-2"
 categories: ["个人工具"]
-tags: ["GitHub Pages", "Astro", "定时采集"]
+tags: ["GitHub Pages", "GitHub Actions", "Astro", "定时采集", "中英文"]
 authors: [{"name": "单韦乔 · 维护"}]
 links: [{"label": "代码", "href": "https://github.com/shanweiqiao/information-board", "kind": "github"}, {"label": "阅读与订阅", "href": "https://shanweiqiao.github.io/information-board/reading/", "kind": "demo"}]
 ---

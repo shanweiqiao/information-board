@@ -206,47 +206,75 @@
     },
     "wechat-frontier": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
     },
     "qwen-audio-jev": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
     },
     "qwen-audio-agent-releases": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-02",
-      "checkedAt": "2026-12-03T06:14:47Z"
+      "checkedAt": "2026-12-03T06:32:35Z"
+    },
+    "wechat-qbitai": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T06:32:35Z"
+    },
+    "wechat-aiera": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T06:32:35Z"
+    },
+    "wechat-aigc-community": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T06:32:35Z"
+    },
+    "qwen-models": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T06:32:35Z"
+    },
+    "qwen-audio-models": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T06:32:35Z"
+    },
+    "deepseek-models": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T06:32:35Z"
+    },
+    "glm-models": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T06:32:35Z"
     }
   },
   "stream": [
@@ -2409,6 +2437,81 @@
   ],
   "social": [
     {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247959410&idx=2&sn=2bef7ce12815da5e476fca8cc48afe08",
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”生意",
+      "publishedAt": "2026-12-03T03:49:48Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "允中 发自 凹非寺量子位 | 公众号QbitAI随着模型训练全面进入“大Benchmark时代”，大模型数据供应链的底层逻辑正在被改写。在大洋彼岸，靠连接各学科…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "允中 发自 凹非寺量子位 | 公众号QbitAI随着模型训练全面进入“大Benchmark时代”，大模型数据供应链的底层逻辑正在被改写。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/A6fTew8FFGEpfx6q85iaeQ9nNW4f6f6Kykb9Ec8DPriaicahh1TMtiaLhwMy7rQQORqkNq1YgqLoY8pFn2icXQ5vzQee5EFMujxReGgPgdEAlLss/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "wechat-aigc-community",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Mzg5MjY3Nw%3D%3D&mid=2247527469&idx=1&sn=b0bc96542270be6eab34684aca27bab5",
+      "title": "Amazon发布Ergo：模型开放了，云和芯片的生意也跟上了",
+      "publishedAt": "2026-12-03T03:12:50Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！12 月 1 日，Amazon 发布…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/DAeaTPqPfibqxRsia04CzCvoIZNKyo7l918bMPiaEs1RsKibhHCIhjyCwWAWMRic6icu5yHUglP4iaicXaiaCuWibVcdYLY0Vm2XVfGIN0Mgbs1YuYHl0/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "wechat-aiera",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746647&idx=3&sn=fad1bcda417b9d73a0fca79b8793c9e0",
+      "title": "比LoRA快100倍！世界快照模型统一上千个视觉任务",
+      "publishedAt": "2026-12-03T02:13:02Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "新智元报道 过去两年，计算机视觉社区始终笼罩着一种悲观情绪。LLM统一了自然语言处理，多模态模型开始接收图片，越来越多人相信：检测、分割、深度、法线、重建和材质…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "新智元报道 过去两年，计算机视觉社区始终笼罩着一种悲观情绪。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/Rvq8Ow69CYWibCpibvKQOrkKz4ASkMEiaZicYtyDdXIogjc1pLriajOfoH4C7n2aYD1oiamH7LfTlmQLrxibJ8suW5BMdaRWuljUDr2tTxEr4Q18nY/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
       "source": "livekit-agents-releases",
       "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.1",
       "title": "livekit-agents@1.9.1",
@@ -2473,13 +2576,64 @@
       "firstSeenAt": "2026-12-03T02:25:00Z"
     },
     {
+      "source": "wechat-aiera",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746541&idx=1&sn=b66147f61eba1eeb96ec2cbb858c0383",
+      "title": "全行业被GPT-6掀翻，国产黑马带队硬刚！量产万台把成本打穿",
+      "publishedAt": "2026-12-02T11:25:50Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "新智元报道 进入2026下半年，全球具身智能赛道风向巨变。一方面，9月GPT-6 Astra的发布震动业界，其直接看懂物理世界并操控机械臂的强悍能力，让整个行业…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "新智元报道 进入2026下半年，全球具身智能赛道风向巨变。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/Rvq8Ow69CYWBPslDxT8TPgtxk2cD5PsEibZiaslwrWiaqCUuAGzQMOQ0CaNnZ2l7YzgDGvU3ZMA2EHVLwich7cWMzykINYe64VGibBHMQLozqW2c/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "wechat-aiera",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746541&idx=3&sn=50f9879d647089341b597a0fd374ac1f",
+      "title": "成功率仅26%！从屏幕到机器人，Agent从上下文中学会新规则了吗？",
+      "publishedAt": "2026-12-02T11:25:50Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "新智元报道 给Agent看一段示范视频，或者告诉它一条规则，它能学会并照着做吗？如今，同一批前沿大模型既能操作电脑，也开始操作机器人。用户自然会给它们「立规矩」…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "新智元报道 给Agent看一段示范视频，或者告诉它一条规则，它能学会并照着做吗？"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/Rvq8Ow69CYXcFafhHD72zORYyRuUusicBomBEQvFcLHvRhKPKssCY5PtWEFbYYN18avh6tB5O7BNRwjDibkzPkxV4kB8kDWPicWiceicA47zic4bo/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
       "source": "wechat-jiqizhixin",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651077612&idx=1&sn=158eb3482f0e91037b23b4ca8b424492",
       "title": "openPangu首发昇腾950低精度训练，全面解锁国产算力潜力",
       "publishedAt": "2026-12-02T11:14:59Z",
       "topics": [
         "llm",
-        "learning"
+        "learning",
+        "open-model"
       ],
       "excerpt": "编辑｜陈陈、Panda国产大模型与国产算力的协同，正在从模型适配走向生产级验证。就在昨晚，DeepSeek 正式开源 DeepInfer 在华为昇腾平台上的生产…",
       "reading": {
@@ -2572,6 +2726,56 @@
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247958000&idx=1&sn=6e4f5c669ad8fafcecec7d918e6ae9d5",
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "publishedAt": "2026-12-02T02:43:26Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "金磊 发自 凹非寺量子位 | 公众号 QbitAISurprise~~就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "金磊 发自 凹非寺量子位 | 公众号 QbitAISurprise~~就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon…"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/A6fTew8FFGF54NGsCqd71wQ0KsibQpvhXXuphDNK5CSQWG0nyibJgxJ8UcvKcx7cxdLdcCMweB0a4n3A2ZBgz28fzdykxKO905ZqSUrPs05lM/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247958000&idx=3&sn=dd90db1374a3c577dbd1c54a1c32d8b9",
+      "title": "啥？连影视飓风也开始做benchmark了？",
+      "publishedAt": "2026-12-02T02:43:26Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "程浅 发自 凹非寺量子位 | 公众号QbitAI啥？Tim要进军AI学术圈了吗？影视飓风不测手机、相机、无人机了，要测大模型了？最新消息，影视飓风联合国科大、南…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "程浅 发自 凹非寺量子位 | 公众号QbitAI啥？"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/A6fTew8FFGFPWPEEHDDKsIKB8hlmtEwQhhPx4ra0GNz52o33Ds9f9SUs2hDAJSjQq8gBTbMlOowWj7IT1ULlewh8wjma4CL3zibKibxprwkic8/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
       "source": "wechat-frontier",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619614&idx=1&sn=6d92700156b20892b638be0004eb4551",
       "title": "Daily Paper | 模型把同一层再跑一遍，真的会带来增益吗？",
@@ -2594,6 +2798,31 @@
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:20:54Z"
+    },
+    {
+      "source": "wechat-aiera",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746280&idx=3&sn=c12d5e80d999646b8efd34a9ab1f48a6",
+      "title": "前沿模型的Robot-Use，成功率仅13%！离真正可用还有多远？",
+      "publishedAt": "2026-12-01T08:19:35Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "新智元报道 过去两年，Computer Use让通用大模型学会了像人一样操作电脑：看屏幕、点鼠标、敲键盘，在真实软件中端到端完成复杂的工作流。如今，这一范式正在…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "新智元报道 过去两年，Computer Use让通用大模型学会了像人一样操作电脑：看屏幕、点鼠标、敲键盘，在真实软件中端到端完成复杂的工作流。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/Rvq8Ow69CYXnnAz1YE734lmdiaOVbf8BYqGXtH8037Aoz65hYqIez8yNCNKwraMtviaIkxp4VGGsgwgZQh0YVibViaVwLV5LsAMDwNLtGusx5TY/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
     },
     {
       "source": "wechat-jiqizhixin",
@@ -2643,6 +2872,58 @@
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "qwen-audio-models",
+      "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "title": "Qwen-Audio-3.1-Jev-Tiny",
+      "publishedAt": "2026-11-30T14:04:55Z",
+      "topics": [
+        "llm",
+        "open-model"
+      ],
+      "excerpt": "已在 FunAudioLLM 官方账号验证到可下载的模型权重。模型卡标注的许可证为 cc-by-nc-sa-4.0。 查看权重文件与许可证",
+      "reading": {
+        "kind": "官方发布摘编",
+        "points": [
+          "已在 FunAudioLLM 官方账号验证到可下载的模型权重。",
+          "模型卡标注的许可证为 cc-by-nc-sa-4.0。"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny/tree/main",
+            "label": "查看权重文件与许可证"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "qwen-audio-models",
+      "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev",
+      "title": "Qwen-Audio-3.1-Jev",
+      "publishedAt": "2026-11-30T13:58:53Z",
+      "topics": [
+        "llm",
+        "open-model"
+      ],
+      "excerpt": "已在 FunAudioLLM 官方账号验证到可下载的模型权重。模型卡标注的许可证为 cc-by-nc-sa-4.0。 查看权重文件与许可证",
+      "reading": {
+        "kind": "官方发布摘编",
+        "points": [
+          "已在 FunAudioLLM 官方账号验证到可下载的模型权重。",
+          "模型卡标注的许可证为 cc-by-nc-sa-4.0。"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev/tree/main",
+            "label": "查看权重文件与许可证"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
     },
     {
       "source": "wechat-caai",
@@ -2695,13 +2976,64 @@
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
+      "source": "wechat-aigc-community",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Mzg5MjY3Nw%3D%3D&mid=2247527462&idx=1&sn=fd7a083b2a4b2e1a879076a958625625",
+      "title": "Claude被质疑“干扰”AI研究，Anthropic回应：错误不等于蓄意破坏",
+      "publishedAt": "2026-11-30T03:05:19Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！最近，一场围绕 Claude 的争议…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/DAeaTPqPfiboibDNT0EcYXHEuAK1Hf8NyicRY82AerWEIAuTt7ge65B0WyNiboW5HjJBJaicT09WEotSibPickjILRSJvL2cTul7ehwXCVibSCYZic4g/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "wechat-aigc-community",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Mzg5MjY3Nw%3D%3D&mid=2247527462&idx=2&sn=d2da8345625a31d032026714f7e8fe28",
+      "title": "超级创业者・AI 创新系列训练营第四场OPC聚会圆满结束",
+      "publishedAt": "2026-11-30T03:05:19Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！11月28日，超级创业者・AI 创新…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/DAeaTPqPfibricKbJwl5ncRCN1VJ7LDz1B5qeBsDwoib7SYMwMuGecTew9SRjrb3ibJeq1ZMpiahmyZTPOsSV5ibnIZiacF1hNmTnZDVMY7djWtR2c/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
       "source": "qwen-audio-jev",
       "url": "https://qwenaudio.github.io/qwen-audio-jev/",
       "title": "Qwen-Audio-Jev 公开模型权重与代码，技术报告更新至 v3",
       "publishedAt": "2026-11-29T16:00:00Z",
       "topics": [
         "llm",
-        "audio"
+        "audio",
+        "open-model"
       ],
       "excerpt": "技术报告于 10 月 15 日首发，12 月 1 日更新至 v3。11 月 30 日公开的基础版和 Tiny 权重采用 CC BY-NC-SA 4.0，推理代码…",
       "reading": {
@@ -2740,7 +3072,8 @@
       "title": "24KB 纯汇编系统，开机直接跑 Qwen3-0.6B",
       "publishedAt": "2026-11-29T12:58:36Z",
       "topics": [
-        "llm"
+        "llm",
+        "open-model"
       ],
       "excerpt": "开发者 Alexey Fateev 最近把 Qwen3-0.6B 装进了一套自己写的操作系统。系统启动后，屏幕上直接出现 asm-llm>，敲一句问题，千问就在…",
       "reading": {
@@ -2833,13 +3166,64 @@
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247949614&idx=1&sn=3b19a82877fee1f1c415a7ed46fb67e6",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "publishedAt": "2026-11-28T12:40:00Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "henry 发自 凹非寺量子位 | 公众号 QbitAI8192张昇腾卡、2850亿参数、百万上下文、整整32页技术报告。在国产软硬件体系里训练千亿级大模型，真…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "henry 发自 凹非寺量子位 | 公众号 QbitAI8192张昇腾卡、2850亿参数、百万上下文、整整32页技术报告。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/A6fTew8FFGFbtIyPjFt0sScRuVia1SKrL66ScNJqtTMLMIFubRYh2pLuxOnId0VClrFE2iaFv9YWE361LP8yIdXPKw5ml5NO8szLUXtcc7kM8/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247949529&idx=3&sn=08b80af54902ee217847c1bd04a90443",
+      "title": "只改0.015%参数，问答提速10倍！NYU等新方法把大模型思考换成了一次参数更新｜COLM'26",
+      "publishedAt": "2026-11-27T10:26:49Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "HyperThink团队 投稿量子位 | 公众号QbitAI大模型想得越多，答得越准，但速度也越慢。现在的推理模型在作答前，往往要先写一段很长的思考过程。这段内…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "HyperThink团队 投稿量子位 | 公众号QbitAI大模型想得越多，答得越准，但速度也越慢。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/A6fTew8FFGGCDJiaLfyTncGrGpDxyCWmegGDpOrj3DCRjUrpKL9MsXkpx47enY6zF2YbC5yhiaPHf7NyTRRnfaM3iaYW9YftDbBuAq4SniapoAs/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
       "source": "wechat-ai-frontline",
       "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247669799&idx=1&sn=f74c2faf83e97b7446d0e64d792ef9ae",
       "title": "把 MiniMax H3Image 塞进 1L 盒子：ThinkStation PGX 单机与双机原生 4K 生图实测",
       "publishedAt": "2026-11-27T09:40:52Z",
       "topics": [
         "llm",
-        "learning"
+        "learning",
+        "open-model"
       ],
       "excerpt": "作者 | 于曦 原生 4K 生图落地桌面，统一内存正在成为这类图像大模型适配本地运行的优选底座。MiniMax H3-Image 开源后热度走高，优势十分突出：…",
       "reading": {
@@ -2868,6 +3252,81 @@
       ],
       "excerpt": "训完一版旗舰模型，训下一版时又要从头起训？基模没办法复用，造成资源浪费真让人头大。训好了 VLM 基模，继续训额外的能力比如生图，却发现基模原本的能力退化掉了，…",
       "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "wechat-aigc-community",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Mzg5MjY3Nw%3D%3D&mid=2247527450&idx=1&sn=ddfeed5178664dae752f5efa2b0ce470",
+      "title": "五种规格、开放权重，微信的电商多模态模型WeMM-Ecom来了",
+      "publishedAt": "2026-11-27T07:55:56Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！一张商品图，对人来说可能一眼就能看出…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/mmbiz_jpg/DAeaTPqPfibrmwJk4mcnLGQGAEeVuEdEbyX07G5ntZf7krj7YmUwwG8I63W0lO9lQAjwO1MLJ7Wib9ehGp6Y9a8oxcyTfzDIEIGObmY9RicA9I/640?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "wechat-aigc-community",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Mzg5MjY3Nw%3D%3D&mid=2247527450&idx=2&sn=a5de1a0c453ee38c70ddc5af46bb112d",
+      "title": "为什么 88% 的 AI Agent 死于 POC？拆解企业级智能体落地的四大工程难题与解法",
+      "publishedAt": "2026-11-27T07:55:56Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！在过去的一两年里，大模型的演进速度令…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/DAeaTPqPfibqAsZ5T4tUcwxwiadaMeHTeIBRz07uQdGoh5dojesIFcC7pXKiaMLicuAGlnWy5CmfCznLXLG6j5kjVLDeL5p8pHAIvcEmH5ZbWK0/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247949256&idx=3&sn=f5a1c3b3c89d06b4fe191bc2849408ff",
+      "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
+      "publishedAt": "2026-11-26T12:24:51Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "林方舟 发自 凹非寺 量子位 | 公众号 QbitAI焦虑，焦虑，焦虑。这是当前具身智能行业的普遍感受之一。一方面，资本降温，融资环境迅速变冷，行业洗牌期可能即…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "林方舟 发自 凹非寺 量子位 | 公众号 QbitAI焦虑，焦虑，焦虑。"
+        ],
+        "images": [
+          {
+            "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/A6fTew8FFGHHzoFFK8rSKr7Vsp9GGjicvWS175qK5nfibEDFGRY7CowDmgiaHK649ibqZb5LwC6AFuT76lQcWbxZn4FjzmxAAPMSOdciaqlyP1I8/300?wxtype=jpeg&wxfrom=0",
+            "caption": ""
+          }
+        ],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-03T06:32:35Z"
     },
     {
       "source": "wechat-caai",

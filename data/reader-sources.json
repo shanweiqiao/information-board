@@ -389,7 +389,10 @@
       "platform": "publisher",
       "zone": "Asia/Shanghai",
       "url": "https://qwenaudio.github.io/qwen-audio-jev/",
-      "topics": ["audio"],
+      "topics": [
+        "audio",
+        "open-model"
+      ],
       "posts": [
         {
           "url": "https://qwenaudio.github.io/qwen-audio-jev/",
@@ -406,7 +409,9 @@
       "zone": "Asia/Shanghai",
       "url": "https://github.com/QwenAudio/qwen-audio-agent/releases",
       "feed": "https://github.com/QwenAudio/qwen-audio-agent/releases.atom",
-      "topics": ["voice-agent"]
+      "topics": [
+        "voice-agent"
+      ]
     },
     {
       "id": "livekit-agents-releases",
@@ -415,7 +420,9 @@
       "zone": "America/Los_Angeles",
       "url": "https://github.com/livekit/agents/releases",
       "feed": "https://github.com/livekit/agents/releases.atom",
-      "topics": ["voice-agent"]
+      "topics": [
+        "voice-agent"
+      ]
     },
     {
       "id": "pipecat-releases",
@@ -424,7 +431,77 @@
       "zone": "America/Los_Angeles",
       "url": "https://github.com/pipecat-ai/pipecat/releases",
       "feed": "https://github.com/pipecat-ai/pipecat/releases.atom",
-      "topics": ["voice-agent"]
+      "topics": [
+        "voice-agent"
+      ]
+    },
+    {
+      "id": "wechat-qbitai",
+      "name": "量子位",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIzNjc1NzUzMw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_114e76fd6e5d.xml"
+    },
+    {
+      "id": "wechat-aiera",
+      "name": "新智元",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzI3MTA0MTk1MA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_108f2a2a27f4.xml"
+    },
+    {
+      "id": "wechat-aigc-community",
+      "name": "AIGC开放社区",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "Mzg3Mzg5MjY3Nw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_92a47dd34b3c.xml"
+    },
+    {
+      "id": "qwen-models",
+      "name": "Qwen",
+      "platform": "publisher",
+      "zone": "Asia/Shanghai",
+      "url": "https://huggingface.co/Qwen",
+      "modelAuthor": "Qwen",
+      "topics": [
+        "open-model"
+      ]
+    },
+    {
+      "id": "qwen-audio-models",
+      "name": "QwenAudio",
+      "platform": "publisher",
+      "zone": "Asia/Shanghai",
+      "url": "https://huggingface.co/FunAudioLLM",
+      "modelAuthor": "FunAudioLLM",
+      "topics": [
+        "open-model"
+      ]
+    },
+    {
+      "id": "deepseek-models",
+      "name": "DeepSeek",
+      "platform": "publisher",
+      "zone": "Asia/Shanghai",
+      "url": "https://huggingface.co/deepseek-ai",
+      "modelAuthor": "deepseek-ai",
+      "topics": [
+        "open-model"
+      ]
+    },
+    {
+      "id": "glm-models",
+      "name": "Z.ai · GLM",
+      "platform": "publisher",
+      "zone": "Asia/Shanghai",
+      "url": "https://huggingface.co/zai-org",
+      "modelAuthor": "zai-org",
+      "topics": [
+        "open-model"
+      ]
     }
   ]
 }

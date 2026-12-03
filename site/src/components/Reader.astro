@@ -22,6 +22,7 @@ const topics = [
 ];
 const topicLabel = new Map(topics);
 topicLabel.set('voice-agent', 'Voice Agent');
+topicLabel.set('open-model', t('开源模型', 'Open models'));
 const dateLabel = (date: string, zone: string) => new Intl.DateTimeFormat(locale, {
   timeZone: zone, month: 'numeric', day: 'numeric',
 }).format(new Date(date));
@@ -76,7 +77,8 @@ function paperReading(item: Paper): Reading {
       <button type="button" data-value="wechat" aria-pressed="false">{t('微信公众号', 'WeChat')}</button>
       <button type="button" data-value="xiaohongshu" aria-pressed="false">{t('小红书', 'Xiaohongshu')}</button>
       <button type="button" data-value="publisher" aria-pressed="false">{t('官方发布', 'Official releases')}</button>
-      <button type="button" data-social-topic aria-pressed="false">Voice Agent</button>
+      <button type="button" data-social-topic="open-model" aria-pressed="false">{t('开源模型', 'Open models')}</button>
+      <button type="button" data-social-topic="voice-agent" aria-pressed="false">Voice Agent</button>
     </div>
     <ul class="updates">
       {social.map((item, index) => {
@@ -104,9 +106,12 @@ function paperReading(item: Paper): Reading {
     <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
-      <p>{t('公众号按公开索引中的标题和短摘筛选，Voice Agent 可与来源叠加筛选。小红书收录登记的公开原帖，官方发布来自项目主页或发布订阅。', 'WeChat posts are filtered by title and excerpt in public indexes. The Voice Agent topic can be combined with a source filter. Xiaohongshu uses registered public posts. Official releases come from project pages or release feeds.')}</p>
+      <p>{t('公众号按公开索引中的标题和短摘筛选。开源模型优先收录，也直接检查千问、DeepSeek、GLM 等官方模型目录。主题可与来源叠加筛选。小红书收录登记的公开原帖。', 'WeChat sources use public indexes. Open-model coverage includes verified model files from the official Qwen, DeepSeek, and GLM directories. Topic filters can be combined with sources. Xiaohongshu uses registered public posts.')}</p>
       <ul>
-        {config.social.filter((source) => source.feed).map((source) => <li><a href={source.feed}>{source.name}</a></li>)}
+        {config.social.flatMap((source) => {
+          const link = source.feed ?? ('url' in source && source.url);
+          return link ? [<li><a href={link}>{source.name}</a></li>] : [];
+        })}
       </ul>
     </details>
   </section>
@@ -162,7 +167,7 @@ function paperReading(item: Paper): Reading {
   </section>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=8`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=9`}></script>
 
 <style>
   .reader {

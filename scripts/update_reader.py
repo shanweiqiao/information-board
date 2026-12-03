@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import ExitStack
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from html import unescape
+from html import escape, unescape
 from importlib.util import find_spec
 from itertools import chain
 import json
@@ -32,6 +32,19 @@ VOICE_AGENT = re.compile(
     r"qwen[\s-]+audio[\s-]+agents?(?![a-z0-9])|语音(?:对话|交互)?[\s-]*智能体|语音代理|语音[\s-]*agents?(?![a-z0-9])|"
     r"实时语音(?:助手|交互|对话)|全双工语音", re.I,
 )
+MODEL_FAMILY = re.compile(
+    r"qwen|千问|通义|deepseek|chatglm|glm[\s-]*\d|智谱|\bz\.ai\b|kimi|moonshot|minimax|stepfun|阶跃星辰|internlm|书生浦语", re.I,
+)
+MODEL_VERSION = re.compile(
+    r"qwen[\s-]*\d|qwen[\s-]+(?:audio|image|omni|coder)|deepseek[\s-]+(?:v\d|r\d|coder)|chatglm|glm[\s-]*\d|"
+    r"kimi[\s-]+k\d|minimax[\s-]+(?:m\d|h\dimage)|internlm[\s-]*\d|openpangu", re.I,
+)
+WEIGHT_RELEASE = re.compile(
+    r"开源|开放(?:模型|权重)|公开(?:模型|权重|参数)|模型(?:发布|更新|推理|微调)|"
+    r"open[\s-]+(?:source|weights?)|releas.{0,18}weights?|model[\s-]+weights?|safetensors", re.I,
+)
+WEIGHT_SUFFIXES = (".safetensors", ".bin", ".gguf", ".pth", ".pt", ".onnx", ".npz")
+MODEL_MENTION_ONLY = re.compile(r"前\s*(?:deepseek|千问|qwen)|(?:美版|海外版)\s*deepseek|deepseek那味", re.I)
 
 
 def clean(value):
@@ -278,11 +291,55 @@ def excerpt(text):
     return short + ("…" if len(text) > len(short) else "")
 
 
+def model_releases(source, now):
+    """Walk an official Hugging Face account's model index until the weekly cutoff."""
+    author = source["modelAuthor"]
+    params = [("author", author), ("sort", "createdAt"), ("direction", "-1"), ("limit", "50")]
+    params.extend(("expand[]", field) for field in ("createdAt", "cardData", "siblings", "gated", "private"))
+    url = "https://huggingface.co/api/models?" + urlencode(params)
+    seen = set()
+    while url and url not in seen:
+        seen.add(url)
+        request = Request(url, headers={"User-Agent": "PersonalReadingBoard/1.0"})
+        with urlopen(request, timeout=12) as response:
+            raw = response.read(8_000_001)
+            next_link = re.search(r'<([^>]+)>;\s*rel="next"', response.headers.get("Link", ""))
+        if len(raw) > 8_000_000:
+            raise ValueError("model index exceeds 8 MB")
+        for model in json.loads(raw):
+            published = date(model.get("createdAt"))
+            if published and published <= now - WEEK:
+                return
+            identifier = model.get("id", "")
+            if not re.fullmatch(re.escape(author) + r"/[a-z0-9_.-]+", identifier, re.I):
+                continue
+            if model.get("private") or model.get("gated") or not within_week(published, now):
+                continue
+            if not any((file.get("rfilename") or "").lower().endswith(WEIGHT_SUFFIXES)
+                       for file in model.get("siblings", [])):
+                continue
+            license_id = (model.get("cardData") or {}).get("license")
+            license_note = f"模型卡标注的许可证为 {escape(license_id)}。" if isinstance(license_id, str) else ""
+            link = f"https://huggingface.co/{identifier}"
+            yield {
+                "title": identifier.split("/", 1)[1], "url": link, "published": published,
+                "description": (
+                    f"<p>已在 {escape(author)} 官方账号验证到可下载的模型权重。{license_note}</p>"
+                    f'<p><a href="{link}/tree/main">查看权重文件与许可证</a></p>'
+                ),
+            }
+        url = next_link[1] if next_link else ""
+        if url and not url.startswith("https://huggingface.co/api/models?"):
+            raise ValueError("model pagination link leaves the official index")
+
+
 def social_items(source, now):
     from reader_details import social_reading
 
     publisher = source["platform"] == "publisher"
-    if source.get("feed"):
+    if source.get("modelAuthor"):
+        items = model_releases(source, now)
+    elif source.get("feed"):
         items = feed_items(source)
     else:
         zone = ZoneInfo(source["zone"])
@@ -314,6 +371,12 @@ def social_items(source, now):
         text = item["title"] + " " + description
         if VOICE_AGENT.search(text) and "voice-agent" not in tags:
             tags.append("voice-agent")
+        title = item["title"]
+        primary_model = MODEL_VERSION.search(title) or (
+            MODEL_FAMILY.search(title) and WEIGHT_RELEASE.search(text) and not MODEL_MENTION_ONLY.search(title)
+        )
+        if "open-model" not in tags and primary_model:
+            tags.append("open-model")
         if "audio" in tags and not {"llm", "voice-agent"}.intersection(tags) and not re.search(r"语音.{0,3}大模型|音频.{0,3}大模型|audio[ -]language model", text, re.I):
             tags.remove("audio")
         if re.search(r"同一层再跑|重复应用同一层|LoopTitan", text, re.I) and "loop" not in tags:
@@ -334,7 +397,8 @@ def social_items(source, now):
     specialist = {"conditional", "moe", "early-exit", "audio", "loop"}
     featured = [item for item in matches if specialist.intersection(item["topics"])][:6]
     voice = [item for item in matches if "voice-agent" in item["topics"]][:6]
-    selected = {social_key(item["url"], source): item for item in featured + voice + matches[:6]}
+    models = [item for item in matches if "open-model" in item["topics"]]
+    selected = {social_key(item["url"], source): item for item in models + featured + voice + matches[:6]}
     return list(selected.values())
 
 
@@ -347,7 +411,7 @@ def configured_sources(config):
     library = [(source, "library") for source in config["library"] if "zone" in source]
     papers = [(source, "stream") for source in config["stream"]]
     social = [(source, "social") for source in config.get("social", [])
-              if source.get("feed") or source.get("posts")]
+              if source.get("feed") or source.get("posts") or source.get("modelAuthor")]
     return library + papers + social
 
 

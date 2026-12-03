@@ -1,18 +1,35 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import FavoriteButton from '../components/FavoriteButton.astro';
+import { isEnglish, languageText } from '../utils/site-language';
 import config from '../../../data/reader-sources.json';
 import snapshot from '../../../data/reader.json';
 import descriptions from '../../../data/library-english.json';
-import FavoriteButton from '../components/FavoriteButton.astro';
-import { isEnglish, languageText } from '../utils/site-language';
+import social from '../../../data/hobby-social.json';
+
 const english = isEnglish(Astro.url.pathname);
 const t = languageText(Astro.url.pathname);
 const englishDescriptions: Record<string, string> = descriptions;
-
 type Entry = { url: string; title: string; date?: string };
 type LibrarySource = { id: string; name: string; url: string; category: string; description: string; links?: Entry[] };
+type Video = { title: string; url: string; id: string };
 const library: LibrarySource[] = config.library;
 const catalog: Record<string, Entry[]> = snapshot.catalog;
+function profileUrl(value: string, domain: string) {
+  try {
+    const url = new URL(value);
+    const matches = url.hostname === domain || url.hostname.endsWith(`.${domain}`);
+    return url.protocol === 'https:' && matches && !url.username && !url.password ? url.href : '';
+  } catch {
+    return '';
+  }
+}
+const profiles = [
+  { label: t('我的抖音', 'My Douyin'), url: profileUrl(social.douyin, 'douyin.com') },
+  { label: t('我的小红书', 'My Xiaohongshu'), url: profileUrl(social.xiaohongshu, 'xiaohongshu.com') },
+].filter((profile) => profile.url);
+const videos: Video[] = (social.videos as Video[]).filter((video) =>
+  profileUrl(video.url, 'douyin.com') && /^\d{15,22}$/.test(video.id));
 const categories = [
   ['learning', t('深度学习', 'Deep learning')], ['universe', t('物理与宇宙', 'Physics and the universe')],
   ['street-dance', t('街舞与 Urban 编舞', 'Street dance and urban choreography')],
@@ -20,147 +37,99 @@ const categories = [
 ];
 ---
 
-<BaseLayout title={t('长期书架', 'Bookshelf')} description={t('分类收藏常读的博客、课程、舞蹈与健身资料。', 'Curated blogs, courses, dance and fitness resources.')}>
-  <main class="library-page" data-library-page>
-    <header class="archive-header-shared library-header">
-      <div class="archive-header-main"><h1 class="archive-title" id="reader-library-heading">{t('长期书架', 'Bookshelf')}</h1></div>
-      <div class="archive-copy"><p class="archive-subtitle">{t('博客、课程与精选资料。', 'Blogs, courses, and selected resources.')}</p></div>
+<BaseLayout title={t('爱好', 'Interests')} description={t('按类别浏览街舞、健身、物理、课程和个人视频。', 'Explore dance, fitness, physics, courses, and selected personal videos.')}>
+  <main class="interests">
+    <header class="archive-header-shared">
+      <div class="archive-header-main"><h1 class="archive-title">{t('爱好', 'Interests')}</h1></div>
+      <div class="archive-copy"><p class="archive-subtitle">{t('常读的网站、练习资料和精选视频。', 'Reading, practice resources, and selected videos.')}</p></div>
     </header>
-    <div class="section-heading">
-      <div>
-        <p>{t('滚动浏览近期更新、精选文章和课程。', 'Browse recent updates, selected posts, and courses.')}</p>
-      </div>
-      <span class="muted">{library.length} {t('个来源', 'sources')}</span>
-    </div>
-    <div class="filters" data-catalog-filters role="group" aria-label={t('书架分类', 'Bookshelf categories')} hidden>
-      <button type="button" data-value="all" aria-pressed="true">{t('全部', 'All')}</button>
-      {categories.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
-    </div>
-    <div class="bookshelf" data-bookshelf tabindex="0" role="region" aria-labelledby="reader-library-heading">
-      {categories.map(([id, label]) => (
-        <section class="book-group" data-category={id} aria-labelledby={`reader-category-${id}`}>
-          <h3 id={`reader-category-${id}`}>{label}</h3>
-          <div class="book-grid">
-            {library.filter((source) => source.category === id).map((source) => {
-              const links = source.links ?? [];
-              const updates = (catalog[source.id] ?? []).filter((entry) => !links.some((link) => link.url === entry.url));
-              const entries = [...links, ...updates];
-              const description = english ? englishDescriptions[source.id] ?? source.description : source.description;
-              return (
-                <article class="book">
-                  <h4><a href={source.url}>{source.name}</a><FavoriteButton url={source.url} title={source.name} source={t('长期书架', 'Bookshelf')} summary={description} /></h4>
-                  <p>{description}</p>
-                  {entries.length ? <ul>
-                    {entries.map((entry) => <li>
-                      {entry.date && <time datetime={entry.date}>{entry.date}</time>}
-                      <a href={entry.url}>{entry.title}</a>
-                      <FavoriteButton url={entry.url} title={entry.title} source={source.name} date={entry.date} />
-                    </li>)}
-                  </ul> : <p>{t('访问原站查看内容。', 'Visit the source for its latest posts.')}</p>}
-                </article>
-              );
-            })}
-          </div>
-        </section>
-      ))}
-    </div>
+    <nav class="interest-nav" aria-label={t('爱好分类', 'Interest categories')}>
+      {categories.map(([id, label]) => <a href={`#reader-category-${id}`}>{label}</a>)}
+      <a href="#my-videos">{t('我的视频与主页', 'My videos and profiles')}</a>
+    </nav>
+
+    {categories.map(([id, label]) => (
+      <section class="interest-section" id={`reader-category-${id}`} aria-labelledby={`heading-${id}`}>
+        <h2 id={`heading-${id}`}>{label}</h2>
+        <div class="interest-grid">
+          {library.filter((source) => source.category === id).map((source) => {
+            const links = source.links ?? [];
+            const updates = (catalog[source.id] ?? []).filter((entry) => !links.some((link) => link.url === entry.url));
+            const entries = [...links, ...updates];
+            const description = english ? englishDescriptions[source.id] ?? source.description : source.description;
+            return (
+              <article class="interest-card">
+                <h3><a href={source.url}>{source.name}</a><FavoriteButton url={source.url} title={source.name} source={t('爱好', 'Interests')} summary={description} /></h3>
+                <p>{description}</p>
+                {entries.length > 0 && <ul>
+                  {entries.map((entry) => <li>
+                    {entry.date && <time datetime={entry.date}>{entry.date}</time>}
+                    <a href={entry.url}>{entry.title}</a>
+                    <FavoriteButton url={entry.url} title={entry.title} source={source.name} date={entry.date} />
+                  </li>)}
+                </ul>}
+              </article>
+            );
+          })}
+        </div>
+      </section>
+    ))}
+
+    <section class="interest-section" id="my-videos" aria-labelledby="my-videos-heading">
+      <h2 id="my-videos-heading">{t('我的视频与主页', 'My videos and profiles')}</h2>
+      {profiles.length > 0 && <div class="interest-nav">
+        {profiles.map(({ label, url }) => <a href={url} target="_blank" rel="noopener noreferrer">{label}</a>)}
+      </div>}
+      {videos.length > 0 && <div class="video-grid">
+        {videos.map((video) => (
+          <article class="interest-card">
+            <h3>{video.title}</h3>
+            <details data-video-preview>
+              <summary>{t('播放视频', 'Play video')}</summary>
+              <iframe title={video.title} data-player-src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=0`}
+                loading="lazy" allow="fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </details>
+            <a href={video.url} target="_blank" rel="noopener noreferrer">{t('在抖音打开', 'Open in Douyin')}</a>
+          </article>
+        ))}
+      </div>}
+      {!profiles.length && !videos.length && <p class="interest-empty">{t('尚未添加公开主页或精选视频。', 'No public profiles or selected videos have been added yet.')}</p>}
+    </section>
   </main>
 </BaseLayout>
 
 <script>
-  function initBookshelf() {
-    const page = document.querySelector<HTMLElement>('[data-library-page]');
-    const filters = page?.querySelector<HTMLElement>('[data-catalog-filters]');
-    const shelf = page?.querySelector<HTMLElement>('[data-bookshelf]');
-    if (!filters || !shelf || !filters.hidden) return;
-    filters.hidden = false;
-    const groups = shelf.querySelectorAll<HTMLElement>('[data-category]');
-    filters.addEventListener('click', (event) => {
-      const button = (event.target as Element).closest<HTMLButtonElement>('button[data-value]');
-      if (!button) return;
-      for (const option of filters.querySelectorAll('button')) {
-        option.setAttribute('aria-pressed', String(option === button));
-      }
-      for (const group of groups) {
-        group.hidden = button.dataset.value !== 'all' && button.dataset.value !== group.dataset.category;
-      }
-      shelf.scrollTop = 0;
-    });
-  }
-
-  initBookshelf();
-  document.addEventListener('astro:page-load', initBookshelf);
+  document.addEventListener('toggle', (event) => {
+    const preview = event.target;
+    if (!(preview instanceof HTMLDetailsElement) || !preview.open || !preview.hasAttribute('data-video-preview')) return;
+    const player = preview.querySelector<HTMLIFrameElement>('iframe[data-player-src]');
+    if (player && !player.hasAttribute('src')) player.src = player.dataset.playerSrc ?? '';
+  }, true);
 </script>
 
 <style>
-  .library-page {
+  .interests {
     width: min(100%, var(--layout-shell-width));
     margin-inline: auto;
     padding: var(--layout-page-top) var(--layout-page-gutter) var(--layout-page-bottom);
     color: var(--paper-ink);
     font: 1rem var(--font-body);
   }
-  .library-page [hidden] { display: none !important; }
-  .library-page a { color: var(--paper-ink); overflow-wrap: anywhere; text-underline-offset: .24em; }
-  .library-page a:hover, .library-page a:focus-visible { color: var(--paper-accent); text-decoration: underline; }
-  .library-header { margin-block: 0 clamp(1.5rem, 3vw, 2.35rem); }
-  .library-header .archive-copy { align-self: center; }
-  .section-heading {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: .5rem 1rem;
-    margin-block-end: .85rem;
-    color: var(--paper-ink-soft);
-    font-size: .875rem;
-  }
-  .section-heading p { margin: 0; }
-  .filters { display: flex; flex-wrap: wrap; gap: .4rem; margin-block-end: .75rem; }
-  .filters button {
-    padding: .25rem .65rem;
-    border: 1px solid var(--paper-line);
-    border-radius: 6px;
-    background: var(--paper-control);
-    color: var(--paper-ink);
-    font: inherit;
-    font-size: .875rem;
-    cursor: pointer;
-  }
-  .filters button:hover, .filters button[aria-pressed="true"] { background: var(--paper-control-hover); }
-  .filters button[aria-pressed="true"] { border-color: var(--paper-line-strong); color: var(--paper-accent); }
-  .bookshelf {
-    overflow-y: auto;
-    scrollbar-gutter: stable;
-    block-size: clamp(21rem, 53vh, 30rem);
-    padding: clamp(.8rem, 2.3vw, 1.2rem);
-    border: 1px solid var(--paper-line);
-    border-radius: 8px;
-    background: var(--paper-card-wash-bottom);
-  }
-  .bookshelf:focus-visible { outline: 2px solid var(--paper-accent); outline-offset: 2px; }
-  .book-group:not([hidden]) ~ .book-group:not([hidden]) { margin-block-start: 1.3rem; }
-  .book-group h3 {
-    margin: 0 0 .55rem;
-    padding-bottom: .38rem;
-    border-bottom: 1px solid var(--paper-line);
-    color: var(--paper-accent);
-    font: 600 .9rem var(--font-page-heading);
-  }
-  .book-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
-  .book {
-    min-width: 0;
-    padding: .7rem .75rem;
-    border: 1px solid var(--paper-line);
-    border-radius: 6px;
-    background: linear-gradient(180deg, var(--paper-card-wash-top), var(--paper-card-wash-bottom));
-  }
-  .book h4 { margin: 0; font: 600 1rem var(--font-page-heading); }
-  .book p { margin: .3rem 0; color: var(--paper-ink-soft); font-size: .8rem; }
-  .book ul { margin: 0; padding: 0; list-style: none; }
-  .book li { display: flex; gap: .4rem; align-items: baseline; font-size: .79rem; line-height: 1.5; }
-  .book li + li { margin-block-start: .25rem; }
-  .book time { color: var(--paper-ink-soft); font-size: .7rem; white-space: nowrap; }
-  @media (max-width: 660px) {
-    .book-grid { grid-template-columns: minmax(0, 1fr); }
-  }
+  .archive-header-shared { margin-block-end: 1.35rem; }
+  .interests a { color: var(--paper-ink); text-underline-offset: .22em; overflow-wrap: anywhere; }
+  .interests a:hover, .interests a:focus-visible { color: var(--paper-accent); text-decoration: underline; }
+  .interest-nav { display: flex; flex-wrap: wrap; gap: .4rem .85rem; font-size: .85rem; margin-bottom: 1.25rem; }
+  .interest-nav a { color: var(--paper-accent); text-decoration: underline; }
+  .interest-section { border-top: 1px solid var(--paper-line); padding-block: 1.15rem; scroll-margin-top: 5.5rem; }
+  .interest-section h2 { margin: 0 0 .7rem; font: 650 1.3rem var(--font-page-heading); }
+  .interest-grid, .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .7rem; }
+  .interest-card { min-width: 0; border: 1px solid var(--paper-line); border-radius: 7px; padding: .72rem; }
+  .interest-card h3 { margin: 0 0 .25rem; font: 650 .97rem var(--font-page-heading); }
+  .interest-card p, .interest-empty { color: var(--paper-ink-soft); margin: .3rem 0; font-size: .87rem; line-height: 1.5; }
+  .interest-card ul { list-style: none; padding: 0; margin: .55rem 0 0; font-size: .8rem; }
+  .interest-card li { border-top: 1px solid var(--paper-line); padding: .3rem 0; }
+  .interest-card time { margin-inline-end: .38rem; color: var(--paper-ink-soft); }
+  .video-grid details { margin: .4rem 0; }
+  .video-grid summary { cursor: pointer; color: var(--paper-accent); }
+  .video-grid iframe { display: block; border: 0; width: 100%; max-width: 24rem; aspect-ratio: 9 / 16; }
 </style>

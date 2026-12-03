@@ -4,7 +4,7 @@ description: "在百灵大模型团队参与语音理解预训练和音频描述
 date: "2026-09-03"
 icon: "database"
 categories: ["公开模型"]
-tags: ["语音理解", "预训练", "音频数据"]
+tags: ["Ming 3.0", "语音理解", "预训练", "音频数据", "MoE"]
 authors: [{"name": "单韦乔 · 参与"}]
 links: [{"label": "Audio Flash", "href": "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash", "kind": "platform"}, {"label": "Audio Tiny", "href": "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny", "kind": "platform"}]
 ---

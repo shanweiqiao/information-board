@@ -3,10 +3,10 @@
 使用 [Navfolio](https://github.com/dodolalorc/astro-navfolio) 的绿色主题，由 GitHub Pages 托管。
 
 - [个人主页](https://shanweiqiao.github.io/information-board/)
-- [AI 研究与模型动态](https://shanweiqiao.github.io/information-board/ai-watch/)
+- [AI 动态](https://shanweiqiao.github.io/information-board/ai-watch/)
 - [阅读与订阅](https://shanweiqiao.github.io/information-board/reading/)
 - [大模型接入](https://shanweiqiao.github.io/information-board/model-access/)
-- [长期书架](https://shanweiqiao.github.io/information-board/bookshelf/)
+- [爱好](https://shanweiqiao.github.io/information-board/bookshelf/)
 
 额度区只发布经过 X 官方嵌入接口核验的机构账号和团队负责人原帖。公开索引用于发现新帖，页面会标明自动重置、预告和可兑换的重置次数。网页首屏使用已核验快照，打开后异步检查。
 

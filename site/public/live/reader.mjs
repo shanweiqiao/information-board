@@ -9,13 +9,14 @@ function initSocialList(section) {
   const items = [...section.querySelectorAll('[data-social-item]')];
   const filters = section.querySelector('[data-social-filters]');
   const platforms = [...filters.querySelectorAll('button[data-value]')];
-  const voice = filters.querySelector('[data-social-topic]');
+  const topics = [...filters.querySelectorAll('button[data-social-topic]')];
   const empty = section.querySelector('[data-no-updates]');
   const defaultEmpty = empty.textContent;
   const more = section.querySelector('[data-more]');
   const search = new URLSearchParams(location.search);
   let selection = platforms.find((button) => button.dataset.value === search.get('platform'))?.dataset.value ?? 'all';
-  let voiceOnly = search.get('topic') === 'voice-agent';
+  const selectedTopics = new Set(search.getAll('topic').filter((topic) =>
+    topics.some((button) => button.dataset.socialTopic === topic)));
   let limit = pageSize;
 
   function render() {
@@ -24,24 +25,28 @@ function initSocialList(section) {
     for (const item of items) {
       const active = Date.parse(item.dataset.firstSeen) + week > now;
       const platformMatch = selection === 'all' || item.dataset.platform === selection;
-      const topicMatch = !voiceOnly || item.dataset.topics.split(' ').includes('voice-agent');
+      const articleTopics = item.dataset.topics.split(' ');
+      const topicMatch = [...selectedTopics].every((topic) => articleTopics.includes(topic));
       item.hidden = !(active && platformMatch && topicMatch && count++ < limit);
     }
     empty.hidden = count > 0;
-    if (!count) empty.textContent = selection === 'xiaohongshu' && !voiceOnly ? empty.dataset.xhsEmpty : defaultEmpty;
+    if (!count) empty.textContent = selection === 'xiaohongshu' && !selectedTopics.size ? empty.dataset.xhsEmpty : defaultEmpty;
     more.hidden = count <= limit;
   }
 
   function syncFilters() {
     for (const button of platforms) button.setAttribute('aria-pressed', String(button.dataset.value === selection));
-    voice.setAttribute('aria-pressed', String(voiceOnly));
+    for (const button of topics) button.setAttribute('aria-pressed', String(selectedTopics.has(button.dataset.socialTopic)));
   }
   filters.hidden = false;
   syncFilters();
   filters.addEventListener('click', (event) => {
     const button = event.target.closest('button');
-    if (button === voice) voiceOnly = !voiceOnly;
-    else if (platforms.includes(button)) selection = button.dataset.value;
+    if (topics.includes(button)) {
+      const topic = button.dataset.socialTopic;
+      if (selectedTopics.has(topic)) selectedTopics.delete(topic);
+      else selectedTopics.add(topic);
+    } else if (platforms.includes(button)) selection = button.dataset.value;
     else return;
     limit = pageSize;
     syncFilters();

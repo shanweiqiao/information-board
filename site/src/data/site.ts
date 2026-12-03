@@ -49,7 +49,7 @@ export async function getSiteConfig(pathname = '/') {
         ],
       },
       navigation: config.home.navigation.map((item) => item.href === '/ai-watch/' ? ({
-        ...item, title: 'AI Research & Models', subtitle: 'Public updates from OpenAI and Anthropic',
+        ...item, title: 'AI Updates', subtitle: 'Public updates from OpenAI and Anthropic',
       }) : item),
       links: config.home.links.map((item) => ({ ...item, label: item.label === '电子邮件' ? 'Email' : item.label })),
     },
@@ -90,8 +90,8 @@ function linkMatchesModule(href: string, moduleId: NavfolioPageModuleId, moduleR
 }
 
 const englishNavigation: Record<string, string> = {
-  '/': 'Home', '/projects/': 'Projects', '/ai-watch/': 'AI Research & Models',
-  '/reading/': 'Reading', '/bookshelf/': 'Bookshelf', '/favorites/': 'Favorites',
+  '/': 'Home', '/projects/': 'Projects', '/ai-watch/': 'AI Updates',
+  '/reading/': 'Reading', '/bookshelf/': 'Interests', '/favorites/': 'Favorites',
   '/model-access/': 'Model Access',
 };
 

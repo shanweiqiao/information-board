@@ -2,9 +2,10 @@
 title: "SPRI · 语音翻译的 MoE Upcycling"
 description: "用谱分区残差初始化，将稠密语音模型转为混合专家结构，面向数据受限的语音到文本翻译。"
 date: "2026-10-01"
+datePrecision: month
 icon: "layers-3"
 categories: ["研究项目"]
-tags: ["MoE Upcycling", "语音翻译", "EMNLP 2026"]
+tags: ["EMNLP 2026", "MoE Upcycling", "语音翻译", "SVD", "CoVoST 2"]
 authors: [{"name": "单韦乔 · 第一作者"}]
 links: [{"label": "论文", "href": "https://aclanthology.org/2026.emnlp-main.2047/", "kind": "website"}, {"label": "代码", "href": "https://github.com/shanweiqiao/SPRI", "kind": "github"}]
 ---
