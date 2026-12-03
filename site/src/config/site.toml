@@ -52,6 +52,10 @@ label = "阅读与订阅"
 href = "/reading/"
 
 [[config.topNav.links]]
+label = "长期书架"
+href = "/bookshelf/"
+
+[[config.topNav.links]]
 label = "关于"
 href = "/about/"
 

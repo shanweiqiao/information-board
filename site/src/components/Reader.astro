@@ -1,20 +1,13 @@
 ---
 import config from '../../../data/reader-sources.json';
 import snapshot from '../../../data/reader.json';
+import topicPatterns from '../../../data/reader-topics.json';
 
-type Entry = { url: string; title: string; date?: string };
-type LibrarySource = { id: string; name: string; url: string; category: string; description: string; links?: Entry[] };
 type SocialEntry = { source: string; url: string; title: string; publishedAt: string; firstSeenAt: string; topics: string[]; excerpt: string };
 type Paper = { url: string; title: string; source: string; publishedAt: string; firstSeenAt: string; topics: string[] };
-const library: LibrarySource[] = config.library;
 const sources = config.stream;
 const sourceById = new Map(sources.map((source) => [source.id, source]));
-const catalog: Record<string, Entry[]> = snapshot.catalog;
 const checks: Record<string, { checkedAt: string }> = snapshot.checks;
-const categories = [
-  ['learning', '深度学习'], ['universe', '物理与宇宙'],
-  ['street-dance', '街舞与 Urban 编舞'], ['fitness', '运动健身'], ['courses', '课程与教程'],
-];
 const topics = [
   ['learning', '深度学习'], ['llm', '大模型'], ['conditional', '条件计算'],
   ['moe', 'MoE'], ['early-exit', '早退'], ['audio', '音频大模型'], ['loop', 'Loop 模型'],
@@ -39,88 +32,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   <header class="archive-header-shared reader-header">
     <div class="archive-header-main"><h1 class="archive-title">阅读与订阅</h1></div>
     <div class="archive-copy">
-      <p class="archive-subtitle">常读的博客、课程、arXiv 论文和中文平台文章。</p>
-      <p class="archive-note"><a href="#reader-social-heading">查看公众号与小红书</a></p>
+      <p class="archive-subtitle">公众号、小红书与最新 arXiv 论文。</p>
+      <p class="archive-note"><a href="#reader-papers-heading">跳到最新论文</a></p>
     </div>
   </header>
 
-  <section aria-labelledby="reader-library-heading">
-    <div class="section-heading">
-      <div>
-        <h2 id="reader-library-heading">长期书架</h2>
-        <p>滚动浏览近期更新、精选文章和课程。</p>
-      </div>
-      <span class="muted">{library.length} 个收藏</span>
-    </div>
-    <div class="filters" data-catalog-filters role="group" aria-label="收藏分类" hidden>
-      <button type="button" data-value="all" aria-pressed="true">全部</button>
-      {categories.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
-    </div>
-    <div class="bookshelf" data-bookshelf tabindex="0" role="region" aria-labelledby="reader-library-heading">
-      {categories.map(([id, label]) => (
-        <section class="book-group" data-category={id} aria-labelledby={`reader-category-${id}`}>
-          <h3 id={`reader-category-${id}`}>{label}</h3>
-          <div class="book-grid">
-            {library.filter((source) => source.category === id).map((source) => {
-              const links = source.links ?? [];
-              const updates = (catalog[source.id] ?? []).filter((entry) => !links.some((link) => link.url === entry.url));
-              const entries = [...links, ...updates];
-              return (
-                <article class="book">
-                  <h4><a href={source.url}>{source.name}</a></h4>
-                  <p>{source.description}</p>
-                  {entries.length ? <ul>
-                    {entries.map((entry) => <li>
-                      {entry.date && <time datetime={entry.date}>{entry.date}</time>}
-                      <a href={entry.url}>{entry.title}</a>
-                    </li>)}
-                  </ul> : <p>访问原站查看内容。</p>}
-                </article>
-              );
-            })}
-          </div>
-        </section>
-      ))}
-    </div>
-  </section>
-
-  <section class="dispatch" aria-labelledby="reader-papers-heading" data-paper-list>
-    <div class="section-heading">
-      <div>
-        <h2 id="reader-papers-heading">最新论文</h2>
-        <p>近 7 天在 arXiv 公布的论文，按主题筛选。</p>
-      </div>
-      {lastCheck && <span class="muted">最近检查 <time datetime={lastCheck}>{dateLabel(lastCheck, 'Asia/Shanghai')}</time></span>}
-    </div>
-    <div class="filters" data-topic-filters role="group" aria-label="论文主题" hidden>
-      <button type="button" data-value="all" aria-pressed="true">全部</button>
-      {topics.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
-    </div>
-    <ul class="updates">
-      {papers.map((item, index) => {
-        const source = sourceById.get(item.source)!;
-        return <li data-update data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} data-published={item.publishedAt} hidden={index >= 20}>
-          <div class="update-meta">
-            <time datetime={item.publishedAt}>{dateLabel(item.publishedAt, source.zone)}</time>
-            <span>arXiv · {source.subject}</span>
-          </div>
-          <a class="update-title" href={item.url}>{item.title}</a>
-          <div class="update-tags" aria-label="主题">
-            {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
-          </div>
-        </li>;
-      })}
-    </ul>
-    <p class="muted" data-no-updates role="status" hidden={papers.length > 0}>近一周未收录这个主题的论文。</p>
-    <button class="more" type="button" data-more hidden>加载更多</button>
-    <details class="source-notes">
-      <summary>来源与收录方式</summary>
-      <p>直接从 arXiv 的学科列表和 RSS 收录。日期以 arXiv 的公布日期为准，点击标题可查看论文摘要和 PDF。</p>
-      <ul>
-        {sources.map((source) => <li><a href={source.url}>{source.name}</a><span>{source.subject}</span></li>)}
-      </ul>
-    </details>
-  </section>
   <section class="dispatch" aria-labelledby="reader-social-heading" data-social-list>
     <div class="section-heading">
       <div>
@@ -163,9 +79,55 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       </ul>
     </details>
   </section>
+  <section class="dispatch" aria-labelledby="reader-papers-heading" data-paper-list data-topic-patterns={JSON.stringify(topicPatterns)}>
+    <div class="section-heading">
+      <div>
+        <h2 id="reader-papers-heading">最新论文</h2>
+        <p>近 7 天的 arXiv 论文。多选时，论文需同时符合所有词条。</p>
+      </div>
+      {lastCheck && <span class="muted">最近检查 <time datetime={lastCheck}>{dateLabel(lastCheck, 'Asia/Shanghai')}</time></span>}
+    </div>
+    <div class="filters" data-topic-filters role="group" aria-label="论文主题" hidden>
+      <button type="button" data-value="all" aria-pressed="true">全部</button>
+      {topics.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
+      <span class="custom-topics" data-custom-topics></span>
+    </div>
+    <form class="keyword-form" data-paper-search hidden>
+      <label for="reader-paper-keyword">自定义词条</label>
+      <div class="keyword-controls">
+        <input id="reader-paper-keyword" name="keyword" type="text" maxlength="80" placeholder="例如 speculative decoding" required />
+        <button type="submit">添加并检索</button>
+      </div>
+    </form>
+    <p class="muted search-status" data-paper-status role="status" hidden></p>
+    <ul class="updates" data-paper-results>
+      {papers.map((item, index) => {
+        const source = sourceById.get(item.source)!;
+        return <li data-update data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} data-published={item.publishedAt} hidden={index >= 20}>
+          <div class="update-meta">
+            <time datetime={item.publishedAt}>{dateLabel(item.publishedAt, source.zone)}</time>
+            <span>arXiv · {source.subject}</span>
+          </div>
+          <a class="update-title" href={item.url}>{item.title}</a>
+          <div class="update-tags" aria-label="主题">
+            {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
+          </div>
+        </li>;
+      })}
+    </ul>
+    <p class="muted" data-no-updates role="status" hidden={papers.length > 0}>近一周没有同时符合所选词条的论文。</p>
+    <button class="more" type="button" data-more hidden>加载更多</button>
+    <details class="source-notes">
+      <summary>来源与收录方式</summary>
+      <p>日常收录来自 arXiv 学科列表和 RSS。自定义词条即时查询 arXiv 向 DataCite 登记的论文标题和摘要，按 DOI 登记日期取近 7 天。点击标题可打开 arXiv 原文。自定义词条保存在当前浏览器。</p>
+      <ul>
+        {sources.map((source) => <li><a href={source.url}>{source.name}</a><span>{source.subject}</span></li>)}
+      </ul>
+    </details>
+  </section>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=2`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=3`}></script>
 
 <style>
   .reader {
@@ -192,7 +154,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   .section-heading p { margin: .28rem 0 0; }
   .section-heading p, .muted { color: var(--paper-ink-soft); font-size: .875rem; }
   .filters { display: flex; flex-wrap: wrap; gap: .4rem; margin-block-end: .75rem; }
-  .filters button, .more {
+  .filters button, .more, .keyword-form button {
     padding: .25rem .65rem;
     border: 1px solid var(--paper-line);
     border-radius: 6px;
@@ -202,41 +164,38 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     font-size: .875rem;
     cursor: pointer;
   }
-  .filters button:hover, .more:hover, .filters button[aria-pressed="true"] { background: var(--paper-control-hover); }
+  .filters button:hover, .more:hover, .keyword-form button:hover, .filters button[aria-pressed="true"] { background: var(--paper-control-hover); }
   .filters button[aria-pressed="true"] { border-color: var(--paper-line-strong); color: var(--paper-accent); }
-  .bookshelf {
-    overflow-y: auto;
-    scrollbar-gutter: stable;
-    block-size: clamp(21rem, 53vh, 30rem);
-    padding: clamp(.8rem, 2.3vw, 1.2rem);
-    border: 1px solid var(--paper-line);
-    border-radius: 8px;
-    background: var(--paper-card-wash-bottom);
-  }
-  .bookshelf:focus-visible { outline: 2px solid var(--paper-accent); outline-offset: 2px; }
-  .book-group:not([hidden]) ~ .book-group:not([hidden]) { margin-block-start: 1.3rem; }
-  .book-group h3 {
-    margin: 0 0 .55rem;
-    padding-bottom: .38rem;
-    border-bottom: 1px solid var(--paper-line);
-    color: var(--paper-accent);
-    font: 600 .9rem var(--font-page-heading);
-  }
-  .book-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
-  .book {
+  .custom-topics { display: contents; }
+  .keyword-chip { display: inline-flex; align-items: stretch; max-width: 100%; }
+  .keyword-chip button:first-child {
     min-width: 0;
-    padding: .7rem .75rem;
+    overflow-wrap: anywhere;
+    border-start-end-radius: 0;
+    border-end-end-radius: 0;
+  }
+  .keyword-chip .delete-keyword {
+    border-start-start-radius: 0;
+    border-end-start-radius: 0;
+    border-inline-start: 0;
+  }
+  .keyword-form { margin: .8rem 0 1rem; }
+  .keyword-form label { display: block; margin-bottom: .32rem; font-size: .875rem; }
+  .keyword-controls { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .keyword-controls input {
+    box-sizing: border-box;
+    inline-size: min(22rem, 100%);
+    padding: .32rem .55rem;
     border: 1px solid var(--paper-line);
     border-radius: 6px;
-    background: linear-gradient(180deg, var(--paper-card-wash-top), var(--paper-card-wash-bottom));
+    color: var(--paper-ink);
+    background: var(--paper-control);
+    font: inherit;
+    font-size: .875rem;
   }
-  .book h4 { margin: 0; font: 600 1rem var(--font-page-heading); }
-  .book p { margin: .3rem 0; color: var(--paper-ink-soft); font-size: .8rem; }
-  .book ul, .updates, .source-notes ul { margin: 0; padding: 0; list-style: none; }
-  .book li { display: flex; gap: .4rem; align-items: baseline; font-size: .79rem; line-height: 1.5; }
-  .book li + li { margin-block-start: .25rem; }
-  .book time { color: var(--paper-ink-soft); font-size: .7rem; white-space: nowrap; }
-  .dispatch { margin-block-start: clamp(2.25rem, 5vw, 3.5rem); }
+  .search-status { margin: .5rem 0; }
+  .updates, .source-notes ul { margin: 0; padding: 0; list-style: none; }
+  .dispatch + .dispatch { margin-block-start: clamp(2.25rem, 5vw, 3.5rem); }
   .updates li { padding-block: .65rem; border-bottom: 1px solid var(--paper-line); }
   .updates li:first-child { border-top: 1px solid var(--paper-line); }
   .update-meta, .update-tags { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .55rem; font-size: .78rem; }
@@ -247,12 +206,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   .article-details summary { display: list-item; cursor: pointer; }
   .article-details p { margin: .25rem 0; color: var(--paper-ink-soft); line-height: 1.6; }
   .article-details a { display: inline-block; margin-block-end: .35rem; color: var(--paper-accent); }
-  #reader-social-heading { scroll-margin-top: 5rem; }
+  #reader-social-heading, #reader-papers-heading { scroll-margin-top: 5rem; }
   .more { margin-top: .9rem; }
   .source-notes { margin-block-start: 1.3rem; color: var(--paper-ink-soft); font-size: .8rem; }
   .source-notes summary { cursor: pointer; color: var(--paper-accent); }
   .source-notes li { display: flex; flex-wrap: wrap; gap: .2rem .6rem; margin-block: .3rem; }
-  @media (max-width: 660px) {
-    .book-grid { grid-template-columns: minmax(0, 1fr); }
-  }
 </style>

@@ -1,0 +1,157 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import config from '../../../data/reader-sources.json';
+import snapshot from '../../../data/reader.json';
+
+type Entry = { url: string; title: string; date?: string };
+type LibrarySource = { id: string; name: string; url: string; category: string; description: string; links?: Entry[] };
+const library: LibrarySource[] = config.library;
+const catalog: Record<string, Entry[]> = snapshot.catalog;
+const categories = [
+  ['learning', '深度学习'], ['universe', '物理与宇宙'],
+  ['street-dance', '街舞与 Urban 编舞'], ['fitness', '运动健身'], ['courses', '课程与教程'],
+];
+---
+
+<BaseLayout title="长期书架" description="分类收藏常读的博客、课程、舞蹈与健身资料。">
+  <main class="library-page" data-library-page>
+    <header class="archive-header-shared library-header">
+      <div class="archive-header-main"><h1 class="archive-title" id="reader-library-heading">长期书架</h1></div>
+      <div class="archive-copy"><p class="archive-subtitle">博客、课程与精选资料。</p></div>
+    </header>
+    <div class="section-heading">
+      <div>
+        <p>滚动浏览近期更新、精选文章和课程。</p>
+      </div>
+      <span class="muted">{library.length} 个收藏</span>
+    </div>
+    <div class="filters" data-catalog-filters role="group" aria-label="收藏分类" hidden>
+      <button type="button" data-value="all" aria-pressed="true">全部</button>
+      {categories.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
+    </div>
+    <div class="bookshelf" data-bookshelf tabindex="0" role="region" aria-labelledby="reader-library-heading">
+      {categories.map(([id, label]) => (
+        <section class="book-group" data-category={id} aria-labelledby={`reader-category-${id}`}>
+          <h3 id={`reader-category-${id}`}>{label}</h3>
+          <div class="book-grid">
+            {library.filter((source) => source.category === id).map((source) => {
+              const links = source.links ?? [];
+              const updates = (catalog[source.id] ?? []).filter((entry) => !links.some((link) => link.url === entry.url));
+              const entries = [...links, ...updates];
+              return (
+                <article class="book">
+                  <h4><a href={source.url}>{source.name}</a></h4>
+                  <p>{source.description}</p>
+                  {entries.length ? <ul>
+                    {entries.map((entry) => <li>
+                      {entry.date && <time datetime={entry.date}>{entry.date}</time>}
+                      <a href={entry.url}>{entry.title}</a>
+                    </li>)}
+                  </ul> : <p>访问原站查看内容。</p>}
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      ))}
+    </div>
+  </main>
+</BaseLayout>
+
+<script>
+  function initBookshelf() {
+    const page = document.querySelector<HTMLElement>('[data-library-page]');
+    const filters = page?.querySelector<HTMLElement>('[data-catalog-filters]');
+    const shelf = page?.querySelector<HTMLElement>('[data-bookshelf]');
+    if (!filters || !shelf || !filters.hidden) return;
+    filters.hidden = false;
+    const groups = shelf.querySelectorAll<HTMLElement>('[data-category]');
+    filters.addEventListener('click', (event) => {
+      const button = (event.target as Element).closest<HTMLButtonElement>('button[data-value]');
+      if (!button) return;
+      for (const option of filters.querySelectorAll('button')) {
+        option.setAttribute('aria-pressed', String(option === button));
+      }
+      for (const group of groups) {
+        group.hidden = button.dataset.value !== 'all' && button.dataset.value !== group.dataset.category;
+      }
+      shelf.scrollTop = 0;
+    });
+  }
+
+  initBookshelf();
+  document.addEventListener('astro:page-load', initBookshelf);
+</script>
+
+<style>
+  .library-page {
+    width: min(100%, var(--layout-shell-width));
+    margin-inline: auto;
+    padding: var(--layout-page-top) var(--layout-page-gutter) var(--layout-page-bottom);
+    color: var(--paper-ink);
+    font: 1rem var(--font-body);
+  }
+  .library-page [hidden] { display: none !important; }
+  .library-page a { color: var(--paper-ink); overflow-wrap: anywhere; text-underline-offset: .24em; }
+  .library-page a:hover, .library-page a:focus-visible { color: var(--paper-accent); text-decoration: underline; }
+  .library-header { margin-block: 0 clamp(1.5rem, 3vw, 2.35rem); }
+  .library-header .archive-copy { align-self: center; }
+  .section-heading {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .5rem 1rem;
+    margin-block-end: .85rem;
+    color: var(--paper-ink-soft);
+    font-size: .875rem;
+  }
+  .section-heading p { margin: 0; }
+  .filters { display: flex; flex-wrap: wrap; gap: .4rem; margin-block-end: .75rem; }
+  .filters button {
+    padding: .25rem .65rem;
+    border: 1px solid var(--paper-line);
+    border-radius: 6px;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    font: inherit;
+    font-size: .875rem;
+    cursor: pointer;
+  }
+  .filters button:hover, .filters button[aria-pressed="true"] { background: var(--paper-control-hover); }
+  .filters button[aria-pressed="true"] { border-color: var(--paper-line-strong); color: var(--paper-accent); }
+  .bookshelf {
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+    block-size: clamp(21rem, 53vh, 30rem);
+    padding: clamp(.8rem, 2.3vw, 1.2rem);
+    border: 1px solid var(--paper-line);
+    border-radius: 8px;
+    background: var(--paper-card-wash-bottom);
+  }
+  .bookshelf:focus-visible { outline: 2px solid var(--paper-accent); outline-offset: 2px; }
+  .book-group:not([hidden]) ~ .book-group:not([hidden]) { margin-block-start: 1.3rem; }
+  .book-group h3 {
+    margin: 0 0 .55rem;
+    padding-bottom: .38rem;
+    border-bottom: 1px solid var(--paper-line);
+    color: var(--paper-accent);
+    font: 600 .9rem var(--font-page-heading);
+  }
+  .book-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+  .book {
+    min-width: 0;
+    padding: .7rem .75rem;
+    border: 1px solid var(--paper-line);
+    border-radius: 6px;
+    background: linear-gradient(180deg, var(--paper-card-wash-top), var(--paper-card-wash-bottom));
+  }
+  .book h4 { margin: 0; font: 600 1rem var(--font-page-heading); }
+  .book p { margin: .3rem 0; color: var(--paper-ink-soft); font-size: .8rem; }
+  .book ul { margin: 0; padding: 0; list-style: none; }
+  .book li { display: flex; gap: .4rem; align-items: baseline; font-size: .79rem; line-height: 1.5; }
+  .book li + li { margin-block-start: .25rem; }
+  .book time { color: var(--paper-ink-soft); font-size: .7rem; white-space: nowrap; }
+  @media (max-width: 660px) {
+    .book-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

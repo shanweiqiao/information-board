@@ -23,15 +23,7 @@ from zoneinfo import ZoneInfo
 DATA = Path(__file__).resolve().parents[1] / "data"
 WEEK = timedelta(days=7)
 ATOM = "{http://www.w3.org/2005/Atom}"
-TOPICS = {
-    "conditional": r"condition(?:al|ally) (?:comput|execut|rout)|adaptive (?:comput|depth|inference|routing|halting)|dynamic (?:depth|token pruning|layer skipping)|input.dependent (?:comput|depth)|per.token (?:comput|depth)|动态计算|条件计算|动态路由",
-    "moe": r"\bmoe\b|mixture[\s-]of[\s-]experts?|expert rout|稀疏专家|混合专家|专家混合|专家路由",
-    "early-exit": r"early[\s-]+exit|early[\s-]+terminat|multi[\s-]+exit|layer skipping|selective[\s-]+layer execution|提前退出|早退|动态跳层",
-    "audio": r"audio[-\s](?:language|model|llm|generation|reasoning|understanding|encoder)|(?:speech|spoken)[-\s](?:language|model|llm|recognition|synthesis|generation|reasoning|understanding)|text-to-speech|speech-to-speech|\basr\b|\btts\b|语音识别|语音合成|语音模型|音频模型|音频大模型|语音大模型|大语音模型",
-    "loop": r"recurrent[\s-]depth|\b(?:loopmoe|looptitan)\b|\blooped\b|looping transformer|loop(?:ing)?\s+(?:language|model|layers?)|shared[-\s]depth|layer recurrence|recursive (?:language|transformer)|test.time recurrence|循环深度|循环模型|循环计算",
-    "llm": r"\bllms?\b|language model|foundation model|large multimodal|vision.language|deep research agent|\bqwen\b|\bdeepseek\b|\b(?:cell)?gemma\b|大模型|语言模型|千问",
-    "learning": r"deep learning|neural (?:networks?|architecture)|representation learning|reinforcement learning|\bfinetun|fine.tun|\bdiffusion\b|\btransformers?\b|深度学习|神经网络|强化学习|大模型|语言模型",
-}
+TOPICS = json.loads((DATA / "reader-topics.json").read_text())
 ARXIV_ANNOUNCEMENT = "{http://arxiv.org/schemas/atom}announce_type"
 CORE_TOPICS = {"llm", "learning"}
 TOPIC_LIMIT = 12

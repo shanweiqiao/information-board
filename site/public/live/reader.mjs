@@ -1,3 +1,5 @@
+import { initPaperSearch } from './papers.mjs';
+
 const week = 7 * 24 * 60 * 60 * 1000;
 const pageSize = 20;
 const initialized = new WeakSet();
@@ -56,22 +58,18 @@ function initReader() {
   const root = document.querySelector('[data-reader]');
   if (!root || initialized.has(root)) return;
   initialized.add(root);
-  const library = root.querySelector('[data-bookshelf]');
-  const groups = [...library.querySelectorAll('[data-category]')];
-  bindFilters(root.querySelector('[data-catalog-filters]'), (category) => {
-    for (const group of groups) group.hidden = category !== 'all' && category !== group.dataset.category;
-    library.scrollTop = 0;
-  });
-
-  const paperList = root.querySelector('[data-paper-list]') ?? root;
+  const paperList = root.querySelector('[data-paper-list]');
   const socialList = root.querySelector('[data-social-list]');
-  const renderPapers = initList(paperList, '[data-update]', '[data-topic-filters]');
+  const papers = paperList?.matches('[data-topic-patterns]') ? initPaperSearch(paperList) : null;
   const renderSocial = socialList && initList(socialList, '[data-social-item]', '[data-social-filters]');
   const timer = setInterval(() => {
-    renderPapers();
+    papers?.render();
     renderSocial?.();
   }, 60_000);
-  document.addEventListener('astro:before-swap', () => clearInterval(timer), { once: true });
+  document.addEventListener('astro:before-swap', () => {
+    clearInterval(timer);
+    papers?.dispose();
+  }, { once: true });
 }
 
 initReader();
