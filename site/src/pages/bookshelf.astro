@@ -2,31 +2,38 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import config from '../../../data/reader-sources.json';
 import snapshot from '../../../data/reader.json';
+import descriptions from '../../../data/library-english.json';
+import FavoriteButton from '../components/FavoriteButton.astro';
+import { isEnglish, languageText } from '../utils/site-language';
+const english = isEnglish(Astro.url.pathname);
+const t = languageText(Astro.url.pathname);
+const englishDescriptions: Record<string, string> = descriptions;
 
 type Entry = { url: string; title: string; date?: string };
 type LibrarySource = { id: string; name: string; url: string; category: string; description: string; links?: Entry[] };
 const library: LibrarySource[] = config.library;
 const catalog: Record<string, Entry[]> = snapshot.catalog;
 const categories = [
-  ['learning', '深度学习'], ['universe', '物理与宇宙'],
-  ['street-dance', '街舞与 Urban 编舞'], ['fitness', '运动健身'], ['courses', '课程与教程'],
+  ['learning', t('深度学习', 'Deep learning')], ['universe', t('物理与宇宙', 'Physics and the universe')],
+  ['street-dance', t('街舞与 Urban 编舞', 'Street dance and urban choreography')],
+  ['fitness', t('运动健身', 'Fitness')], ['courses', t('课程与教程', 'Courses and tutorials')],
 ];
 ---
 
-<BaseLayout title="长期书架" description="分类收藏常读的博客、课程、舞蹈与健身资料。">
+<BaseLayout title={t('长期书架', 'Bookshelf')} description={t('分类收藏常读的博客、课程、舞蹈与健身资料。', 'Curated blogs, courses, dance and fitness resources.')}>
   <main class="library-page" data-library-page>
     <header class="archive-header-shared library-header">
-      <div class="archive-header-main"><h1 class="archive-title" id="reader-library-heading">长期书架</h1></div>
-      <div class="archive-copy"><p class="archive-subtitle">博客、课程与精选资料。</p></div>
+      <div class="archive-header-main"><h1 class="archive-title" id="reader-library-heading">{t('长期书架', 'Bookshelf')}</h1></div>
+      <div class="archive-copy"><p class="archive-subtitle">{t('博客、课程与精选资料。', 'Blogs, courses, and selected resources.')}</p></div>
     </header>
     <div class="section-heading">
       <div>
-        <p>滚动浏览近期更新、精选文章和课程。</p>
+        <p>{t('滚动浏览近期更新、精选文章和课程。', 'Browse recent updates, selected posts, and courses.')}</p>
       </div>
-      <span class="muted">{library.length} 个收藏</span>
+      <span class="muted">{library.length} {t('个来源', 'sources')}</span>
     </div>
-    <div class="filters" data-catalog-filters role="group" aria-label="收藏分类" hidden>
-      <button type="button" data-value="all" aria-pressed="true">全部</button>
+    <div class="filters" data-catalog-filters role="group" aria-label={t('书架分类', 'Bookshelf categories')} hidden>
+      <button type="button" data-value="all" aria-pressed="true">{t('全部', 'All')}</button>
       {categories.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
     </div>
     <div class="bookshelf" data-bookshelf tabindex="0" role="region" aria-labelledby="reader-library-heading">
@@ -38,16 +45,18 @@ const categories = [
               const links = source.links ?? [];
               const updates = (catalog[source.id] ?? []).filter((entry) => !links.some((link) => link.url === entry.url));
               const entries = [...links, ...updates];
+              const description = english ? englishDescriptions[source.id] ?? source.description : source.description;
               return (
                 <article class="book">
-                  <h4><a href={source.url}>{source.name}</a></h4>
-                  <p>{source.description}</p>
+                  <h4><a href={source.url}>{source.name}</a><FavoriteButton url={source.url} title={source.name} source={t('长期书架', 'Bookshelf')} summary={description} /></h4>
+                  <p>{description}</p>
                   {entries.length ? <ul>
                     {entries.map((entry) => <li>
                       {entry.date && <time datetime={entry.date}>{entry.date}</time>}
                       <a href={entry.url}>{entry.title}</a>
+                      <FavoriteButton url={entry.url} title={entry.title} source={source.name} date={entry.date} />
                     </li>)}
-                  </ul> : <p>访问原站查看内容。</p>}
+                  </ul> : <p>{t('访问原站查看内容。', 'Visit the source for its latest posts.')}</p>}
                 </article>
               );
             })}

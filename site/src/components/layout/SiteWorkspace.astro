@@ -1,43 +1,47 @@
 ---
+import FavoriteDialog from '../FavoriteDialog.astro';
+import { languageText, isEnglish } from '../../utils/site-language';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const t = languageText(Astro.url.pathname);
+const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
 ---
 
 <div class="site-workspace">
-  <aside class="workspace-rail memo-rail" aria-label="个人备忘录">
-    <details class="workspace-panel" data-memo-panel transition:persist="site-memo-panel">
-      <summary>备忘录</summary>
+  <aside class="workspace-rail memo-rail" aria-label={t('个人备忘录', 'Personal notes')}>
+    <details class="workspace-panel" data-memo-panel transition:persist={`site-memo-panel-${locale}`}>
+      <summary>{t('备忘录', 'Notes')}</summary>
       <form data-memo-form class="panel-body">
-        <label class="sr-only" for="personal-memo">个人备忘录内容</label>
-        <textarea id="personal-memo" rows="8" placeholder="写点什么…" disabled></textarea>
+        <label class="sr-only" for="personal-memo">{t('个人备忘录内容', 'Personal note')}</label>
+        <textarea id="personal-memo" rows="8" placeholder={t('写点什么…', 'Write a note…')} disabled></textarea>
         <div class="panel-actions">
-          <button type="submit" disabled>保存</button>
-          <span class="panel-status" data-memo-status role="status">保存在当前浏览器</span>
+          <button type="submit" disabled>{t('保存', 'Save')}</button>
+          <span class="panel-status" data-memo-status role="status">{t('保存在当前浏览器', 'Stored in this browser')}</span>
         </div>
       </form>
     </details>
   </aside>
 
-  <aside class="workspace-rail weather-rail" aria-label="时间与天气">
-    <details class="workspace-panel" data-weather-panel transition:persist="site-weather-panel">
-      <summary><span>时间与天气</span><time data-device-clock aria-label="设备当地时间">--:--</time></summary>
+  <aside class="workspace-rail weather-rail" aria-label={t('时间与天气', 'Time and weather')}>
+    <details class="workspace-panel" data-weather-panel transition:persist={`site-weather-panel-${locale}`}>
+      <summary><span>{t('时间与天气', 'Weather')}</span><time data-device-clock aria-label={t('设备当地时间', 'Device local time')}>--:--</time></summary>
       <div class="panel-body">
         <p class="device-date" data-device-date></p>
         <ul class="weather-list" data-weather-list></ul>
         <p class="panel-status" data-weather-status role="status" hidden></p>
         <div class="panel-actions">
-          <button type="button" data-add-place disabled>添加地点</button>
-          <button type="button" data-use-position disabled>当前位置</button>
+          <button type="button" data-add-place disabled>{t('添加地点', 'Add location')}</button>
+          <button type="button" data-use-position disabled>{t('当前位置', 'Use my location')}</button>
         </div>
         <form data-place-search hidden>
-          <label for="weather-city" data-search-label>搜索城市</label>
+          <label for="weather-city" data-search-label>{t('搜索城市', 'Search cities')}</label>
           <div class="panel-actions search-fields">
-            <input id="weather-city" type="search" placeholder="例如沈阳、Hangzhou" autocomplete="off" required />
-            <button type="submit">搜索</button>
+            <input id="weather-city" type="search" placeholder={t('例如沈阳、Hangzhou', 'e.g. Shenyang or London')} autocomplete="off" required />
+            <button type="submit">{t('搜索', 'Search')}</button>
           </div>
           <ul class="place-results" data-place-results></ul>
-          <button class="text-button" type="button" data-cancel-search>取消</button>
+          <button class="text-button" type="button" data-cancel-search>{t('取消', 'Cancel')}</button>
         </form>
-        <a class="weather-source" href="https://open-meteo.com/">天气资料 Open-Meteo</a>
+        <a class="weather-source" href="https://open-meteo.com/">{t('天气资料 Open-Meteo', 'Weather by Open-Meteo')}</a>
       </div>
     </details>
   </aside>
@@ -45,7 +49,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   <div class="workspace-content"><slot /></div>
 </div>
 
-<script is:inline type="module" src={`${base}/live/site-workspace.mjs`}></script>
+<FavoriteDialog />
+<script is:inline type="module" src={`${base}/live/site-workspace.mjs?v=2`}></script>
+<script is:inline type="module" src={`${base}/live/favorites.mjs?v=1`}></script>
 
 <style is:global>
   .site-workspace {

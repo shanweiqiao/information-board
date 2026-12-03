@@ -1,8 +1,7 @@
 ---
 title: "WMT · 机器翻译与质量评估"
 description: "参与 NiuTrans 低资源机器翻译和 HW-TSC 翻译质量评估系统，公开报告覆盖 WMT22 与 WMT24。"
-date: "2026-12-03"
-sticky: 2
+date: "2024-11-01"
 icon: "globe-2"
 categories: ["评测系统"]
 tags: ["机器翻译", "质量评估", "WMT"]

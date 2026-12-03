@@ -17,7 +17,7 @@ import { buildTocTree, countTocItems } from '../utils/toc-tree';
 import { getUiText } from '../utils/ui-text';
 import '@navfolio/theme-default/styles/blog-article.css';
 
-const siteConfig = await getSiteConfig();
+const siteConfig = await getSiteConfig(Astro.url.pathname);
 const { comments: rawComments } = siteConfig;
 const comments = resolveCommentsConfig(rawComments);
 const ui = getUiText(siteConfig);
@@ -55,6 +55,7 @@ interface Props {
   title?: string;
   description?: string;
   date?: Date;
+  datePrecision?: 'day' | 'month';
   heroImage?: ImageMetadata | string;
   showHeroImage?: boolean;
   tags?: string[];
@@ -161,6 +162,7 @@ const hasSidebar = shouldRenderSidebar && hasToc;
             title={title}
             description={description}
             date={date}
+            datePrecision={props.datePrecision}
             wordCount={wordCount}
             readingTime={readingTime}
             tags={tagLinks}

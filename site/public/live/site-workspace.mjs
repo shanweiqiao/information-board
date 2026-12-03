@@ -1,3 +1,5 @@
+import { isEnglish, t } from './language.mjs';
+
 const MEMO_KEY = 'information-board:memo:v1';
 const WEATHER_KEY = 'information-board:weather-places:v1';
 const weatherLifetime = 15 * 60 * 1000;
@@ -49,7 +51,7 @@ function mountMemo(panel) {
   form.querySelector('button').disabled = false;
   function save() {
     const saved = saveLocal(MEMO_KEY, textarea.value);
-    status.textContent = saved ? '已保存在当前浏览器' : '浏览器未能保存备忘录';
+    status.textContent = saved ? t('已保存在当前浏览器', 'Saved in this browser') : t('浏览器未能保存备忘录', 'The browser could not save this note');
     return saved;
   }
   textarea.addEventListener('input', save);
@@ -74,17 +76,17 @@ function savedPlaces() {
 }
 
 function weatherText(code) {
-  if (code === 0) return '晴';
-  if (code === 1 || code === 2) return '局部多云';
-  if (code === 3) return '阴';
-  if (code === 45 || code === 48) return '雾';
-  if (code >= 51 && code <= 57) return '毛毛雨';
-  if (code >= 61 && code <= 67) return '雨';
-  if (code >= 71 && code <= 77) return '雪';
-  if (code >= 80 && code <= 82) return '阵雨';
-  if (code === 85 || code === 86) return '阵雪';
-  if (code >= 95 && code <= 99) return '雷阵雨';
-  return '天气状况未知';
+  if (code === 0) return t('晴', 'Clear');
+  if (code === 1 || code === 2) return t('局部多云', 'Partly cloudy');
+  if (code === 3) return t('阴', 'Overcast');
+  if (code === 45 || code === 48) return t('雾', 'Fog');
+  if (code >= 51 && code <= 57) return t('毛毛雨', 'Drizzle');
+  if (code >= 61 && code <= 67) return t('雨', 'Rain');
+  if (code >= 71 && code <= 77) return t('雪', 'Snow');
+  if (code >= 80 && code <= 82) return t('阵雨', 'Showers');
+  if (code === 85 || code === 86) return t('阵雪', 'Snow showers');
+  if (code >= 95 && code <= 99) return t('雷阵雨', 'Thunderstorms');
+  return t('天气状况未知', 'Unknown weather');
 }
 
 function forecastKey(place) {
@@ -140,23 +142,26 @@ function mountWeather(panel) {
       const forecast = cached?.data;
       const placeRow = node('li');
       const header = node('div', '', 'weather-place');
-      header.append(node('span', place.region ? `${place.name} · ${place.region}` : place.name), node('span', forecast ? `${Math.round(forecast.temperature_2m)}°C` : '—', 'weather-temperature'));
+      const name = place.id === 'device' ? t('当前位置', 'My location')
+        : (isEnglish() && place.id === '2034937' ? 'Shenyang' : place.name);
+      const region = isEnglish() && place.id === '2034937' ? 'Liaoning' : place.region;
+      header.append(node('span', region ? `${name} · ${region}` : name), node('span', forecast ? `${Math.round(forecast.temperature_2m)}°C` : '—', 'weather-temperature'));
       const description = forecast
-        ? `${weatherText(forecast.weather_code)}，体感 ${Math.round(forecast.apparent_temperature)}°C`
-        : weatherFailed ? '天气暂不可用' : '等待更新';
+        ? `${weatherText(forecast.weather_code)}${t('，体感 ', ' · Feels like ')}${Math.round(forecast.apparent_temperature)}°C`
+        : weatherFailed ? t('天气暂不可用', 'Weather unavailable') : t('等待更新', 'Waiting for weather');
       const detail = node('div', '', 'weather-line');
       detail.append(node('span', description));
       const timezone = cached?.timezone ?? place.timezone;
       if (timezone) {
         const time = node('time');
         time.dataset.cityClock = timezone;
-        time.setAttribute('aria-label', `${place.name}当地时间`);
+        time.setAttribute('aria-label', t(`${name}当地时间`, `Local time in ${name}`));
         detail.append(time);
       }
       const actions = node('div', '', 'place-actions');
       actions.append(
-        button('更换', `更换地点 ${place.name}`, 'editPlace', place.id),
-        button('移除', `移除地点 ${place.name}`, 'removePlace', place.id),
+        button(t('更换', 'Change'), t(`更换地点 ${name}`, `Change location ${name}`), 'editPlace', place.id),
+        button(t('移除', 'Remove'), t(`移除地点 ${name}`, `Remove location ${name}`), 'removePlace', place.id),
       );
       placeRow.append(header, detail, actions);
       return placeRow;
@@ -187,7 +192,7 @@ function mountWeather(panel) {
   function commitPlaces() {
     version++;
     const saved = saveLocal(WEATHER_KEY, JSON.stringify(places));
-    report(saved ? '' : '地点修改仅保留在本页，浏览器未能保存。');
+    report(saved ? '' : t('地点修改仅保留在本页，浏览器未能保存。', 'The browser could not save locations. Changes apply to this page.'));
     render();
     updateWeather();
   }
@@ -202,7 +207,7 @@ function mountWeather(panel) {
   function openSearch(replace = null) {
     currentSearch?.abort();
     replacing = replace;
-    label.textContent = replace ? `更换地点 ${places.find((place) => place.id === replace)?.name ?? ''}` : '搜索城市';
+    label.textContent = replace ? t('更换地点', 'Change location') : t('搜索城市', 'Search cities');
     search.hidden = false;
     input.value = '';
     results.replaceChildren();
@@ -234,15 +239,15 @@ function mountWeather(panel) {
     const request = new AbortController();
     currentSearch = request;
     const url = new URL('https://geocoding-api.open-meteo.com/v1/search');
-    url.search = new URLSearchParams({ name, count: '8', language: 'zh' });
+    url.search = new URLSearchParams({ name, count: '8', language: t('zh', 'en') });
     results.replaceChildren();
-    report('正在查找城市…');
+    report(t('正在查找城市…', 'Searching for cities…'));
     try {
       const response = await fetch(url, { signal: AbortSignal.any([request.signal, AbortSignal.timeout(10000)]) });
       if (!response.ok) throw new Error(`Geocoding status ${response.status}`);
       const { results: matches = [] } = await response.json();
       if (request.signal.aborted) return;
-      report(matches.length ? '' : '没有找到这个地点。');
+      report(matches.length ? '' : t('没有找到这个地点。', 'Location not found.'));
       for (const city of matches) {
         const suggestion = node('li');
         const region = [...new Set([city.admin1, city.country].filter((part) => part && part !== city.name))].join(' · ');
@@ -251,7 +256,7 @@ function mountWeather(panel) {
         control.type = 'button';
         control.addEventListener('click', () => {
           if (places.some((entry) => entry.id === place.id && entry.id !== replacing)) {
-            report('这个地点已经添加。');
+            report(t('这个地点已经添加。', 'This location is already added.'));
             return;
           }
           places = replacing ? places.map((entry) => entry.id === replacing ? place : entry) : [...places, place];
@@ -263,22 +268,22 @@ function mountWeather(panel) {
         results.append(suggestion);
       }
     } catch {
-      if (!request.signal.aborted) report('城市搜索暂时不可用。');
+      if (!request.signal.aborted) report(t('城市搜索暂时不可用。', 'City search is temporarily unavailable.'));
     }
   });
 
   locate.addEventListener('click', () => {
     if (!navigator.geolocation) {
-      report('这个浏览器暂不提供设备定位，可以搜索城市。');
+      report(t('这个浏览器暂不提供设备定位，可以搜索城市。', 'Geolocation is unavailable. You can search for a city.'));
       return;
     }
     locate.disabled = true;
-    report('正在定位…');
+    report(t('正在定位…', 'Finding your location…'));
     navigator.geolocation.getCurrentPosition(({ coords }) => {
       if (!panel.isConnected) return;
       locate.disabled = false;
       const place = {
-        id: 'device', name: '当前位置',
+        id: 'device', name: t('当前位置', 'My location'),
         latitude: Math.round(coords.latitude * 100) / 100,
         longitude: Math.round(coords.longitude * 100) / 100,
       };
@@ -287,28 +292,28 @@ function mountWeather(panel) {
       commitPlaces();
     }, () => {
       locate.disabled = false;
-      report('未获取到当前位置，可以搜索城市。');
+      report(t('未获取到当前位置，可以搜索城市。', 'Could not find your location. You can search for a city.'));
     }, { timeout: 8000, maximumAge: 300000 });
   });
 
   const clock = panel.querySelector('[data-device-clock]');
   const calendar = panel.querySelector('[data-device-date]');
   const timeStyle = { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' };
-  const clockFormat = new Intl.DateTimeFormat('zh-CN', timeStyle);
+  const clockFormat = new Intl.DateTimeFormat(t('zh-CN', 'en'), timeStyle);
   const cityFormats = new Map();
-  const dateFormat = new Intl.DateTimeFormat('zh-CN', { month: 'long', day: 'numeric', weekday: 'long' });
+  const dateFormat = new Intl.DateTimeFormat(t('zh-CN', 'en'), { month: 'long', day: 'numeric', weekday: 'long' });
   function updateClock() {
     const now = new Date();
     const value = clockFormat.format(now);
     if (clock.textContent !== value) {
       clock.textContent = value;
       clock.dateTime = now.toISOString();
-      calendar.textContent = `设备时间 · ${dateFormat.format(now)}`;
+      calendar.textContent = `${t('设备时间', 'Device time')} · ${dateFormat.format(now)}`;
     }
     for (const time of list.querySelectorAll('[data-city-clock]')) {
       const timeZone = time.dataset.cityClock;
       try {
-        if (!cityFormats.has(timeZone)) cityFormats.set(timeZone, new Intl.DateTimeFormat('zh-CN', { ...timeStyle, timeZone }));
+        if (!cityFormats.has(timeZone)) cityFormats.set(timeZone, new Intl.DateTimeFormat(t('zh-CN', 'en'), { ...timeStyle, timeZone }));
         time.textContent = cityFormats.get(timeZone).format(now);
         time.dateTime = now.toISOString();
       } catch {

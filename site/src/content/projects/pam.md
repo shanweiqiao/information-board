@@ -1,8 +1,7 @@
 ---
 title: "PaM · 提示感知的音频编码器混合"
 description: "由任务提示动态选择和融合音频编码器，让一个语音大模型支持多种理解任务。"
-date: "2026-12-03"
-sticky: 7
+date: "2025-11-01"
 icon: "layers-3"
 categories: ["研究项目"]
 tags: ["语音大模型", "动态路由", "EMNLP 2025"]

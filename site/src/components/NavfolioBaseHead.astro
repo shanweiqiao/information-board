@@ -113,7 +113,9 @@ html:root{--font-config-en:${enFamily};--font-config-code:${codeFamily};--font-c
     };
     const applyTheme = (theme, persist = true) => {
       const nextTheme = theme === 'dark' ? 'dark' : 'light';
-      const toggleLabel = nextTheme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
+      const toggleLabel = root.lang.startsWith('en')
+        ? (nextTheme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme')
+        : (nextTheme === 'dark' ? '切换到浅色主题' : '切换到深色主题');
 
       root.dataset.theme = nextTheme;
       root.style.colorScheme = nextTheme;

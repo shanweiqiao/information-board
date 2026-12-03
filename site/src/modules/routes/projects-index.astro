@@ -15,20 +15,21 @@ import {
   Terminal,
   WandSparkles,
 } from 'lucide-astro';
-import FormattedDate from '../../components/FormattedDate.astro';
 import BlogArticle from '../../layouts/BlogArticle.astro';
 import { getSiteConfig } from '../../data/site';
 import navfolioConfig from '../../../navfolio.config';
 import { getPageModuleRoute } from '../../plugins/config';
-import { sortBlogPostsForArchive } from '../../utils/content-dates';
+import { sortByDateDesc } from '../../utils/content-dates';
 import { getI18n } from '../../utils/ui-text';
+import { isEnglish, languageText, siteLink } from '../../utils/site-language';
+import { projectText } from '../../data/project-text';
 
-const siteConfig = await getSiteConfig();
+const siteConfig = await getSiteConfig(Astro.url.pathname);
 const { pages } = siteConfig;
 const pageMeta = pages.projects;
 const projectEntries = await getCollection('projects');
 const projectIndex = projectEntries.find((entry) => entry.id === 'index');
-const projects = sortBlogPostsForArchive(
+const projects = sortByDateDesc(
   projectEntries.filter((entry) => entry.id !== 'index' && !entry.data.draft),
 );
 
@@ -46,7 +47,16 @@ const projectIndexPage = {
   },
 };
 
-const relatedProjects = projects;
+const english = isEnglish(Astro.url.pathname);
+const t = languageText(Astro.url.pathname);
+const translations = new Map(english ? (await getCollection('projectsEnglish')).map((entry) => [entry.id, entry.data]) : []);
+const years = new Map<number, typeof projects>();
+for (const project of projects) {
+  const year = project.data.date.getUTCFullYear();
+  if (!years.has(year)) years.set(year, []);
+  years.get(year)!.push(project);
+}
+const period = new Intl.DateTimeFormat(english ? 'en' : 'zh-CN', { month: 'long', timeZone: 'UTC' });
 const projectsRoute = getPageModuleRoute(navfolioConfig, 'projects');
 const i18n = getI18n(siteConfig);
 
@@ -65,15 +75,6 @@ const projectIcons = {
   'wand-sparkles': WandSparkles,
 };
 
-const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
-
-function withBase(href: string) {
-  if (href === '/') {
-    return `${basePath}/` || '/';
-  }
-
-  return `${basePath}${href.startsWith('/') ? href : `/${href}`}`;
-}
 ---
 
 <BlogArticle
@@ -88,12 +89,17 @@ function withBase(href: string) {
   <Content />
 
   {
-    relatedProjects.length > 0 ? (
-      <section class="project-grid" aria-label={i18n.t('projects.listLabel')}>
-        {relatedProjects.map((project) => {
+    projects.length > 0 ? (
+      <section class="project-timeline" aria-label={i18n.t('projects.listLabel')}>
+        <p class="timeline-note">{t('按发表、公开发布或站点上线时间排列。', 'Ordered by publication, public release, or site launch.')}</p>
+        {[...years].map(([year, entries]) => (
+          <section class="timeline-year" aria-labelledby={`year-${year}`}>
+            <h2 id={`year-${year}`}>{year}</h2>
+            <div class="project-grid">
+        {entries.map((project) => {
           const ProjectIcon = projectIcons[project.data.icon] ?? Github;
-          const projectHref = withBase(`${projectsRoute}/${project.id}/`);
-
+          const projectHref = siteLink(`${projectsRoute}/${project.id}/`, english);
+          const translated = translations.get(project.id);
           return (
             <article
               class="project-card"
@@ -105,22 +111,21 @@ function withBase(href: string) {
             >
               <div class="project-card-heading">
                 <ProjectIcon class="project-icon" size={22} strokeWidth={1.55} aria-hidden="true" />
-                <h2>
-                  <a href={projectHref}>{project.data.title}</a>
-                </h2>
+                <h3><a href={projectHref}>{translated?.title ?? project.data.title}</a></h3>
               </div>
-              <p>{project.data.description}</p>
+              <p>{translated?.description ?? project.data.description}</p>
               <footer class="project-card-footer">
                 <span class="project-meta">
-                  {project.data.categories[0] ?? <FormattedDate date={project.data.date} />}
+                  <time datetime={project.data.date.toISOString().slice(0, 7)}>{period.format(project.data.date)}</time>
+                  {project.data.categories[0] && ` · ${projectText(project.data.categories[0], english)}`}
                 </span>
                 {project.data.authors.length > 0 && (
                   <span class="project-authors" aria-label={i18n.t('projects.authorsLabel')}>
                     {project.data.authors.map((author) =>
                       author.url ? (
-                        <a href={author.url}>{author.name}</a>
+                        <a href={author.url}>{projectText(author.name, english)}</a>
                       ) : (
-                        <span>{author.name}</span>
+                        <span>{projectText(author.name, english)}</span>
                       ),
                     )}
                   </span>
@@ -134,7 +139,7 @@ function withBase(href: string) {
                         ) : (
                           <ExternalLink size={13} strokeWidth={1.8} aria-hidden="true" />
                         )}
-                        {link.label}
+                        {projectText(link.label, english)}
                       </a>
                     ))}
                   </span>
@@ -142,7 +147,7 @@ function withBase(href: string) {
                 {project.data.tags.length > 0 && (
                   <span class="project-tags" aria-label={i18n.t('projects.tagsLabel')}>
                     {project.data.tags.slice(0, 3).map((tag) => (
-                      <small>{tag}</small>
+                      <small>{projectText(tag, english)}</small>
                     ))}
                   </span>
                 )}
@@ -150,6 +155,9 @@ function withBase(href: string) {
             </article>
           );
         })}
+            </div>
+          </section>
+        ))}
       </section>
     ) : (
       <section class="project-empty" aria-label={i18n.t('projects.emptyLabel')}>
@@ -162,6 +170,9 @@ function withBase(href: string) {
 </BlogArticle>
 
 <style>
+  .timeline-note { color: var(--paper-ink-soft); font-size: .85rem; margin: 1.1rem 0; }
+  .timeline-year { border-top: 1px solid var(--paper-line); margin-block-start: 1.2rem; }
+  .timeline-year > h2 { font: 650 1.45rem var(--font-page-heading); margin: .75rem 0 .45rem; font-variant-numeric: tabular-nums; }
   .project-meta,
   .project-authors,
   .project-links,
@@ -181,7 +192,7 @@ function withBase(href: string) {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(12px, 2vw, 22px);
-    margin-top: 34px;
+    margin-bottom: .65rem;
   }
 
   .project-card {
@@ -220,7 +231,7 @@ function withBase(href: string) {
     letter-spacing: 0.08em;
   }
 
-  .project-card h2,
+  .project-card h3,
   .project-empty h2 {
     margin: 0;
     color: var(--paper-ink);
@@ -229,7 +240,7 @@ function withBase(href: string) {
     line-height: 1.28;
   }
 
-  .project-card h2 a {
+  .project-card h3 a {
     color: inherit;
     display: -webkit-box;
     overflow: hidden;
@@ -237,7 +248,7 @@ function withBase(href: string) {
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
   }
-  .project-card h2 a:hover {
+  .project-card h3 a:hover {
     color: var(--paper-accent);
   }
 

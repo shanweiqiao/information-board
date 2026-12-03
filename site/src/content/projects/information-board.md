@@ -1,8 +1,7 @@
 ---
 title: "Information Board · 阅读与信息看板"
 description: "结合 GitHub Pages 与 GitHub Actions，整理公开研究动态、论文、公众号与长期阅读资料。"
-date: "2026-12-03"
-sticky: 1
+date: "2026-12-02"
 icon: "globe-2"
 categories: ["个人工具"]
 tags: ["GitHub Pages", "Astro", "定时采集"]

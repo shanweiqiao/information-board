@@ -1,4 +1,11 @@
 ---
+import { languageText } from '../utils/site-language';
+const t = languageText(Astro.url.pathname);
+const kindLabels: Record<string, string> = {
+  '公开正文摘编': t('公开正文摘编', 'Highlights from the public article'),
+  '论文摘要摘编': t('论文摘要摘编', 'Highlights from the abstract'),
+  '公开索引摘编': t('公开索引摘编', 'Excerpt from the public index'),
+};
 interface Props {
   title?: string;
   url?: string;
@@ -10,13 +17,13 @@ interface Props {
     links: { url: string; label: string }[];
   };
 }
-const { title = '', url = '', label = '查看摘要', reading } = Astro.props;
+const { title = '', url = '', label = t('查看摘要', 'View summary'), reading } = Astro.props;
 ---
 
 <details class="article-details" data-article-details data-article-title={title} data-article-url={url}>
   <summary>{label}</summary>
   <div class="article-body">
-    <p class="article-origin" data-reading-origin>{reading?.points.length ? reading.kind : '暂未取得公开摘要。'}</p>
+    <p class="article-origin" data-reading-origin>{reading?.points.length ? kindLabels[reading.kind] ?? reading.kind : t('暂未取得公开摘要。', 'No public summary is available.')}</p>
     <ul class="article-points" data-reading-points hidden={!reading?.points.length}>
       {reading?.points.map((point) => <li>{point}</li>)}
     </ul>
@@ -24,19 +31,19 @@ const { title = '', url = '', label = '查看摘要', reading } = Astro.props;
       {reading.images.map((image) => (
         <figure>
           <a href={image.url} target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
-            <img data-reading-image={image.url} loading="lazy" decoding="async" referrerpolicy="no-referrer" alt={image.caption || '原文配图'} />
-            <span hidden>在新标签页打开原文配图</span>
+            <img data-reading-image={image.url} loading="lazy" decoding="async" referrerpolicy="no-referrer" alt={image.caption || t('原文配图', 'Image from the source')} />
+            <span hidden>{t('在新标签页打开原文配图', 'Open the source image')}</span>
           </a>
           {image.caption && <figcaption>{image.caption}</figcaption>}
         </figure>
       ))}
     </div>}
-    {!!reading?.links.length && <div class="article-links" aria-label="相关链接">
+    {!!reading?.links.length && <div class="article-links" aria-label={t('相关链接', 'Related links')}>
       {reading.links.map((link) => <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}
     </div>}
     <div class="article-actions">
-      <button type="button" data-codex-export disabled={!reading?.points.length}>导出给 Codex</button>
-      <label>导入 Codex 摘要<input type="file" accept=".json,application/json" data-codex-import /></label>
+      <button type="button" data-codex-export disabled={!reading?.points.length}>{t('导出给 Codex', 'Export to Codex')}</button>
+      <label>{t('导入 Codex 摘要', 'Import Codex summary')}<input type="file" accept=".json,application/json" data-codex-import /></label>
     </div>
     <p class="article-origin" data-codex-status role="status" hidden></p>
     <p class="article-codex" data-codex-result hidden></p>

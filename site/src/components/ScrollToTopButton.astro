@@ -1,13 +1,15 @@
 ---
 import { ArrowUp } from 'lucide-astro';
+import { languageText } from '../utils/site-language';
+const t = languageText(Astro.url.pathname);
 ---
 
 <span class="scroll-top-marker" data-scroll-top-marker aria-hidden="true"></span>
 <button
   class="scroll-top-button"
   type="button"
-  aria-label="返回顶部"
-  title="返回顶部"
+  aria-label={t('返回顶部', 'Back to top')}
+  title={t('返回顶部', 'Back to top')}
   data-scroll-top-button
 >
   <ArrowUp size={18} stroke-width={2} aria-hidden="true" focusable="false" />

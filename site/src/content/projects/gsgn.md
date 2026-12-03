@@ -1,8 +1,7 @@
 ---
 title: "GSGN · 语音多视图条件融合"
 description: "通过梯度敏感门控动态融合频率特征和离散语音单元，缓解多视图学习中的梯度冲突。"
-date: "2026-12-03"
-sticky: 6
+date: "2025-04-06"
 icon: "code-2"
 categories: ["研究项目"]
 tags: ["条件计算", "特征融合", "ICASSP 2025"]

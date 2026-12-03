@@ -1,8 +1,7 @@
 ---
 title: "Transformer 早退"
 description: "研究提前退出如何出现在 Transformer 中，以及联合优化怎样影响中间层预测和退出策略。"
-date: "2026-12-03"
-sticky: 5
+date: "2024-12-02"
 icon: "layers-3"
 categories: ["研究项目"]
 tags: ["Early Exit", "高效推理", "arXiv"]

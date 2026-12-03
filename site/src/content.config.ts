@@ -557,6 +557,10 @@ export const collections = {
   about,
   blog,
   siteConfig,
+  projectsEnglish: defineCollection({
+    loader: glob({ base: `${contentBase}/projects-en`, pattern: '*.md' }),
+    schema: z.object({ title: z.string(), description: z.string() }),
+  }),
   ...(projectsModuleEnabled ? { projects } : {}),
   ...(vibeModuleEnabled ? { vibe } : {}),
   ...(mediaModuleEnabled ? { media } : {}),

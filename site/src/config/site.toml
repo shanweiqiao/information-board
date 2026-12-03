@@ -56,8 +56,8 @@ label = "长期书架"
 href = "/bookshelf/"
 
 [[config.topNav.links]]
-label = "关于"
-href = "/about/"
+label = "收藏"
+href = "/favorites/"
 
 [[config.topNav.links]]
 label = "大模型接入"
@@ -73,7 +73,7 @@ text = ["该做的都做好，认真活着。"]
 title = "这里是单韦乔"
 name = "单韦乔"
 body = [
-  "我在东北大学攻读计算机科学与技术博士学位，研究语音大模型、条件计算和机器翻译。",
+  "我在东北大学攻读计算机科学与技术博士学位，预计 2027 年 1 月毕业。研究方向包括语音大模型、条件计算和机器翻译。",
   "近期工作关注数据受限的 MoE Upcycling、多编码器融合和 Transformer 早退。我也参与过公开语音基础模型训练与 WMT 系统研发。",
 ]
 

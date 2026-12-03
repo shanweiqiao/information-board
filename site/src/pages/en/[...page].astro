@@ -1,0 +1,31 @@
+---
+import { getCollection } from 'astro:content';
+import Home from '../index.astro';
+import Reading from '../reading.astro';
+import Watch from '../ai-watch.astro';
+import Bookshelf from '../bookshelf.astro';
+import ModelAccess from '../model-access.astro';
+import Favorites from '../favorites.astro';
+import Projects from '../../modules/routes/projects-index.astro';
+import Project from '../../modules/routes/project-detail.astro';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects', ({ id, data }) => id !== 'index' && !data.draft);
+  return [
+    ...[undefined, 'reading', 'ai-watch', 'bookshelf', 'model-access', 'favorites', 'projects'].map(
+      (page) => ({ params: { page }, props: { project: undefined } }),
+    ),
+    ...projects.map((project) => ({ params: { page: `projects/${project.id}` }, props: { project } })),
+  ];
+}
+
+const pages = {
+  reading: Reading, 'ai-watch': Watch, bookshelf: Bookshelf,
+  'model-access': ModelAccess, favorites: Favorites, projects: Projects,
+};
+const { page } = Astro.params;
+const { project } = Astro.props;
+const View = project ? Project : pages[page as keyof typeof pages] ?? Home;
+---
+
+<View {...project} />

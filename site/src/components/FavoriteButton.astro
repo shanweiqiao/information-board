@@ -1,0 +1,14 @@
+---
+import { languageText } from '../utils/site-language';
+
+interface Props {
+  url: string;
+  title: string;
+  source: string;
+  date?: string;
+  summary?: string;
+}
+const item = Astro.props;
+const t = languageText(Astro.url.pathname);
+---
+<button class="favorite-button" type="button" aria-pressed="false" data-favorite={JSON.stringify(item)} hidden>{t('收藏', 'Save')}</button>

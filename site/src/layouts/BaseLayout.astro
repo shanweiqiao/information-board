@@ -13,7 +13,7 @@ interface Props {
 }
 
 const { title, description } = Astro.props;
-const siteConfig = await getSiteConfig();
+const siteConfig = await getSiteConfig(Astro.url.pathname);
 const palette = siteConfig.theme.palette;
 const htmlLang = getHtmlLang(siteConfig);
 ---

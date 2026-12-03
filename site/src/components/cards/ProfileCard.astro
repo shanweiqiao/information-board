@@ -1,5 +1,6 @@
 ---
 import Icon from '../Icon.astro';
+import { languageText } from '../../utils/site-language';
 
 interface Profile {
   name: string;
@@ -11,6 +12,7 @@ interface Profile {
 }
 
 const { profile } = Astro.props as { profile: Profile };
+const t = languageText(Astro.url.pathname);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const avatar = profile.avatar.startsWith('/') ? `${base}${profile.avatar}` : profile.avatar;
 ---
@@ -19,7 +21,7 @@ const avatar = profile.avatar.startsWith('/') ? `${base}${profile.avatar}` : pro
   <div class="avatar-wrap">
     <img
       src={avatar}
-      alt={`${profile.name} 头像`}
+      alt={t(`${profile.name} 头像`, `Portrait of ${profile.name}`)}
       width="176"
       height="176"
       loading="eager"

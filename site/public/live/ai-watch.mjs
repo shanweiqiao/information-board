@@ -1,16 +1,17 @@
 import { getPublic, ordered, refreshQuota } from './quota-sources.mjs';
+import { favoriteButton } from './favorites.mjs?v=1';
+import { t } from './language.mjs';
 
 const remote = 'https://raw.githubusercontent.com/shanweiqiao/information-board/main/data';
-const timeFormat = new Intl.DateTimeFormat('zh-CN', {
-  timeZone: 'Asia/Shanghai', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
-});
-const kindLabels = { research: '科研', model: '模型', preview: '模型预告' };
 const authorities = { openai: 'openai.com', anthropic: 'www.anthropic.com' };
-const formatTime = (date) => timeFormat.format(new Date(date));
 
 function watch(root) {
   const filters = root.querySelector('[data-filter-group]');
-  const quota = JSON.parse(document.querySelector('#quota-seed').textContent);
+  const { quota, tags, summaries, kindLabel } = JSON.parse(document.querySelector('#quota-seed').textContent);
+  const timeFormat = new Intl.DateTimeFormat(t('zh-CN', 'en'), {
+    timeZone: 'Asia/Shanghai', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  });
+  const formatTime = (date) => timeFormat.format(new Date(date));
   let selected = 'all';
   let lastNews = 0;
   let lastQuota = 0;
@@ -62,18 +63,24 @@ function watch(root) {
     if (!notice || !officialLink(notice.url, 'x.com') || !Array.isArray(notice.tags) || !notice.tags.length || !Number.isFinite(Date.parse(notice.at))) return;
     const body = root.querySelector(`[data-quota="${provider}"] [data-quota-content]`);
     const expired = notice.expiresAt && Date.parse(notice.expiresAt) <= Date.now();
-    const status = expired ? '赠送重置已过期' : notice.tags[0];
+    const label = expired ? '赠送重置已过期' : notice.tags[0];
+    const status = tags[label] ?? label;
     if (body.firstElementChild?.dataset.id === notice.id && body.querySelector('.pill')?.textContent === status) return;
     const wrapper = node('div', '', 'notice');
     wrapper.dataset.id = notice.id;
     const meta = node('div', '', 'quota-meta');
-    meta.append(node('span', status, 'pill'), ...notice.tags.slice(1).map((tag) => node('span', tag, 'pill')));
+    meta.append(node('span', status, 'pill'), ...notice.tags.slice(1).map((tag) => node('span', tags[tag] ?? tag, 'pill')));
     const time = node('time', formatTime(notice.at));
     time.dateTime = notice.at;
-    const source = node('a', '查看官方 X 原帖');
+    const source = node('a', t('查看官方 X 原帖', 'Official post on X'));
     source.href = notice.url;
     meta.append(time);
-    wrapper.append(meta, node('p', notice.summary), source);
+    const summary = summaries[notice.id] ?? notice.summary;
+    const name = provider === 'codex' ? 'Codex' : 'Claude Code';
+    const publisher = provider === 'codex' ? 'OpenAI' : 'Anthropic';
+    wrapper.append(meta, node('p', summary), source, favoriteButton({
+      url: notice.url, title: `${name} · ${status}`, source: publisher, date: notice.at, summary,
+    }));
     body.replaceChildren(wrapper);
   }
 
@@ -112,7 +119,7 @@ function watch(root) {
       for (const panel of root.querySelectorAll('[data-provider]')) {
         const provider = panel.dataset.provider;
         const items = feeds.filter((feed) => feed.provider === provider && Array.isArray(feed.items))
-          .flatMap((feed) => feed.items).filter((item) => officialLink(item.url, authorities[provider]) && Object.hasOwn(kindLabels, item.kind) && /^\d{4}-\d{2}-\d{2}$/.test(item.date))
+          .flatMap((feed) => feed.items).filter((item) => officialLink(item.url, authorities[provider]) && Object.hasOwn(kindLabel, item.kind) && /^\d{4}-\d{2}-\d{2}$/.test(item.date))
           .sort((a,b) => b.date.localeCompare(a.date));
         if (!items.length) continue;
         const rows = items.map((item) => {
@@ -123,15 +130,17 @@ function watch(root) {
           date.dateTime = item.date;
           const link = node('a', item.title);
           link.href = item.url;
-          meta.append(date, node('span', kindLabels[item.kind]));
-          row.append(meta, link);
+          meta.append(date, node('span', kindLabel[item.kind]));
+          row.append(meta, link, favoriteButton({
+            url: item.url, title: item.title, source: provider === 'openai' ? 'OpenAI' : 'Anthropic', date: item.date,
+          }));
           return row;
         });
         panel.querySelector('[data-news-list]').replaceChildren(...rows);
       }
       if (displayed) {
         displayed.dateTime = checked;
-        displayed.textContent = `最近核验 ${formatTime(checked)}（北京时间）`;
+        displayed.textContent = `${t('最近核验', 'Last verified')} ${formatTime(checked)} ${t('（北京时间）', '(China Standard Time)')}`;
       }
       applyFilter();
     } catch {

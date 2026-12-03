@@ -1,5 +1,5 @@
-import { initPaperSearch } from './papers.mjs?v=6';
-import { initArticleDetails } from './article-details.mjs?v=5';
+import { initPaperSearch } from './papers.mjs?v=7';
+import { initArticleDetails } from './article-details.mjs?v=7';
 
 const week = 7 * 24 * 60 * 60 * 1000;
 const pageSize = 20;

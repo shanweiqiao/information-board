@@ -8,15 +8,52 @@ import {
 } from '../plugins/config';
 import type { NavfolioPageModuleId } from '@navfolio/pages';
 import type { NavfolioConfig } from '../plugins/types';
+import { isEnglish } from '../utils/site-language';
 
-export async function getSiteConfig() {
+export async function getSiteConfig(pathname = '/') {
   const entry = await getEntry('siteConfig', 'config');
 
   if (!entry) {
     throw new Error('Missing site config entry in src/config/site.toml');
   }
 
-  return entry.data;
+  const config = entry.data;
+  if (!isEnglish(pathname)) return config;
+  return {
+    ...config,
+    theme: { ...config.theme, lang: 'en' as const },
+    site: {
+      ...config.site, title: 'Weiqiao Shan', pageTitle: 'Weiqiao Shan',
+      description: 'Weiqiao Shan’s research on speech language models, conditional computation and machine translation.',
+      pageDescription: 'Research experience, selected publications and public projects by Weiqiao Shan.',
+      footerNote: 'Built with Navfolio',
+    },
+    pages: {
+      ...config.pages, projects: {
+        ...config.pages.projects, title: 'Projects',
+        subtitle: 'Speech language models, conditional computation, machine translation and personal tools.',
+      },
+    },
+    profile: {
+      ...config.profile, name: 'Weiqiao Shan', handle: '单韦乔',
+      role: 'PhD candidate in Computer Science and Technology, Northeastern University',
+    },
+    home: {
+      ...config.home,
+      quote: { ...config.home.quote, text: ['Do the work well. Take life seriously.'] },
+      intro: {
+        ...config.home.intro, title: 'I’m Weiqiao Shan', name: 'Weiqiao Shan',
+        body: [
+          'I am a PhD candidate in Computer Science and Technology at Northeastern University, China, with expected graduation in January 2027. My research focuses on speech language models, conditional computation, and multilingual machine translation.',
+          'My recent work covers data-constrained MoE upcycling, audio encoder fusion, and early exit in Transformers. I have contributed to public speech foundation models and WMT systems.',
+        ],
+      },
+      navigation: config.home.navigation.map((item) => item.href === '/ai-watch/' ? ({
+        ...item, title: 'AI Research & Models', subtitle: 'Public updates from OpenAI and Anthropic',
+      }) : item),
+      links: config.home.links.map((item) => ({ ...item, label: item.label === '电子邮件' ? 'Email' : item.label })),
+    },
+  } satisfies typeof config;
 }
 
 export async function getThemePalette() {
@@ -52,9 +89,20 @@ function linkMatchesModule(href: string, moduleId: NavfolioPageModuleId, moduleR
   return normalizedHref === defaultModuleRoutes[moduleId] || normalizedHref === moduleRoute;
 }
 
-export async function getTopNavLinks() {
+const englishNavigation: Record<string, string> = {
+  '/': 'Home', '/projects/': 'Projects', '/ai-watch/': 'AI Research & Models',
+  '/reading/': 'Reading', '/bookshelf/': 'Bookshelf', '/favorites/': 'Favorites',
+  '/model-access/': 'Model Access',
+};
+
+export async function getTopNavLinks(pathname = '/') {
   const { topNav } = await getSiteConfig();
-  return resolveTopNavLinks(topNav.links, navfolioConfig);
+  const resolved = resolveTopNavLinks(topNav.links, navfolioConfig);
+  if (!isEnglish(pathname)) return resolved;
+  return resolved.map((link) => {
+    const label = englishNavigation[`${link.href.replace(/\/$/, '')}/`];
+    return label ? { label, href: `/en${link.href}` } : link;
+  });
 }
 
 export function resolveTopNavLinks(

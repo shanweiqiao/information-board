@@ -1,11 +1,13 @@
 ---
 import AiWatch from '../components/AiWatch.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { languageText } from '../utils/site-language';
+const t = languageText(Astro.url.pathname);
 ---
 
 <BaseLayout
-  title="AI 研究与模型动态"
-  description="OpenAI 与 Anthropic 的官方额度、科研和模型消息。"
+  title={t('AI 研究与模型动态', 'AI Research & Models')}
+  description={t('OpenAI 与 Anthropic 的官方额度、科研和模型消息。', 'Official usage notices, research, and model updates from OpenAI and Anthropic.')}
 >
   <AiWatch />
 </BaseLayout>

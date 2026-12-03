@@ -5,6 +5,7 @@ import TocTree from './TocTree.astro';
 import { getRouteLabels, getSiteConfig, getTopNavLinks } from '../../data/site';
 import { getUiText } from '../../utils/ui-text';
 import type { TocItem } from '../../utils/toc-tree';
+import { isEnglish, languageLink, languageText, siteLink } from '../../utils/site-language';
 
 interface Props {
   showTocIcon?: boolean;
@@ -12,10 +13,12 @@ interface Props {
 }
 
 const { showTocIcon = false, tocItems = [] } = Astro.props;
-const siteConfig = await getSiteConfig();
+const siteConfig = await getSiteConfig(Astro.url.pathname);
+const english = isEnglish(Astro.url.pathname);
+const t = languageText(Astro.url.pathname);
 const { site, search } = siteConfig;
 const ui = getUiText(siteConfig);
-const links = await getTopNavLinks();
+const links = await getTopNavLinks(Astro.url.pathname);
 const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
 const currentPathname =
   basePath && Astro.url.pathname.startsWith(basePath)
@@ -40,8 +43,8 @@ function isActive(href: string) {
 
   const normalizedHref = href.replace(/\/$/, '') || '/';
 
-  if (normalizedHref === '/') {
-    return currentPath === '/';
+  if (normalizedHref === '/' || normalizedHref === '/en') {
+    return currentPath === normalizedHref;
   }
 
   return currentPath === normalizedHref || currentPath.startsWith(`${normalizedHref}/`);
@@ -64,7 +67,7 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
   <button
     class="mobile-menu-toggle"
     type="button"
-    aria-label="Open navigation menu"
+    aria-label={t('打开导航菜单', 'Open navigation menu')}
     aria-expanded="false"
     aria-controls="mobile-nav-menu"
     data-mobile-menu-toggle
@@ -72,7 +75,7 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
     <Menu size={18} stroke-width={2} />
   </button>
 
-  <a class="brand" href={withBase('/')} aria-label={`Go to ${site.title} home`}>
+  <a class="brand" href={siteLink('/', english)} aria-label={t('返回主页', 'Go to home')}>
     <span class="brand-mark" aria-hidden="true"></span>
     <span class="brand-title">
       <span>{site.title}</span>
@@ -80,7 +83,7 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
     </span>
   </a>
 
-  <nav class="nav-links" aria-label="Article navigation">
+  <nav class="nav-links" aria-label={t('主导航', 'Main navigation')}>
     {
       links.map((link) =>
         link.disabled ? (
@@ -103,7 +106,7 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
   <nav
     class="mobile-menu-panel"
     id="mobile-nav-menu"
-    aria-label="Mobile navigation"
+    aria-label={t('移动端导航', 'Mobile navigation')}
     data-mobile-menu
   >
     {
@@ -125,20 +128,21 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
     }
   </nav>
 
-  <div class="nav-actions" aria-label="Page actions">
+  <div class="nav-actions" aria-label={t('页面操作', 'Page actions')}>
     <a
       href={site.repository}
       target="_blank"
       rel="noreferrer"
-      aria-label="Open GitHub repository"
+      aria-label={t('打开 GitHub 仓库', 'Open GitHub repository')}
       title="GitHub"
     >
       <Github size={17} stroke-width={2} />
     </a>
-    <button type="button" data-theme-toggle aria-label="Switch theme">
+    <button type="button" data-theme-toggle aria-label={t('切换主题', 'Switch theme')}>
       <Moon class="theme-icon-moon" size={17} stroke-width={2} />
       <Sun class="theme-icon-sun" size={17} stroke-width={2} />
     </button>
+    <a class="language-toggle" href={languageLink(Astro.url.pathname)} hreflang={english ? 'zh-CN' : 'en'} aria-label={t('切换到英文', 'Switch to Chinese')}>{t('EN', '中文')}</a>
     {search.enabled && <SiteSearch search={search} />}
     {
       shouldShowTocAction && (
@@ -392,10 +396,10 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
     left: 0;
     z-index: 50;
     display: grid;
-    grid-template-columns: auto 1fr auto;
-    gap: 24px;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 16px;
     align-items: center;
-    width: min(calc(100% - 32px), 900px);
+    width: min(calc(100% - 32px), 1140px);
     min-height: 56px;
     padding: 10px 14px 10px 18px;
     margin: 0 auto;
@@ -467,6 +471,7 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
     align-items: center;
     gap: 9px;
     font-weight: 700;
+    white-space: nowrap;
   }
 
   .brand-mark {
@@ -487,12 +492,12 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
     position: relative;
     display: inline-flex;
     justify-content: center;
-    min-width: 74px;
-    padding: 9px 12px 12px;
+    padding: 9px 9px 12px;
     border-radius: 8px;
     color: var(--paper-ink-soft);
     font-size: 0.9rem;
     font-weight: 700;
+    white-space: nowrap;
   }
 
   a.nav-link:hover,
@@ -557,7 +562,9 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
     color: var(--paper-accent);
   }
 
-  @media (max-width: 720px) {
+  .nav-actions .language-toggle { display: inline-grid; font-size: .78rem; font-weight: 700; text-decoration: none; }
+
+  @media (max-width: 1119px) {
     .blog-top-nav {
       grid-template-columns: auto minmax(0, 1fr) auto;
       gap: 10px;
@@ -700,7 +707,7 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
     }
   }
 
-  @media (min-width: 721px) {
+  @media (min-width: 1120px) {
     .brand-route {
       display: none;
     }

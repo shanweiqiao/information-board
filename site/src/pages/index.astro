@@ -6,8 +6,17 @@ import ProfileCard from '../components/cards/ProfileCard.astro';
 import DashboardFlow from '../components/layout/DashboardFlow.astro';
 import { getSiteConfig } from '../data/site';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { Content as AboutChinese } from '../content/about.md';
+import { Content as AboutEnglish } from '../content/about.en.md';
+import { isEnglish, languageText } from '../utils/site-language';
 
-const { home, profile, site } = await getSiteConfig();
+const { home, profile, site } = await getSiteConfig(Astro.url.pathname);
+const english = isEnglish(Astro.url.pathname);
+const t = languageText(Astro.url.pathname);
+const About = english ? AboutEnglish : AboutChinese;
+const navigation = home.navigation.map((item) => ({
+  ...item, href: english && item.href.startsWith('/') ? `/en${item.href}` : item.href,
+}));
 const publications = [
   {
     title: 'SPRI: SVD-Partitioned Residual Initialization for Data-Constrained MoE Upcycling in Speech-to-Text Translation',
@@ -60,26 +69,36 @@ const publications = [
     <Fragment slot="profile"><ProfileCard profile={profile} /></Fragment>
     <Fragment slot="intro"><IntroCard intro={home.intro} quote={home.quote} /></Fragment>
     <Fragment slot="doing">
-      <section class="featured-publications" aria-labelledby="publications-title">
-        <h2 id="publications-title">代表论文</h2>
+      <section class="featured-publications doing-card" aria-labelledby="publications-title">
+        <h2 id="publications-title">{t('代表论文', 'Selected publications')}</h2>
         <ul>
           {publications.map((paper) => (
             <li>
               <a href={paper.url} lang="en">{paper.title}</a>
               <span lang="en">{paper.venue}</span>
               <time datetime={paper.year}>{paper.year}</time>
-              <span>{paper.role}</span>
+              <span>{paper.role === '第一作者' ? t('第一作者', 'First author') : t('合作', 'Co-author')}</span>
             </li>
           ))}
         </ul>
       </section>
+      <section id="about" class="home-about doing-card" aria-labelledby="about-title">
+        <h2 id="about-title">{t('关于我', 'About me')}</h2>
+        <About />
+      </section>
     </Fragment>
-    <Fragment slot="navigation"><NavigationCard items={home.navigation} /></Fragment>
+    <Fragment slot="navigation"><NavigationCard items={navigation} /></Fragment>
     <Fragment slot="connect"><ConnectCard links={home.links} /></Fragment>
   </DashboardFlow>
 </BaseLayout>
 
 <style>
+  .home-about { width: 100%; border-top: 1px solid var(--paper-line); padding-block: 1.3rem; scroll-margin-top: 6rem; line-height: 1.65; }
+  .home-about > h2 { margin: 0 0 .9rem; font: 650 1.18rem var(--font-page-heading); }
+  .home-about :global(h2:not(#about-title)) { margin: 1.3rem 0 .35rem; font: 600 1rem var(--font-page-heading); }
+  .home-about :global(ul) { padding-inline-start: 1.2rem; margin: .3rem 0 .85rem; }
+  .home-about :global(li) { margin-block: .32rem; }
+  .home-about :global(a) { color: var(--paper-accent); overflow-wrap: anywhere; text-underline-offset: .2em; }
   .featured-publications {
     container-type: inline-size;
     width: 100%;

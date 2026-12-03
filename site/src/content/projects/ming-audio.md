@@ -1,8 +1,7 @@
 ---
 title: "Ming Audio · 语音理解基础模型"
 description: "在百灵大模型团队参与语音理解预训练和音频描述数据工作。"
-date: "2026-12-03"
-sticky: 4
+date: "2026-09-03"
 icon: "database"
 categories: ["公开模型"]
 tags: ["语音理解", "预训练", "音频数据"]

@@ -1,4 +1,6 @@
-import { setReadingPoints } from './article-details.mjs?v=5';
+import { setReadingPoints } from './article-details.mjs?v=7';
+import { favoriteButton } from './favorites.mjs?v=1';
+import { t } from './language.mjs';
 
 const WEEK = 7 * 24 * 60 * 60 * 1000;
 const STORAGE_KEY = 'information-board:paper-filters:v1';
@@ -9,16 +11,18 @@ const fold = (text) => normalize(text.toLowerCase().replace(/[‐‑‒–—−
 const termKey = (text) => `custom:${fold(text)}`;
 const textOnly = (text = '') => text.replace(/<[^>]+>/g, ' ');
 const isoDate = (date) => new Date(date).toISOString().slice(0, 10);
-const publicDayFormatter = new Intl.DateTimeFormat('zh-CN', {
-  timeZone: 'UTC', dateStyle: 'long',
-});
-const recordDayFormatter = new Intl.DateTimeFormat('zh-CN', {
-  timeZone: 'Asia/Shanghai', dateStyle: 'long',
-});
 const recordTimeFormatter = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Asia/Shanghai',
   hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZoneName: 'shortOffset',
 });
+
+function formatPaperDate(paper) {
+  const locale = t('zh-CN', 'en');
+  const date = new Intl.DateTimeFormat(locale, {
+    timeZone: paper.publicDay ? 'UTC' : 'Asia/Shanghai', dateStyle: 'long',
+  }).format(paper.publicDay ? new Date(paper.publicDay) : paper.date);
+  return paper.publicDay ? date : `${date} ${recordTimeFormatter.format(paper.date)}`;
+}
 
 function readPreferences() {
   try {
@@ -87,7 +91,7 @@ async function findPapers(terms, patterns, signal) {
 function applyAbstract(details, abstract) {
   if (!abstract || !details.querySelector('[data-reading-points]').hidden) return;
   const sentences = abstract.trim().replace(/\s+/g, ' ').split(/(?<=[.!?])\s+(?=[A-Z0-9])/).slice(0, 3);
-  setReadingPoints(details, sentences.map((text) => text.length > 210 ? `${text.slice(0, 209)}…` : text), '论文摘要摘编 · arXiv DOI');
+  setReadingPoints(details, sentences.map((text) => text.length > 210 ? `${text.slice(0, 209)}…` : text), t('论文摘要摘编 · arXiv DOI', 'Highlights from the abstract · arXiv DOI'));
 }
 
 function createPaperElement(paper, labels, template) {
@@ -100,12 +104,10 @@ function createPaperElement(paper, labels, template) {
   publication.className = 'publication-time';
   const time = document.createElement('time');
   time.dateTime = paper.publicDay ?? new Date(paper.date).toISOString();
-  time.textContent = paper.publicDay
-    ? publicDayFormatter.format(new Date(paper.publicDay))
-    : `${recordDayFormatter.format(paper.date)} ${recordTimeFormatter.format(paper.date)}`;
-  publication.append(paper.publicDay ? '公开日期 ' : 'DOI 记录创建于 ', time);
+  time.textContent = formatPaperDate(paper);
+  publication.append(paper.publicDay ? t('公开日期 ', 'Public date ') : t('DOI 记录创建于 ', 'DOI record created '), time);
   const source = document.createElement('span');
-  source.textContent = 'arXiv · DOI 检索';
+  source.textContent = t('arXiv · DOI 检索', 'arXiv · DOI search');
   metadata.append(publication, source);
   const title = document.createElement('a');
   title.className = 'update-title';
@@ -113,7 +115,7 @@ function createPaperElement(paper, labels, template) {
   title.textContent = paper.title;
   const tags = document.createElement('div');
   tags.className = 'update-tags';
-  tags.setAttribute('aria-label', '主题');
+  tags.setAttribute('aria-label', t('主题', 'Topics'));
   for (const key of paper.topics) {
     const label = document.createElement('span');
     label.textContent = labels.get(key);
@@ -123,7 +125,9 @@ function createPaperElement(paper, labels, template) {
   details.dataset.articleUrl = paper.url;
   details.dataset.articleTitle = paper.title;
   applyAbstract(details, paper.abstract);
-  row.append(metadata, title, details, tags);
+  row.append(metadata, title, favoriteButton({
+    url: paper.url, title: paper.title, source: 'arXiv', date: time.dateTime, summary: paper.abstract,
+  }), details, tags);
   return row;
 }
 
@@ -189,7 +193,7 @@ export function initPaperSearch(section) {
       remove.className = 'delete-keyword';
       remove.dataset.delete = key;
       remove.textContent = '×';
-      remove.setAttribute('aria-label', `删除词条 ${label}`);
+      remove.setAttribute('aria-label', t(`删除词条 ${label}`, `Remove term ${label}`));
       chip.append(choose, remove);
       chips.append(chip);
     }
@@ -221,9 +225,9 @@ export function initPaperSearch(section) {
     empty.hidden = matches > 0 || fetching || failed;
     more.hidden = matches <= limit;
     status.hidden = !(fetching || failed || limited);
-    status.textContent = fetching ? '正在检索 arXiv 论文…'
-      : failed ? '即时检索暂时失败。再次提交词条可重试，当前显示站内匹配结果。'
-      : limited ? '即时检索显示最近 100 条候选。' : '';
+    status.textContent = fetching ? t('正在检索 arXiv 论文…', 'Searching arXiv papers…')
+      : failed ? t('即时检索暂时失败。再次提交词条可重试，当前显示站内匹配结果。', 'Search is temporarily unavailable. Resubmit the term to retry. Showing matches already collected by the site.')
+      : limited ? t('即时检索显示最近 100 条候选。', 'Online search shows the 100 most recent candidates.') : '';
     list.setAttribute('aria-busy', String(fetching));
   }
 
@@ -284,7 +288,7 @@ export function initPaperSearch(section) {
     event.preventDefault();
     const label = normalize(input.value);
     if (!label || !fold(label)) {
-      input.setCustomValidity('请输入关键词。');
+      input.setCustomValidity(t('请输入关键词。', 'Enter a search term.'));
       input.reportValidity();
       return;
     }

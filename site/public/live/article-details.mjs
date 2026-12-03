@@ -1,3 +1,5 @@
+import { t } from './language.mjs';
+
 const MAX_RESULT_BYTES = 16_384;
 const OPEN_ARTICLE = '[data-article-details][open]';
 
@@ -69,9 +71,9 @@ export function initArticleDetails(root) {
       }
       result.textContent = data.summary.trim();
       result.hidden = false;
-      status.textContent = 'Codex 摘要 · 已在当前页面导入';
+      status.textContent = t('Codex 摘要 · 已在当前页面导入', 'Codex summary · imported on this page');
     } catch {
-      status.textContent = '无法导入。请选择为这篇文章生成的 Codex 摘要文件。';
+      status.textContent = t('无法导入。请选择为这篇文章生成的 Codex 摘要文件。', 'Import failed. Choose the Codex summary file generated for this article.');
     }
   });
   root.dataset.readerReady = '';
