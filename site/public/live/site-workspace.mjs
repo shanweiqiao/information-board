@@ -6,6 +6,7 @@ const memoPriorities = ['high', 'normal', 'low'];
 const WEATHER_KEY = 'information-board:weather-places:v1';
 const weatherLifetime = 15 * 60 * 1000;
 const desktop = matchMedia('(min-width: 72rem)');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const ready = new WeakSet();
 const forecasts = new Map();
 const defaultPlaces = [
@@ -439,10 +440,57 @@ function mountWeather(panel) {
   return { updateClock, updateWeather };
 }
 
+let latestPaused;
+function mountLatest(panel) {
+  const viewport = panel.querySelector('[data-latest-scroll]');
+  const toggle = panel.querySelector('[data-latest-toggle]');
+  if (!viewport || viewport.querySelectorAll('[data-latest-entry]').length < 2) return null;
+
+  const items = [...viewport.querySelectorAll('[data-latest-entry]')];
+  const paused = () => latestPaused ?? reducedMotion.matches;
+  let manualUntil = Date.now() + 6000;
+  const allowReading = () => { manualUntil = Date.now() + 12_000; };
+
+  function syncButton() {
+    toggle.textContent = paused() ? toggle.dataset.resumeLabel : toggle.dataset.pauseLabel;
+  }
+  toggle.hidden = false;
+  syncButton();
+  toggle.addEventListener('click', () => {
+    latestPaused = !paused();
+    manualUntil = Date.now() + 6000;
+    syncButton();
+  });
+  viewport.addEventListener('wheel', allowReading, { passive: true });
+  viewport.addEventListener('pointerdown', allowReading, { passive: true });
+  panel.addEventListener('toggle', () => { manualUntil = Date.now() + 6000; });
+
+  function advance() {
+    if (paused() || !panel.open || document.hidden || viewport.matches(':hover')
+        || viewport.contains(document.activeElement) || Date.now() < manualUntil) return;
+    const bounds = viewport.getBoundingClientRect();
+    const rail = panel.closest('.workspace-rail').getBoundingClientRect();
+    if (bounds.bottom <= Math.max(0, rail.top) || bounds.top >= Math.min(innerHeight, rail.bottom)) return;
+    const max = viewport.scrollHeight - viewport.clientHeight;
+    if (max <= 1) return;
+    if (viewport.scrollTop >= max - 1) {
+      viewport.scrollTo({ top: 0, behavior: 'instant' });
+      return;
+    }
+    const next = items.find((item) => item.offsetTop > viewport.scrollTop + 2);
+    viewport.scrollTo({ top: Math.min(next?.offsetTop ?? max, max),
+      behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+  }
+
+  return { advance, syncButton };
+}
+
 let weather;
 let weatherPanel;
 let refreshMemo;
 let memoPanel;
+let latest;
+let latestPanel;
 function mountWorkspace() {
   const nextMemoPanel = document.querySelector('[data-memo-panel]');
   if (nextMemoPanel && !ready.has(nextMemoPanel)) {
@@ -450,6 +498,13 @@ function mountWorkspace() {
     nextMemoPanel.open = desktop.matches;
     memoPanel = nextMemoPanel;
     refreshMemo = mountMemo(memoPanel);
+  }
+  const nextLatestPanel = document.querySelector('[data-latest-panel]');
+  if (nextLatestPanel && !ready.has(nextLatestPanel)) {
+    ready.add(nextLatestPanel);
+    nextLatestPanel.open = latestPanel?.open ?? desktop.matches;
+    latestPanel = nextLatestPanel;
+    latest = mountLatest(latestPanel);
   }
   const panel = document.querySelector('[data-weather-panel]');
   if (panel && !ready.has(panel)) {
@@ -462,6 +517,9 @@ function mountWorkspace() {
 
 mountWorkspace();
 document.addEventListener('astro:page-load', mountWorkspace);
+reducedMotion.addEventListener('change', () => {
+  if (latestPanel?.isConnected) latest?.syncButton();
+});
 window.addEventListener('storage', (event) => {
   if (memoPanel?.isConnected && event.key === MEMO_KEY) refreshMemo();
 });
@@ -471,3 +529,6 @@ setInterval(() => {
 setInterval(() => {
   if (weatherPanel?.isConnected) weather.updateWeather();
 }, 60 * 1000);
+setInterval(() => {
+  if (latestPanel?.isConnected) latest?.advance();
+}, 6500);

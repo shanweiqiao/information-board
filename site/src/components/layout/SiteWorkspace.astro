@@ -1,5 +1,6 @@
 ---
 import FavoriteDialog from '../FavoriteDialog.astro';
+import LatestReading from './LatestReading.astro';
 import { languageText, isEnglish } from '../../utils/site-language';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const t = languageText(Astro.url.pathname);
@@ -7,7 +8,7 @@ const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
 ---
 
 <div class="site-workspace">
-  <aside class="workspace-rail memo-rail" aria-label={t('个人备忘录', 'Personal notes')}>
+  <aside class="workspace-rail memo-rail" aria-label={t('备忘录与最新动态', 'Notes and latest updates')}>
     <details class="workspace-panel" data-memo-panel transition:persist={`site-memo-panel-${locale}`}>
       <summary>{t('备忘录', 'Notes')}</summary>
       <div class="panel-body">
@@ -33,6 +34,7 @@ const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
         <p class="panel-status" data-memo-status role="status">{t('保存在当前浏览器', 'Stored in this browser')}</p>
       </div>
     </details>
+    <LatestReading />
   </aside>
 
   <aside class="workspace-rail weather-rail" aria-label={t('时间与天气', 'Time and weather')}>
@@ -64,7 +66,7 @@ const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
 </div>
 
 <FavoriteDialog />
-<script is:inline type="module" src={`${base}/live/site-workspace.mjs?v=3`}></script>
+<script is:inline type="module" src={`${base}/live/site-workspace.mjs?v=4`}></script>
 <script is:inline type="module" src={`${base}/live/favorites.mjs?v=1`}></script>
 
 <style is:global>

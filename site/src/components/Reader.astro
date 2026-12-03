@@ -2,8 +2,6 @@
 import config from '../../../data/reader-sources.json';
 import overseasConfig from '../../../data/reader-overseas-sources.json';
 import overseasTopics from '../../../data/reader-overseas-topics.json';
-import overseasBriefs from '../../../data/reader-overseas-briefs.json';
-import snapshot from '../../../data/reader.json';
 import topicPatterns from '../../../data/reader-topics.json';
 import citationTopics from '../../../data/reader-citation-topics.json';
 import technicalBriefs from '../../../data/reader-technical-briefs.json';
@@ -11,6 +9,7 @@ import ReadingDetails from './ReadingDetails.astro';
 import type { Brief } from './TechnicalBrief.astro';
 import FavoriteButton from './FavoriteButton.astro';
 import Icon from './Icon.astro';
+import { overseasBrief, overseasSources, paperSourceById, paperSources, readerChecks, recentReaderEntries, socialSources } from '../data/reader';
 import { isEnglish, languageText, siteLink } from '../utils/site-language';
 
 const english = isEnglish(Astro.url.pathname);
@@ -20,9 +19,8 @@ const locale = english ? 'en' : 'zh-CN';
 type Reading = NonNullable<import('astro/types').ComponentProps<typeof ReadingDetails>['reading']>;
 type Paper = { url: string; title: string; source: string; publishedAt: string; firstSeenAt: string; topics: string[]; reading?: Reading };
 type SocialEntry = Paper & { excerpt: string; publishedDay?: string; discussionId?: string };
-const sources = config.stream;
-const sourceById = new Map(sources.map((source) => [source.id, source]));
-const checks: Record<string, { checkedAt: string }> = snapshot.checks;
+const sources = paperSources;
+const sourceById = paperSourceById;
 const topics = [
   ['learning', t('深度学习', 'Deep learning')], ['llm', t('大模型', 'Language models')], ['conditional', t('条件计算', 'Conditional computation')],
   ['moe', 'MoE'], ['early-exit', t('早退', 'Early exit')], ['audio', t('音频大模型', 'Audio models')], ['loop', t('Loop 模型', 'Looped models')],
@@ -45,22 +43,12 @@ function publicationDate(date: string, zone: string, showClock = false) {
 const calendarDay = (date: string, zone: string) => new Intl.DateTimeFormat('sv-SE', {
   timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit',
 }).format(new Date(date));
-const lastCheck = Object.entries(checks).filter(([id]) => sourceById.has(id))
+const lastCheck = Object.entries(readerChecks).filter(([id]) => sourceById.has(id))
   .map(([, status]) => status.checkedAt).sort().at(-1);
-const weekMs = 7 * 24 * 60 * 60 * 1000;
-const cutoff = Date.now() - weekMs;
-const papers = (snapshot.stream as Paper[]).filter((item) =>
-  sourceById.has(item.source) && Date.parse(item.publishedAt) > cutoff && Date.parse(item.firstSeenAt) > cutoff);
-const socialSources = new Map(config.social.map((source) => [source.id, source]));
-const social = ((snapshot.social ?? []) as SocialEntry[]).filter((item) =>
-  socialSources.has(item.source) && Date.parse(item.firstSeenAt) > cutoff);
-const overseasSources = new Map(overseasConfig.map((source) => [source.id, source]));
-const overseas = ((snapshot.overseas ?? []) as SocialEntry[]).filter((item) =>
-  overseasSources.has(item.source) && Date.parse(item.firstSeenAt) > cutoff);
-type OverseasBrief = {
-  sourceTitle: string; scope: string; titleZh: string; summaryEn: string; summaryZh: string;
-};
-const briefs: Record<string, OverseasBrief> = overseasBriefs.items;
+const entries = recentReaderEntries();
+const papers = entries.papers as Paper[];
+const social = entries.social as SocialEntry[];
+const overseas = entries.overseas as SocialEntry[];
 const technicalByUrl: Record<string, Brief> = technicalBriefs.items;
 const overseasGroups = [
   ['company', t('厂商发布', 'Company updates')],
@@ -193,7 +181,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
         const publisher = discovery ? new URL(item.url).hostname.replace(/^www\./, '') : source.name;
         const original = item.reading?.kind ? item.reading : undefined;
         const technical = technicalFor(item);
-        const translated = briefs[item.url]?.sourceTitle === item.title ? briefs[item.url] : undefined;
+        const translated = overseasBrief(item);
         const title = !english && translated ? translated.titleZh : item.title;
         const reading: Reading | undefined = translated ? {
           kind: translated.scope === 'headline'
