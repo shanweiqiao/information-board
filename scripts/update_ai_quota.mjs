@@ -24,17 +24,21 @@ if (process.env.GITHUB_ACTIONS === 'true') {
   const force = process.env.GITHUB_EVENT_NAME === 'workflow_dispatch' ? ['--force'] : [];
   const tasks = [
     { script: './update_reader.py', options: ['--ci'], label: 'Reading sources' },
-    { script: './update_models.py', options: [], label: 'Free model directory' },
+    { script: './update_models.py', options: [], label: 'Free model directory', snapshot: 'data/models.json' },
+    { script: './update_ai_briefing.py', options: [], label: 'AI briefing sources', snapshot: 'data/ai-briefing.json' },
   ];
   const results = await Promise.allSettled(tasks.map(({ script, options }) => (
     run('python3', [fileURLToPath(new URL(script, import.meta.url)), ...options, ...force], { timeout: 150_000 })
   )));
+  const snapshots = [];
   for (const [index, result] of results.entries()) {
+    const { label, snapshot } = tasks[index];
     if (result.status === 'fulfilled') {
       if (result.value.stdout.trim()) console.log(result.value.stdout.trim());
+      if (snapshot) snapshots.push(snapshot);
     } else {
-      console.warn(`${tasks[index].label} will be retried on the next scheduled run.`, result.reason.stderr || result.reason.message);
+      console.warn(`${label} will be retried on the next scheduled run.`, result.reason.stderr || result.reason.message);
     }
   }
-  if (results[1].status === 'fulfilled') await run('git', ['add', '--', 'data/models.json']);
+  if (snapshots.length) await run('git', ['add', '--', ...snapshots]);
 }

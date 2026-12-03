@@ -2,6 +2,7 @@
 import quota from '../../../data/ai-quota.json';
 import news from '../../../data/ai-news.json';
 import FavoriteButton from './FavoriteButton.astro';
+import AiBriefing from './AiBriefing.astro';
 import { quotaTiming, quotaTimingLabel } from '../../public/live/quota-sources.mjs';
 import { isEnglish, languageText } from '../utils/site-language';
 
@@ -76,6 +77,8 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
     })}
   </section>
   <p class="quiet quota-note">{t('页面打开时约每分钟检查一次官方额度消息。公开公告的适用计划与个人使用窗口以原帖和账户为准。', 'Usage notices are checked about once a minute while this page is open. See the official post and your account for plans and reset windows.')}</p>
+
+  <AiBriefing />
 
   <section aria-labelledby="research-heading" class="research">
     <div class="research-header">

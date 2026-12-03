@@ -1,0 +1,93 @@
+{
+  "claude": {
+    "url": "https://www.anthropic.com/legal/supported-regions",
+    "effectiveOn": "2026-11-12",
+    "mainlandSupported": false,
+    "changedAt": "2026-12-03T07:32:40+00:00",
+    "checkedAt": "2026-12-03T07:34:26+00:00"
+  },
+  "benchmarks": {
+    "url": "https://livebench.ai/",
+    "dataset": "https://livebench.ai/data/20261106/table.csv?v=1796265361",
+    "release": "2026-11-06",
+    "providers": [
+      {
+        "provider": "OpenAI",
+        "overall": {
+          "id": "gpt-6.2-astra",
+          "name": "GPT-6.2 Astra",
+          "provider": "OpenAI",
+          "effort": "max",
+          "scores": {
+            "overall": 84.9,
+            "coding": 91.9,
+            "agentic": 70.8,
+            "reasoning": 91.6,
+            "research": 91.5,
+            "dataAnalysis": 84.1,
+            "browser": 93.0,
+            "design": 82.8
+          }
+        },
+        "coding": {
+          "id": "gpt-6.2-astra",
+          "name": "GPT-6.2 Astra",
+          "effort": "max",
+          "score": 91.9
+        }
+      },
+      {
+        "provider": "Google",
+        "overall": {
+          "id": "gemini-4-neon",
+          "name": "Gemini 4 Neon",
+          "provider": "Google",
+          "effort": "xhigh",
+          "scores": {
+            "overall": 87.4,
+            "coding": 89.7,
+            "agentic": 82.6,
+            "reasoning": 89.6,
+            "research": 94.5,
+            "dataAnalysis": 85.3,
+            "browser": 95.6,
+            "design": 81.5
+          }
+        },
+        "coding": {
+          "id": "gemini-4-carbon",
+          "name": "Gemini 4 Carbon",
+          "effort": "high",
+          "score": 91.0
+        }
+      },
+      {
+        "provider": "Anthropic",
+        "overall": {
+          "id": "claude-fable-5.2",
+          "name": "Claude Fable 5.2",
+          "provider": "Anthropic",
+          "effort": "xhigh",
+          "scores": {
+            "overall": 84.9,
+            "coding": 79.2,
+            "agentic": 82.9,
+            "reasoning": 88.8,
+            "research": 94.5,
+            "dataAnalysis": 81.5,
+            "browser": 86.9,
+            "design": 85.1
+          }
+        },
+        "coding": {
+          "id": "claude-fable-5.1",
+          "name": "Claude Fable 5.1",
+          "effort": "max",
+          "score": 89.7
+        }
+      }
+    ],
+    "changedAt": "2026-12-03T07:34:26+00:00",
+    "checkedAt": "2026-12-03T07:34:26+00:00"
+  }
+}
