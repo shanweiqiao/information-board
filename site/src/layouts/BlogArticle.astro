@@ -2,6 +2,7 @@
 import { type CollectionEntry, getCollection } from 'astro:content';
 import ArticleHeader from '../components/article/ArticleHeader.astro';
 import BlogTopNav from '../components/blog/BlogTopNav.astro';
+import SiteWorkspace from '../components/layout/SiteWorkspace.astro';
 import RelatedPosts from '../components/blog/RelatedPosts.astro';
 import ScrollToTopButton from '../components/ScrollToTopButton.astro';
 import TableOfContents from '../components/blog/TableOfContents.astro';
@@ -152,6 +153,7 @@ const hasSidebar = shouldRenderSidebar && hasToc;
     <BlogTopNav showTocIcon={hasToc} tocItems={tocItems} />
     <div class="blog-background" aria-hidden="true"></div>
 
+    <SiteWorkspace>
     <main class:list={['blog-layout', { 'blog-layout-centered': !hasSidebar }]} data-pagefind-body>
       <div class="article-column">
         <article class="article-card">
@@ -232,6 +234,7 @@ const hasSidebar = shouldRenderSidebar && hasToc;
         )
       }
     </main>
+    </SiteWorkspace>
     <ScrollToTopButton />
     <ZoomableImage />
   </body>

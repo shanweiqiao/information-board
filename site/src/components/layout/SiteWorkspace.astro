@@ -1,0 +1,189 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<div class="site-workspace">
+  <aside class="workspace-rail memo-rail" aria-label="个人备忘录">
+    <details class="workspace-panel" data-memo-panel transition:persist="site-memo-panel">
+      <summary>备忘录</summary>
+      <form data-memo-form class="panel-body">
+        <label class="sr-only" for="personal-memo">个人备忘录内容</label>
+        <textarea id="personal-memo" rows="8" placeholder="写点什么…" disabled></textarea>
+        <div class="panel-actions">
+          <button type="submit" disabled>保存</button>
+          <span class="panel-status" data-memo-status role="status">保存在当前浏览器</span>
+        </div>
+      </form>
+    </details>
+  </aside>
+
+  <aside class="workspace-rail weather-rail" aria-label="时间与天气">
+    <details class="workspace-panel" data-weather-panel transition:persist="site-weather-panel">
+      <summary><span>时间与天气</span><time data-device-clock aria-label="设备当地时间">--:--</time></summary>
+      <div class="panel-body">
+        <p class="device-date" data-device-date></p>
+        <ul class="weather-list" data-weather-list></ul>
+        <p class="panel-status" data-weather-status role="status" hidden></p>
+        <div class="panel-actions">
+          <button type="button" data-add-place disabled>添加地点</button>
+          <button type="button" data-use-position disabled>当前位置</button>
+        </div>
+        <form data-place-search hidden>
+          <label for="weather-city" data-search-label>搜索城市</label>
+          <div class="panel-actions search-fields">
+            <input id="weather-city" type="search" placeholder="例如沈阳、Hangzhou" autocomplete="off" required />
+            <button type="submit">搜索</button>
+          </div>
+          <ul class="place-results" data-place-results></ul>
+          <button class="text-button" type="button" data-cancel-search>取消</button>
+        </form>
+        <a class="weather-source" href="https://open-meteo.com/">天气资料 Open-Meteo</a>
+      </div>
+    </details>
+  </aside>
+
+  <div class="workspace-content"><slot /></div>
+</div>
+
+<script is:inline type="module" src={`${base}/live/site-workspace.mjs`}></script>
+
+<style is:global>
+  .site-workspace {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-areas: "memo content weather";
+    grid-template-columns: clamp(10rem, 13vw, 13rem) minmax(0, 1fr) clamp(10rem, 13vw, 13rem);
+    align-items: start;
+    gap: .45rem;
+    width: min(100%, calc(var(--layout-shell-width, 72rem) + 28rem));
+    margin-inline: auto;
+    padding-inline: clamp(.75rem, 1.3vw, 1.4rem);
+  }
+  .workspace-content { grid-area: content; min-width: 0; }
+  .workspace-rail {
+    min-width: 0;
+    position: sticky;
+    z-index: 1;
+    top: 5rem;
+    margin-block-start: var(--layout-page-top, 2rem);
+    max-height: calc(100dvh - 6rem);
+    overflow: auto;
+    scrollbar-width: thin;
+  }
+  .memo-rail { grid-area: memo; }
+  .weather-rail { grid-area: weather; }
+  .workspace-panel {
+    border: 1px solid var(--paper-line);
+    border-radius: 8px;
+    background: linear-gradient(180deg, var(--paper-card-wash-top), var(--paper-card-wash-bottom));
+    color: var(--paper-ink);
+    font: .82rem var(--font-body);
+  }
+  .workspace-panel [hidden] { display: none !important; }
+  .workspace-panel summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .35rem;
+    padding: .6rem .65rem;
+    color: var(--paper-ink);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .workspace-panel summary > span { white-space: nowrap; }
+  .workspace-panel summary::-webkit-details-marker { display: none; }
+  .workspace-panel summary::after {
+    content: '+';
+    color: var(--paper-accent);
+    margin-inline-start: auto;
+    font-weight: 400;
+  }
+  .workspace-panel[open] summary::after { content: '−'; }
+  .workspace-panel summary time {
+    font-family: var(--font-meta);
+    font-size: .95rem;
+    color: var(--paper-accent);
+    font-variant-numeric: tabular-nums;
+  }
+  .workspace-panel .panel-body { padding: 0 .6rem .65rem; }
+  .workspace-panel textarea, .workspace-panel input {
+    box-sizing: border-box;
+    max-width: 100%;
+    border: 1px solid var(--paper-line);
+    border-radius: 5px;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    font: inherit;
+    padding: .35rem .42rem;
+  }
+  .workspace-panel textarea { width: 100%; display: block; line-height: 1.55; resize: vertical; }
+  .workspace-panel button {
+    padding: .19rem .36rem;
+    border: 1px solid var(--paper-line);
+    border-radius: 5px;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    font: inherit;
+    cursor: pointer;
+  }
+  .workspace-panel button:disabled { opacity: .65; cursor: default; }
+  .workspace-panel button:hover:not(:disabled) { background: var(--paper-control-hover); }
+  .workspace-panel .panel-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .32rem; margin-block-start: .42rem; }
+  .workspace-panel .panel-status, .workspace-panel .device-date {
+    margin: .15rem 0 .35rem;
+    color: var(--paper-ink-soft);
+    font-size: .72rem;
+    line-height: 1.55;
+  }
+  .workspace-panel .weather-list, .workspace-panel .place-results { list-style: none; padding: 0; margin: 0; }
+  .workspace-panel .weather-list li, .workspace-panel .place-results li { padding-block: .4rem; border-top: 1px solid var(--paper-line); }
+  .workspace-panel .weather-place, .workspace-panel .weather-line { display: flex; justify-content: space-between; align-items: baseline; gap: .35rem; }
+  .workspace-panel .weather-place span:first-child { font-weight: 600; overflow-wrap: anywhere; }
+  .workspace-panel .weather-temperature { color: var(--paper-accent); white-space: nowrap; }
+  .workspace-panel .weather-line { color: var(--paper-ink-soft); font-size: .71rem; line-height: 1.45; }
+  .workspace-panel .weather-line time { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .workspace-panel .place-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .28rem; }
+  .workspace-panel .place-actions button, .workspace-panel .text-button {
+    border: 0;
+    padding: .1rem .15rem;
+    background: transparent;
+    color: var(--paper-accent);
+    font-size: .72rem;
+  }
+  .workspace-panel [data-place-search] { margin-block-start: .55rem; }
+  .workspace-panel .search-fields input { width: 100%; }
+  .workspace-panel .place-results button { text-align: start; overflow-wrap: anywhere; }
+  .workspace-panel .weather-source {
+    display: inline-block;
+    color: var(--paper-ink-soft);
+    margin-top: .4rem;
+    font-size: .68rem;
+    text-underline-offset: .18em;
+  }
+  @media (max-width: 71.99rem) {
+    .site-workspace {
+      grid-template-areas: "memo weather" "content content";
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .65rem;
+      padding-inline: 0;
+      padding-block-start: 4.8rem;
+    }
+    .site-workspace .workspace-content > main { padding-block-start: 1.65rem; }
+    .workspace-rail { position: static; max-height: none; overflow: visible; margin-top: .7rem; }
+    .memo-rail { margin-inline-start: var(--layout-page-gutter, .85rem); }
+    .weather-rail { margin-inline-end: var(--layout-page-gutter, .85rem); }
+  }
+  @media (max-width: 36rem) {
+    .workspace-panel summary { padding-inline: .5rem; gap: .2rem; }
+    .workspace-panel summary time { font-size: .83rem; }
+    .site-workspace:has(.workspace-panel[open]) {
+      grid-template-areas: "memo" "weather" "content";
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .site-workspace:has(.workspace-panel[open]) .workspace-rail { margin-inline: var(--layout-page-gutter, .85rem); }
+  }
+  @media (max-width: 22rem) {
+    .memo-rail { margin-inline-start: .75rem; }
+    .weather-rail { margin-inline-end: .75rem; }
+  }
+</style>

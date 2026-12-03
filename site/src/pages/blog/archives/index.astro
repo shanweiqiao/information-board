@@ -1,4 +1,5 @@
 ---
+import SiteWorkspace from '../../../components/layout/SiteWorkspace.astro';
 import { getCollection } from 'astro:content';
 import BaseHead from '../../../components/BaseHead.astro';
 import Footer from '../../../components/Footer.astro';
@@ -186,6 +187,7 @@ function formatMonthDay(date: Date) {
   </head>
   <body>
     <BlogTopNav />
+    <SiteWorkspace>
     <main data-pagefind-body>
       <BlogArchiveHeader
         kicker={pageMeta.kicker}
@@ -231,6 +233,7 @@ function formatMonthDay(date: Date) {
         )
       }
     </main>
+    </SiteWorkspace>
     <Footer />
   </body>
 </html>

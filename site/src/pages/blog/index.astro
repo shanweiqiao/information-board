@@ -1,4 +1,5 @@
 ---
+import SiteWorkspace from '../../components/layout/SiteWorkspace.astro';
 import { getCollection } from 'astro:content';
 import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
@@ -50,6 +51,7 @@ const page = {
   </head>
   <body>
     <BlogTopNav />
+    <SiteWorkspace>
     <main data-pagefind-body>
       <BlogArchive
         page={page}
@@ -62,6 +64,7 @@ const page = {
         <GroupNav slot="after-header" />
       </BlogArchive>
     </main>
+    </SiteWorkspace>
     <Footer />
   </body>
 </html>

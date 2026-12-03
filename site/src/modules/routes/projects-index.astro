@@ -112,7 +112,7 @@ function withBase(href: string) {
               <p>{project.data.description}</p>
               <footer class="project-card-footer">
                 <span class="project-meta">
-                  <FormattedDate date={project.data.date} />
+                  {project.data.categories[0] ?? <FormattedDate date={project.data.date} />}
                 </span>
                 {project.data.authors.length > 0 && (
                   <span class="project-authors" aria-label={i18n.t('projects.authorsLabel')}>

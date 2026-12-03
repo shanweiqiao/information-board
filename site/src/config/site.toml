@@ -1,8 +1,8 @@
 [config.site]
 title = "单韦乔"
-description = "单韦乔（Weiqiao Shan）的个人主页，记录自然语言处理研究与个人项目。"
+description = "单韦乔（Weiqiao Shan）的个人主页，记录语音大模型、条件计算与机器翻译研究。"
 pageTitle = "单韦乔 · Weiqiao Shan"
-pageDescription = "单韦乔（Weiqiao Shan）的学习经历、研究方向、论文和个人项目。"
+pageDescription = "单韦乔（Weiqiao Shan）的研究经历、代表论文和公开项目。"
 url = "https://shanweiqiao.github.io/information-board/"
 repository = "https://github.com/shanweiqiao/information-board"
 footerNote = "使用 Navfolio"
@@ -22,14 +22,14 @@ enabled = false
 
 [config.pages.projects]
 title = "项目"
-subtitle = "个人工具与公开信息整理。"
+subtitle = "语音大模型、条件计算、机器翻译与个人工具。"
 note = ""
 kicker = ""
 
 [config.profile]
 name = "单韦乔"
 handle = "Weiqiao Shan"
-role = "东北大学 · 自然语言处理"
+role = "东北大学 · 计算机科学与技术博士研究生"
 email = "shanweiqiao96@gmail.com"
 website = "https://shanweiqiao.github.io/information-board/"
 github = "https://github.com/shanweiqiao"
@@ -69,8 +69,8 @@ text = ["该做的都做好，认真活着。"]
 title = "这里是单韦乔"
 name = "单韦乔"
 body = [
-  "东北大学计算机科学与技术专业硕博连读，方向为自然语言处理。",
-  "我关注机器翻译、语音处理和条件计算，尤其对早退、混合专家和大语言模型的高效推理感兴趣。",
+  "我在东北大学攻读计算机科学与技术博士学位，研究语音大模型、条件计算和机器翻译。",
+  "近期工作关注数据受限的 MoE Upcycling、多编码器融合和 Transformer 早退。我也参与过公开语音基础模型训练与 WMT 系统研发。",
 ]
 
 [[config.home.navigation]]

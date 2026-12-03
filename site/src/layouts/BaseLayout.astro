@@ -2,6 +2,7 @@
 import ThemeBaseLayout from '@navfolio/theme-default/components/BaseLayout.astro';
 import BaseHead from '../components/BaseHead.astro';
 import BlogTopNav from '../components/blog/BlogTopNav.astro';
+import SiteWorkspace from '../components/layout/SiteWorkspace.astro';
 import ScrollToTopButton from '../components/ScrollToTopButton.astro';
 import { getSiteConfig } from '../data/site';
 import { getHtmlLang } from '../utils/ui-text';
@@ -24,7 +25,7 @@ const htmlLang = getHtmlLang(siteConfig);
   <Fragment slot="navigation">
     <BlogTopNav />
   </Fragment>
-  <slot />
+  <SiteWorkspace><slot /></SiteWorkspace>
   <Fragment slot="after-content">
     <ScrollToTopButton />
   </Fragment>

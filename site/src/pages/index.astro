@@ -10,18 +10,33 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 const { home, profile, site } = await getSiteConfig();
 const publications = [
   {
+    title: 'SPRI: SVD-Partitioned Residual Initialization for Data-Constrained MoE Upcycling in Speech-to-Text Translation',
+    venue: 'EMNLP 2026 · 第一作者',
+    url: 'https://aclanthology.org/2026.emnlp-main.2047/',
+  },
+  {
+    title: 'When Scaling Fails: Mitigating Audio Perception Decay of LALMs via Multi-Step Perception-Aware Reasoning',
+    venue: 'EMNLP 2026 · 合作',
+    url: 'https://aclanthology.org/2026.emnlp-main.495/',
+  },
+  {
     title: 'Enhancing Speech Large Language Models with Prompt-Aware Mixture of Audio Encoders',
-    venue: 'EMNLP 2025',
+    venue: 'EMNLP 2025 · 第一作者',
     url: 'https://aclanthology.org/2025.emnlp-main.974/',
   },
   {
-    title: 'Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation',
-    venue: 'Findings of ACL 2025',
-    url: 'https://aclanthology.org/2025.findings-acl.75/',
+    title: 'Optimizing Speech Multi-View Feature Fusion through Conditional Computation',
+    venue: 'ICASSP 2025 · 第一作者',
+    url: 'https://doi.org/10.1109/ICASSP49660.2025.10890091',
+  },
+  {
+    title: 'Early Exit Is a Natural Capability in Transformer-based Models',
+    venue: 'arXiv 2024 · 第一作者',
+    url: 'https://arxiv.org/abs/2412.01455',
   },
   {
     title: 'PartialFormer: Modeling Part Instead of Whole for Machine Translation',
-    venue: 'Findings of ACL 2024',
+    venue: 'Findings of ACL 2024 · 合作',
     url: 'https://aclanthology.org/2024.findings-acl.434/',
   },
 ];
@@ -39,7 +54,7 @@ const publications = [
           {publications.map((paper) => (
             <li>
               <a href={paper.url} lang="en">{paper.title}</a>
-              <span lang="en">{paper.venue}</span>
+              <span>{paper.venue}</span>
             </li>
           ))}
         </ul>
