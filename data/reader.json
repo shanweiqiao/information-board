@@ -206,31 +206,47 @@
     },
     "wechat-frontier": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "checkedAt": "2026-12-03T06:14:47Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "checkedAt": "2026-12-03T06:14:47Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "checkedAt": "2026-12-03T06:14:47Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "checkedAt": "2026-12-03T06:14:47Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "checkedAt": "2026-12-03T06:14:47Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "checkedAt": "2026-12-03T06:14:47Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T03:46:51Z"
+      "checkedAt": "2026-12-03T06:14:47Z"
+    },
+    "qwen-audio-jev": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T06:14:47Z"
+    },
+    "qwen-audio-agent-releases": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T06:14:47Z"
+    },
+    "livekit-agents-releases": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T06:14:47Z"
+    },
+    "pipecat-releases": {
+      "localDay": "2026-12-02",
+      "checkedAt": "2026-12-03T06:14:47Z"
     }
   },
   "stream": [
@@ -2393,6 +2409,46 @@
   ],
   "social": [
     {
+      "source": "livekit-agents-releases",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.1",
+      "title": "livekit-agents@1.9.1",
+      "publishedAt": "2026-12-02T18:37:13Z",
+      "topics": [
+        "audio",
+        "llm",
+        "voice-agent"
+      ],
+      "excerpt": "First-token timeout for LLM fallbacks You can now fail over when a provider keep…",
+      "reading": {
+        "kind": "官方发布摘编",
+        "points": [
+          "You can now fail over when a provider keeps a connection alive without producing text or a tool call. first_token_timeout limits the wait for useful output, including recovery probes; it is disabled by default.",
+          "You can now evaluate decisions from audio, capturing signals a transcript misses, such as tone or frustration.",
+          "Hume’s new DecisionModel supports recordings from 5 seconds to 5 minutes."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://github.com/gaurav-murf",
+            "label": "@gaurav-murf"
+          },
+          {
+            "url": "https://github.com/livekit/agents/pull/8707",
+            "label": "#8707"
+          },
+          {
+            "url": "https://github.com/Sakuta014",
+            "label": "@Sakuta014"
+          },
+          {
+            "url": "https://github.com/livekit/agents/pull/8754",
+            "label": "#8754"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-03T06:14:47Z"
+    },
+    {
       "source": "wechat-frontier",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619619&idx=1&sn=3ca010ead256ea5cd221905392d1b798",
       "title": "DeepMind发布细胞模型，单显卡即可运行！",
@@ -2637,6 +2693,46 @@
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "qwen-audio-jev",
+      "url": "https://qwenaudio.github.io/qwen-audio-jev/",
+      "title": "Qwen-Audio-Jev 公开模型权重与代码，技术报告更新至 v3",
+      "publishedAt": "2026-11-29T16:00:00Z",
+      "topics": [
+        "llm",
+        "audio"
+      ],
+      "excerpt": "技术报告于 10 月 15 日首发，12 月 1 日更新至 v3。11 月 30 日公开的基础版和 Tiny 权重采用 CC BY-NC-SA 4.0，推理代码…",
+      "reading": {
+        "kind": "官方发布摘编",
+        "points": [
+          "技术报告于 10 月 15 日首发，12 月 1 日更新至 v3。",
+          "11 月 30 日公开的基础版和 Tiny 权重采用 CC BY-NC-SA 4.0，推理代码采用 MIT 许可。",
+          "技术报告 v3 · 代码 · 基础版权重 · Tiny 权重"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://arxiv.org/abs/2610.21614v3",
+            "label": "技术报告 v3"
+          },
+          {
+            "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+            "label": "代码"
+          },
+          {
+            "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev",
+            "label": "基础版权重"
+          },
+          {
+            "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+            "label": "Tiny 权重"
+          }
+        ]
+      },
+      "publishedDay": "2026-11-30",
+      "firstSeenAt": "2026-12-03T06:14:47Z"
     },
     {
       "source": "wechat-ainlp",

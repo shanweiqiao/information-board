@@ -5,46 +5,46 @@ const week = 7 * 24 * 60 * 60 * 1000;
 const pageSize = 20;
 const initialized = new WeakSet();
 
-function bindFilters(filters, onChange) {
-  filters.hidden = false;
-  filters.addEventListener('click', (event) => {
-    const button = event.target.closest('button[data-value]');
-    if (!button) return;
-    for (const option of filters.querySelectorAll('button')) {
-      option.setAttribute('aria-pressed', String(option === button));
-    }
-    onChange(button.dataset.value);
-  });
-}
-
-function initList(section, itemSelector, filterSelector) {
-  const items = [...section.querySelectorAll(itemSelector)];
+function initSocialList(section) {
+  const items = [...section.querySelectorAll('[data-social-item]')];
+  const filters = section.querySelector('[data-social-filters]');
+  const platforms = [...filters.querySelectorAll('button[data-value]')];
+  const voice = filters.querySelector('[data-social-topic]');
   const empty = section.querySelector('[data-no-updates]');
   const defaultEmpty = empty.textContent;
   const more = section.querySelector('[data-more]');
-  let selection = 'all';
+  const search = new URLSearchParams(location.search);
+  let selection = platforms.find((button) => button.dataset.value === search.get('platform'))?.dataset.value ?? 'all';
+  let voiceOnly = search.get('topic') === 'voice-agent';
   let limit = pageSize;
 
   function render() {
     const now = Date.now();
     let count = 0;
     for (const item of items) {
-      const firstSeen = Date.parse(item.dataset.firstSeen);
-      const rangeStart = item.dataset.published
-        ? Math.min(firstSeen, Date.parse(item.dataset.published))
-        : firstSeen;
-      const active = rangeStart + week > now;
-      const match = selection === 'all' || item.dataset.topics.split(' ').includes(selection);
-      item.hidden = !(active && match && count++ < limit);
+      const active = Date.parse(item.dataset.firstSeen) + week > now;
+      const platformMatch = selection === 'all' || item.dataset.platform === selection;
+      const topicMatch = !voiceOnly || item.dataset.topics.split(' ').includes('voice-agent');
+      item.hidden = !(active && platformMatch && topicMatch && count++ < limit);
     }
     empty.hidden = count > 0;
-    if (!count) empty.textContent = selection === 'xiaohongshu' ? empty.dataset.xhsEmpty : defaultEmpty;
+    if (!count) empty.textContent = selection === 'xiaohongshu' && !voiceOnly ? empty.dataset.xhsEmpty : defaultEmpty;
     more.hidden = count <= limit;
   }
 
-  bindFilters(section.querySelector(filterSelector), (value) => {
-    selection = value;
+  function syncFilters() {
+    for (const button of platforms) button.setAttribute('aria-pressed', String(button.dataset.value === selection));
+    voice.setAttribute('aria-pressed', String(voiceOnly));
+  }
+  filters.hidden = false;
+  syncFilters();
+  filters.addEventListener('click', (event) => {
+    const button = event.target.closest('button');
+    if (button === voice) voiceOnly = !voiceOnly;
+    else if (platforms.includes(button)) selection = button.dataset.value;
+    else return;
     limit = pageSize;
+    syncFilters();
     render();
   });
   more.addEventListener('click', () => {
@@ -63,7 +63,7 @@ function initReader() {
   const paperList = root.querySelector('[data-paper-list]');
   const socialList = root.querySelector('[data-social-list]');
   const papers = paperList?.matches('[data-topic-patterns]') ? initPaperSearch(paperList) : null;
-  const renderSocial = socialList && initList(socialList, '[data-social-item]', '[data-social-filters]');
+  const renderSocial = socialList && initSocialList(socialList);
   const timer = setInterval(() => {
     papers?.render();
     renderSocial?.();

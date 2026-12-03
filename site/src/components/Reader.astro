@@ -21,6 +21,7 @@ const topics = [
   ['moe', 'MoE'], ['early-exit', t('早退', 'Early exit')], ['audio', t('音频大模型', 'Audio models')], ['loop', t('Loop 模型', 'Looped models')],
 ];
 const topicLabel = new Map(topics);
+topicLabel.set('voice-agent', 'Voice Agent');
 const dateLabel = (date: string, zone: string) => new Intl.DateTimeFormat(locale, {
   timeZone: zone, month: 'numeric', day: 'numeric',
 }).format(new Date(date));
@@ -58,7 +59,7 @@ function paperReading(item: Paper): Reading {
   <header class="archive-header-shared reader-header">
     <div class="archive-header-main"><h1 class="archive-title">{t('阅读与订阅', 'Reading')}</h1></div>
     <div class="archive-copy">
-      <p class="archive-subtitle">{t('公众号、小红书与最新 arXiv 论文。', 'WeChat, Xiaohongshu, and recent arXiv papers.')}</p>
+      <p class="archive-subtitle">{t('公众号、小红书、官方发布与最新 arXiv 论文。', 'WeChat, Xiaohongshu, official releases, and recent arXiv papers.')}</p>
       <p class="archive-note"><a href="#reader-papers-heading">{t('跳到最新论文', 'Jump to recent papers')}</a> · <a href={siteLink('/model-access/#codex', english)}>{t('Codex 摘要授权', 'Codex summary setup')}</a></p>
     </div>
   </header>
@@ -66,23 +67,26 @@ function paperReading(item: Paper): Reading {
   <section class="dispatch" aria-labelledby="reader-social-heading" data-social-list>
     <div class="section-heading">
       <div>
-        <h2 id="reader-social-heading">{t('公众号与小红书', 'WeChat and Xiaohongshu')}</h2>
+        <h2 id="reader-social-heading">{t('公众号、小红书与官方发布', 'WeChat, Xiaohongshu, and official releases')}</h2>
         <p>{t('按关注的研究主题收录。展开条目可看要点、配图和相关链接，每条自首次收录起保留 7 天。', 'Browse research-related posts. Expand a post for highlights, images, and links. Posts stay in the feed for seven days after collection.')}</p>
       </div>
     </div>
-    <div class="filters" data-social-filters role="group" aria-label={t('文章平台', 'Article platforms')} hidden>
+    <div class="filters" data-social-filters role="group" aria-label={t('来源与主题', 'Sources and topics')} hidden>
       <button type="button" data-value="all" aria-pressed="true">{t('全部', 'All')}</button>
       <button type="button" data-value="wechat" aria-pressed="false">{t('微信公众号', 'WeChat')}</button>
       <button type="button" data-value="xiaohongshu" aria-pressed="false">{t('小红书', 'Xiaohongshu')}</button>
+      <button type="button" data-value="publisher" aria-pressed="false">{t('官方发布', 'Official releases')}</button>
+      <button type="button" data-social-topic aria-pressed="false">Voice Agent</button>
     </div>
     <ul class="updates">
       {social.map((item, index) => {
         const source = socialSources.get(item.source)!;
-        return <li data-social-item data-topics={source.platform} data-first-seen={item.firstSeenAt} hidden={index >= 20}>
+        return <li data-social-item data-platform={source.platform} data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} hidden={index >= 20}>
           <div class="update-meta">
             <span class="publication-time">{t('发布于', 'Published')} <time datetime={item.publishedDay ?? item.publishedAt}>{publicationDate(item.publishedAt, source.zone, !item.publishedDay)}</time></span>
             <span>{source.name}</span>
             {source.platform === 'wechat' && <span>{t('微信公众号', 'WeChat')}</span>}
+            {source.platform === 'publisher' && <span>{t('官方发布', 'Official release')}</span>}
           </div>
           <ReadingDetails title={item.title} url={item.url} label={item.title} reading={item.reading ?? (item.excerpt
             ? { kind: '公开索引摘编', points: [item.excerpt], images: [], links: [] }
@@ -96,11 +100,11 @@ function paperReading(item: Paper): Reading {
         </li>;
       })}
     </ul>
-    <p class="muted" data-no-updates data-xhs-empty={t('近一周暂未收录公开小红书笔记。', 'No public Xiaohongshu posts collected this week.')} role="status" hidden={social.length > 0}>{t('暂未收录此平台的相关内容。', 'No posts collected for this platform yet.')}</p>
+    <p class="muted" data-no-updates data-xhs-empty={t('近一周暂未收录公开小红书笔记。', 'No public Xiaohongshu posts collected this week.')} role="status" hidden={social.length > 0}>{t('近一周没有符合当前筛选的内容。', 'No entries from the past week match the current filters.')}</p>
     <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
-      <p>{t('公众号从公开索引跟踪下列账号，按标题和短摘筛选主题。小红书目前可登记公开原帖，站内关键词自动搜索尚未接通。', 'WeChat posts are collected from public indexes and filtered by titles and excerpts. Xiaohongshu entries are collected from registered public posts.')}</p>
+      <p>{t('公众号按公开索引中的标题和短摘筛选，Voice Agent 可与来源叠加筛选。小红书收录登记的公开原帖，官方发布来自项目主页或发布订阅。', 'WeChat posts are filtered by title and excerpt in public indexes. The Voice Agent topic can be combined with a source filter. Xiaohongshu uses registered public posts. Official releases come from project pages or release feeds.')}</p>
       <ul>
         {config.social.filter((source) => source.feed).map((source) => <li><a href={source.feed}>{source.name}</a></li>)}
       </ul>
@@ -158,7 +162,7 @@ function paperReading(item: Paper): Reading {
   </section>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=7`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=8`}></script>
 
 <style>
   .reader {

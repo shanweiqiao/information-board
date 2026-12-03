@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 
 
 SENTENCES = re.compile(r"(?<=[。！？])\s*|(?<=[.!?])\s+(?=[A-Z0-9“‘])")
-CONTENT_ORDER = {"公开正文摘编": 3, "论文摘要摘编": 2, "公开索引摘编": 1}
+CONTENT_ORDER = {"公开正文摘编": 3, "官方发布摘编": 3, "论文摘要摘编": 2, "公开索引摘编": 1}
 ARXIV_LINKS = {"arxiv.org", "www.arxiv.org", "github.com", "huggingface.co", "doi.org", "aclanthology.org"}
 
 
@@ -113,7 +113,7 @@ def paper_reading(url, abstract="", html_url=None, document=None):
     }
 
 
-def social_reading(url, description, document=None):
+def social_reading(url, description, document=None, *, publisher=False):
     if document:
         doc = BeautifulSoup(document, "html.parser")
         body = doc.select_one("#js_content, #detail-desc, .note-content")
@@ -130,6 +130,12 @@ def social_reading(url, description, document=None):
             if tag:
                 return reading(tag.get("content", ""), "公开索引摘编", url=url)
     preview = BeautifulSoup(description, "html.parser")
+    if publisher:
+        for element in preview.select("pre, script, style"):
+            element.decompose()
+        paragraphs = [node.get_text(" ", strip=True) for node in preview.select("p")]
+        text = "\n".join(filter(None, paragraphs)) or preview.get_text(" ", strip=True)
+        return reading(text, "官方发布摘编", preview, url)
     return reading(preview.get_text(" ", strip=True), "公开索引摘编", preview, url)
 
 

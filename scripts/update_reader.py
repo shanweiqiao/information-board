@@ -27,6 +27,11 @@ TOPICS = json.loads((DATA / "reader-topics.json").read_text())
 ARXIV_ANNOUNCEMENT = "{http://arxiv.org/schemas/atom}announce_type"
 CORE_TOPICS = {"llm", "learning"}
 TOPIC_LIMIT = 12
+VOICE_AGENT = re.compile(
+    r"(?<![a-z0-9])(?:voice|speech)[\s-]+(?:ai[\s-]+)?agents?(?![a-z0-9])|"
+    r"qwen[\s-]+audio[\s-]+agents?(?![a-z0-9])|语音(?:对话|交互)?[\s-]*智能体|语音代理|语音[\s-]*agents?(?![a-z0-9])|"
+    r"实时语音(?:助手|交互|对话)|全双工语音", re.I,
+)
 
 
 def clean(value):
@@ -113,7 +118,7 @@ def feed_items(source):
             "title": clean(entry.findtext(f"{ATOM}title")),
             "url": feed_link(final_url, link),
             "published": date(entry.findtext(f"{ATOM}published") or entry.findtext(f"{ATOM}updated")),
-            "description": entry.findtext(f"{ATOM}summary") or "",
+            "description": entry.findtext(f"{ATOM}summary") or entry.findtext(f"{ATOM}content") or "",
         }
 
 
@@ -244,9 +249,15 @@ def limit_by_topic(items):
     return [item for item in ordered if item["url"] in included]
 
 
-def social_key(url):
+def social_key(url, source=None):
     parts = urlsplit(url)
-    if parts.scheme != "https":
+    if parts.scheme != "https" or parts.username or parts.password:
+        return ""
+    if source and source["platform"] == "publisher":
+        base = urlsplit(source["url"])
+        path = base.path.rstrip("/")
+        if parts.netloc == base.netloc and (parts.path.rstrip("/") == path or parts.path.startswith(path + "/")):
+            return canonical(url)
         return ""
     if parts.hostname == "mp.weixin.qq.com" and parts.path == "/s":
         params = dict(parse_qsl(parts.query))
@@ -270,7 +281,8 @@ def excerpt(text):
 def social_items(source, now):
     from reader_details import social_reading
 
-    if source["platform"] == "wechat":
+    publisher = source["platform"] == "publisher"
+    if source.get("feed"):
         items = feed_items(source)
     else:
         zone = ZoneInfo(source["zone"])
@@ -288,17 +300,21 @@ def social_items(source, now):
             if parts.hostname != "mp.weixin.qq.com" or params.get("__biz") != source["account"]:
                 continue
             raw_url = parts._replace(scheme="https").geturl()
-        elif urlsplit(raw_url).hostname not in {"www.xiaohongshu.com", "xiaohongshu.com"}:
+        elif source["platform"] == "xiaohongshu" and urlsplit(raw_url).hostname not in {"www.xiaohongshu.com", "xiaohongshu.com"}:
             continue
-        key = social_key(raw_url)
+        key = social_key(raw_url, source)
         if not key or not item["title"] or not within_week(item["published"], now):
             continue
         if source["platform"] == "wechat":
             raw_url = "https://mp.weixin.qq.com/s?" + key
+        elif publisher:
+            raw_url = key
         description = clean(item.get("description"))
-        tags = matching_topics(item["title"], description)
+        tags = list(dict.fromkeys(matching_topics(item["title"], description) + source.get("topics", [])))
         text = item["title"] + " " + description
-        if "audio" in tags and "llm" not in tags and not re.search(r"语音.{0,3}大模型|音频.{0,3}大模型|audio[ -]language model", text, re.I):
+        if VOICE_AGENT.search(text) and "voice-agent" not in tags:
+            tags.append("voice-agent")
+        if "audio" in tags and not {"llm", "voice-agent"}.intersection(tags) and not re.search(r"语音.{0,3}大模型|音频.{0,3}大模型|audio[ -]language model", text, re.I):
             tags.remove("audio")
         if re.search(r"同一层再跑|重复应用同一层|LoopTitan", text, re.I) and "loop" not in tags:
             tags.append("loop")
@@ -308,7 +324,7 @@ def social_items(source, now):
             record = {
                 "source": source["id"], "url": raw_url, "title": clean(item["title"]),
                 "publishedAt": stamp(item["published"]), "topics": tags, "excerpt": excerpt(description),
-                "reading": social_reading(raw_url, item.get("description", "")),
+                "reading": social_reading(raw_url, item.get("description", ""), publisher=publisher),
             }
             if item.get("publishedDay"):
                 record["publishedDay"] = item["publishedDay"]
@@ -317,7 +333,8 @@ def social_items(source, now):
     # Limit new candidates without shortening the lifetime of already collected posts.
     specialist = {"conditional", "moe", "early-exit", "audio", "loop"}
     featured = [item for item in matches if specialist.intersection(item["topics"])][:6]
-    selected = {social_key(item["url"]): item for item in featured + matches[:6]}
+    voice = [item for item in matches if "voice-agent" in item["topics"]][:6]
+    selected = {social_key(item["url"], source): item for item in featured + voice + matches[:6]}
     return list(selected.values())
 
 
@@ -380,10 +397,9 @@ def enrich_articles(papers, social, checked_sources):
 def update(config, previous, now, force=False):
     catalog = dict(previous.get("catalog", {}))
     sources = configured_sources(config)
-    social_sources = config.get("social", [])
+    social_sources = {source["id"]: source for source in config.get("social", [])}
     active = {source["id"] for source, _ in sources}
     paper_sources = {source["id"] for source in config["stream"]}
-    social_source_ids = {source["id"] for source in social_sources}
     checks = {key: value for key, value in previous.get("checks", {}).items() if key in active}
     stream = {
         item["url"]: {**item, "publishedAt": stamp(date(item["publishedAt"]))}
@@ -392,9 +408,9 @@ def update(config, previous, now, force=False):
         and within_week(date(item["publishedAt"]), now) and within_week(date(item["firstSeenAt"]), now)
     }
     social = {
-        social_key(item["url"]): item
+        key: item
         for item in previous.get("social", [])
-        if item["source"] in social_source_ids and social_key(item["url"])
+        if item["source"] in social_sources and (key := social_key(item["url"], social_sources[item["source"]]))
         and within_week(date(item["firstSeenAt"]), now)
     }
 
@@ -430,7 +446,7 @@ def update(config, previous, now, force=False):
                 checked_sources.add(sid)
                 table = stream if section == "stream" else social
                 for item in fresh:
-                    key = item["url"] if section == "stream" else social_key(item["url"])
+                    key = item["url"] if section == "stream" else social_key(item["url"], source)
                     seen = table.get(key)
                     if seen:
                         item["firstSeenAt"] = seen["firstSeenAt"]
@@ -449,7 +465,8 @@ def update(config, previous, now, force=False):
             print(f"{sid}: {len(fresh)} items", flush=True)
 
     papers = limit_by_topic(stream.values())
-    enrich_articles(papers, social.values(), checked_sources)
+    public_posts = [item for item in social.values() if social_sources[item["source"]]["platform"] != "publisher"]
+    enrich_articles(papers, public_posts, checked_sources)
     return {
         "catalog": catalog, "checks": checks,
         "stream": papers,
