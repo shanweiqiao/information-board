@@ -1,5 +1,6 @@
 ---
 import config from '../../../data/reader-sources.json';
+import overseasConfig from '../../../data/reader-overseas-sources.json';
 import snapshot from '../../../data/reader.json';
 import topicPatterns from '../../../data/reader-topics.json';
 import ReadingDetails from './ReadingDetails.astro';
@@ -47,6 +48,16 @@ const papers = (snapshot.stream as Paper[]).filter((item) =>
 const socialSources = new Map(config.social.map((source) => [source.id, source]));
 const social = ((snapshot.social ?? []) as SocialEntry[]).filter((item) =>
   socialSources.has(item.source) && Date.parse(item.firstSeenAt) > cutoff);
+const overseasSources = new Map(overseasConfig.map((source) => [source.id, source]));
+const overseas = ((snapshot.overseas ?? []) as SocialEntry[]).filter((item) =>
+  overseasSources.has(item.source) && Date.parse(item.firstSeenAt) > cutoff);
+const overseasGroups = [
+  ['company', t('厂商发布', 'Company updates')],
+  ['research', t('研究者与实验室', 'Researchers & labs')],
+  ['blog', t('技术博客', 'Technical blogs')],
+  ['x', t('X 原帖', 'X posts')],
+];
+const groupLabels = new Map(overseasGroups);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 function paperReading(item: Paper): Reading {
   return item.reading ?? {
@@ -60,8 +71,8 @@ function paperReading(item: Paper): Reading {
   <header class="archive-header-shared reader-header">
     <div class="archive-header-main"><h1 class="archive-title">{t('阅读与订阅', 'Reading')}</h1></div>
     <div class="archive-copy">
-      <p class="archive-subtitle">{t('公众号、小红书、官方发布与最新 arXiv 论文。', 'WeChat, Xiaohongshu, official releases, and recent arXiv papers.')}</p>
-      <p class="archive-note"><a href="#reader-papers-heading">{t('跳到最新论文', 'Jump to recent papers')}</a> · <a href={siteLink('/model-access/#codex', english)}>{t('Codex 摘要授权', 'Codex summary setup')}</a></p>
+      <p class="archive-subtitle">{t('公众号、小红书、海外研究动态与最新 arXiv 论文。', 'WeChat, Xiaohongshu, overseas research, and recent arXiv papers.')}</p>
+      <p class="archive-note"><a href="#reader-overseas-heading">{t('跳到海外研究动态', 'Jump to overseas research')}</a> · <a href="#reader-papers-heading">{t('跳到最新论文', 'Jump to recent papers')}</a> · <a href={siteLink('/model-access/#codex', english)}>{t('Codex 摘要授权', 'Codex summary setup')}</a></p>
     </div>
   </header>
 
@@ -111,6 +122,62 @@ function paperReading(item: Paper): Reading {
           const link = source.feed ?? ('url' in source && source.url);
           return link ? [<li><a href={link}>{source.name}</a></li>] : [];
         })}
+      </ul>
+    </details>
+  </section>
+  <section class="dispatch" aria-labelledby="reader-overseas-heading" data-overseas-list>
+    <div class="section-heading">
+      <div>
+        <h2 id="reader-overseas-heading">{t('海外研究动态', 'Overseas research')}</h2>
+        <p>{t('追踪研究者、技术博客和头部厂商的模型研发、研究方向、合作与投入。', 'Follow researchers, technical blogs, and leading companies for model development, research priorities, partnerships, and investment.')}</p>
+      </div>
+    </div>
+    <ul class="research-follows" aria-label={t('重点关注', 'Researchers to follow')}>
+      <li>
+        <a href="https://lawzero.org/en/research">{t('约书亚·本吉奥', 'Yoshua Bengio')}</a>
+        <span>{t('Scientist AI、可信推理与智能体安全', 'Scientist AI, trustworthy reasoning, and agent safety')}</span>
+        <a href="https://x.com/Yoshua_Bengio" aria-label={t('约书亚·本吉奥的 X 主页', 'Yoshua Bengio on X')}>X</a>
+      </li>
+      <li>
+        <a href="https://worldlabs.ai/blog">{t('李飞飞', 'Fei-Fei Li')}</a>
+        <span>{t('空间智能、3D 世界模型与机器人仿真', 'Spatial intelligence, 3D world models, and robot simulation')}</span>
+        <a href="https://x.com/drfeifei" aria-label={t('李飞飞的 X 主页', 'Fei-Fei Li on X')}>X</a>
+      </li>
+    </ul>
+    <div class="filters" data-social-filters role="group" aria-label={t('海外消息来源', 'Overseas sources')} hidden>
+      <button type="button" data-value="all" aria-pressed="true">{t('全部', 'All')}</button>
+      {overseasGroups.map(([id, label]) => <button type="button" data-value={id} aria-pressed="false">{label}</button>)}
+    </div>
+    <ul class="updates">
+      {overseas.map((item, index) => {
+        const source = overseasSources.get(item.source)!;
+        const isX = 'account' in source;
+        const reading = item.reading?.kind ? item.reading : undefined;
+        return <li data-social-item data-platform={isX ? source.group + ' x' : source.group} data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} hidden={index >= 12}>
+          <div class="update-meta">
+            <span class="publication-time">{t('发布于', 'Published')} <time datetime={item.publishedDay ?? item.publishedAt}>{publicationDate(item.publishedAt, source.zone, !item.publishedDay)}</time></span>
+            <span>{source.name}</span>
+            <span>{groupLabels.get(isX ? 'x' : source.group)}</span>
+          </div>
+          <ReadingDetails title={item.title} url={item.url} label={item.title} reading={reading ?? (item.excerpt
+            ? { kind: '公开来源摘编', points: [item.excerpt], images: [], links: [] }
+            : undefined)} />
+          <a class="original-link" href={item.url}>{isX ? t('查看 X 原帖', 'Original X post') : t('查看原文', 'Original post')}</a>
+          <FavoriteButton url={item.url} title={item.title} source={source.name} date={item.publishedDay ?? item.publishedAt}
+            summary={reading?.points.join(' ') || item.excerpt} />
+          {item.topics.length > 0 && <div class="update-tags" aria-label={t('主题', 'Topics')}>
+            {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
+          </div>}
+        </li>;
+      })}
+    </ul>
+    <p class="muted" data-no-updates role="status" hidden={overseas.length > 0}>{t('近一周暂无符合当前筛选的公开动态。', 'No public updates from the past week match this filter.')}</p>
+    <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
+    <details class="source-notes">
+      <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
+      <p>{t('公开博客与发布页按来源当地时间每日更新。X 区收录指定账号公开主页可见的原帖。每条自首次收录起保留 7 天。', 'Public blogs and newsrooms refresh daily in each source’s time zone. The X feed uses original posts visible on selected public profiles. Items stay for seven days after collection.')}</p>
+      <ul>
+        {overseasConfig.map((source) => <li><a href={source.url}>{'account' in source ? source.name + ' · X' : source.name}</a></li>)}
       </ul>
     </details>
   </section>
@@ -186,7 +253,7 @@ function paperReading(item: Paper): Reading {
   </section>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=10`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=11`}></script>
 
 <style>
   .reader {
@@ -284,6 +351,14 @@ function paperReading(item: Paper): Reading {
   .reader :global(.update-meta), .update-tags { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .6rem; font-size: .78rem; }
   .reader :global(.update-meta) { color: var(--paper-ink-soft); }
   .reader :global(.publication-time) { color: var(--paper-ink); font-variant-numeric: tabular-nums; }
+  .research-follows {
+    list-style: none; margin: 0 0 .95rem; padding: .55rem .75rem;
+    border-inline-start: 2px solid var(--paper-line-strong); font-size: .85rem;
+  }
+  .research-follows li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .6rem; }
+  .research-follows li + li { margin-block-start: .32rem; }
+  .research-follows span { color: var(--paper-ink-soft); }
+  .research-follows a:first-child { font-weight: 600; }
   .update-title { display: inline-block; margin: .2rem 0; font-weight: 600; line-height: 1.5; }
   .update-tags span { color: var(--paper-accent); }
   .reader :global(.article-details > summary) { cursor: pointer; font-size: .88rem; color: var(--paper-accent); }
@@ -330,7 +405,7 @@ function paperReading(item: Paper): Reading {
   .reader :global(.article-actions button:disabled) { display: none; }
   .reader:not([data-reader-ready]) :global(.article-actions) { display: none; }
   .reader :global(.article-codex) { font-size: .9rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
-  #reader-social-heading, #reader-papers-heading { scroll-margin-top: 5rem; }
+  #reader-social-heading, #reader-overseas-heading, #reader-papers-heading { scroll-margin-top: 5rem; }
   .more { margin-top: .9rem; }
   .source-notes { margin-block-start: 1.3rem; color: var(--paper-ink-soft); font-size: .8rem; }
   .source-notes summary { cursor: pointer; color: var(--paper-accent); }

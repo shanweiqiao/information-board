@@ -2,10 +2,9 @@ import { initPaperSearch } from './papers.mjs?v=10';
 import { initArticleDetails } from './article-details.mjs?v=7';
 
 const week = 7 * 24 * 60 * 60 * 1000;
-const pageSize = 20;
 const initialized = new WeakSet();
 
-function initSocialList(section) {
+function initSocialList(section, pageSize = 20, platformParam = 'platform') {
   const items = [...section.querySelectorAll('[data-social-item]')];
   const filters = section.querySelector('[data-social-filters]');
   const platforms = [...filters.querySelectorAll('button[data-value]')];
@@ -14,7 +13,7 @@ function initSocialList(section) {
   const defaultEmpty = empty.textContent;
   const more = section.querySelector('[data-more]');
   const search = new URLSearchParams(location.search);
-  let selection = platforms.find((button) => button.dataset.value === search.get('platform'))?.dataset.value ?? 'all';
+  let selection = platforms.find((button) => button.dataset.value === search.get(platformParam))?.dataset.value ?? 'all';
   const selectedTopics = new Set(search.getAll('topic').filter((topic) =>
     topics.some((button) => button.dataset.socialTopic === topic)));
   let limit = pageSize;
@@ -24,7 +23,7 @@ function initSocialList(section) {
     let count = 0;
     for (const item of items) {
       const active = Date.parse(item.dataset.firstSeen) + week > now;
-      const platformMatch = selection === 'all' || item.dataset.platform === selection;
+      const platformMatch = selection === 'all' || item.dataset.platform.split(' ').includes(selection);
       const articleTopics = item.dataset.topics.split(' ');
       const topicMatch = [...selectedTopics].every((topic) => articleTopics.includes(topic));
       item.hidden = !(active && platformMatch && topicMatch && count++ < limit);
@@ -69,9 +68,12 @@ function initReader() {
   const socialList = root.querySelector('[data-social-list]');
   const papers = paperList?.matches('[data-topic-patterns]') ? initPaperSearch(paperList) : null;
   const renderSocial = socialList && initSocialList(socialList);
+  const overseas = root.querySelector('[data-overseas-list]');
+  const renderOverseas = overseas && initSocialList(overseas, 12, 'overseas');
   const timer = setInterval(() => {
     papers?.render();
     renderSocial?.();
+    renderOverseas?.();
   }, 60_000);
   document.addEventListener('astro:before-swap', () => {
     clearInterval(timer);

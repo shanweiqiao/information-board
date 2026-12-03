@@ -24,9 +24,16 @@ DATA = Path(__file__).resolve().parents[1] / "data"
 WEEK = timedelta(days=7)
 ATOM = "{http://www.w3.org/2005/Atom}"
 TOPICS = json.loads((DATA / "reader-topics.json").read_text())
+OVERSEAS = json.loads((DATA / "reader-overseas-sources.json").read_text())
 ARXIV_ANNOUNCEMENT = "{http://arxiv.org/schemas/atom}announce_type"
 CORE_TOPICS = {"llm", "learning"}
 TOPIC_LIMIT = 12
+OVERSEAS_RESEARCH = re.compile(
+    r"\b(?:AI|LLMs?|agents?|agentic|reasoning|compute|pre.?training|inference|alignment|interpretability|"
+    r"benchmark\w*|frontier intelligence|language models?|foundation models?|world models?|"
+    r"spatial intelligence|scientist AI|robotics?|GPT\w*|Claude|Gemini|DeepSeek|Qwen|"
+    r"OpenAI|Anthropic|DeepMind|Mistral|LawZero|World Labs)\b", re.I,
+)
 MODEL_FAMILY = re.compile(
     r"qwen|千问|通义|deepseek|chatglm|glm[\s-]*\d|智谱|\bz\.ai\b|kimi|moonshot|minimax|stepfun|阶跃星辰|internlm|书生浦语", re.I,
 )
@@ -117,6 +124,7 @@ def feed_items(source):
             "url": feed_link(final_url, entry.findtext("link")),
             "published": date(entry.findtext("pubDate") or entry.findtext("{http://purl.org/dc/elements/1.1/}date")),
             "description": entry.findtext("description") or "",
+            "categories": [tag.text for tag in entry.findall("category")],
             "announcement": entry.findtext(ARXIV_ANNOUNCEMENT),
         }
     for entry in root.findall(f"{ATOM}entry"):
@@ -127,6 +135,7 @@ def feed_items(source):
             "url": feed_link(final_url, link),
             "published": date(entry.findtext(f"{ATOM}published") or entry.findtext(f"{ATOM}updated")),
             "description": entry.findtext(f"{ATOM}summary") or entry.findtext(f"{ATOM}content") or "",
+            "categories": [tag.get("term") for tag in entry.findall(f"{ATOM}category")],
         }
 
 
@@ -396,6 +405,47 @@ def social_items(source, now):
     return list(selected.values())
 
 
+
+def overseas_key(url):
+    parts = urlsplit(canonical(url))
+    return parts._replace(path=parts.path.rstrip("/")).geturl() if parts.hostname else ""
+
+
+def overseas_items(source, now):
+    from reader_details import social_reading
+    from reader_overseas import newsroom_items, x_profile_items
+
+    if source.get("feed"):
+        items = feed_items(source)
+    else:
+        host = urlsplit(source["url"]).hostname
+        document, _ = fetch(source["url"], {host})
+        items = x_profile_items(source, document, now) if source.get("account") else newsroom_items(source, document)
+
+    matches = {}
+    for item in items:
+        url = item["url"]
+        key = overseas_key(url)
+        title = item["title"]
+        if not key or not title or not within_week(item["published"], now):
+            continue
+        if source.get("categories") and not set(source["categories"]).intersection(item.get("categories", [])):
+            continue
+        description = clean(item.get("description"))
+        if source.get("relevant") and not OVERSEAS_RESEARCH.search(title + " " + description):
+            continue
+        record = {
+            "source": source["id"], "url": url, "title": title, "publishedAt": stamp(item["published"]),
+            "topics": matching_topics(title, description),
+            "excerpt": excerpt(description),
+            "reading": social_reading(url, item.get("description", ""), preview_kind="公开来源摘编"),
+        }
+        if item.get("publishedDay"):
+            record["publishedDay"] = item["publishedDay"]
+        matches.setdefault(key, record)
+    return sorted(matches.values(), key=lambda item: item["publishedAt"], reverse=True)[:5]
+
+
 def due(source, checks, now, force):
     local_day = now.astimezone(ZoneInfo(source["zone"])).date().isoformat()
     return force or checks.get(source["id"], {}).get("localDay") != local_day
@@ -406,7 +456,7 @@ def configured_sources(config):
     papers = [(source, "stream") for source in config["stream"]]
     social = [(source, "social") for source in config.get("social", [])
               if source.get("feed") or source.get("posts") or source.get("modelAuthor")]
-    return library + papers + social
+    return library + papers + social + [(source, "overseas") for source in OVERSEAS]
 
 
 def enrich_articles(papers, social, checked_sources):
@@ -472,6 +522,13 @@ def update(config, previous, now, force=False):
         and within_week(date(item["firstSeenAt"]), now)
     }
 
+    overseas_sources = {source["id"] for source in OVERSEAS}
+    overseas = {
+        key: item for item in previous.get("overseas", [])
+        if item["source"] in overseas_sources and (key := overseas_key(item["url"]))
+        and within_week(date(item["firstSeenAt"]), now)
+    }
+
     def collect(task):
         source, section = task
         try:
@@ -479,6 +536,8 @@ def update(config, previous, now, force=False):
                 return source, section, library_items(source)
             if section == "social":
                 return source, section, social_items(source, now)
+            if section == "overseas":
+                return source, section, overseas_items(source, now)
             return source, section, stream_items(source, now, force or source["id"] not in checks)
         except (OSError, ValueError, ElementTree.ParseError) as exc:
             print(f'{source["id"]}: {exc}', flush=True)
@@ -486,6 +545,7 @@ def update(config, previous, now, force=False):
 
     tasks = [task for task in sources if due(task[0], checks, now, force)]
     checked_sources = set()
+    tables = {"stream": stream, "social": social, "overseas": overseas}
     with ThreadPoolExecutor(max_workers=10) as pool:
         for source, section, fresh in pool.map(collect, tasks):
             if fresh is None:
@@ -502,9 +562,12 @@ def update(config, previous, now, force=False):
                 from reader_details import merge_reading
 
                 checked_sources.add(sid)
-                table = stream if section == "stream" else social
+                table = tables[section]
                 for item in fresh:
-                    key = item["url"] if section == "stream" else social_key(item["url"], source)
+                    if section == "social":
+                        key = social_key(item["url"], source)
+                    else:
+                        key = overseas_key(item["url"]) if section == "overseas" else item["url"]
                     seen = table.get(key)
                     if seen:
                         item["firstSeenAt"] = seen["firstSeenAt"]
@@ -529,6 +592,7 @@ def update(config, previous, now, force=False):
         "catalog": catalog, "checks": checks,
         "stream": papers,
         "social": sorted(social.values(), key=lambda item: item["publishedAt"], reverse=True),
+        "overseas": sorted(overseas.values(), key=lambda item: item["publishedAt"], reverse=True),
     }
 
 
