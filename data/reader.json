@@ -153,8 +153,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T02:25:00Z"
     },
     "lil-log": {
       "localDay": "2026-12-02",
@@ -177,8 +177,8 @@
       "checkedAt": "2026-12-02T14:06:54Z"
     },
     "hylee": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T02:25:00Z"
     },
     "stronger-by-science": {
       "localDay": "2026-12-02",
@@ -205,32 +205,32 @@
       "checkedAt": "2026-12-02T14:06:54Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T02:25:00Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T02:25:00Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T02:25:00Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T02:25:00Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T02:25:00Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T02:25:00Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-02",
-      "checkedAt": "2026-12-02T14:06:54Z"
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T02:25:00Z"
     }
   },
   "stream": [
@@ -832,6 +832,52 @@
     }
   ],
   "social": [
+    {
+      "source": "wechat-frontier",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619619&idx=1&sn=3ca010ead256ea5cd221905392d1b798",
+      "title": "DeepMind发布细胞模型，单显卡即可运行！",
+      "publishedAt": "2026-12-02T11:27:53Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "DeepMind 在 12 月 1 日放出 CellGemma，一张工作站显卡就能跑。它要回答的是一件具体的事：一个细胞碰上药、免疫信号，或者一次基因改动，哪些…",
+      "firstSeenAt": "2026-12-03T02:25:00Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651077612&idx=1&sn=158eb3482f0e91037b23b4ca8b424492",
+      "title": "openPangu首发昇腾950低精度训练，全面解锁国产算力潜力",
+      "publishedAt": "2026-12-02T11:14:59Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "编辑｜陈陈、Panda国产大模型与国产算力的协同，正在从模型适配走向生产级验证。就在昨晚，DeepSeek 正式开源 DeepInfer 在华为昇腾平台上的生产…",
+      "firstSeenAt": "2026-12-03T02:25:00Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651077612&idx=3&sn=4e3b81178829945a7926e4b7be587db7",
+      "title": "可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环",
+      "publishedAt": "2026-12-02T11:14:59Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "本文第一作者郑轩宇为可灵 AI Kling-Keye 视频理解组 Tech Leader、多模态大模型算法专家，为 Keye-VL 系列核心贡献者，研究方向聚焦…",
+      "firstSeenAt": "2026-12-03T02:25:00Z"
+    },
+    {
+      "source": "wechat-sota",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzcwMDIyMQ%3D%3D&mid=2247504233&idx=1&sn=5c9383594c85ac13e1a4f0834a24a565",
+      "title": "SOTA 日报 | Amazon开源agent模型 Ergo，OpenAI 发布网安模型GPT-6.2 Cyber",
+      "publishedAt": "2026-12-02T10:01:17Z",
+      "topics": [
+        "moe"
+      ],
+      "excerpt": "Amazon 以开放权重发布 1.1 万亿参数混合专家模型 Ergo，主打企业 agent 与软件开发，即日在 Bedrock 与 Kiro 可用；OpenAI…",
+      "firstSeenAt": "2026-12-03T02:25:00Z"
+    },
     {
       "source": "wechat-ai-frontline",
       "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247669908&idx=2&sn=8a5db6b5a9834ede83bb14c0282c16a6",

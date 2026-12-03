@@ -4,7 +4,7 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-02T14:06:58+00:00",
+      "checkedAt": "2026-12-03T02:25:06+00:00",
       "items": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -59,7 +59,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-02T14:06:58+00:00",
+      "checkedAt": "2026-12-03T02:25:06+00:00",
       "items": [
         {
           "title": "Introducing GPT-6.2 Astra and Sol",
@@ -104,6 +104,12 @@
           "kind": "model"
         },
         {
+          "title": "GPT-Red: Unlocking Self-Improvement for Robustness",
+          "url": "https://openai.com/index/unlocking-self-improvement-gpt-red/",
+          "date": "2026-07-15",
+          "kind": "model"
+        },
+        {
           "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
           "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot/",
           "date": "2026-07-09",
@@ -138,20 +144,20 @@
           "url": "https://openai.com/index/introducing-gpt-5-5/",
           "date": "2026-04-23",
           "kind": "model"
-        },
-        {
-          "title": "Introducing GPT-5.4 mini and nano",
-          "url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
-          "date": "2026-03-17",
-          "kind": "model"
         }
       ]
     },
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-02T14:06:58+00:00",
+      "checkedAt": "2026-12-03T02:25:06+00:00",
       "items": [
+        {
+          "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+          "url": "https://www.anthropic.com/research/wellbeing-ai-use/",
+          "date": "2026-12-02",
+          "kind": "research"
+        },
         {
           "title": "Migrating our Messages API to Rust",
           "url": "https://www.anthropic.com/research/migrating-api-to-rust/",
@@ -229,19 +235,13 @@
           "url": "https://www.anthropic.com/research/early-progress-drug-development/",
           "date": "2026-10-27",
           "kind": "research"
-        },
-        {
-          "title": "An alignment assessment of the UK AISI cybertesting incident",
-          "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi/",
-          "date": "2026-10-23",
-          "kind": "research"
         }
       ]
     },
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-02T14:06:58+00:00",
+      "checkedAt": "2026-12-03T02:25:06+00:00",
       "items": [
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
