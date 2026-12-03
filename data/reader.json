@@ -149,6 +149,125 @@
         "url": "https://mealprepmanual.com/broccoli-cheddar-rice/",
         "date": "2026-07-31"
       }
+    ],
+    "cameron-wolfe": [
+      {
+        "title": "Score Centering: Understanding and Fixing Instability in RL",
+        "url": "https://cameronrwolfe.substack.com/p/score-centering",
+        "date": "2026-11-09"
+      },
+      {
+        "title": "Evaluating Agents on Highly Subjective Tasks",
+        "url": "https://cameronrwolfe.substack.com/p/subjective-evals",
+        "date": "2026-10-21"
+      },
+      {
+        "title": "Notes on NVIDIA Nemotron",
+        "url": "https://cameronrwolfe.substack.com/p/nemotron",
+        "date": "2026-09-28"
+      }
+    ],
+    "jay-mody": [
+      {
+        "title": "Speculative Sampling",
+        "url": "https://jaykmody.com/blog/speculative-sampling/",
+        "date": "2023-02-08"
+      },
+      {
+        "title": "GPT in 60 Lines of NumPy",
+        "url": "https://jaykmody.com/blog/gpt-from-scratch/",
+        "date": "2023-01-30"
+      },
+      {
+        "title": "Numerically Stable Softmax and Cross Entropy",
+        "url": "https://jaykmody.com/blog/stable-softmax/",
+        "date": "2022-12-15"
+      }
+    ],
+    "desh-raj": [
+      {
+        "title": "Dissecting GPT-Live",
+        "url": "https://desh2608.github.io/2026-09-11-dissecting-gpt-live/",
+        "date": "2026-09-11"
+      },
+      {
+        "title": "Notes from the Ultra-scale Playbook",
+        "url": "https://desh2608.github.io/2025-10-30-ultrascale-notes/",
+        "date": "2025-10-30"
+      },
+      {
+        "title": "Are Decoder-only Models the Future of Streaming ASR?",
+        "url": "https://desh2608.github.io/2025-10-27-decoder-only-asr/",
+        "date": "2025-10-27"
+      }
+    ],
+    "tim-dettmers": [
+      {
+        "title": "dlab Open Source Week: Frontier AI on Your Own Hardware",
+        "url": "https://timdettmers.com/2026/09/21/dlab-open-source-week/",
+        "date": "2026-09-21"
+      },
+      {
+        "title": "My Journey Towards Coding Agents: Building SERA",
+        "url": "https://timdettmers.com/2026/01/27/building-open-coding-agent-sera/",
+        "date": "2026-01-27"
+      },
+      {
+        "title": "Use Agents or Be Left Behind? A Personal Guide to Automating Your Own Work",
+        "url": "https://timdettmers.com/2026/01/13/use-agents-or-be-left-behind/",
+        "date": "2026-01-13"
+      }
+    ],
+    "nathan-lambert": [
+      {
+        "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+        "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "My recent talks on the state of post-training & open models",
+        "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "Open-source AI without Jensen",
+        "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+        "date": "2026-11-14"
+      }
+    ],
+    "eugene-yan": [
+      {
+        "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+        "url": "https://eugeneyan.com/writing/public-evals",
+        "date": "2026-11-22"
+      },
+      {
+        "title": "AI Engineer 2026 - Using LLMs to Secure Source Code",
+        "url": "https://eugeneyan.com/speaking/aie-2026",
+        "date": "2026-06-30"
+      },
+      {
+        "title": "Patterns for Building Cybersecurity Evals",
+        "url": "https://eugeneyan.com/writing/cybersecurity-evals",
+        "date": "2026-06-21"
+      }
+    ],
+    "chip-huyen": [
+      {
+        "title": "Common pitfalls when building generative AI applications",
+        "url": "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
+        "date": "2025-01-16"
+      },
+      {
+        "title": "Agents",
+        "url": "https://huyenchip.com//2025/01/07/agents.html",
+        "date": "2025-01-07"
+      },
+      {
+        "title": "Building A Generative AI Platform",
+        "url": "https://huyenchip.com//2024/07/25/genai-platform.html",
+        "date": "2024-07-25"
+      }
     ]
   },
   "checks": {
@@ -383,6 +502,34 @@
     "hn-discovery": {
       "localDay": "2026-12-03",
       "checkedAt": "2026-12-03T08:47:59Z"
+    },
+    "cameron-wolfe": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T12:43:04Z"
+    },
+    "jay-mody": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T12:43:04Z"
+    },
+    "desh-raj": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T12:43:04Z"
+    },
+    "tim-dettmers": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T12:43:04Z"
+    },
+    "nathan-lambert": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T12:43:04Z"
+    },
+    "eugene-yan": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T12:43:52Z"
+    },
+    "chip-huyen": {
+      "localDay": "2026-12-03",
+      "checkedAt": "2026-12-03T12:43:52Z"
     }
   },
   "stream": [

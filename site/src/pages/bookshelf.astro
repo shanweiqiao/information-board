@@ -37,7 +37,7 @@ const categories = [
 ];
 ---
 
-<BaseLayout title={t('爱好', 'Interests')} description={t('按类别浏览街舞、健身、物理、课程和个人视频。', 'Explore dance, fitness, physics, courses, and selected personal videos.')}>
+<BaseLayout title={t('爱好', 'Interests')} description={t('深度学习博客、街舞、健身、物理与课程收藏。', 'Explore deep-learning blogs, dance, fitness, physics, and courses.')}>
   <main class="interests">
     <header class="archive-header-shared">
       <div class="archive-header-main"><h1 class="archive-title">{t('爱好', 'Interests')}</h1></div>
@@ -63,6 +63,7 @@ const categories = [
                 <p>{description}</p>
                 {entries.length > 0 && <ul>
                   {entries.map((entry) => <li>
+                    {id === 'learning' && links.includes(entry) && <span class="interest-pick">{t('代表作', 'Selected')}</span>}
                     {entry.date && <time datetime={entry.date}>{entry.date}</time>}
                     <a href={entry.url}>{entry.title}</a>
                     <FavoriteButton url={entry.url} title={entry.title} source={source.name} date={entry.date} />
@@ -128,7 +129,7 @@ const categories = [
   .interest-card p, .interest-empty { color: var(--paper-ink-soft); margin: .3rem 0; font-size: .87rem; line-height: 1.5; }
   .interest-card ul { list-style: none; padding: 0; margin: .55rem 0 0; font-size: .8rem; }
   .interest-card li { border-top: 1px solid var(--paper-line); padding: .3rem 0; }
-  .interest-card time { margin-inline-end: .38rem; color: var(--paper-ink-soft); }
+  .interest-card time, .interest-pick { margin-inline-end: .38rem; color: var(--paper-ink-soft); }
   .video-grid details { margin: .4rem 0; }
   .video-grid summary { cursor: pointer; color: var(--paper-accent); }
   .video-grid iframe { display: block; border: 0; width: 100%; max-width: 24rem; aspect-ratio: 9 / 16; }

@@ -37,6 +37,128 @@
       "zone": "America/Toronto"
     },
     {
+      "id": "cameron-wolfe",
+      "name": "Deep (Learning) Focus · Cameron R. Wolfe",
+      "category": "learning",
+      "description": "从 PyTorch 实现拆解 MoE 路由、负载均衡、预训练与强化学习",
+      "url": "https://cameronrwolfe.substack.com/",
+      "feed": "https://cameronrwolfe.substack.com/feed",
+      "zone": "UTC",
+      "links": [
+        {
+          "title": "nanoMoE: Mixture-of-Experts LLMs from Scratch in PyTorch",
+          "url": "https://cameronrwolfe.substack.com/p/nano-moe"
+        }
+      ]
+    },
+    {
+      "id": "jay-mody",
+      "name": "Jay Mody",
+      "category": "learning",
+      "description": "投机采样、解码复杂度与从零实现 GPT，附算法推导和代码",
+      "url": "https://jaykmody.com/",
+      "feed": "https://jaykmody.com/feed.xml",
+      "zone": "UTC",
+      "links": [
+        {
+          "title": "Speculative Sampling",
+          "url": "https://jaykmody.com/blog/speculative-sampling/"
+        }
+      ]
+    },
+    {
+      "id": "desh-raj",
+      "name": "Desh Raj",
+      "category": "learning",
+      "description": "流式语音识别、实时语音大模型与多人语音，推导 CTC、Transducer 和 Decoder-only 的差异",
+      "url": "https://desh2608.github.io/blog/",
+      "feed": "https://desh2608.github.io/feed.xml",
+      "zone": "UTC",
+      "links": [
+        {
+          "title": "Are Decoder-only Models the Future of Streaming ASR?",
+          "url": "https://desh2608.github.io/2025-10-27-decoder-only-asr/"
+        }
+      ]
+    },
+    {
+      "id": "tim-dettmers",
+      "name": "Tim Dettmers",
+      "category": "learning",
+      "description": "从数值误差与激活异常值分析低比特量化、混合精度和 GPU 显存",
+      "url": "https://timdettmers.com/",
+      "feed": "https://timdettmers.com/feed/",
+      "zone": "America/Los_Angeles",
+      "links": [
+        {
+          "title": "LLM.int8() and Emergent Features",
+          "url": "https://timdettmers.com/2022/08/17/llm-int8-and-emergent-features/"
+        }
+      ]
+    },
+    {
+      "id": "horace-he",
+      "name": "Horace He",
+      "category": "learning",
+      "description": "PyTorch 编译与 GPU 性能分析，拆解算力、显存带宽和算子启动开销",
+      "url": "https://horace.io/",
+      "links": [
+        {
+          "title": "Making Deep Learning Go Brrrr From First Principles",
+          "url": "https://horace.io/brrr_intro.html"
+        },
+        {
+          "title": "Research on PyTorch and GPU Kernel Optimization",
+          "url": "https://horace.io/research.html"
+        }
+      ]
+    },
+    {
+      "id": "nathan-lambert",
+      "name": "Interconnects · Nathan Lambert",
+      "category": "learning",
+      "description": "开源大模型后训练、偏好优化与 RLVR，结合 Tülu、Olmo 等公开实验",
+      "url": "https://www.interconnects.ai/",
+      "feed": "https://www.interconnects.ai/feed",
+      "zone": "America/Los_Angeles",
+      "links": [
+        {
+          "title": "5 Useful Things You'll Learn in My Post-training Textbook",
+          "url": "https://www.interconnects.ai/p/5-useful-things-youll-learn-in-my"
+        }
+      ]
+    },
+    {
+      "id": "eugene-yan",
+      "name": "Eugene Yan",
+      "category": "learning",
+      "description": "大模型评测、检索与推荐系统，拆解数据质量、缓存和生产环境的取舍",
+      "url": "https://eugeneyan.com/writing",
+      "feed": "https://eugeneyan.com/feed.xml",
+      "zone": "UTC",
+      "links": [
+        {
+          "title": "Patterns for Building LLM-based Systems & Products",
+          "url": "https://eugeneyan.com/writing/llm-patterns"
+        }
+      ]
+    },
+    {
+      "id": "chip-huyen",
+      "name": "Chip Huyen",
+      "category": "learning",
+      "description": "大模型采样、测试时计算、约束解码与生产推理系统",
+      "url": "https://huyenchip.com/blog/",
+      "feed": "https://huyenchip.com/feed.xml",
+      "zone": "UTC",
+      "links": [
+        {
+          "title": "Generation Configurations: Temperature, Top-k, Top-p, and Test Time Compute",
+          "url": "https://huyenchip.com/2024/01/16/sampling.html"
+        }
+      ]
+    },
+    {
       "id": "quanta",
       "name": "Quanta Magazine · 物理栏目",
       "category": "universe",
