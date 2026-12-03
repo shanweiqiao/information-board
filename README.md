@@ -22,7 +22,7 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 [来源目录](data/reader-sources.json)包含博客、课程、arXiv 和公众号的订阅来源。小红书可登记已核验的公开原帖，填写 `url`、`title`、`publishedAt`，并可补充 `excerpt`。文章从首次收录起保留七天，重复发现时保留首次收录时间。
 
-海外研究动态按厂商、研究者与实验室、技术博客、X 原帖筛选。[海外来源目录](data/reader-overseas-sources.json)使用公开 RSS、新闻页和指定 X 账号的公开主页。X 的收录范围取决于公开主页实际显示的原帖。
+海外研究动态按厂商、研究者与实验室、技术博客、X 原帖筛选。[海外来源目录](data/reader-overseas-sources.json)使用公开 RSS、新闻页和指定 X 账号的公开主页。X 主页不可用时，从公开 RSS 索引发现候选原帖，再通过 X 官方嵌入接口核对原文及作者。
 
 论文筛选对多个主题取交集。添加自定义词条会即时检索 arXiv 向 DataCite 登记的论文标题和摘要，优先返回过去七天登记的论文。词条和已选条件仅保存在当前浏览器。
 

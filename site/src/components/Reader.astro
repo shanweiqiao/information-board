@@ -175,7 +175,7 @@ function paperReading(item: Paper): Reading {
     <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
-      <p>{t('公开博客与发布页按来源当地时间每日更新。X 区收录指定账号公开主页可见的原帖。每条自首次收录起保留 7 天。', 'Public blogs and newsrooms refresh daily in each source’s time zone. The X feed uses original posts visible on selected public profiles. Items stay for seven days after collection.')}</p>
+      <p>{t('公开博客与发布页按来源当地时间每日更新。X 区收录指定账号的公开原帖，索引中的候选帖会经 X 官方接口核验。每条自首次收录起保留 7 天。', 'Public blogs and newsrooms refresh daily in each source’s time zone. The X feed follows selected public accounts and verifies posts discovered through an index with X. Items stay for seven days after collection.')}</p>
       <ul>
         {overseasConfig.map((source) => <li><a href={source.url}>{'account' in source ? source.name + ' · X' : source.name}</a></li>)}
       </ul>

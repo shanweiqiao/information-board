@@ -411,16 +411,22 @@ def overseas_key(url):
     return parts._replace(path=parts.path.rstrip("/")).geturl() if parts.hostname else ""
 
 
-def overseas_items(source, now):
+def overseas_items(source, now, known_urls=frozenset()):
     from reader_details import social_reading
-    from reader_overseas import newsroom_items, x_profile_items
+    from reader_overseas import indexed_x_items, newsroom_items, x_profile_items
 
     if source.get("feed"):
         items = feed_items(source)
+    elif source.get("account"):
+        try:
+            document, _ = fetch(source["url"], {"x.com"})
+            items = list(x_profile_items(source, document))
+        except (OSError, ValueError):
+            items = indexed_x_items(source, now, fetch, known_urls, OVERSEAS_RESEARCH.search)
     else:
         host = urlsplit(source["url"]).hostname
         document, _ = fetch(source["url"], {host})
-        items = x_profile_items(source, document, now) if source.get("account") else newsroom_items(source, document)
+        items = newsroom_items(source, document)
 
     matches = {}
     for item in items:
@@ -529,6 +535,8 @@ def update(config, previous, now, force=False):
         and within_week(date(item["firstSeenAt"]), now)
     }
 
+    seen_overseas = frozenset(overseas)
+
     def collect(task):
         source, section = task
         try:
@@ -537,7 +545,7 @@ def update(config, previous, now, force=False):
             if section == "social":
                 return source, section, social_items(source, now)
             if section == "overseas":
-                return source, section, overseas_items(source, now)
+                return source, section, overseas_items(source, now, seen_overseas)
             return source, section, stream_items(source, now, force or source["id"] not in checks)
         except (OSError, ValueError, ElementTree.ParseError) as exc:
             print(f'{source["id"]}: {exc}', flush=True)
