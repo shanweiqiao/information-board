@@ -466,6 +466,42 @@
         "破坏性变更：Gradium STT 改由服务端结束话轮，应移除 vad_flush。此版本要求 livekit-api 和 livekit-protocol 至少为 2.0.1。",
         "话轮检测现在会保留用户开口前 0.5 秒的音频，版本也改进了打断处理、实时重连和 GPT-Live 链路追踪。"
       ]
+    },
+    "https://x.com/GoogleDeepMind/status/2128562410038399436": {
+      "sourceKey": "b847285321d40197a7db55493d230db09576d431e61b62f73684fed28380616b",
+      "sourceTitle": "AI has the potential to accelerate economic growth, yet its broad impact on GDP is still uncertain. On our podc…",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Google DeepMind announces that AI has the potential to accelerate economic growth but its impact on GDP remains uncertain, as discussed in a podcast by @alexolegimas.",
+      "titleZh": "AI加速经济增长潜力巨大，但对GDP影响仍不确定",
+      "summaryZh": "谷歌DeepMind宣布AI有潜力加速经济增长，但其对GDP的影响仍不确定，相关内容出现在@alexolegimas的播客中。"
+    },
+    "https://huggingface.co/blog/qwen4": {
+      "sourceKey": "e8e5b0e004292f46bbd5c812bd79d2efbf1122f58141ae36f51677b5dce5984f",
+      "sourceTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "scope": "article",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hugging Face announces the release of Qwen4-35B-A3B, a multimodal Mixture-of-Experts model with 1M-token context window and native support for text, image, and video inputs, developed by the Alibaba Qwen Team.",
+      "titleZh": "欢迎Qwen 4：端侧前沿智能",
+      "summaryZh": "Hugging Face宣布推出Qwen4-35B-A3B，该模型为多模态混合专家模型，支持1M-token上下文窗口，并具备文本、图像和视频输入的原生支持，由阿里Qwen团队开发。"
+    },
+    "https://x.com/GoogleDeepMind/status/2128536778009108496": {
+      "sourceKey": "901cdd9f9dca1b67ba3806a594afc9d838c4c29dc91bd019935e67f32ed6a61c",
+      "sourceTitle": "MedGemma 2 is our most advanced multimodal open model for health AI developers. Built on Gemma 4, it helps team…",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Google DeepMind announces MedGemma 2, an advanced multimodal open model for health AI developers, built on Gemma 4, enabling clinical oversight and access to authorized patient records and care guidelines.",
+      "titleZh": "MedGemma 2：医疗AI开发者的最先进多模态开放模型",
+      "summaryZh": "谷歌DeepMind宣布推出MedGemma 2，这是一个基于Gemma 4构建的先进多模态开放模型，帮助临床人员进行监督和访问授权患者记录及护理指南。"
+    },
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": {
+      "sourceKey": "5b65cadccc2e572f97da88507763d852c3eff70a399a3bb5a987e0f3e8e53bbf",
+      "sourceTitle": "The latest AI news we announced in November 2026",
+      "scope": "article",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Google DeepMind announces the launch of Gemini 4 Neon, Carbon, and Hydrogen, along with advancements in AI research and infrastructure, aiming to enhance productivity and innovation across various fields.",
+      "titleZh": "2026年11月最新AI新闻",
+      "summaryZh": "谷歌DeepMind宣布推出Gemini 4 Neon、Carbon和Hydrogen，同时在AI研究和基础设施方面取得进展，旨在提升各领域生产力和创新。"
     }
   }
 }
