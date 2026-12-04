@@ -45,6 +45,10 @@ label = "项目"
 module = "projects"
 
 [[config.topNav.links]]
+label = "学术活动"
+href = "/academic-events/"
+
+[[config.topNav.links]]
 label = "AI 动态"
 href = "/ai-watch/"
 

@@ -40,7 +40,7 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 ## 学术活动
 
-在「项目 → 学术活动」查看讲座、研讨会、会议、线上报名及主办方公布的回放。MLNLP、ELLIS、Stanford HAI 的公开日程按各来源当地日期刷新，复用信息板现有 GitHub Actions。ACL 的已核验会期和其他组织的活动主页也在这一页。具体时刻换算为北京时间，只公布日期的活动使用主办方日期。
+在顶栏「学术活动」查看讲座、研讨会、会议、线上报名及主办方公布的回放。MLNLP、ELLIS、Stanford HAI 的公开日程按各来源当地日期刷新，复用信息板现有 GitHub Actions。ACL 的已核验会期和其他组织的活动主页也在这一页。具体时刻换算为北京时间，只公布日期的活动使用主办方日期。
 
 [来源配置](data/academic-event-sources.json)记录活动目录与已核验的会议。要立即更新快照，在仓库根目录运行 `python scripts/update_academic_events.py --force`。
 

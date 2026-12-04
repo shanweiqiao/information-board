@@ -8,12 +8,12 @@ import ModelAccess from '../model-access.astro';
 import Favorites from '../favorites.astro';
 import Projects from '../../modules/routes/projects-index.astro';
 import Project from '../../modules/routes/project-detail.astro';
-import AcademicEvents from '../projects/academic-events.astro';
+import AcademicEvents from '../academic-events.astro';
 
 export async function getStaticPaths() {
   const projects = await getCollection('projects', ({ id, data }) => id !== 'index' && !data.draft);
   return [
-    ...[undefined, 'reading', 'ai-watch', 'bookshelf', 'model-access', 'favorites', 'projects', 'projects/academic-events'].map(
+    ...[undefined, 'reading', 'ai-watch', 'bookshelf', 'model-access', 'favorites', 'projects', 'academic-events'].map(
       (page) => ({ params: { page }, props: { project: undefined } }),
     ),
     ...projects.map((project) => ({ params: { page: `projects/${project.id}` }, props: { project } })),
@@ -22,7 +22,7 @@ export async function getStaticPaths() {
 
 const pages = {
   reading: Reading, 'ai-watch': Watch, bookshelf: Bookshelf,
-  'model-access': ModelAccess, favorites: Favorites, projects: Projects, 'projects/academic-events': AcademicEvents,
+  'model-access': ModelAccess, favorites: Favorites, projects: Projects, 'academic-events': AcademicEvents,
 };
 const { page } = Astro.params;
 const { project } = Astro.props;

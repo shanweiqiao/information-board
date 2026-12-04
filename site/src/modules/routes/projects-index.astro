@@ -17,7 +17,6 @@ if (!index) throw new Error('Missing projects index.');
 const projects = sortByDateDesc(entries.filter(({ id, data }) => id !== 'index' && !data.draft));
 const translations = new Map(english ? (await getCollection('projectsEnglish')).map(({ id, data }) => [id, data]) : []);
 const route = getPageModuleRoute(navfolioConfig, 'projects');
-const hasAcademicEvents = Object.keys(import.meta.glob('../../pages/projects/academic-events.astro')).length > 0;
 const years = new Map<number, typeof projects>();
 for (const project of projects) {
   const year = project.data.date.getUTCFullYear();
@@ -33,10 +32,6 @@ const post = {
 ---
 
 <BlogArticle post={post} sidebar={{ enable: false }} headerVariant="archive" contentFont="ui" hideArchiveMetadata>
-  {hasAcademicEvents && <nav class="project-utilities" aria-label={t('项目工具', 'Project tools')}>
-    <a href={siteLink(`${route}/academic-events/`, english)}>{t('学术活动', 'Academic events')}</a>
-    <span>{t('讲座、直播和学术会议', 'Seminars, livestreams, and conferences')}</span>
-  </nav>}
   <section class="project-timeline" aria-label={t('项目时间线', 'Project timeline')}>
     <p class="timeline-note">{t('按论文发表、模型公开或站点上线时间倒序。', 'Ordered by publication, model release, or site launch.')}</p>
     {[...years].map(([year, items]) => (
@@ -76,9 +71,6 @@ const post = {
 </BlogArticle>
 
 <style>
-  .project-utilities { display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; padding-block: .7rem; border-block-end: 1px solid var(--paper-line); }
-  .project-utilities a { color: var(--paper-accent); font-weight: 650; }
-  .project-utilities span { color: var(--paper-ink-soft); font-size: .85rem; }
   .project-timeline { margin-top: 1rem; }
   .timeline-note { color: var(--paper-ink-soft); font-size: .86rem; margin: 1rem 0 1.3rem; }
   .timeline-year > h2 { font: 650 1.45rem var(--font-page-heading); margin: 1.45rem 0 .5rem; }

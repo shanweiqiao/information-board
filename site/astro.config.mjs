@@ -71,6 +71,14 @@ export default defineConfig({
       destination: `${resolvedBase.replace(/\/$/, '')}/ai-watch/`,
       status: 302,
     },
+    '/projects/academic-events': {
+      destination: `${resolvedBase.replace(/\/$/, '')}/academic-events/`,
+      status: 301,
+    },
+    '/en/projects/academic-events': {
+      destination: `${resolvedBase.replace(/\/$/, '')}/en/academic-events/`,
+      status: 301,
+    },
   },
   markdown: {
     remarkPlugins: astroPluginConfig.remarkPlugins,

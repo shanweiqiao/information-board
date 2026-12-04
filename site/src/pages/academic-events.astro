@@ -1,9 +1,9 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import FavoriteButton from '../../components/FavoriteButton.astro';
-import { isEnglish, languageText, siteLink } from '../../utils/site-language';
-import sources from '../../../../data/academic-event-sources.json';
-import snapshot from '../../../../data/academic-events.json';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FavoriteButton from '../components/FavoriteButton.astro';
+import { isEnglish, languageText } from '../utils/site-language';
+import sources from '../../../data/academic-event-sources.json';
+import snapshot from '../../../data/academic-events.json';
 
 type AcademicEvent = {
   source: string; title: string; url: string; startDay: string; endDay?: string;
@@ -54,7 +54,7 @@ function dateLabel(item: AcademicEvent) {
       <div class="archive-header-main"><h1 class="archive-title">{title}</h1></div>
       <div class="archive-copy">
         <p class="archive-subtitle">{subtitle}</p>
-        <p class="archive-note"><a href={siteLink('/projects/', english)}>{t('返回项目', 'Back to projects')}</a> · <a href="#academic-sources">{t('活动来源', 'Sources')}</a></p>
+        <p class="archive-note"><a href="#academic-sources">{t('活动来源', 'Sources')}</a></p>
       </div>
     </header>
 

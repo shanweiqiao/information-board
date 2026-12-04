@@ -88,7 +88,7 @@ function linkMatchesModule(href: string, moduleId: NavfolioPageModuleId, moduleR
 }
 
 const englishNavigation: Record<string, string> = {
-  '/': 'Home', '/projects/': 'Projects', '/ai-watch/': 'AI Updates',
+  '/': 'Home', '/projects/': 'Projects', '/academic-events/': 'Academic events', '/ai-watch/': 'AI Updates',
   '/reading/': 'Reading', '/bookshelf/': 'Interests', '/favorites/': 'Favorites',
   '/model-access/': 'Model Access',
 };
