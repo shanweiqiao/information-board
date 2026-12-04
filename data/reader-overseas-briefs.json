@@ -583,6 +583,24 @@
       "summaryEn": "Sebastian Raschka reports that open-weight models lag behind proprietary LLMs by 2 to 6 months, with specific examples showing Llama 3.1 405B lagging 71 days and DeepSeek-R1 lagging 130 days, as of December 3, 2026.",
       "titleZh": "开放模型落后于专有模型多久？",
       "summaryZh": "塞巴斯蒂安·拉施卡报告，开放模型落后于专有LLM约2至6个月，具体例子显示Llama 3.1 405B落后71天，DeepSeek-R1落后130天，截至2026年12月3日。"
+    },
+    "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/": {
+      "sourceKey": "d5b191f168f603ef248210090093ac3a14c5e6b962f085ed84fa4e2cb744f7bb",
+      "sourceTitle": "DeepSeek sets limits on open-source models as global AI safety fears mount",
+      "scope": "headline",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hacker News reports DeepSeek sets limits on open-source models as global AI safety fears mount.",
+      "titleZh": "DeepSeek 设定开源模型限制以应对全球AI安全担忧",
+      "summaryZh": "Hacker News 报道 DeepSeek 设定开源模型限制以应对全球AI安全担忧"
+    },
+    "https://github.com/codeyam-ai/codespaces-starter": {
+      "sourceKey": "ddbdf88f380524c138a327f7c445f7cb0c3c2f43c65c566737223e9139f28ee2",
+      "sourceTitle": "Show HN: CodeYam, a free software factory for the coding agent you use",
+      "scope": "headline",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hacker News announces CodeYam, a free software factory for the coding agent you use.",
+      "titleZh": "CodeYam：免费软件工厂，为你的编程助手提供支持",
+      "summaryZh": "Hacker News宣布CodeYam，为你的编程助手提供免费软件工厂"
     }
   }
 }
