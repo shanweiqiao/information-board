@@ -12,7 +12,7 @@ const t = languageText(Astro.url.pathname);
 const englishDescriptions: Record<string, string> = descriptions;
 type Entry = { url: string; title: string; date?: string };
 type LibrarySource = { id: string; name: string; url: string; category: string; description: string; links?: Entry[] };
-type Video = { title: string; url: string; id: string };
+type Video = { title: string; url: string; id: string; publishedAt?: string; width?: number; height?: number };
 const library: LibrarySource[] = config.library;
 const catalog: Record<string, Entry[]> = snapshot.catalog;
 function profileUrl(value: string, domain: string) {
@@ -28,8 +28,9 @@ const profiles = [
   { label: t('我的抖音', 'My Douyin'), url: profileUrl(social.douyin, 'douyin.com') },
   { label: t('我的小红书', 'My Xiaohongshu'), url: profileUrl(social.xiaohongshu, 'xiaohongshu.com') },
 ].filter((profile) => profile.url);
-const videos: Video[] = (social.videos as Video[]).filter((video) =>
-  profileUrl(video.url, 'douyin.com') && /^\d{15,22}$/.test(video.id));
+const videos = (social.videos as Video[])
+  .filter((video) => profileUrl(video.url, 'douyin.com') && /^\d{15,22}$/.test(video.id))
+  .sort((a, b) => (Date.parse(b.publishedAt ?? '') || 0) - (Date.parse(a.publishedAt ?? '') || 0));
 const categories = [
   ['learning', t('深度学习', 'Deep learning')], ['universe', t('物理与宇宙', 'Physics and the universe')],
   ['street-dance', t('街舞与 Urban 编舞', 'Street dance and urban choreography')],
@@ -85,9 +86,11 @@ const categories = [
         {videos.map((video) => (
           <article class="interest-card">
             <h3>{video.title}</h3>
+            {video.publishedAt && <time datetime={video.publishedAt}>{video.publishedAt.slice(0, 10)}</time>}
             <details data-video-preview>
               <summary>{t('播放视频', 'Play video')}</summary>
               <iframe title={video.title} data-player-src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=0`}
+                style={video.width && video.height ? `--video-aspect-ratio: ${video.width} / ${video.height}` : undefined}
                 loading="lazy" allow="fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </details>
             <a href={video.url} target="_blank" rel="noopener noreferrer">{t('在抖音打开', 'Open in Douyin')}</a>
@@ -130,7 +133,8 @@ const categories = [
   .interest-card ul { list-style: none; padding: 0; margin: .55rem 0 0; font-size: .8rem; }
   .interest-card li { border-top: 1px solid var(--paper-line); padding: .3rem 0; }
   .interest-card time, .interest-pick { margin-inline-end: .38rem; color: var(--paper-ink-soft); }
+  .video-grid time { font-size: .8rem; }
   .video-grid details { margin: .4rem 0; }
   .video-grid summary { cursor: pointer; color: var(--paper-accent); }
-  .video-grid iframe { display: block; border: 0; width: 100%; max-width: 24rem; aspect-ratio: 9 / 16; }
+  .video-grid iframe { display: block; border: 0; width: 100%; max-width: 24rem; aspect-ratio: var(--video-aspect-ratio, 9 / 16); }
 </style>
