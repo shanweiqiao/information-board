@@ -618,7 +618,22 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Ziyao Shangguan",
+          "institutions": []
+        },
+        "last": {
+          "name": "Tesca Fitzgerald",
+          "institutions": [
+            "Yale University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.06308",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06303",
@@ -673,7 +688,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Jaume Ivars Grimalt",
+          "institutions": [
+            "Mycrospace, Valencia, Spain"
+          ]
+        },
+        "last": {
+          "name": "Jaume Ivars Grimalt",
+          "institutions": [
+            "Mycrospace, Valencia, Spain"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.06303",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06302",
@@ -728,7 +760,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Maya Vishnevsky",
+          "institutions": [
+            "Tel Aviv University"
+          ]
+        },
+        "last": {
+          "name": "Or Patashnik",
+          "institutions": [
+            "Tel Aviv University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.06302",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06298",
@@ -783,7 +832,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Jinbin Bai",
+          "institutions": []
+        },
+        "last": {
+          "name": "Ming-Hsuan Yang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.06298",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06243",
@@ -829,7 +891,25 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Mohit Singh Chauhan",
+          "institutions": []
+        },
+        "last": {
+          "name": "Dylan Bouchard",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.06243",
+        "corresponding": [
+          {
+            "name": "Mohit Singh Chauhan",
+            "institutions": []
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06239",
@@ -884,7 +964,34 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Philipp Stark",
+          "institutions": [
+            "Department of Human Geography, Lund University, 221 00 Lund, Sweden",
+            "CIRCLE (Centre for Innovation Research), Lund University, 221 00 Lund, Sweden"
+          ]
+        },
+        "last": {
+          "name": "Markus Grillitsch",
+          "institutions": [
+            "Department of Human Geography, Lund University, 221 00 Lund, Sweden",
+            "CIRCLE (Centre for Innovation Research), Lund University, 221 00 Lund, Sweden"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.06239",
+        "corresponding": [
+          {
+            "name": "Philipp Stark",
+            "institutions": [
+              "Department of Human Geography, Lund University, 221 00 Lund, Sweden",
+              "CIRCLE (Centre for Innovation Research), Lund University, 221 00 Lund, Sweden"
+            ]
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06227",
@@ -930,7 +1037,22 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Disha Maheshwari",
+          "institutions": []
+        },
+        "last": {
+          "name": "Yingyan (Celine) Lin",
+          "institutions": [
+            "Georgia Institute of Technology"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.06227",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06223",
@@ -985,7 +1107,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Andy Zeyi Liu",
+          "institutions": []
+        },
+        "last": {
+          "name": "John Sous",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.06223",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06215",
@@ -1031,7 +1166,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Holle Meding",
+          "institutions": []
+        },
+        "last": {
+          "name": "Aurel Daugs",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.06215",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06207",
@@ -1086,7 +1234,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Jian Zhang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Zhiwen Fan",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.06207",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06192",
@@ -1142,7 +1303,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Haoning Xu",
+          "institutions": []
+        },
+        "last": {
+          "name": "Xunying Liu",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.06192",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06063",
@@ -1194,7 +1368,25 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Yonghua Huang",
+          "institutions": [
+            "Grammar and Cognition Lab, Department of Translation & Language Sciences, Universitat Pompeu Fabra, Barcelona, Spain",
+            "Department of Language Science and Technology, Saarland University, Saarbrücken, Germany"
+          ]
+        },
+        "last": {
+          "name": "Rui He",
+          "institutions": [
+            "Grammar and Cognition Lab, Department of Translation & Language Sciences, Universitat Pompeu Fabra, Barcelona, Spain"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.06063",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06059",
@@ -1220,7 +1412,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Zifan Wang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Karl H. Johansson",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.06059",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06029",
@@ -1247,7 +1452,22 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Harel Mendelman",
+          "institutions": []
+        },
+        "last": {
+          "name": "Alona Golts",
+          "institutions": [
+            "Technion – Israel Institute of Technology Amazon Web Services, AGI"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.06029",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.06026",
@@ -1273,7 +1493,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Lorenzo Livi",
+          "institutions": []
+        },
+        "last": {
+          "name": "Filippo Maria Bianchi",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.06026",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05991",
@@ -1299,7 +1532,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Faaz Khan Mohammad",
+          "institutions": [
+            "Department of Computer Engineering and Technology, Dr. Vishwanath Karad MIT World Peace University, Pune, Maharashtra, India"
+          ]
+        },
+        "last": {
+          "name": "Sanket Salvi",
+          "institutions": [
+            "Department of Computer Engineering and Technology, Dr. Vishwanath Karad MIT World Peace University, Pune, Maharashtra, India"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.05991",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05958",
@@ -1325,7 +1575,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Jiashu Li",
+          "institutions": []
+        },
+        "last": {
+          "name": "Zhiqiang Gao",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.05958",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05930",
@@ -1351,7 +1614,37 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Marzio Di Vece",
+          "institutions": [
+            "Classe di Scienze",
+            "Scuola Normale Superiore",
+            "Pisa, Italy"
+          ]
+        },
+        "last": {
+          "name": "Luca Pappalardo",
+          "institutions": [
+            "Classe di Scienze, Scuola Normale Superiore, Pisa, Italy",
+            "Institute of Information Science and Technologies (ISTI)",
+            "National Research Council of Italy (CNR), Pisa, Italy"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.05930",
+        "corresponding": [
+          {
+            "name": "Marzio Di Vece",
+            "institutions": [
+              "Classe di Scienze",
+              "Scuola Normale Superiore",
+              "Pisa, Italy"
+            ]
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05919",
@@ -1377,7 +1670,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Mateusz Pyla",
+          "institutions": []
+        },
+        "last": {
+          "name": "Igor Podolak",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.05919",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05914",
@@ -1403,7 +1709,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Ritabrata Ray",
+          "institutions": [
+            "Carnegie Mellon University"
+          ]
+        },
+        "last": {
+          "name": "Pradeep Ravikumar",
+          "institutions": [
+            "Carnegie Mellon University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.05914",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05860",
@@ -1430,7 +1753,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Flavio Ingenito",
+          "institutions": []
+        },
+        "last": {
+          "name": "Paolo Bestagini",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.05860",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05848",
@@ -1456,7 +1792,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Fengli Xu",
+          "institutions": []
+        },
+        "last": {
+          "name": "James Evans",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.05848",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05834",
@@ -1482,7 +1831,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Faisal Baber",
+          "institutions": [
+            "Faculty of Computer Science, HSE University, Pokrovsky boulevard 11, Moscow, 109028, Russia"
+          ]
+        },
+        "last": {
+          "name": "Majid Sohrabi",
+          "institutions": [
+            "Faculty of Computer Science, HSE University, Pokrovsky boulevard 11, Moscow, 109028, Russia"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.05834",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05689",
@@ -1508,7 +1874,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Sen Yan",
+          "institutions": []
+        },
+        "last": {
+          "name": "Gustav Eje Henter",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.05689",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05681",
@@ -1534,7 +1913,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Xu Su",
+          "institutions": []
+        },
+        "last": {
+          "name": "Songtao Peng",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.05681",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05672",
@@ -1560,7 +1952,25 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Xinxin Zhang",
+          "institutions": [
+            "Nanjing University of Science and Technology"
+          ]
+        },
+        "last": {
+          "name": "Chao Wu",
+          "institutions": [
+            "✉ Corresponding Author",
+            "Nanjing University of Science and Technology"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.05672",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05670",
@@ -1587,7 +1997,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Hsiao-Ying Huang",
+          "institutions": [
+            "National Taiwan University"
+          ]
+        },
+        "last": {
+          "name": "Hung-yi Lee",
+          "institutions": [
+            "National Taiwan University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.05670",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05507",
@@ -1614,7 +2041,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Manh Quy Nguyen",
+          "institutions": []
+        },
+        "last": {
+          "name": "Khac-Hoai Nam Bui",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.05507",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05410",
@@ -1640,7 +2080,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Bagzhan Karl",
+          "institutions": []
+        },
+        "last": {
+          "name": "Bagzhan Karl",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.05410",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05293",
@@ -1666,7 +2119,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Xu Li",
+          "institutions": []
+        },
+        "last": {
+          "name": "Zhizheng Wu",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.05293",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05252",
@@ -1692,7 +2158,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Guanghui Wang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Qingming Huang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.05252",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05210",
@@ -1718,7 +2197,25 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Yuye Li",
+          "institutions": [
+            "Zhejiang University, Hangzhou, China",
+            "Shenzhen Loop Area Institute, Shenzhen, China"
+          ]
+        },
+        "last": {
+          "name": "Wenguan Wang",
+          "institutions": [
+            "Zhejiang University, Hangzhou, China"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.05210",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05123",
@@ -1744,7 +2241,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Chang Liu, Yuan-Jie Dong, Rui Song, Ya-Jun Hu, Lei Sun, Jian-Qing Gao",
+          "institutions": []
+        },
+        "last": {
+          "name": "Chang Liu, Yuan-Jie Dong, Rui Song, Ya-Jun Hu, Lei Sun, Jian-Qing Gao",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.05123",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.05048",
@@ -1770,7 +2280,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Haoyang Su",
+          "institutions": []
+        },
+        "last": {
+          "name": "Weiran Huang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.05048",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04990",
@@ -1796,7 +2319,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Haowen Chen",
+          "institutions": []
+        },
+        "last": {
+          "name": "Guozhang Chen",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.04990",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04869",
@@ -1822,7 +2358,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Taiheng Pan",
+          "institutions": [
+            "The University of Melbourne, Australia"
+          ]
+        },
+        "last": {
+          "name": "Taiheng Pan",
+          "institutions": [
+            "The University of Melbourne, Australia"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.04869",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04814",
@@ -1849,7 +2402,22 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Nikhil Bhendawade",
+          "institutions": []
+        },
+        "last": {
+          "name": "Irina Belousova",
+          "institutions": [
+            "Apple"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.04814",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04683",
@@ -1876,7 +2444,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Jonathan Williams",
+          "institutions": [
+            "Princeton University"
+          ]
+        },
+        "last": {
+          "name": "Karthik R. Narasimhan",
+          "institutions": [
+            "Princeton University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.04683",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04530",
@@ -1902,7 +2487,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Yuan Zhang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Mark Cartwright",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.04530",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04520",
@@ -1929,7 +2527,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Márk Marosi",
+          "institutions": []
+        },
+        "last": {
+          "name": "Márk Marosi",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.04520",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04403",
@@ -1956,7 +2567,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T06:23:06Z"
+      "firstSeenAt": "2026-12-04T06:23:06Z",
+      "authorship": {
+        "first": {
+          "name": "Ana Paula Appel",
+          "institutions": [
+            "Red Hat"
+          ]
+        },
+        "last": {
+          "name": "Ana Paula Appel",
+          "institutions": [
+            "Red Hat"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.04403",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04309",
@@ -2006,7 +2634,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Md Touhidul Islam",
+          "institutions": []
+        },
+        "last": {
+          "name": "Farimah Farahmandi",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.04309",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04294",
@@ -2053,7 +2694,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Swapnil Gandhi",
+          "institutions": [
+            "Stanford University"
+          ]
+        },
+        "last": {
+          "name": "Christos Kozyrakis",
+          "institutions": [
+            "Stanford University & NVIDIA"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.04294",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04258",
@@ -2100,7 +2758,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Arseniy Shishaev",
+          "institutions": []
+        },
+        "last": {
+          "name": "Nicolò Magnante",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.04258",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04220",
@@ -2156,7 +2827,27 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Qihong Lin",
+          "institutions": []
+        },
+        "last": {
+          "name": "Huabing Yan",
+          "institutions": [
+            "Huawei Technologies Co., Ltd."
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.04220",
+        "corresponding": [
+          {
+            "name": "Qihong Lin",
+            "institutions": []
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04034",
@@ -2204,7 +2895,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Terence D. Agbeyegbe",
+          "institutions": []
+        },
+        "last": {
+          "name": "Toneukarin G. Agbeyegbe",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.04034",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.04027",
@@ -2249,7 +2953,25 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Sergio Burdisso",
+          "institutions": [
+            "Idiap Research Institute, Martigny, Switzerland"
+          ]
+        },
+        "last": {
+          "name": "Petr Motlicek",
+          "institutions": [
+            "Idiap Research Institute, Martigny, Switzerland",
+            "Brno University of Technology, Brno, Czech Republic"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.04027",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.03907",
@@ -2276,7 +2998,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Wenjun Feng",
+          "institutions": []
+        },
+        "last": {
+          "name": "Jiyan He",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.03907",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.03678",
@@ -2301,7 +3036,22 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Hamza Jasim",
+          "institutions": []
+        },
+        "last": {
+          "name": "Ian Reid",
+          "institutions": [
+            "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), Abu Dhabi, UAE"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.03678",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.03656",
@@ -2327,7 +3077,22 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Zihao Chen",
+          "institutions": []
+        },
+        "last": {
+          "name": "Kimiaki Shirahama",
+          "institutions": [
+            "Doshisha University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.03656",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.03576",
@@ -2353,7 +3118,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Xiaolin Lin",
+          "institutions": [
+            "TU Darmstadt"
+          ]
+        },
+        "last": {
+          "name": "Grace Li Zhang",
+          "institutions": [
+            "TU Darmstadt"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.03576",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.03556",
@@ -2378,7 +3160,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Sanjid Hasan",
+          "institutions": [
+            "Dept. of Electrical and Electronic Engineering"
+          ]
+        },
+        "last": {
+          "name": "Md. Wasif Rahman",
+          "institutions": [
+            "Dept. of Computer Science and EngineeringKhulna University of Engineering and Technology, Khulna 9203, Bangladesh {hasan2203090,rahman2207021,aurthi2207052"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.03556",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.03499",
@@ -2403,7 +3202,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Anna Bondar",
+          "institutions": [
+            "University of Zurich"
+          ]
+        },
+        "last": {
+          "name": "Lena Ann Jäger",
+          "institutions": [
+            "University of Zurich"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.03499",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.03418",
@@ -2434,7 +3250,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Wanqi Yang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Shiwei Liu",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.03418",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.03361",
@@ -2461,7 +3290,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Huanyi Xie",
+          "institutions": [
+            "King Abdullah University of Science and Technology (KAUST)"
+          ]
+        },
+        "last": {
+          "name": "Di Wang",
+          "institutions": [
+            "King Abdullah University of Science and Technology (KAUST)"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.03361",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.03084",
@@ -2487,7 +3333,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Md Abdullah Al Forhad",
+          "institutions": [
+            "Department of Computer Science and Engineering, University of North Texas, Denton, TX, USA"
+          ]
+        },
+        "last": {
+          "name": "Weishi Shi",
+          "institutions": [
+            "Department of Computer Science and Engineering, University of North Texas, Denton, TX, USA"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.03084",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.02990",
@@ -2514,7 +3377,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Zhenhe Wu",
+          "institutions": [
+            "Huawei Technologies"
+          ]
+        },
+        "last": {
+          "name": "Hanting Chen",
+          "institutions": [
+            "Huawei Technologies"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.02990",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.02985",
@@ -2541,7 +3421,25 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Haiyu Wang",
+          "institutions": [
+            "Meta AI",
+            "New York University"
+          ]
+        },
+        "last": {
+          "name": "Steven Li",
+          "institutions": [
+            "Meta AI"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.02985",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.02954",
@@ -2568,7 +3466,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Zhiyuan Zhang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Zhiyuan Zhang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.02954",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.02664",
@@ -2596,7 +3507,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Rui Zhu",
+          "institutions": []
+        },
+        "last": {
+          "name": "Haixu Tang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.02664",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.02472",
@@ -2622,7 +3546,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-03T06:49:16Z"
+      "firstSeenAt": "2026-12-03T06:49:16Z",
+      "authorship": {
+        "first": {
+          "name": "Shayan Bijad",
+          "institutions": []
+        },
+        "last": {
+          "name": "Iyad Sultan",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.02472",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.02425",
@@ -2678,7 +3615,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-02T13:07:40Z"
+      "firstSeenAt": "2026-12-02T13:07:40Z",
+      "authorship": {
+        "first": {
+          "name": "Prateek Humane",
+          "institutions": []
+        },
+        "last": {
+          "name": "Irina Rish",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.02425",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.01740",
@@ -2703,7 +3653,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-02T12:27:56Z"
+      "firstSeenAt": "2026-12-02T12:27:56Z",
+      "authorship": {
+        "first": {
+          "name": "Weidong Chen",
+          "institutions": []
+        },
+        "last": {
+          "name": "Xixin Wu",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.01740",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.01722",
@@ -2730,7 +3693,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-02T12:27:56Z"
+      "firstSeenAt": "2026-12-02T12:27:56Z",
+      "authorship": {
+        "first": {
+          "name": "Chinmayee Raman",
+          "institutions": []
+        },
+        "last": {
+          "name": "Reza Rawassizadeh",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.01722",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.01625",
@@ -2755,7 +3731,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-02T12:27:56Z"
+      "firstSeenAt": "2026-12-02T12:27:56Z",
+      "authorship": {
+        "first": {
+          "name": "Yupei Du",
+          "institutions": [
+            "Saarland University"
+          ]
+        },
+        "last": {
+          "name": "Alexander Koller",
+          "institutions": [
+            "Saarland University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.01625",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.01290",
@@ -2783,7 +3776,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-02T13:07:40Z"
+      "firstSeenAt": "2026-12-02T13:07:40Z",
+      "authorship": {
+        "first": {
+          "name": "Wenhao Xing",
+          "institutions": []
+        },
+        "last": {
+          "name": "Grace Li Zhang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.01290",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2612.00989",
@@ -2839,7 +3845,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-04T05:00:23Z"
+      "firstSeenAt": "2026-12-04T05:00:23Z",
+      "authorship": {
+        "first": {
+          "name": "Peihao Yang",
+          "institutions": [
+            "Alibaba Cloud Computing"
+          ]
+        },
+        "last": {
+          "name": "Tao Ma",
+          "institutions": [
+            "Alibaba Cloud Computing"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.00989",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2611.41582",
@@ -2894,7 +3917,26 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-02T12:34:32Z"
+      "firstSeenAt": "2026-12-02T12:34:32Z",
+      "authorship": {
+        "first": {
+          "name": "Pedro M. P. Curvo",
+          "institutions": [
+            "VISLab",
+            "University of Amsterdam"
+          ]
+        },
+        "last": {
+          "name": "Cees G. M. Snoek",
+          "institutions": [
+            "VISLab",
+            "University of Amsterdam"
+          ]
+        },
+        "source": "https://arxiv.org/html/2611.41582",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2611.39694",
@@ -2941,7 +3983,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-02T13:07:40Z"
+      "firstSeenAt": "2026-12-02T13:07:40Z",
+      "authorship": {
+        "first": {
+          "name": "Dehong Zheng",
+          "institutions": []
+        },
+        "last": {
+          "name": "Yu Cheng",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2611.39694",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2611.39477",
@@ -2988,7 +4043,27 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-02T13:07:40Z"
+      "firstSeenAt": "2026-12-02T13:07:40Z",
+      "authorship": {
+        "first": {
+          "name": "Long Qian",
+          "institutions": [
+            "Foundation Model Research Center, Institute of Automation, Chinese Academy of Sciences, Beijing, China",
+            "University of Chinese Academy of Sciences, Beijing, China"
+          ]
+        },
+        "last": {
+          "name": "Jinqiao Wang",
+          "institutions": [
+            "Foundation Model Research Center, Institute of Automation, Chinese Academy of Sciences, Beijing, China",
+            "University of Chinese Academy of Sciences, Beijing, China",
+            "Wuhan AI Research, Wuhan, China"
+          ]
+        },
+        "source": "https://arxiv.org/html/2611.39477",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-04"
     },
     {
       "url": "https://arxiv.org/abs/2611.39471",
@@ -3039,7 +4114,31 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-02T12:34:32Z"
+      "firstSeenAt": "2026-12-02T12:34:32Z",
+      "authorship": {
+        "first": {
+          "name": "Steven Kolawole",
+          "institutions": [
+            "Carnegie Mellon University"
+          ]
+        },
+        "last": {
+          "name": "Virginia Smith",
+          "institutions": [
+            "Carnegie Mellon University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2611.39471",
+        "corresponding": [
+          {
+            "name": "Steven Kolawole",
+            "institutions": [
+              "Carnegie Mellon University"
+            ]
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-04"
     }
   ],
   "social": [

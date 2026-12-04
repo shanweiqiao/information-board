@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import ExitStack
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from functools import partial
 from html import escape, unescape
 from importlib.util import find_spec
 from itertools import chain
@@ -27,6 +28,7 @@ TOPICS = json.loads((DATA / "reader-topics.json").read_text())
 OVERSEAS = json.loads((DATA / "reader-overseas-sources.json").read_text())
 OVERSEAS_TOPICS = json.loads((DATA / "reader-overseas-topics.json").read_text())
 ARXIV_ANNOUNCEMENT = "{http://arxiv.org/schemas/atom}announce_type"
+DC_CREATOR = "{http://purl.org/dc/elements/1.1/}creator"
 CORE_TOPICS = {"llm", "learning"}
 TOPIC_LIMIT = 12
 OVERSEAS_RESEARCH = re.compile(
@@ -59,7 +61,7 @@ def clean(value):
     return " ".join(unescape(text).split())
 
 
-def fetch(url, same_site=None):
+def fetch(url, same_site=None, *, timeout=12):
     request = Request(url, headers={"User-Agent": "PersonalReadingBoard/1.0"})
     open_request = urlopen
     if same_site:
@@ -72,7 +74,7 @@ def fetch(url, same_site=None):
                 return super().redirect_request(req, fp, code, msg, headers, newurl)
 
         open_request = build_opener(ArticleRedirect()).open
-    with open_request(request, timeout=12) as response:
+    with open_request(request, timeout=timeout) as response:
         content = response.read(8_000_001)
         if len(content) > 8_000_000:
             raise ValueError("response exceeds 8 MB")
@@ -127,6 +129,8 @@ def feed_items(source):
             "description": entry.findtext("description") or "",
             "categories": [tag.text for tag in entry.findall("category")],
             "announcement": entry.findtext(ARXIV_ANNOUNCEMENT),
+            "authors": [name for value in entry.findall(DC_CREATOR)
+                        for part in (value.text or "").split(",") if (name := clean(part))],
         }
     for entry in root.findall(f"{ATOM}entry"):
         link = next((link.get("href") for link in entry.findall(f"{ATOM}link")
@@ -137,6 +141,8 @@ def feed_items(source):
             "published": date(entry.findtext(f"{ATOM}published") or entry.findtext(f"{ATOM}updated")),
             "description": entry.findtext(f"{ATOM}summary") or entry.findtext(f"{ATOM}content") or "",
             "categories": [tag.get("term") for tag in entry.findall(f"{ATOM}category")],
+            "authors": [name for author in entry.findall(f"{ATOM}author")
+                        if (name := clean(author.findtext(f"{ATOM}name")))],
         }
 
 
@@ -254,6 +260,8 @@ def stream_items(source, now, include_archive=False):
                 "publishedAt": stamp(item["published"]), "topics": tags,
                 "abstract": abstract, "reading": paper_reading(item["url"], abstract),
             }
+            if item.get("authors"):
+                matches[item["url"]]["authorNames"] = item["authors"]
     return list(matches.values())
 
 
@@ -531,6 +539,7 @@ def enrich_articles(papers, social, checked_sources):
 
 
 def update(config, previous, now, force=False):
+    from paper_authorship import enrich_paper_authorship
     from reader_details import with_related_images
 
     catalog = dict(previous.get("catalog", {}))
@@ -617,12 +626,18 @@ def update(config, previous, now, force=False):
                             else:
                                 item.pop("publishedDay", None)
                         item["reading"] = merge_reading(seen.get("reading"), item.get("reading"))
+                        if section == "stream":
+                            for key_name in ("authorship", "authorshipChecked", "authorNames"):
+                                if key_name in seen:
+                                    item.setdefault(key_name, seen[key_name])
                     else:
                         item["firstSeenAt"] = stamp(now)
                     table[key] = item
             print(f"{sid}: {len(fresh)} items", flush=True)
 
     papers = limit_by_topic(stream.values())
+    if find_spec("bs4") is not None:
+        enrich_paper_authorship(papers, now, partial(fetch, timeout=5))
     public_posts = [item for item in social.values() if social_sources[item["source"]]["platform"] != "publisher"]
     enrich_articles(papers, public_posts, checked_sources)
     return {
@@ -634,6 +649,8 @@ def update(config, previous, now, force=False):
 
 
 def main():
+    from paper_authorship import pending_authorship
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--force", action="store_true", help="check all public sources now")
     parser.add_argument("--ci", action="store_true", help="stage the snapshot for the Pages workflow")
@@ -644,8 +661,10 @@ def main():
     now = datetime.now(timezone.utc)
     checks = previous.get("checks", {})
     collect = any(due(source, checks, now, args.force) for source, _ in configured_sources(config))
+    papers = [item for item in previous.get("stream", []) if within_week(date(item["publishedAt"]), now)
+              and within_week(date(item["firstSeenAt"]), now)]
     with ExitStack() as resources:
-        if args.ci and collect and find_spec("bs4") is None:
+        if args.ci and (collect or pending_authorship(papers, now)) and find_spec("bs4") is None:
             packages = resources.enter_context(TemporaryDirectory(prefix="reader-deps-"))
             subprocess.run(
                 [sys.executable, "-m", "pip", "install", "--disable-pip-version-check",

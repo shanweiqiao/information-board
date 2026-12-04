@@ -1,6 +1,7 @@
 import { favoriteButton } from './favorites.mjs?v=1';
 import { t } from './language.mjs';
 import { findCitationPapers, getRecentAuthorWorks } from './paper-index.mjs';
+import { articleChatButton } from './article-chat.mjs';
 
 const number = new Intl.NumberFormat(t('zh-CN', 'en'));
 const countries = new Intl.DisplayNames(t('zh-CN', 'en'), { type: 'region' });
@@ -77,6 +78,7 @@ function createPaper(paper, recentWorks) {
   }
   if (!paper.authors.length) byline.textContent = t('索引暂未标注第一作者。', 'First author unavailable in the index.');
   row.append(metadata, link(paper.title, paper.url, 'update-title'),
+    articleChatButton(paper.url, paper.title),
     favoriteButton({ url: paper.url, title: paper.title, date: paper.date, source: 'OpenAlex' }), byline);
   if (paper.authors.length) row.append(staff);
   return row;

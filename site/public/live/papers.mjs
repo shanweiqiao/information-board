@@ -1,8 +1,9 @@
 import { setReadingPoints } from './article-details.mjs?v=8';
 import { favoriteButton } from './favorites.mjs?v=1';
+import { articleChatButton } from './article-chat.mjs';
 import { t } from './language.mjs';
 import { fold, initPaperTopics } from './paper-topic-settings.mjs';
-import { initPaperImpact } from './paper-impact.mjs';
+import { initPaperImpact } from './paper-impact.mjs?v=2';
 
 const WEEK = 7 * 24 * 60 * 60 * 1000;
 const PAGE_SIZE = 20;
@@ -48,7 +49,7 @@ async function findPapers(terms, patterns, signal) {
     query: ['prefix:10.48550', `created:[${earliest} TO ${isoDate(now)}]`, ...clauses].join(' AND '),
     sort: '-created',
     'page[size]': LOOKUP_LIMIT,
-    'fields[dois]': 'doi,titles,descriptions,created,published,dates',
+    'fields[dois]': 'doi,titles,descriptions,created,published,dates,creators,subjects',
   });
   const response = await fetch(url, {
     cache: 'no-store',
@@ -71,8 +72,14 @@ async function findPapers(terms, patterns, signal) {
       .find((value) => /^\d{4}-\d{2}-\d{2}(?:$|T)/.test(value) && Number.isFinite(Date.parse(value)))
       ?.slice(0, 10);
     papers.push({
-      url: `https://arxiv.org/abs/${id}`, title, abstract, date, publicDay, expires: date + WEEK,
+      id, url: `https://arxiv.org/abs/${id}`, title, abstract, date, publicDay, expires: date + WEEK,
       text: fold(`${title} ${abstract}`), topics: paperTopics(title, abstract, patterns),
+      subject: (attributes.subjects ?? []).find(({ subjectScheme }) => subjectScheme === 'arXiv')
+        ?.subject?.match(/\(([\w.-]+)\)$/)?.[1],
+      authors: (attributes.creators ?? []).map((person) => ({
+        name: [person.givenName, person.familyName].filter(Boolean).join(' ') || person.name,
+        institutions: affiliations(person.affiliation ?? []),
+      })).filter(({ name }) => name),
     });
   }
   return { papers, limited: result.meta?.total > LOOKUP_LIMIT };
@@ -82,6 +89,71 @@ function applyAbstract(details, abstract) {
   if (!abstract || !details.querySelector('[data-reading-points]').hidden) return;
   const paragraph = abstract.trim().replace(/\s+/g, ' ');
   setReadingPoints(details, [paragraph], t('论文摘要 · 英文原文', 'Abstract · arXiv DOI'));
+}
+
+const nameKey = (name) => name.toLowerCase().normalize('NFKD').replace(/[^\p{L}\p{N}]/gu, '');
+
+function affiliations(values) {
+  return [...new Set(values.map((value) => (typeof value === 'string' ? value : value?.name)
+    ?.trim().replace(/[,;]+$/, '')).filter((value) => value && !value.includes('@') && /\p{L}/u.test(value)))];
+}
+
+function showAuthorship(list, authors) {
+  const named = (author) => author ? [author] : [];
+  const rows = [
+    [t('第一作者', 'First author'), named(authors[0])],
+    [t('通讯作者', 'Corresponding author'), authors.filter((author) => author.corresponding)],
+    [t('末位作者', 'Last-listed author'), named(authors.at(-1))],
+  ];
+  list.replaceChildren(...rows.map(([role, credits]) => {
+    const row = document.createElement('div');
+    const label = document.createElement('dt');
+    label.textContent = role;
+    const value = document.createElement('dd');
+    if (!credits.length) value.textContent = t('未核实', 'Unverified');
+    for (const { name, institutions } of credits) {
+      const author = document.createElement('span');
+      const affiliation = document.createElement('small');
+      author.textContent = name;
+      affiliation.textContent = institutions.length ? institutions.join(t('；', '; '))
+        : t('机构未核实', 'Affiliation unverified');
+      author.append(affiliation);
+      value.append(author);
+    }
+    row.append(label, value);
+    return row;
+  }));
+}
+
+async function arxivAuthorship(paper) {
+  const url = `https://arxiv.org/html/${paper.id}`;
+  const response = await fetch(url, { signal: AbortSignal.timeout(10_000) });
+  if (!response.ok || !response.url.startsWith(url)) return [];
+  const template = document.createElement('template');
+  template.innerHTML = await response.text();
+  const authors = [...template.content.querySelectorAll('.ltx_authors .ltx_creator.ltx_role_author')].map((node) => {
+    const person = node.querySelector('.ltx_personname')?.cloneNode(true);
+    person?.querySelectorAll('sup, .ltx_note, .ltx_tag').forEach((marker) => marker.remove());
+    const name = person?.textContent.replace(/\s+/g, ' ').trim();
+    const institutions = [];
+    let corresponding = false;
+    for (const note of node.querySelectorAll('.ltx_contact.ltx_role_affiliation, .ltx_contact.ltx_role_note, .ltx_note_content')) {
+      note.querySelectorAll('.ltx_contact_name, .ltx_tag').forEach((label) => label.remove());
+      const value = note.textContent.trim().replace(/\s+/g, ' ').replace(/^[\s*†‡]*(?:thanks\s*:\s*)?/i, '');
+      const match = /^(?:corresponding authors?\b|correspondence(?:\s+to\b|\s*:))/i.exec(value);
+      if (match) {
+        const remainder = value.slice(match[0].length).replace(/^[ :.*†‡]+|[ :.*†‡]+$/g, '');
+        corresponding ||= !remainder || !!name && nameKey(remainder).includes(nameKey(name))
+          || /^[^\s@]+@[^\s@]+$/.test(remainder);
+      } else if (note.classList.contains('ltx_role_affiliation')) institutions.push(value);
+    }
+    return { name, institutions: affiliations(institutions), corresponding };
+  }).filter(({ name }) => name);
+  if (paper.authors.length && (authors.length !== paper.authors.length
+    || authors.some(({ name }, index) => nameKey(name) !== nameKey(paper.authors[index].name)))) return [];
+  return authors.map((author, index) => ({ ...author,
+    institutions: author.institutions.length ? author.institutions : paper.authors[index]?.institutions ?? [],
+  }));
 }
 
 function createPaperElement(paper, labels, template) {
@@ -97,7 +169,7 @@ function createPaperElement(paper, labels, template) {
   time.textContent = formatPaperDate(paper);
   publication.append(paper.publicDay ? t('公开日期 ', 'Public date ') : t('DOI 记录创建于 ', 'DOI record created '), time);
   const source = document.createElement('span');
-  source.textContent = t('arXiv · DOI 检索', 'arXiv · DOI search');
+  source.textContent = paper.subject ? `arXiv · ${paper.subject}` : t('arXiv · DOI 检索', 'arXiv · DOI search');
   metadata.append(publication, source);
   const title = document.createElement('a');
   title.className = 'update-title';
@@ -115,9 +187,20 @@ function createPaperElement(paper, labels, template) {
   details.dataset.articleUrl = paper.url;
   details.dataset.articleTitle = paper.title;
   applyAbstract(details, paper.abstract);
-  row.append(metadata, title, favoriteButton({
+  const authorship = document.createElement('dl');
+  authorship.className = 'paper-authorship';
+  showAuthorship(authorship, paper.authors);
+  function checkAuthors() {
+    if (!details.open) return;
+    details.removeEventListener('toggle', checkAuthors);
+    arxivAuthorship(paper).then((authors) => {
+      if (authors.length) showAuthorship(authorship, authors);
+    }).catch(() => {});
+  }
+  details.addEventListener('toggle', checkAuthors);
+  row.append(metadata, title, articleChatButton(paper.url, paper.title), favoriteButton({
     url: paper.url, title: paper.title, source: 'arXiv', date: time.dateTime, summary: paper.abstract,
-  }), details, tags);
+  }), authorship, details, tags);
   return row;
 }
 

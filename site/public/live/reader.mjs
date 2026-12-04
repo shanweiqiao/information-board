@@ -1,5 +1,6 @@
-import { initPaperSearch } from './papers.mjs?v=12';
+import { initPaperSearch } from './papers.mjs?v=13';
 import { initArticleDetails } from './article-details.mjs?v=8';
+import { initArticleChat } from './article-chat.mjs';
 import { initOverseasRecommendations } from './overseas-recommendations.mjs?v=1';
 
 const week = 7 * 24 * 60 * 60 * 1000;
@@ -91,6 +92,7 @@ function initReader() {
   if (!root || initialized.has(root)) return;
   initialized.add(root);
   initArticleDetails(root);
+  initArticleChat(root);
   const paperList = root.querySelector('[data-paper-list]');
   const socialList = root.querySelector('[data-social-list]');
   const papers = paperList?.matches('[data-topic-patterns]') ? initPaperSearch(paperList) : null;
