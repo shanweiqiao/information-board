@@ -556,6 +556,15 @@
       "summaryEn": "Mistral AI announces 14 open-weight encoders and 37 benchmarks, highlighting that no model evaluated is both faster and higher-scoring, with image retrieval achieving 80.2 mean R@1 and long-text retrieval 71.2 R@1.",
       "titleZh": "Mistral AI发布14个开放权重编码器和37个基准测试",
       "summaryZh": "Mistral AI宣布推出14个开放权重编码器和37个基准测试，指出在评估的模型中，没有同时更快且得分更高的模型，图像检索达到80.2的平均R@1，长文本检索达到71.2的R@1。"
+    },
+    "https://x.com/OpenAI/status/2128580034936087028": {
+      "sourceKey": "55990cd5ba059ea6a90b82bfbc736bd856e5e01ca0999d3cbec7a3eda070b0bf",
+      "sourceTitle": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.",
+      "scope": "article",
+      "model": "人工核对",
+      "titleZh": "OpenAI 基金会投入 1 亿美元，支持非营利组织应用 AI",
+      "summaryEn": "Through Frontier for All, the OpenAI Foundation will provide funding, embedded engineers, and technical support, with nonprofits free to choose the AI tools they use.",
+      "summaryZh": "OpenAI 基金会为 Frontier for All 承诺投入 1 亿美元，以资金、派驻工程师和技术支持帮助非营利组织部署 AI。参与机构可自行选择适合的工具。"
     }
   }
 }

@@ -7,6 +7,7 @@ import paperAbstracts from '../../../data/reader-paper-abstracts.json';
 type OverseasBrief = {
   sourceTitle: string;
   scope: string;
+  model?: string;
   titleZh: string;
   summaryEn: string;
   summaryZh: string;

@@ -3086,16 +3086,29 @@
       "topics": [
         "llm",
         "learning",
-        "open-model"
+        "open-model",
+        "moe"
       ],
-      "excerpt": "家人们，MiniMax刚刚把新一代旗舰基座MiniMax-M4端出来了。这是一个3万亿参数（3T）量级的开源大模型，同时也是目前唯一支持大规模强化学习（RL）的…",
+      "excerpt": "公众号标题称约 5 小时完成 3D 声场前端演示；官方规格为 2.74 万亿总参数、每 token 激活 660 亿。",
       "reading": {
-        "kind": "公开索引摘编",
+        "kind": "技术要点 · 原帖与官方资料",
         "points": [
-          "家人们，MiniMax刚刚把新一代旗舰基座MiniMax-M4端出来了。"
+          "测试与效果｜公众号标题称用 MiniMax M4 约 5 小时完成一次 3D 声场前端演示。公开索引未提供完整正文，提示词、重试次数和音频效果评估条件无法核实。",
+          "模型规格｜MiniMax 公布的精确规格为 2.74 万亿总参数、每 token 激活 660 亿参数、100 万 token 上下文，采用原生多模态 MoE 架构。",
+          "推理技术｜MSA2 采用块稀疏注意力和前瞻索引，MFlashKV 将大部分 KV 缓存卸载至 SSD，仅将热块和索引放在 HBM。",
+          "发布状态｜官方已发布技术报告并提供 API，权重将在安全评估完成后发布。"
         ],
         "images": [],
-        "links": []
+        "links": [
+          {
+            "url": "https://www.minimax.io/blog/m4",
+            "label": "MiniMax 官方发布"
+          },
+          {
+            "url": "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf",
+            "label": "MiniMax M4 技术报告"
+          }
+        ]
       },
       "firstSeenAt": "2026-12-04T04:59:02Z"
     },
@@ -4519,7 +4532,7 @@
     {
       "source": "x-openai",
       "url": "https://x.com/OpenAI/status/2128580034936087028",
-      "title": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit…",
+      "title": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.",
       "publishedAt": "2026-12-03T20:00:02Z",
       "topics": [],
       "excerpt": "The OpenAI Foundation is committing $100 million to Frontier for All to help non…",
@@ -4527,14 +4540,17 @@
         "kind": "公开来源摘编",
         "points": [
           "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.",
-          "Nonprofits can choose whichever AI tools best serve their work.",
-          "OpenAI experts and engineers will work alongside them to support those choices and… https://t.co/hHnArTmEhN"
+          "Participating organizations can choose the AI tools that suit their work, with technical teams available to help scope and deploy projects."
         ],
         "images": [],
         "links": [
           {
             "url": "https://t.co/hHnArTmEhN",
             "label": "https://t.co/hHnArTmEhN"
+          },
+          {
+            "url": "https://openaifoundation.org/news/introducing-frontier-for-all",
+            "label": "Frontier for All · Official announcement"
           }
         ]
       },

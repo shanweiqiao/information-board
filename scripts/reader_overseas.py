@@ -71,16 +71,17 @@ def x_post_date(identifier):
 
 
 def x_post(source, identifier, body):
-    from reader_details import clip
+    from reader_details import SENTENCES
 
     for button in body.find_all("button"):
         button.decompose()
     text = body.get_text(" ", strip=True)
-    if not text:
+    headline = re.sub(r"https?://\S+", "", text).strip()
+    if not headline:
         return None
     return {
         "url": f"https://x.com/{source['account']}/status/{identifier}",
-        "title": clip(text, 112),
+        "title": SENTENCES.split(headline, maxsplit=1)[0],
         "published": x_post_date(identifier),
         "description": str(body),
     }

@@ -5,7 +5,10 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 
 
 SENTENCES = re.compile(r"(?<=[。！？])\s*|(?<=[.!?])\s+(?=[A-Z0-9“‘])")
-CONTENT_ORDER = {"公开正文摘编": 3, "官方发布摘编": 3, "公开来源摘编": 3, "论文摘要摘编": 2, "公开索引摘编": 1}
+CONTENT_ORDER = {
+    "技术要点 · 原帖与官方资料": 4,
+    "公开正文摘编": 3, "官方发布摘编": 3, "公开来源摘编": 3, "论文摘要摘编": 2, "公开索引摘编": 1,
+}
 ARXIV_LINKS = {"arxiv.org", "www.arxiv.org", "github.com", "huggingface.co", "doi.org", "aclanthology.org"}
 ARXIV_REFERENCE = re.compile(
     r"https?://(?:(?:www\.)?arxiv\.org/(?:abs|html|pdf)/|doi\.org/10\.48550/arxiv\.)"
@@ -22,6 +25,13 @@ TECHNICAL_FIGURE = re.compile(r"^\s*(?:fig(?:ure)?\.?|图)\s*[a-z]?\d+.{0,120}(?
 IMAGE_STOP_WORDS = {"article", "could", "image", "model", "models", "paper", "post", "research", "showing", "their", "these", "using", "video", "which", "would"}
 
 IMAGE_WORDS = re.compile(r"[a-z0-9][a-z0-9.-]{4,}")
+TECHNICAL_DETAIL = re.compile(
+    r"参数|上下文|架构|路由|稀疏注意力|推理|训练|量化|解码|显存|缓存|并行|"
+    r"实测|评测|基准|测试结果|实验结果|准确率|错误率|吞吐|延迟|耗时|复现|空间音频|3D\s*声场|"
+    r"(?:生成|输出|实现).{0,10}(?:声场|前端|界面)|"
+    r"\b(?:benchmark|latency|throughput|parameters|inference|training|accuracy)\b", re.I,
+)
+MEASURED_RESULT = re.compile(r"\d+(?:\.\d+)?\s*(?:%|[×倍分秒亿万]|小时|毫秒|ms\b|tokens?\b)", re.I)
 
 def clip(text, size):
     text = " ".join((text or "").split())
@@ -30,16 +40,20 @@ def clip(text, size):
     return text[:size - 1].rstrip() + "…"
 
 
-def points_from(text, limit=3, width=240):
+def points_from(text, limit=3, width=240, *, technical=False):
+    minimum_length = 12 if technical else 25
     paragraphs = []
     for paragraph in text.splitlines():
-        if len(paragraph.strip()) > 25:
+        if len(paragraph.strip()) > minimum_length:
             paragraphs.extend(SENTENCES.split(paragraph.strip()))
     sentences = [
-        sentence for sentence in paragraphs
-        if len(sentence.strip()) > 25 and not re.match(r"^(编辑[｜|：]|作者[｜|：]|关注公众号)", sentence)
+        sentence.strip() for sentence in paragraphs
+        if len(sentence.strip()) > minimum_length and not re.match(r"^(编辑[｜|：]|作者[｜|：]|关注公众号)", sentence)
     ]
-    if len(sentences) > limit:
+    if technical:
+        sentences = [sentence for sentence in sentences if TECHNICAL_DETAIL.search(sentence)]
+        sentences = sorted(dict.fromkeys(sentences), key=lambda sentence: bool(MEASURED_RESULT.search(sentence)), reverse=True)[:limit]
+    elif len(sentences) > limit:
         selected = sorted(range(len(sentences)), key=lambda index: (
             -(2 if index == 0 else 0) - bool(re.search(
                 r"we (?:propose|introduce|show|find|present)|results? (?:show|demonstrate)|"
@@ -126,9 +140,10 @@ def media(root, url, kind, title, show_images):
             [{"url": href, "label": label} for href, label in links.items()])
 
 
-def reading(text, kind, root=None, url="", paper=False, title=""):
+def reading(text, kind, root=None, url="", paper=False, title="", *, technical=False):
     limit = 1 if kind == "公开索引摘编" else 3
-    points = points_from(text, limit, 80 if kind == "公开索引摘编" else 210)
+    width = 80 if kind == "公开索引摘编" and not technical else 210
+    points = points_from(text, limit, width, technical=technical)
     images, links = media(root, url, "paper" if paper else "social", title, kind != "公开索引摘编")
     if not (points or images or links):
         return {}
@@ -158,6 +173,7 @@ def paper_reading(url, abstract="", html_url=None, document=None):
 def social_reading(url, description, document=None, *, title="", publisher=False, preview_kind=None):
     from bs4 import BeautifulSoup
 
+    technical = urlsplit(url).hostname in {"mp.weixin.qq.com", "www.xiaohongshu.com", "xiaohongshu.com"}
     if document:
         doc = BeautifulSoup(document, "html.parser")
         body = doc.select_one("#js_content, #detail-desc, .note-content")
@@ -166,13 +182,13 @@ def social_reading(url, description, document=None, *, title="", publisher=False
                 elem.decompose()
             blocks = [node.get_text(" ", strip=True) for node in body.select("p")]
             text = "\n".join(blocks) if any(blocks) else body.get_text(" ", strip=True)
-            result = reading(text, "公开正文摘编", body, url, title=title)
+            result = reading(text, "公开正文摘编", body, url, title=title, technical=technical)
             if result.get("points"):
                 return result
         if "xiaohongshu.com" in urlsplit(url).netloc:
             tag = doc.select_one('meta[property="og:description"]')
             if tag:
-                return reading(tag.get("content", ""), "公开索引摘编", url=url)
+                return reading(tag.get("content", ""), "公开索引摘编", url=url, technical=technical)
     preview = BeautifulSoup(description, "html.parser")
     if publisher or preview_kind:
         for element in preview.select("pre, script, style"):
@@ -180,7 +196,7 @@ def social_reading(url, description, document=None, *, title="", publisher=False
         paragraphs = [node.get_text(" ", strip=True) for node in preview.select("p")]
         text = "\n".join(filter(None, paragraphs)) or preview.get_text(" ", strip=True)
         return reading(text, preview_kind or "官方发布摘编", preview, url, title=title)
-    return reading(preview.get_text(" ", strip=True), "公开索引摘编", preview, url)
+    return reading(preview.get_text(" ", strip=True), "公开索引摘编", preview, url, technical=technical)
 
 
 def merge_reading(existing, fresh):

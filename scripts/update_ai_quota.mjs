@@ -29,10 +29,20 @@ if (process.env.GITHUB_ACTIONS === 'true') {
     { script: './update_paper_index.mjs', options: [], label: 'Paper citation index', command: process.execPath, snapshots: ['data/reader-paper-index.json'] },
     { script: './update_overseas_briefs.py', options: [], label: 'Reading summaries', snapshots: ['data/reader-overseas-briefs.json', 'data/reader-technical-briefs.json', 'data/reader-paper-abstracts.json'] },
   ];
-  const results = await Promise.allSettled(tasks.map(({ script, options, command = 'python3' }) => (
+  const collect = ({ script, options, command = 'python3' }, extra = [], timeout = 150_000) =>
     run(command, [fileURLToPath(new URL(script, import.meta.url)), ...options,
-      ...(script === './update_overseas_briefs.py' ? [] : force)], { timeout: 150_000 })
-  )));
+      ...(script === './update_overseas_briefs.py' ? [] : force), ...extra], { timeout });
+  const readingDeadline = Date.now() + 245_000;
+  const reading = collect(tasks[0]);
+  const results = await Promise.allSettled(tasks.map((task, index) => {
+    if (index === 0) return reading;
+    if (task.script !== './update_overseas_briefs.py') return collect(task);
+    // Translation uses the saved reading snapshot, including articles from this run.
+    return reading.catch(() => {}).then(() => {
+      const budget = Math.max(1, Math.min(115, Math.floor((readingDeadline - Date.now()) / 1000) - 5));
+      return collect(task, ['--budget', String(budget)], (budget + 5) * 1000);
+    });
+  }));
   const snapshots = [];
   for (const [index, result] of results.entries()) {
     const { label, snapshots: outputs = [] } = tasks[index];

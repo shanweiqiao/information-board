@@ -116,7 +116,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
         const reading = translated ? {
           kind: '官方发布 · 中文要点', points: translated.pointsZh ?? [translated.summaryZh],
           images: item.reading?.images ?? [], links: item.reading?.links ?? [],
-        } : item.reading;
+        } : item.reading?.kind ? item.reading : undefined;
         return <li data-social-item data-platform={source.platform} data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} hidden={index >= 20}>
           <div class="update-meta">
             <span class="publication-time">{t('发布于', 'Published')} <time datetime={item.publishedDay ?? item.publishedAt}>{publicationDate(item.publishedAt, source.zone, !item.publishedDay)}</time></span>
@@ -127,12 +127,10 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
           </div>
           <ReadingDetails title={item.title} url={item.url} label={title}
             originalTitle={title !== item.title ? item.title : undefined} technical={technical}
-            reading={technical ? technicalReading(technical, reading) : reading ?? (item.excerpt
-            ? { kind: '公开索引摘编', points: [item.excerpt], images: [], links: [] }
-            : undefined)} />
+            reading={technical ? technicalReading(technical, reading) : reading} />
           <a class="original-link" href={item.url}>{t('查看原文', 'Original post')}</a>
           <FavoriteButton url={item.url} title={title} source={source.name} date={item.publishedDay ?? item.publishedAt}
-            summary={reading?.points.join(' ') || item.excerpt} />
+            summary={reading?.points.join(' ')} />
           <div class="update-tags" aria-label={t('主题', 'Topics')}>
             {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
           </div>
@@ -197,7 +195,9 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
         const translated = overseasBrief(item);
         const title = !english && translated ? translated.titleZh : item.title;
         const reading: Reading | undefined = translated ? {
-          kind: translated.scope === 'headline'
+          kind: translated.model === '人工核对'
+            ? t('官方资料核对 · 中文摘要', 'Summary checked against the official announcement')
+            : translated.scope === 'headline'
             ? t('模型摘要（仅据标题）', 'Model summary (headline only)')
             : translated.scope === 'excerpt'
               ? t('模型摘要 · 中文译文（基于公开摘录）', 'Model-generated summary (public excerpt)')
@@ -213,6 +213,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
             <span class="publication-time">{discovery ? t('HN 收录于', 'Shared on HN') : t('发布于', 'Published')} <time datetime={item.publishedDay ?? item.publishedAt}>{publicationDate(item.publishedAt, source.zone, !item.publishedDay)}</time></span>
             <span>{publisher}</span>
             <span>{groupLabels.get(isX ? 'x' : source.group)}</span>
+            {!english && !translated && !/[\u3400-\u9fff]/.test(item.title) && <span>中文译文待更新</span>}
             {technical && <span>{t('论文技术摘要', 'Technical paper summary')}</span>}
           </div>
           <ReadingDetails title={item.title} url={item.url} label={title} originalTitle={title !== item.title ? item.title : undefined} technical={technical} reading={technical ? technicalReading(technical, original) : reading ?? (item.excerpt
