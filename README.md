@@ -41,6 +41,46 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 1. 在仓库根目录运行 `python -m pip install beautifulsoup4==4.13.5`，然后运行 `python scripts/update_ai_news.py`、`node scripts/update_ai_quota.mjs`、`python scripts/update_reader.py --force` 和 `python scripts/update_models.py --force` 更新快照。
 2. 在 `site/` 运行 `bun install --frozen-lockfile --ignore-scripts` 和 `node node_modules/.bin/astro build`。Node 需满足 Navfolio 的版本要求。
 
+## 同步精简版个人主页
+
+[个人主页](https://shanweiqiao.github.io/)沿用信息板的 Navfolio 风格，导航为「主页、项目、爱好」。沈阳、杭州只在只读天气侧栏显示。中英文切换和深浅色主题沿用个人主页配置。
+
+[同步脚本](scripts/sync_personal_homepage.mjs)按需迁移主页简介及代表论文、项目资料和爱好书架。爱好使用当前信息板快照中的书架目录。个人主页的导航、天气、主题与布局由精简版维护。项目列表中的「个人信息板」卡片在精简版维护，以保留它的项目说明和代码入口。
+
+从信息板仓库根目录执行。首次准备时，将 [个人主页仓库](https://github.com/shanweiqiao/shanweiqiao.github.io) 的 `homepage-source` 与 `master` 分支分别检出到两个目录。使用 Node.js 22.12 或以上版本，先安装信息板 `site/` 的依赖。
+
+```sh
+homepage=../shanweiqiao-homepage-source
+publish=../shanweiqiao-academic-homepage
+
+git -C "$homepage" pull --ff-only origin homepage-source
+node scripts/sync_personal_homepage.mjs --homepage "$homepage" --sections home,projects,interests
+```
+
+先看预览，按需改 `--sections`。例如只更新爱好时，填 `interests`。确认后给同一条命令加 `--apply`，在个人主页源码中核对差异，再构建和验证。
+
+```sh
+(
+  cd "$homepage" &&
+  bun install --frozen-lockfile --ignore-scripts &&
+  SITE_URL=https://shanweiqiao.github.io/ SITE_BASE=/ node node_modules/.bin/astro build
+) &&
+node scripts/sync_personal_homepage.mjs --verify "$homepage/dist"
+```
+
+验证通过后，在专用于部署的 `master` 检出目录更新静态文件。发布分支包含完整的生成结果，因此下面的同步也会清理上个版本已退役的页面。
+
+```sh
+node scripts/sync_personal_homepage.mjs --verify "$homepage/dist" &&
+git -C "$publish" pull --ff-only origin master &&
+test "$(git -C "$publish" rev-parse --abbrev-ref HEAD)" = master &&
+test -z "$(git -C "$publish" status --porcelain)" &&
+test -f "$homepage/dist/.nojekyll" &&
+rsync -a --delete --exclude='/.git' "$homepage/dist/" "$publish/"
+```
+
+分别检查两个分支的 `git status` 和差异，在 `homepage-source` 提交源码、在 `master` 提交静态文件，再推送对应分支。GitHub Pages 使用 `master` 发布，发布后核对根地址，以及桌面和手机上的导航与天气侧栏。若此次更新涉及共同样式或精简版布局，先在 `homepage-source` 按需移植改动，再执行同一构建和验证流程。
+
 Navfolio 的许可证保存在 [site/LICENSE](site/LICENSE)，主题组件的许可证保存在 [site/LICENSE-theme-default](site/LICENSE-theme-default)。
 
 项目使用 Navfolio 的原始色盘和版式。圆体字形取自 ChillRoundM 的精简字集，并以 Board Rounded UI 为名分发。参见[字体许可证](site/public/fonts/OFL-Board-Rounded.txt)。
