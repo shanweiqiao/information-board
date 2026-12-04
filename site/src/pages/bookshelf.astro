@@ -87,12 +87,9 @@ const categories = [
           <article class="interest-card">
             <h3>{video.title}</h3>
             {video.publishedAt && <time datetime={video.publishedAt}>{video.publishedAt.slice(0, 10)}</time>}
-            <details data-video-preview>
-              <summary>{t('播放视频', 'Play video')}</summary>
-              <iframe title={video.title} data-player-src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=0`}
-                style={video.width && video.height ? `--video-aspect-ratio: ${video.width} / ${video.height}` : undefined}
-                loading="lazy" allow="fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-            </details>
+            <iframe title={video.title} data-player-src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=0`}
+              style={video.width && video.height ? `--video-aspect-ratio: ${video.width} / ${video.height}` : undefined}
+              loading="lazy" allow="fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
             <a href={video.url} target="_blank" rel="noopener noreferrer">{t('在抖音打开', 'Open in Douyin')}</a>
           </article>
         ))}
@@ -103,12 +100,19 @@ const categories = [
 </BaseLayout>
 
 <script>
-  document.addEventListener('toggle', (event) => {
-    const preview = event.target;
-    if (!(preview instanceof HTMLDetailsElement) || !preview.open || !preview.hasAttribute('data-video-preview')) return;
-    const player = preview.querySelector<HTMLIFrameElement>('iframe[data-player-src]');
-    if (player && !player.hasAttribute('src')) player.src = player.dataset.playerSrc ?? '';
-  }, true);
+  const players = new IntersectionObserver((entries) => {
+    for (const { isIntersecting, target } of entries) {
+      if (!isIntersecting) continue;
+      const src = target.getAttribute('data-player-src');
+      if (src) target.setAttribute('src', src);
+      players.unobserve(target);
+    }
+  }, { rootMargin: '160px 0px' });
+
+  document.addEventListener('astro:page-load', () => {
+    document.querySelectorAll('iframe[data-player-src]:not([src])').forEach((frame) => players.observe(frame));
+  });
+  document.addEventListener('astro:before-swap', () => players.disconnect());
 </script>
 
 <style>
@@ -133,8 +137,14 @@ const categories = [
   .interest-card ul { list-style: none; padding: 0; margin: .55rem 0 0; font-size: .8rem; }
   .interest-card li { border-top: 1px solid var(--paper-line); padding: .3rem 0; }
   .interest-card time, .interest-pick { margin-inline-end: .38rem; color: var(--paper-ink-soft); }
+  .video-grid { align-items: start; }
   .video-grid time { font-size: .8rem; }
-  .video-grid details { margin: .4rem 0; }
-  .video-grid summary { cursor: pointer; color: var(--paper-accent); }
-  .video-grid iframe { display: block; border: 0; width: 100%; max-width: 24rem; aspect-ratio: var(--video-aspect-ratio, 9 / 16); }
+  .video-grid iframe {
+    display: block;
+    width: 100%;
+    max-width: 24rem;
+    margin-block: .5rem;
+    border: 0;
+    aspect-ratio: var(--video-aspect-ratio, 9 / 16);
+  }
 </style>
