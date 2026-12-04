@@ -175,6 +175,8 @@ function sync(homepage, sections, apply, dependencyRoot = source) {
     });
     writeJson('src/data/library-english.json', jsonAt(repo, 'data/library-english.json'));
     const social = jsonAt(repo, 'data/hobby-social.json');
+    const videoCredits = jsonAt(source, 'src/data/hobby-video-credits.json');
+    social.videos = social.videos.map((video) => ({ ...video, ...videoCredits[video.id] }));
     writeJson('src/data/hobby-social.json', social);
     for (const { cover } of social.videos) {
       if (!cover) continue;

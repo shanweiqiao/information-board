@@ -7,6 +7,7 @@ import config from '../../../data/reader-sources.json';
 import snapshot from '../../../data/reader.json';
 import descriptions from '../../../data/library-english.json';
 import social from '../../../data/hobby-social.json';
+import videoCredits from '../data/hobby-video-credits.json';
 
 const english = isEnglish(Astro.url.pathname);
 const t = languageText(Astro.url.pathname);
@@ -18,11 +19,14 @@ type Video = {
   url: string;
   id: string;
   publishedAt?: string;
-  description?: { zh: string; en: string };
+  choreographer?: string;
+  song?: { title: string; artist?: string };
+  description?: { zh: string; en?: string };
   cover?: string;
   width?: number;
   height?: number;
 };
+const credits: Record<string, Pick<Video, 'choreographer' | 'song' | 'description'>> = videoCredits;
 const library: LibrarySource[] = config.library;
 const catalog: Record<string, Entry[]> = snapshot.catalog;
 function profileUrl(value: string, domain: string) {
@@ -40,6 +44,7 @@ const profiles = [
 ].filter((profile) => profile.url);
 const videos = (social.videos as Video[])
   .filter((video) => profileUrl(video.url, 'douyin.com') && /^\d{15,22}$/.test(video.id))
+  .map((video) => ({ ...video, ...credits[video.id] }))
   .sort((a, b) => (Date.parse(b.publishedAt ?? '') || 0) - (Date.parse(a.publishedAt ?? '') || 0));
 const categories = [
   ['learning', t('深度学习', 'Deep learning')], ['universe', t('物理与宇宙', 'Physics and the universe')],
@@ -88,30 +93,41 @@ const categories = [
     ))}
 
     <section class="interest-section" id="my-videos" aria-labelledby="my-videos-heading">
-      <h2 id="my-videos-heading">{t('我的视频与主页', 'My videos and profiles')}</h2>
+      <header class="video-section-heading">
+        <h2 id="my-videos-heading">{t('我的视频与主页', 'My videos and profiles')}</h2>
+        <a href="https://github.com/shanweiqiao/information-board/edit/main/site/src/data/hobby-video-credits.json"
+          target="_blank" rel="noopener noreferrer">{t('编辑编舞与说明', 'Edit credits and notes')}</a>
+      </header>
       {profiles.length > 0 && <div class="interest-nav">
         {profiles.map(({ label, url }) => <a href={url} target="_blank" rel="noopener noreferrer">{label}</a>)}
       </div>}
       {videos.length > 0 && <div class="video-grid">
-        {videos.map((video) => (
-          <article class="interest-card">
-            <h3>{video.title}</h3>
+        {videos.map((video) => {
+          const credit = video.choreographer?.trim();
+          const song = video.song?.title?.trim();
+          const choreographer = credit ? t(`${credit} 编舞`, `Choreography by ${credit}`) : t('编舞待补', 'Choreographer to be added');
+          const track = song ? t(`《${song}》`, song) : t('曲名待确认', 'Track to be confirmed');
+          const title = video.choreographer !== undefined || video.song ? `${choreographer} · ${track}` : video.title;
+          const note = english ? video.description?.en || video.description?.zh : video.description?.zh;
+          return <article class="interest-card" id={`video-${video.id}`}>
+            <h3>{title}</h3>
             {video.publishedAt && <time datetime={video.publishedAt}>{video.publishedAt.slice(0, 10)}</time>}
-            {video.description && <p>{t(video.description.zh, video.description.en)}</p>}
+            {video.song?.artist && <span class="video-song-artist">{video.song.artist}</span>}
+            {note && <p>{note}</p>}
             <div class="video-preview" style={video.width && video.height ? `--video-aspect-ratio: ${video.width} / ${video.height}` : undefined}>
               <button type="button" class="video-cover" data-video-play
-                aria-label={t(`播放「${video.title}」`, `Play “${video.title}”`)}>
+                aria-label={t(`播放「${title}」`, `Play “${title}”`)}>
                 {video.cover && <img src={siteLink(`/images/douyin-covers/${video.cover}`)} alt="" loading="lazy" decoding="async" />}
                 <span class="video-play-icon"><Play size={24} fill="currentColor" aria-hidden="true" /></span>
               </button>
               <template data-video-player>
-                <iframe title={video.title} src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=1`}
+                <iframe title={title} src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=1`}
                   allow="autoplay; encrypted-media; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
               </template>
             </div>
             <a href={video.url} target="_blank" rel="noopener noreferrer">{t('在抖音打开', 'Open in Douyin')}</a>
-          </article>
-        ))}
+          </article>;
+        })}
       </div>}
       {!profiles.length && !videos.length && <p class="interest-empty">{t('尚未添加公开主页或精选视频。', 'No public profiles or selected videos have been added yet.')}</p>}
     </section>
@@ -151,8 +167,10 @@ const categories = [
   .interest-card ul { list-style: none; padding: 0; margin: .55rem 0 0; font-size: .8rem; }
   .interest-card li { border-top: 1px solid var(--paper-line); padding: .3rem 0; }
   .interest-card time, .interest-pick { margin-inline-end: .38rem; color: var(--paper-ink-soft); }
+  .video-section-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1rem; }
+  .video-section-heading a { color: var(--paper-accent); font-size: .81rem; }
   .video-grid { align-items: start; }
-  .video-grid time { font-size: .8rem; }
+  .video-grid time, .video-song-artist { font-size: .8rem; color: var(--paper-ink-soft); }
   .video-preview {
     width: 100%;
     max-width: 24rem;

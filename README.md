@@ -18,6 +18,10 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 备忘录和天气地点保存在当前浏览器，并在各页面共用。通过「复制地点链接」可以把已选城市带到另一台设备，打开链接后确认导入。设备定位保留在设备本地。右侧显示设备时间和所选地点的当地时间与天气。天气默认展示沈阳和杭州，地点可通过城市搜索或主动定位修改。 [Open-Meteo](https://open-meteo.com/)
 
+## 爱好页视频
+
+「我的视频与主页」中的「编辑编舞与说明」会打开 GitHub 的作品资料文件。用有仓库写入权限的账号修改对应视频的 `choreographer`、`song.title` 或 `description.zh`，提交到 `main` 后网站自动更新。英文说明用 `description.en`，留空时显示中文原文。 [作品资料](site/src/data/hobby-video-credits.json)
+
 ## 阅读与订阅
 
 [来源目录](data/reader-sources.json)包含博客、课程、arXiv 和公众号的订阅来源。小红书可登记已核验的公开原帖，填写 `url`、`title`、`publishedAt`，并可补充 `excerpt`。文章从首次收录起保留七天，重复发现时保留首次收录时间。
