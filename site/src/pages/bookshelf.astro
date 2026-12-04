@@ -28,7 +28,6 @@ type Video = {
 };
 const credits: Record<string, Pick<Video, 'choreographer' | 'song' | 'description'>> = videoCredits;
 const creditsPath = 'site/src/data/hobby-video-credits.json';
-const githubEdit = `https://github.com/shanweiqiao/information-board/edit/main/${creditsPath}`;
 const creditsRaw = `https://raw.githubusercontent.com/shanweiqiao/information-board/main/${creditsPath}`;
 const library: LibrarySource[] = config.library;
 const catalog: Record<string, Entry[]> = snapshot.catalog;
@@ -111,10 +110,10 @@ const categories = [
           const title = video.choreographer !== undefined || video.song ? `${choreographer} · ${track}` : video.title;
           const note = english ? video.description?.en || video.description?.zh : video.description?.zh;
           return <article class="interest-card" id={`video-${video.id}`}>
-            <h3>{title}</h3>
+            <h3 data-video-title>{title}</h3>
             {video.publishedAt && <time datetime={video.publishedAt}>{video.publishedAt.slice(0, 10)}</time>}
-            {video.song?.artist && <span class="video-song-artist">{video.song.artist}</span>}
-            {note && <p>{note}</p>}
+            <span class="video-song-artist" data-video-artist hidden={!video.song?.artist}>{video.song?.artist}</span>
+            <p data-video-note hidden={!note}>{note}</p>
             <div class="video-preview" style={video.width && video.height ? `--video-aspect-ratio: ${video.width} / ${video.height}` : undefined}>
               <button type="button" class="video-cover" data-video-play
                 aria-label={t(`播放「${title}」`, `Play “${title}”`)}>
@@ -138,19 +137,21 @@ const categories = [
           <h3 id="video-editor-heading">{t('编辑标题与说明', 'Edit title and notes')}</h3>
           <button type="submit">{t('关闭', 'Close')}</button>
         </form>
-        <form data-credit-form class="video-credit-fields">
+        <form method="dialog" data-credit-form class="video-credit-fields">
           <label>{t('编舞者', 'Choreographer')}<input name="choreographer" maxlength="100" /></label>
           <label>{t('歌曲', 'Song')}<input name="song" maxlength="160" /></label>
           <label>{t('歌手', 'Artist')}<input name="artist" maxlength="160" /></label>
           <label>{t('中文说明', 'Chinese notes')}<textarea name="zh" rows="2" maxlength="600"></textarea></label>
           <label>{t('英文说明', 'English notes')}<textarea name="en" rows="2" maxlength="600"></textarea></label>
           <p class="video-credit-preview" data-credit-preview aria-live="polite"></p>
+          <label>{t('GitHub 发布授权', 'GitHub publishing token')}<input type="password" data-credit-token spellcheck="false"
+            autocomplete="off" autocapitalize="none" maxlength="256" placeholder="github_pat_…" required /></label>
+          <p class="video-credit-status">{t('使用仅限 information-board 仓库的细粒度令牌，授予 Contents 读写。每次保存后会清除输入。', 'Use a fine-grained token restricted to information-board with Contents read and write access. The field is cleared after each save.')}
+            <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">{t('创建令牌', 'Create token')}</a></p>
           <div class="video-editor-actions">
-            <button type="submit" disabled>{t('复制待发布内容', 'Copy changes for publishing')}</button>
-            <a href={githubEdit} target="_blank" rel="noopener noreferrer" data-credit-publish hidden>{t('去 GitHub 确认发布', 'Confirm publication on GitHub')}</a>
+            <button type="submit" disabled>{t('保存并同步', 'Save and sync')}</button>
           </div>
           <p data-credit-status role="status" class="video-credit-status"></p>
-          <textarea data-credit-copy aria-label={t('待发布内容', 'Content to publish')} rows="4" readonly hidden></textarea>
         </form>
       </dialog>
     </section>
@@ -158,8 +159,7 @@ const categories = [
 </BaseLayout>
 
 <script>
-  type Credit = { choreographer?: string; song?: { title: string; artist?: string }; description?: { zh: string; en?: string } };
-  type Credits = Record<string, Credit>;
+  import { saveVideoCredit, type Credit, type Credits } from '../utils/video-credit-store';
 
   function editVideo(button: HTMLElement) {
     const editor = button.closest('section')?.querySelector<HTMLDialogElement>('[data-video-editor]');
@@ -168,81 +168,127 @@ const categories = [
     const form = editor.querySelector<HTMLFormElement>('[data-credit-form]')!;
     const preview = form.querySelector<HTMLElement>('[data-credit-preview]')!;
     const status = form.querySelector<HTMLElement>('[data-credit-status]')!;
-    const publish = form.querySelector<HTMLAnchorElement>('[data-credit-publish]')!;
-    const copy = form.querySelector<HTMLTextAreaElement>('[data-credit-copy]')!;
+    const credential = form.querySelector<HTMLInputElement>('[data-credit-token]')!;
     const submit = form.querySelector<HTMLButtonElement>('[type="submit"]')!;
+    const close = editor.querySelector<HTMLButtonElement>('.video-editor-header button')!;
+    const fields = form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input, textarea');
     const t = (zh: string, en: string) => editor.dataset.english === 'true' ? en : zh;
     const original: Credits = JSON.parse(editor.dataset.original!);
-    const credit = original[id];
     const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLTextAreaElement;
     const value = (name: string) => field(name).value.trim();
     const request = new AbortController();
-    let current: Credits;
+    let before: Credit | undefined = original[id];
+    let saving = false;
 
     function refreshPreview() {
-      publish.hidden = true;
-      copy.hidden = true;
-      copy.value = '';
       const author = value('choreographer');
       const song = value('song');
       const choreography = author ? t(`${author} 编舞`, `Choreography by ${author}`) : t('编舞待补', 'Choreographer to be added');
       const track = song ? t(`《${song}》`, song) : t('曲名待确认', 'Track to be confirmed');
       preview.textContent = `${choreography} · ${track}`;
-      if (current) status.textContent = '';
     }
 
-    field('choreographer').value = credit?.choreographer ?? '';
-    field('song').value = credit?.song?.title ?? '';
-    field('artist').value = credit?.song?.artist ?? '';
-    field('zh').value = credit?.description?.zh ?? '';
-    field('en').value = credit?.description?.en ?? '';
+    function populate(credit?: Credit) {
+      field('choreographer').value = credit?.choreographer ?? '';
+      field('song').value = credit?.song?.title ?? '';
+      field('artist').value = credit?.song?.artist ?? '';
+      field('zh').value = credit?.description?.zh ?? '';
+      field('en').value = credit?.description?.en ?? '';
+      refreshPreview();
+    }
+
+    populate(before);
+    credential.value = '';
     submit.disabled = true;
-    refreshPreview();
+    fields.forEach((input) => { input.disabled = true; });
     status.textContent = t('正在核对 GitHub 上的最新版本…', 'Checking the latest version on GitHub…');
     editor.showModal();
-    editor.addEventListener('close', () => { request.abort(); form.oninput = null; form.onsubmit = null; }, { once: true });
+    const stopClose = (event: Event) => { if (saving) event.preventDefault(); };
+    editor.addEventListener('cancel', stopClose);
+    editor.addEventListener('close', () => {
+      request.abort();
+      credential.value = '';
+      form.oninput = null;
+      form.onsubmit = null;
+      editor.removeEventListener('cancel', stopClose);
+    }, { once: true });
     form.oninput = refreshPreview;
 
-    fetch(editor.dataset.remote!, { cache: 'no-store', signal: AbortSignal.any([request.signal, AbortSignal.timeout(8000)]) })
+    const latestUrl = new URL(editor.dataset.remote!);
+    latestUrl.searchParams.set('updated', String(Date.now()));
+    fetch(latestUrl, { cache: 'no-store', signal: AbortSignal.any([request.signal, AbortSignal.timeout(8000)]) })
       .then((response) => {
         if (!response.ok) throw new Error('Unable to read the source');
         return response.json() as Promise<Credits>;
       }).then((latest) => {
         if (request.signal.aborted) return;
-        if (JSON.stringify(latest[id]) !== JSON.stringify(credit)) {
-          status.textContent = t('这条视频在 GitHub 上已有更新。请刷新页面后重新编辑。', 'This video has changed on GitHub. Refresh the page before editing.');
-          return;
-        }
-        current = latest;
+        if (JSON.stringify(latest[id]) !== JSON.stringify(before)) populate(latest[id]);
+        before = latest[id];
         submit.disabled = false;
         status.textContent = '';
       }).catch(() => {
         if (!request.signal.aborted) status.textContent = t('暂时无法读取 GitHub，请关闭后重试。', 'GitHub is temporarily unavailable. Reopen the editor to retry.');
+      }).finally(() => {
+        if (!request.signal.aborted) fields.forEach((input) => { input.disabled = false; });
       });
 
     form.onsubmit = async (event) => {
       event.preventDefault();
-      if (!current) return;
+      if (submit.disabled) return;
+      const token = credential.value.trim();
+      credential.value = '';
+      if (!/^github_pat_[A-Za-z0-9_]+$/.test(token)) {
+        status.textContent = t('请使用 GitHub 细粒度令牌。', 'Enter a fine-grained GitHub token.');
+        credential.focus();
+        return;
+      }
       const song = value('song');
       const artist = value('artist');
       const english = value('en');
       const updated: Credit = {
-        ...current[id], choreographer: value('choreographer'),
-        song: song ? { title: song, artist: artist || undefined } : undefined,
+        ...before, choreographer: value('choreographer'),
+        song: song || artist ? { title: song, artist: artist || undefined } : undefined,
         description: { zh: value('zh'), en: english || undefined },
       };
-      copy.value = `${JSON.stringify({ ...current, [id]: updated }, null, 2)}\n`;
+      const title = preview.textContent ?? '';
+      saving = true;
+      submit.disabled = close.disabled = true;
+      fields.forEach((input) => { input.disabled = true; });
+      status.textContent = t('正在保存到 GitHub…', 'Saving to GitHub…');
       try {
-        await navigator.clipboard.writeText(copy.value);
-        if (!request.signal.aborted) status.textContent = t('已复制。点击 GitHub 链接，用复制的内容替换文件，再提交到 main。', 'Copied. Open GitHub, replace the file with the copied content, and commit to main.');
+        const result = await saveVideoCredit(id, before, updated, token);
+        if (result === 'permission') {
+          status.textContent = t('GitHub 拒绝了这次授权。请检查令牌有效期和仓库的 Contents 读写权限。', 'GitHub denied access. Check the token expiry and Contents read and write permission.');
+          return;
+        }
+        if (result === 'conflict') {
+          status.textContent = t('GitHub 上有更新，请重新打开编辑器核对后再保存。', 'The file changed on GitHub. Reopen the editor before saving.');
+          return;
+        }
+        if (result === 'error') throw new Error('GitHub save failed');
+
+        before = updated;
+        const card = button.closest('article')!;
+        card.querySelector('[data-video-title]')!.textContent = title;
+        const artistLabel = card.querySelector<HTMLElement>('[data-video-artist]')!;
+        artistLabel.textContent = updated.song?.artist ?? '';
+        artistLabel.hidden = !updated.song?.artist;
+        const notes = card.querySelector<HTMLElement>('[data-video-note]')!;
+        notes.textContent = t(updated.description?.zh ?? '', updated.description?.en || updated.description?.zh || '');
+        notes.hidden = !notes.textContent;
+        card.querySelector('[data-video-play]')?.setAttribute('aria-label', t(`播放「${title}」`, `Play “${title}”`));
+        const frame = card.querySelector('iframe') ?? card.querySelector<HTMLTemplateElement>('template[data-video-player]')?.content.querySelector('iframe');
+        if (frame) frame.title = title;
+        editor.dataset.original = JSON.stringify({ ...original, [id]: updated });
+        status.textContent = result === 'saved'
+          ? t('已提交。网站部署后会同步到其他设备。', 'Committed. Other devices will update after the site deploys.')
+          : t('GitHub 已有这项修改。', 'GitHub already has this version.');
       } catch {
-        if (request.signal.aborted) return;
-        copy.hidden = false;
-        copy.focus();
-        copy.select();
-        status.textContent = t('浏览器未自动复制。请长按复制下方内容，再到 GitHub 提交。', 'Copy the selected text, then use GitHub to commit.');
+        status.textContent = t('未能确认保存结果，请重新打开编辑器检查。', 'Could not confirm the save. Reopen the editor to check.');
+      } finally {
+        close.disabled = submit.disabled = saving = false;
+        fields.forEach((input) => { input.disabled = false; });
       }
-      if (!request.signal.aborted) publish.hidden = false;
     };
   }
 

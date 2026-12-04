@@ -98,31 +98,25 @@ function affiliations(values) {
     ?.trim().replace(/[,;]+$/, '')).filter((value) => value && !value.includes('@') && /\p{L}/u.test(value)))];
 }
 
-function showAuthorship(list, authors) {
+function showAuthorship(metadata, authors) {
   const named = (author) => author ? [author] : [];
   const rows = [
     [t('第一作者', 'First author'), named(authors[0])],
     [t('通讯作者', 'Corresponding author'), authors.filter((author) => author.corresponding)],
     [t('末位作者', 'Last-listed author'), named(authors.at(-1))],
   ];
-  list.replaceChildren(...rows.map(([role, credits]) => {
-    const row = document.createElement('div');
-    const label = document.createElement('dt');
-    label.textContent = role;
-    const value = document.createElement('dd');
-    if (!credits.length) value.textContent = t('未核实', 'Unverified');
-    for (const { name, institutions } of credits) {
-      const author = document.createElement('span');
-      const affiliation = document.createElement('small');
-      author.textContent = name;
-      affiliation.textContent = institutions.length ? institutions.join(t('；', '; '))
-        : t('机构未核实', 'Affiliation unverified');
-      author.append(affiliation);
-      value.append(author);
-    }
-    row.append(label, value);
-    return row;
-  }));
+  metadata.querySelectorAll('.paper-author-credit').forEach((credit) => credit.remove());
+  for (const [role, credits] of rows) {
+    const credit = document.createElement('span');
+    credit.className = 'paper-author-credit';
+    const names = credits.map(({ name, institutions }) => institutions.length
+      ? t(`${name}（${institutions.join('、')}）`, `${name} (${institutions.join('; ')})`) : name);
+    const value = document.createElement('span');
+    value.textContent = names.join(t('、', ', ')) || t('未核实', 'Unverified');
+    credit.title = `${role} ${value.textContent}`;
+    credit.append(`${role} `, value);
+    metadata.append(credit);
+  }
 }
 
 async function arxivAuthorship(paper) {
@@ -161,7 +155,7 @@ function createPaperElement(paper, labels, template) {
   row.dataset.update = '';
   row.dataset.topics = [...paper.topics].join(' ');
   const metadata = document.createElement('div');
-  metadata.className = 'update-meta';
+  metadata.className = 'update-meta paper-meta';
   const publication = document.createElement('span');
   publication.className = 'publication-time';
   const time = document.createElement('time');
@@ -187,20 +181,18 @@ function createPaperElement(paper, labels, template) {
   details.dataset.articleUrl = paper.url;
   details.dataset.articleTitle = paper.title;
   applyAbstract(details, paper.abstract);
-  const authorship = document.createElement('dl');
-  authorship.className = 'paper-authorship';
-  showAuthorship(authorship, paper.authors);
+  showAuthorship(metadata, paper.authors);
   function checkAuthors() {
     if (!details.open) return;
     details.removeEventListener('toggle', checkAuthors);
     arxivAuthorship(paper).then((authors) => {
-      if (authors.length) showAuthorship(authorship, authors);
+      if (authors.length) showAuthorship(metadata, authors);
     }).catch(() => {});
   }
   details.addEventListener('toggle', checkAuthors);
   row.append(metadata, title, articleChatButton(paper.url, paper.title), favoriteButton({
     url: paper.url, title: paper.title, source: 'arXiv', date: time.dateTime, summary: paper.abstract,
-  }), authorship, details, tags);
+  }), details, tags);
   return row;
 }
 

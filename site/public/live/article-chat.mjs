@@ -37,15 +37,25 @@ export function initArticleChat(root) {
     status.textContent = '';
     dialog.showModal();
   });
-  dialog.querySelector('[data-chat-copy]').addEventListener('click', async () => {
+  async function copyPrompt() {
     try {
       await navigator.clipboard.writeText(prompt.value);
-      status.textContent = t('已复制，可打开官方页面粘贴。', 'Copied. Open the official site to paste.');
+      if (dialog.open) status.textContent = t('已复制，可在官方页面粘贴。', 'Copied. Paste it on the official site.');
     } catch {
+      if (!dialog.open) return;
       prompt.focus();
       prompt.select();
       status.textContent = t('已选中指令，可长按或用键盘复制。', 'Prompt selected. Touch and hold or use your keyboard to copy.');
     }
+  }
+  dialog.querySelector('[data-chat-copy]').addEventListener('click', copyPrompt);
+  dialog.querySelectorAll('[data-chat-open]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      void copyPrompt();
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || matchMedia('(pointer: coarse)').matches) return;
+      event.preventDefault();
+      window.open(link.href, '_blank', 'popup,width=720,height=800,noopener,noreferrer');
+    });
   });
   dialog.addEventListener('close', () => { prompt.value = ''; });
 }

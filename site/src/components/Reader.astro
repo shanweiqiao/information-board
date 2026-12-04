@@ -70,6 +70,11 @@ function paperAuthors(item: Paper): [string, Author[]][] {
     [t('末位作者', 'Last-listed author'), authorship ? [authorship.last] : fallback(authorNames.at(-1))],
   ];
 }
+
+function authorCredit({ name, institutions }: Author) {
+  if (!institutions.length) return name;
+  return t(`${name}（${institutions.join('、')}）`, `${name} (${institutions.join('; ')})`);
+}
 function paperReading(item: Paper, abstract: ReturnType<typeof paperAbstract>): Reading {
   const reading = item.reading ?? {
     kind: '论文摘要摘编', points: [], images: [],
@@ -316,23 +321,19 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
         const abstract = paperAbstract(item);
         const reading = paperReading(item, abstract);
         return <li data-update data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} data-published={item.publishedAt} hidden={index >= 20}>
-          <div class="update-meta">
+          <div class="update-meta paper-meta">
             <span class="publication-time">{t('公告日期', 'Announcement date')} <time datetime={calendarDay(item.publishedAt, source.zone)}>{publicationDate(item.publishedAt, source.zone)}</time></span>
-            <span>arXiv · {source.subject}</span>
+            {item.authorship?.source.includes('/html/') ? <a class="paper-source" href={item.authorship.source}
+              title={t('核对原文署名', 'Check the original byline')}>arXiv · {source.subject}</a> : <span>arXiv · {source.subject}</span>}
+            {paperAuthors(item).map(([role, authors]) => {
+              const credit = authors.length ? authors.map(authorCredit).join(t('、', ', ')) : t('未核实', 'Unverified');
+              return <span class="paper-author-credit" title={`${role} ${credit}`}>{role} <span>{credit}</span></span>;
+            })}
           </div>
           <a class="update-title" href={item.url}>{item.title}</a>
           <button class="article-chat" type="button" data-article-chat data-chat-url={item.url} data-chat-title={item.title}>{t('聊这篇', 'Discuss')}</button>
           <FavoriteButton url={item.url} title={item.title} source="arXiv" date={calendarDay(item.publishedAt, source.zone)}
             summary={reading.points.join(' ')} />
-          <dl class="paper-authorship">
-            {paperAuthors(item).map(([role, authors]) => <div>
-              <dt>{role}</dt>
-              <dd>{authors.length ? authors.map((author) => <span>{author.name}<small>{author.institutions.length
-                ? author.institutions.join(t('；', '; ')) : t('机构未核实', 'Affiliation unverified')}</small></span>)
-                : t('未核实', 'Unverified')}</dd>
-            </div>)}
-          </dl>
-          {item.authorship?.source.includes('/html/') && <a class="original-link" href={item.authorship.source}>{t('核对原文署名', 'Check the original byline')}</a>}
           <ReadingDetails title={item.title} url={item.url} reading={reading} paragraph
             originalAbstract={!english && abstract.translation ? abstract.original : undefined} />
           <div class="update-tags" aria-label={t('主题', 'Topics')}>
@@ -364,18 +365,18 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
       <button type="submit">{t('关闭', 'Close')}</button>
     </form>
     <p class="chat-title" data-chat-heading></p>
-    <p class="muted">{t('复制下方指令，在手机或电脑的官方页面粘贴发送。对话会从原文和公开来源开始。', 'Copy the prompt below and paste it in the official site on your phone or computer. The prompt starts the conversation from the original and public sources.')}</p>
+    <p class="muted">{t('打开官方聊天窗口后，粘贴指令开始对话。手机浏览器可能会改用新标签页。', 'Paste the prompt into the official chat window to begin. Mobile browsers may open a new tab instead.')}</p>
     <textarea rows="6" data-chat-prompt aria-label={t('阅读指令', 'Reading prompt')}></textarea>
     <div class="chat-actions">
-      <button class="article-chat" type="button" data-chat-copy>{t('复制指令', 'Copy prompt')}</button>
-      <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">{t('打开 ChatGPT', 'Open ChatGPT')}</a>
-      <a href="https://chatgpt.com/codex" target="_blank" rel="noopener noreferrer">{t('打开 Codex', 'Open Codex')}</a>
+      <a class="article-chat" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-chat-open>{t('复制并打开 ChatGPT', 'Copy and open ChatGPT')}</a>
+      <a href="https://chatgpt.com/codex" target="_blank" rel="noopener noreferrer" data-chat-open>{t('复制并打开 Codex', 'Copy and open Codex')}</a>
+      <button class="article-chat" type="button" data-chat-copy>{t('只复制指令', 'Copy prompt only')}</button>
     </div>
     <p class="muted" data-chat-status role="status"></p>
   </dialog>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=15`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=16`}></script>
 
 <style>
   .reader {
@@ -514,12 +515,14 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
   .updates li:first-child { border-top: 1px solid var(--paper-line); }
   .reader :global(.update-meta), .update-tags { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .6rem; font-size: .78rem; }
   .reader :global(.update-meta) { color: var(--paper-ink-soft); }
-  .reader :global(.paper-authorship) { margin: .35rem 0; display: grid; gap: .14rem; font-size: .81rem; }
-  .reader :global(.paper-authorship > div) { display: grid; grid-template-columns: minmax(5.75em, max-content) minmax(0, 1fr); gap: .55rem; }
-  .reader :global(.paper-authorship dt) { color: var(--paper-ink-soft); }
-  .reader :global(.paper-authorship dd) { margin: 0; overflow-wrap: anywhere; }
-  .reader :global(.paper-authorship dd > span) { display: inline-block; margin-inline-end: .65rem; }
-  .reader :global(.paper-authorship small) { color: var(--paper-ink-soft); font-size: .95em; margin-inline-start: .35rem; }
+  .reader :global(.update-meta .paper-source) { color: inherit; }
+  .reader :global(.paper-author-credit) { min-width: 0; overflow-wrap: anywhere; }
+  @media (min-width: 64rem) {
+    .reader :global(.paper-meta) { flex-wrap: nowrap; }
+    .reader :global(.paper-meta > :not(.paper-author-credit)) { flex-shrink: 0; }
+    .reader :global(.paper-author-credit) { display: flex; gap: .25em; white-space: nowrap; }
+    .reader :global(.paper-author-credit > span) { overflow: hidden; text-overflow: ellipsis; }
+  }
   .reader :global(.article-chat) { color: var(--paper-accent); font-size: .8rem; padding: .22rem .52rem; margin-inline: .24rem; border: 1px solid var(--paper-line); border-radius: .35rem; background: var(--paper-control); }
   .reader :global(.article-chat:hover) { background: var(--paper-control-hover); }
   .article-chat-dialog { max-width: min(36rem, calc(100vw - 1.5rem)); }
