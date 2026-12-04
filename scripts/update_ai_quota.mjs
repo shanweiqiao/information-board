@@ -24,6 +24,7 @@ if (process.env.GITHUB_ACTIONS === 'true') {
   const force = process.env.GITHUB_EVENT_NAME === 'workflow_dispatch' ? ['--force'] : [];
   const tasks = [
     { script: './update_reader.py', options: ['--ci'], label: 'Reading sources' },
+    { script: './update_academic_events.py', options: [], label: 'Academic events', snapshots: ['data/academic-events.json'] },
     { script: './update_models.py', options: [], label: 'Free model directory', snapshots: ['data/models.json'] },
     { script: './update_ai_briefing.py', options: [], label: 'AI briefing sources', snapshots: ['data/ai-briefing.json'] },
     { script: './update_paper_index.mjs', options: [], label: 'Paper citation index', command: process.execPath, snapshots: ['data/reader-paper-index.json'] },

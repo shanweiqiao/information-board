@@ -1,0 +1,173 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FavoriteButton from '../../components/FavoriteButton.astro';
+import { isEnglish, languageText, siteLink } from '../../utils/site-language';
+import sources from '../../../../data/academic-event-sources.json';
+import snapshot from '../../../../data/academic-events.json';
+
+type AcademicEvent = {
+  source: string; title: string; url: string; startDay: string; endDay?: string;
+  startAt?: string; endAt?: string; kind: 'talk' | 'workshop' | 'conference';
+  mode?: 'online' | 'hybrid' | 'in-person'; location?: string; topic?: string;
+  register?: string; live?: string; replay?: string;
+};
+
+const english = isEnglish(Astro.url.pathname);
+const t = languageText(Astro.url.pathname);
+const title = t('学术活动', 'Academic events');
+const subtitle = t('机器学习和自然语言处理领域的讲座、线上直播、研讨会与学术会议。',
+  'Seminars, livestreams, workshops, and conferences in machine learning and natural language processing.');
+const locale = english ? 'en' : 'zh-CN';
+const sourceById = new Map(sources.map((source) => [source.id, source]));
+const dayFormatter = new Intl.DateTimeFormat(locale, { timeZone: 'UTC', dateStyle: 'medium' });
+const timeFormatter = new Intl.DateTimeFormat(locale, { timeZone: 'Asia/Shanghai', dateStyle: 'medium', timeStyle: 'short' });
+const todayFormatter = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai', dateStyle: 'short' });
+const now = new Date();
+const today = todayFormatter.format(now);
+const kinds = { talk: t('讲座', 'Talk'), workshop: t('研讨会', 'Workshop'), conference: t('会议', 'Conference') };
+const modes = { online: t('线上', 'Online'), hybrid: t('线上及现场', 'Hybrid'), 'in-person': t('现场', 'In person') };
+const checkById = new Map(Object.entries(snapshot.checks));
+const items = (snapshot.events as AcademicEvent[]).filter(({ source }) => sourceById.has(source));
+const start = (item: AcademicEvent) => item.startAt ?? `${item.startDay}T12:00:00.000Z`;
+const endDay = (item: AcademicEvent) => item.endAt ? todayFormatter.format(new Date(item.endAt)) : item.endDay ?? item.startDay;
+const open = (item: AcademicEvent) => item.endAt ? Date.parse(item.endAt) >= now.getTime() : endDay(item) >= today;
+const upcoming = items.filter(open).sort((a, b) => start(a).localeCompare(start(b)));
+const recent = items.filter((item) => !open(item)).sort((a, b) => start(b).localeCompare(start(a)));
+const groups = [
+  { id: 'upcoming', title: t('即将举行', 'Upcoming'), events: upcoming },
+  { id: 'recent', title: t('近期活动', 'Recent events'), events: recent },
+];
+function dateLabel(item: AcademicEvent) {
+  if (item.startAt) {
+    const label = item.endAt ? timeFormatter.formatRange(new Date(item.startAt), new Date(item.endAt)) : timeFormatter.format(new Date(item.startAt));
+    return `${label} ${t('北京时间', 'Beijing time')}`;
+  }
+  const first = new Date(`${item.startDay}T12:00:00Z`);
+  return item.endDay && item.endDay !== item.startDay
+    ? dayFormatter.formatRange(first, new Date(`${item.endDay}T12:00:00Z`)) : dayFormatter.format(first);
+}
+---
+
+<BaseLayout title={title} description={subtitle}>
+  <main class="academic-events" data-academic-events>
+    <header class="archive-header-shared">
+      <div class="archive-header-main"><h1 class="archive-title">{title}</h1></div>
+      <div class="archive-copy">
+        <p class="archive-subtitle">{subtitle}</p>
+        <p class="archive-note"><a href={siteLink('/projects/', english)}>{t('返回项目', 'Back to projects')}</a> · <a href="#academic-sources">{t('活动来源', 'Sources')}</a></p>
+      </div>
+    </header>
+
+    <div class="event-filters" data-event-filters hidden>
+      <label>{t('组织', 'Organization')}
+        <select data-event-source>
+          <option value="">{t('全部组织', 'All organizations')}</option>
+          {sources.filter((source) => items.some((item) => item.source === source.id)).map((source) => <option value={source.id}>{source.name}</option>)}
+        </select>
+      </label>
+      <label>{t('类型', 'Type')}
+        <select data-event-filter>
+          <option value="">{t('全部活动', 'All events')}</option>
+          <option value="online">{t('可在线看', 'Online or hybrid')}</option>
+          <option value="replay">{t('有回放', 'With recordings')}</option>
+          {Object.entries(kinds).map(([id, label]) => <option value={id}>{label}</option>)}
+        </select>
+      </label>
+    </div>
+    <p class="event-empty" data-event-empty role="status" hidden={items.length > 0}>{t('暂无符合条件的活动。', 'No events match this selection.')}</p>
+
+    {groups.map((group) => <section class="event-group" data-event-group aria-labelledby={`academic-${group.id}`} hidden={!group.events.length}>
+      <h2 id={`academic-${group.id}`}>{group.title}</h2>
+      <ol class="event-list">
+        {group.events.map((item) => {
+          const source = sourceById.get(item.source)!;
+          const flags = [item.kind, (item.mode === 'online' || item.mode === 'hybrid' || item.live) && 'online', item.replay && 'replay'].filter(Boolean).join(' ');
+          return <li data-academic-event data-source={item.source} data-flags={flags}>
+            <div class="event-meta">
+              <time datetime={item.startAt ?? item.startDay}>{dateLabel(item)}</time>
+              <span>{source.name}</span>
+              <span>{kinds[item.kind]}</span>
+              {item.mode && <span>{modes[item.mode]}</span>}
+              {item.location && item.location.toLowerCase() !== 'online' && <span>{item.location}</span>}
+            </div>
+            <div class="event-heading">
+              <h3><a href={item.url} target="_blank" rel="noopener noreferrer">{item.title}</a></h3>
+              <FavoriteButton url={item.url} title={item.title} source={source.name} date={item.startDay} />
+            </div>
+            {item.topic && <p class="event-topic">{item.topic}</p>}
+            {(item.replay || (group.id === 'upcoming' && (item.register || item.live))) && <div class="event-links">
+              {group.id === 'upcoming' && item.live && <a href={item.live} target="_blank" rel="noopener noreferrer">{t('观看直播', 'Watch live')}</a>}
+              {group.id === 'upcoming' && item.register && item.register !== item.live && <a href={item.register} target="_blank" rel="noopener noreferrer">{t('报名 / 预约', 'Register')}</a>}
+              {item.replay && <a href={item.replay} target="_blank" rel="noopener noreferrer">{t('观看回放', 'Watch recording')}</a>}
+            </div>}
+          </li>;
+        })}
+      </ol>
+    </section>)}
+
+    <details class="event-sources" id="academic-sources">
+      <summary>{t('活动来源与更新时间', 'Sources and last checks')}</summary>
+      <p>{t('自动来源在当地日期变化后更新。带具体时刻的活动换算为北京时间，只公布日期的活动沿用主办方日期。', 'Automatic sources refresh on each new local day. Times are shown in Beijing time. Date-only listings keep the organizer’s dates.')}</p>
+      <ul>
+        {sources.map((source) => {
+          const check = checkById.get(source.id);
+          return <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a>
+            {check ? <time datetime={check.checkedAt}>{timeFormatter.format(new Date(check.checkedAt))}</time> : source.adapter === 'verified'
+              ? <span>{t('已核验活动', 'Verified listings')}</span> : <span>{t('主办方活动页', 'Organizer’s event page')}</span>}</li>;
+        })}
+      </ul>
+    </details>
+  </main>
+</BaseLayout>
+
+<script>
+  function initAcademicFilters() {
+    const root = document.querySelector('[data-academic-events]');
+    const filters = root?.querySelector<HTMLElement>('[data-event-filters]');
+    if (!filters || !filters.hidden) return;
+    const source = filters.querySelector<HTMLSelectElement>('[data-event-source]')!;
+    const type = filters.querySelector<HTMLSelectElement>('[data-event-filter]')!;
+    const groups = root!.querySelectorAll<HTMLElement>('[data-event-group]');
+    const empty = root!.querySelector<HTMLElement>('[data-event-empty]')!;
+    filters.hidden = false;
+    filters.addEventListener('change', () => {
+      let anyVisible = false;
+      groups.forEach((group) => {
+        const rows = [...group.querySelectorAll<HTMLElement>('[data-academic-event]')];
+        for (const row of rows) {
+          row.hidden = (!!source.value && row.dataset.source !== source.value)
+            || (!!type.value && !row.dataset.flags!.split(' ').includes(type.value));
+        }
+        group.hidden = !rows.some((row) => !row.hidden);
+        anyVisible ||= !group.hidden;
+      });
+      empty.hidden = anyVisible;
+    });
+  }
+  initAcademicFilters();
+  document.addEventListener('astro:page-load', initAcademicFilters);
+</script>
+
+<style>
+  .academic-events { width: min(100%, var(--layout-shell-width)); margin-inline: auto; padding: var(--layout-page-top) var(--layout-page-gutter) var(--layout-page-bottom); color: var(--paper-ink); }
+  .academic-events a { color: var(--paper-accent); text-underline-offset: .22em; overflow-wrap: anywhere; }
+  .event-filters:not([hidden]), .event-meta, .event-links { display: flex; flex-wrap: wrap; gap: .35rem .9rem; align-items: baseline; }
+  .event-filters { margin-block: 1.2rem; }
+  .event-filters label { display: inline-flex; gap: .4rem; align-items: baseline; font-size: .85rem; }
+  .event-filters select { max-width: 100%; color: var(--paper-ink); background: var(--paper-control); border: 1px solid var(--paper-line); border-radius: .3rem; padding: .32rem .45rem; }
+  .event-group h2 { font: 650 1.3rem var(--font-page-heading); margin-block: 1.45rem .65rem; }
+  .event-list { padding: 0; margin: 0; list-style: none; border-block-start: 1px solid var(--paper-line); }
+  .event-list li { padding-block: .55rem .65rem; border-block-end: 1px solid var(--paper-line); }
+  .event-meta, .event-links, .event-sources, .event-empty { color: var(--paper-ink-soft); font-size: .82rem; }
+  .event-meta { column-gap: .65rem; row-gap: .15rem; }
+  .event-meta time { color: var(--paper-ink); font-variant-numeric: tabular-nums; }
+  .event-heading { display: flex; gap: .45rem; align-items: baseline; margin-block: .2rem; }
+  .event-heading h3 { font: 650 1rem/1.45 var(--font-page-heading); min-width: 0; margin: 0; }
+  .event-heading a { color: var(--paper-ink); }
+  .event-topic { margin: .2rem 0 .3rem; color: var(--paper-ink-soft); font-size: .86rem; }
+  .event-sources { margin-block-start: 1.4rem; scroll-margin-top: 5rem; }
+  .event-sources summary { cursor: pointer; color: var(--paper-accent); }
+  .event-sources ul { padding-inline-start: 1.1rem; }
+  .event-sources li { margin-block: .2rem; }
+  .event-sources time, .event-sources li span { margin-inline-start: .65rem; }
+</style>

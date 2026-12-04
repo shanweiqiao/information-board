@@ -1,0 +1,65 @@
+[
+  {
+    "id": "mlnlp",
+    "name": "MLNLP 社区",
+    "adapter": "mlnlp",
+    "url": "https://mlnlpworld.com/activity_category.html",
+    "zone": "Asia/Shanghai",
+    "conferences": [
+      { "url": "https://mlnlp.org/mlnlp2026/", "mode": "online", "register": "https://event.baai.ac.cn/event/1114" }
+    ]
+  },
+  {
+    "id": "ellis",
+    "name": "ELLIS",
+    "adapter": "ellis",
+    "url": "https://ellis.eu/events",
+    "zone": "Europe/Paris"
+  },
+  {
+    "id": "stanford-hai",
+    "name": "Stanford HAI",
+    "adapter": "stanford",
+    "url": "https://hai.stanford.edu/events",
+    "zone": "America/Los_Angeles"
+  },
+  {
+    "id": "acl",
+    "name": "ACL",
+    "adapter": "verified",
+    "url": "https://www.aclweb.org/portal/acl_sponsored_events",
+    "zone": "UTC",
+    "events": [
+      {
+        "title": "EACL 2027",
+        "url": "https://2027.eacl.org/",
+        "kind": "conference",
+        "startDay": "2027-03-09",
+        "endDay": "2027-03-14",
+        "location": "Athens, Greece"
+      },
+      {
+        "title": "ACL 2027",
+        "url": "https://2027.aclweb.org/",
+        "kind": "conference",
+        "startDay": "2027-08-17",
+        "endDay": "2027-08-22",
+        "location": "Kyoto, Japan"
+      }
+    ]
+  },
+  {
+    "id": "ccf-adl",
+    "name": "中国计算机学会 · ADL",
+    "adapter": "directory",
+    "url": "https://www.ccf.org.cn/Activities/Training/ADL/ADL/",
+    "zone": "Asia/Shanghai"
+  },
+  {
+    "id": "baai",
+    "name": "智源社区活动中心",
+    "adapter": "directory",
+    "url": "https://event.baai.ac.cn/",
+    "zone": "Asia/Shanghai"
+  }
+]

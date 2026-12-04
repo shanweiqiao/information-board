@@ -38,6 +38,12 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 文章条目提供公开正文、论文摘要或订阅索引的短摘。可取得的配图和相关链接随快照保存，图片在展开条目后加载。原文链接始终保留。
 
+## 学术活动
+
+在「项目 → 学术活动」查看讲座、研讨会、会议、线上报名及主办方公布的回放。MLNLP、ELLIS、Stanford HAI 的公开日程按各来源当地日期刷新，复用信息板现有 GitHub Actions。ACL 的已核验会期和其他组织的活动主页也在这一页。具体时刻换算为北京时间，只公布日期的活动使用主办方日期。
+
+[来源配置](data/academic-event-sources.json)记录活动目录与已核验的会议。要立即更新快照，在仓库根目录运行 `python scripts/update_academic_events.py --force`。
+
 ## 大模型接入
 
 [模型接口目录](data/model-providers.json)每日通过同一工作流核验官方来源，并从 OpenRouter 的公开模型接口收录零费率的免费文本模型。
