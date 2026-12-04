@@ -37,17 +37,33 @@ export function initArticleChat(root) {
     status.textContent = '';
     if (!dialog.open) dialog.show();
   });
-  async function copyPrompt() {
+  async function copyPrompt(message) {
+    const value = prompt.value;
     try {
-      await navigator.clipboard.writeText(prompt.value);
-      if (dialog.open) status.textContent = t('已复制，可在官方页面粘贴。', 'Copied. Paste it on the official site.');
+      await navigator.clipboard.writeText(value);
+      if (dialog.open && prompt.value === value) status.textContent = message;
     } catch {
-      if (!dialog.open) return;
+      if (!dialog.open || prompt.value !== value) return;
       prompt.focus();
       prompt.select();
       status.textContent = t('已选中指令，可长按或用键盘复制。', 'Prompt selected. Touch and hold or use your keyboard to copy.');
     }
   }
-  dialog.querySelector('[data-chat-copy]').addEventListener('click', copyPrompt);
+  dialog.querySelector('[data-chat-copy]').addEventListener('click', () => copyPrompt(
+    t('已复制，可在官方页面粘贴。', 'Copied. Paste it on the official site.'),
+  ));
+  dialog.querySelectorAll('[data-chat-split-link]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      const touch = matchMedia('(pointer: coarse)').matches;
+      copyPrompt(t(
+        touch ? '已复制。长按链接可选择浏览器的打开方式。' : '已复制。右键链接并选择「在拆分视图中打开链接」。',
+        touch ? 'Copied. Touch and hold the link to choose how to open it.' : 'Copied. Right-click the link and choose “Open link in split view.”',
+      ));
+    });
+    link.addEventListener('auxclick', (event) => {
+      if (event.button === 1) event.preventDefault();
+    });
+  });
   dialog.addEventListener('close', () => { prompt.value = ''; });
 }
