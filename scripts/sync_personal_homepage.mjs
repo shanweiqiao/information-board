@@ -173,8 +173,15 @@ function sync(homepage, sections, apply, dependencyRoot = source) {
       sources,
       catalog: Object.fromEntries(sources.filter(({ id }) => Object.hasOwn(catalog, id)).map(({ id }) => [id, catalog[id]])),
     });
-    for (const name of ['library-english.json', 'hobby-social.json']) {
-      writeJson(`src/data/${name}`, jsonAt(repo, `data/${name}`));
+    writeJson('src/data/library-english.json', jsonAt(repo, 'data/library-english.json'));
+    const social = jsonAt(repo, 'data/hobby-social.json');
+    writeJson('src/data/hobby-social.json', social);
+    for (const { cover } of social.videos) {
+      if (!cover) continue;
+      if (!/^[a-z0-9_-]+\.(?:webp|png|jpe?g|avif)$/i.test(cover)) {
+        throw new Error(`Invalid video cover filename: ${cover}`);
+      }
+      copy(`public/images/douyin-covers/${cover}`);
     }
   }
 
