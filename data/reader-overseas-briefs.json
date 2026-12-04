@@ -628,6 +628,15 @@
       "summaryEn": "Hacker News announces the release of Orc, a tool for composing coding agents into inspectable workflows.",
       "titleZh": "Show HN: Orc – 代码代理组成可审查的工作流",
       "summaryZh": "Hacker News 宣布推出 Orc，一款用于将代码代理组合成可审查工作流的工具。"
+    },
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+      "sourceKey": "e2a73571f1c4cc2bea40de95afb0cbbaa607068ee1ccdd1cc2b94c1869adbd40",
+      "sourceTitle": "Ash: a leading Physical AI model built for the edge",
+      "scope": "article",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hugging Face Blog announces Ash, a compact Vision-Language-Action model built by Multiverse Computing using CompactifAI technology, offering improved performance and efficiency for edge computing.",
+      "titleZh": "Ash：专为边缘计算打造的领先物理AI模型",
+      "summaryZh": "Hugging Face Blog宣布Ash，Multiverse Computing使用CompactifAI技术构建的紧凑型视觉-语言-动作模型，为边缘计算提供更优的性能和效率。"
     }
   }
 }

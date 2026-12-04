@@ -408,8 +408,8 @@
       "checkedAt": "2026-12-04T06:23:06Z"
     },
     "mistral-blog": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T23:27:04Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-04",
@@ -424,8 +424,8 @@
       "checkedAt": "2026-12-04T08:03:11Z"
     },
     "hf-blog": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T23:27:04Z"
     },
     "simon-blog": {
       "localDay": "2026-12-04",
@@ -5626,6 +5626,16 @@
     }
   ],
   "overseas": [
+    {
+      "source": "hf-blog",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "publishedAt": "2026-12-04T15:30:06Z",
+      "topics": [],
+      "excerpt": "",
+      "reading": {},
+      "firstSeenAt": "2026-12-04T23:27:04Z"
+    },
     {
       "source": "hf-blog",
       "url": "https://huggingface.co/blog/qwen4",
