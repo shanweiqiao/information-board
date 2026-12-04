@@ -601,6 +601,15 @@
       "summaryEn": "Hacker News announces CodeYam, a free software factory for the coding agent you use.",
       "titleZh": "CodeYam：免费软件工厂，为你的编程助手提供支持",
       "summaryZh": "Hacker News宣布CodeYam，为你的编程助手提供免费软件工厂"
+    },
+    "https://x.com/LawZero_/status/2128499320471044249": {
+      "sourceKey": "de6e74763bd64d57019dcbf26f729a0136827b0c5a208044448366e8fecdb32e",
+      "sourceTitle": "\"We're trying to solve one of the most complex problems in AI.” We asked Gaël, Senior Research Scientist at Law…",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Gaël, Senior Research Scientist at LawZero, stated that AI models may have 'misalignment' issues, explaining their causes.",
+      "titleZh": "LawZero 称 AI 模型存在 'misalignment' 问题",
+      "summaryZh": "LawZero 的 Gaël 称 AI 模型存在 'misalignment' 问题，並說明其原因。"
     }
   }
 }
