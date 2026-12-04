@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FavoriteButton from '../components/FavoriteButton.astro';
-import { isEnglish, languageText } from '../utils/site-language';
+import { Play } from 'lucide-astro';
+import { isEnglish, languageText, siteLink } from '../utils/site-language';
 import config from '../../../data/reader-sources.json';
 import snapshot from '../../../data/reader.json';
 import descriptions from '../../../data/library-english.json';
@@ -12,7 +13,16 @@ const t = languageText(Astro.url.pathname);
 const englishDescriptions: Record<string, string> = descriptions;
 type Entry = { url: string; title: string; date?: string };
 type LibrarySource = { id: string; name: string; url: string; category: string; description: string; links?: Entry[] };
-type Video = { title: string; url: string; id: string; publishedAt?: string; width?: number; height?: number };
+type Video = {
+  title: string;
+  url: string;
+  id: string;
+  publishedAt?: string;
+  description?: { zh: string; en: string };
+  cover?: string;
+  width?: number;
+  height?: number;
+};
 const library: LibrarySource[] = config.library;
 const catalog: Record<string, Entry[]> = snapshot.catalog;
 function profileUrl(value: string, domain: string) {
@@ -87,9 +97,18 @@ const categories = [
           <article class="interest-card">
             <h3>{video.title}</h3>
             {video.publishedAt && <time datetime={video.publishedAt}>{video.publishedAt.slice(0, 10)}</time>}
-            <iframe title={video.title} data-player-src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=0`}
-              style={video.width && video.height ? `--video-aspect-ratio: ${video.width} / ${video.height}` : undefined}
-              loading="lazy" allow="fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            {video.description && <p>{t(video.description.zh, video.description.en)}</p>}
+            <div class="video-preview" style={video.width && video.height ? `--video-aspect-ratio: ${video.width} / ${video.height}` : undefined}>
+              <button type="button" class="video-cover" data-video-play
+                aria-label={t(`播放「${video.title}」`, `Play “${video.title}”`)}>
+                {video.cover && <img src={siteLink(`/images/douyin-covers/${video.cover}`)} alt="" loading="lazy" decoding="async" />}
+                <span class="video-play-icon"><Play size={24} fill="currentColor" aria-hidden="true" /></span>
+              </button>
+              <template data-video-player>
+                <iframe title={video.title} src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=1`}
+                  allow="autoplay; encrypted-media; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              </template>
+            </div>
             <a href={video.url} target="_blank" rel="noopener noreferrer">{t('在抖音打开', 'Open in Douyin')}</a>
           </article>
         ))}
@@ -100,19 +119,14 @@ const categories = [
 </BaseLayout>
 
 <script>
-  const players = new IntersectionObserver((entries) => {
-    for (const { isIntersecting, target } of entries) {
-      if (!isIntersecting) continue;
-      const src = target.getAttribute('data-player-src');
-      if (src) target.setAttribute('src', src);
-      players.unobserve(target);
-    }
-  }, { rootMargin: '160px 0px' });
-
-  document.addEventListener('astro:page-load', () => {
-    document.querySelectorAll('iframe[data-player-src]:not([src])').forEach((frame) => players.observe(frame));
+  document.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
+    const preview = event.target.closest('[data-video-play]')?.parentElement;
+    const player = preview?.querySelector<HTMLTemplateElement>('template[data-video-player]')?.content.querySelector('iframe');
+    if (!preview || !player) return;
+    preview.replaceChildren(player);
+    player.focus({ preventScroll: true });
   });
-  document.addEventListener('astro:before-swap', () => players.disconnect());
 </script>
 
 <style>
@@ -139,12 +153,40 @@ const categories = [
   .interest-card time, .interest-pick { margin-inline-end: .38rem; color: var(--paper-ink-soft); }
   .video-grid { align-items: start; }
   .video-grid time { font-size: .8rem; }
-  .video-grid iframe {
-    display: block;
+  .video-preview {
     width: 100%;
     max-width: 24rem;
     margin-block: .5rem;
-    border: 0;
     aspect-ratio: var(--video-aspect-ratio, 9 / 16);
   }
+  .video-preview iframe, .video-cover {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: .35rem;
+  }
+  .video-cover {
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    padding: 0;
+    background: #171717;
+    color: #fff;
+    cursor: pointer;
+  }
+  .video-cover:focus-visible { outline: 2px solid var(--paper-accent); outline-offset: 3px; }
+  .video-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .video-play-icon {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border: 1px solid #fff8;
+    border-radius: 50%;
+    background: #171717b3;
+  }
+  .video-cover:hover .video-play-icon, .video-cover:focus-visible .video-play-icon { background: #171717ed; }
 </style>
