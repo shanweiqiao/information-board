@@ -529,6 +529,33 @@
       "summaryEn": "Mistral AI announces new output marking and detection features across its products, with marking enabled by default in Vibe and customizable in Studio and the API.",
       "titleZh": "如何判断文本或文件是否由AI生成？Mistral推出新输出标记和检测功能",
       "summaryZh": "Mistral AI宣布其产品新增输出标记和检测功能，Vibe默认启用标记，Studio和API可自定义标记。"
+    },
+    "https://x.com/GoogleDeepMind/status/2128176062198661539": {
+      "sourceKey": "99ce74878bf2233c1b5d1072fd9dba9b61e517738f20c7322a18cac19d4b4289",
+      "sourceTitle": "Both bring over 2,000 expressive voices to @GoogleAIStudio and the Gemini Live API. With proactive video, Gemin…",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Google DeepMind announces the addition of over 2,000 expressive voices to @GoogleAIStudio and the Gemini Live API, featuring proactive video capabilities for Gemini 4 Live, piloted with Airai to assist blind and low-vision users.",
+      "titleZh": "谷歌DeepMind向@GoogleAIStudio和Gemini Live API添加超过2000个表达性语音",
+      "summaryZh": "谷歌DeepMind宣布向@GoogleAIStudio和Gemini Live API添加超过2000个表达性语音，Gemini 4 Live具备主动视频功能，与Airai合作帮助盲人和低视力用户。"
+    },
+    "https://huggingface.co/blog/agent-evals-on-the-hub": {
+      "sourceKey": "c2ca40b6e8d18f250f578d54efd0ca32568f6f77869f2fd2d7eccc0cdc474730",
+      "sourceTitle": "Evaluating agents entirely on the Hub",
+      "scope": "article",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hugging Face Blog announces that agents can now be evaluated on realistic, long-running benchmarks entirely on the Hugging Face Hub, with code available and a focus on large-scale, private benchmarking.",
+      "titleZh": "在Hugging Face Hub上评估代理",
+      "summaryZh": "Hugging Face Blog宣布，现在代理可以完全在Hugging Face Hub上进行真实、持续的基准测试，代码已开源，重点在于大规模、私有基准测试。"
+    },
+    "https://x.com/MistralAI/status/2127405092378947755": {
+      "sourceKey": "6c0237c2a9af5d2e58c5e94726886d0bf396f4464c01a8b4beea77bdea8e3883",
+      "sourceTitle": "14 open-weight encoders. 37 benchmarks. One protocol. No model we evaluated is both faster and higher-scoring.…",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Mistral AI announces 14 open-weight encoders and 37 benchmarks, highlighting that no model evaluated is both faster and higher-scoring, with image retrieval achieving 80.2 mean R@1 and long-text retrieval 71.2 R@1.",
+      "titleZh": "Mistral AI发布14个开放权重编码器和37个基准测试",
+      "summaryZh": "Mistral AI宣布推出14个开放权重编码器和37个基准测试，指出在评估的模型中，没有同时更快且得分更高的模型，图像检索达到80.2的平均R@1，长文本检索达到71.2的R@1。"
     }
   }
 }
