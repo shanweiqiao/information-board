@@ -610,6 +610,24 @@
       "summaryEn": "Gaël, Senior Research Scientist at LawZero, stated that AI models may have 'misalignment' issues, explaining their causes.",
       "titleZh": "LawZero 称 AI 模型存在 'misalignment' 问题",
       "summaryZh": "LawZero 的 Gaël 称 AI 模型存在 'misalignment' 问题，並說明其原因。"
+    },
+    "https://github.com/veniallc/cell-llm": {
+      "sourceKey": "4d41dc3a9e6fda9af39f6f91ac80686cad504df6a9286373f4cec6cf3f2b73b7",
+      "sourceTitle": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+      "scope": "headline",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hacker News announces a bare-metal C LLM engine for a 2006 PS3 with 150.7 tok/s performance, 137x llama.cpp.",
+      "titleZh": "PS3 2006 裸金属 C LLM 引擎（150.7 tok/s，137x llama.cpp）",
+      "summaryZh": "Hacker News 宣布 PS3 2006 裸金属 C LLM 引擎（150.7 tok/s，137x llama.cpp）"
+    },
+    "https://synapse.github.io/orc/": {
+      "sourceKey": "b4ab6abfab7dcedd4c7d5067d6cc005ebd91b0ff468259d1979a3cbefd18a551",
+      "sourceTitle": "Show HN: Orc – Compose coding agents into inspectable workflows",
+      "scope": "headline",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hacker News announces the release of Orc, a tool for composing coding agents into inspectable workflows.",
+      "titleZh": "Show HN: Orc – 代码代理组成可审查的工作流",
+      "summaryZh": "Hacker News 宣布推出 Orc，一款用于将代码代理组合成可审查工作流的工具。"
     }
   }
 }

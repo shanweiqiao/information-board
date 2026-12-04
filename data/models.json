@@ -1,7 +1,7 @@
 {
   "openrouter": {
-    "localDay": "2026-12-03",
-    "checkedAt": "2026-12-04T06:23:06Z",
+    "localDay": "2026-12-04",
+    "checkedAt": "2026-12-04T08:03:11Z",
     "models": [
       {
         "id": "baidu/ernie-5.5-flash-preview:free",
@@ -50,15 +50,15 @@
     ]
   },
   "gemini": {
-    "localDay": "2026-12-03",
-    "checkedAt": "2026-12-04T06:23:06Z"
+    "localDay": "2026-12-04",
+    "checkedAt": "2026-12-04T08:03:11Z"
   },
   "groq": {
-    "localDay": "2026-12-03",
-    "checkedAt": "2026-12-04T06:23:06Z"
+    "localDay": "2026-12-04",
+    "checkedAt": "2026-12-04T08:03:11Z"
   },
   "cloudflare": {
-    "localDay": "2026-12-03",
-    "checkedAt": "2026-12-04T06:23:06Z"
+    "localDay": "2026-12-04",
+    "checkedAt": "2026-12-04T08:03:11Z"
   }
 }
