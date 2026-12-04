@@ -27,6 +27,9 @@ type Video = {
   height?: number;
 };
 const credits: Record<string, Pick<Video, 'choreographer' | 'song' | 'description'>> = videoCredits;
+const creditsPath = 'site/src/data/hobby-video-credits.json';
+const githubEdit = `https://github.com/shanweiqiao/information-board/edit/main/${creditsPath}`;
+const creditsRaw = `https://raw.githubusercontent.com/shanweiqiao/information-board/main/${creditsPath}`;
 const library: LibrarySource[] = config.library;
 const catalog: Record<string, Entry[]> = snapshot.catalog;
 function profileUrl(value: string, domain: string) {
@@ -95,8 +98,6 @@ const categories = [
     <section class="interest-section" id="my-videos" aria-labelledby="my-videos-heading">
       <header class="video-section-heading">
         <h2 id="my-videos-heading">{t('我的视频与主页', 'My videos and profiles')}</h2>
-        <a href="https://github.com/shanweiqiao/information-board/edit/main/site/src/data/hobby-video-credits.json"
-          target="_blank" rel="noopener noreferrer">{t('编辑编舞与说明', 'Edit credits and notes')}</a>
       </header>
       {profiles.length > 0 && <div class="interest-nav">
         {profiles.map(({ label, url }) => <a href={url} target="_blank" rel="noopener noreferrer">{label}</a>)}
@@ -126,17 +127,129 @@ const categories = [
               </template>
             </div>
             <a href={video.url} target="_blank" rel="noopener noreferrer">{t('在抖音打开', 'Open in Douyin')}</a>
+            <button type="button" class="video-edit" data-video-edit={video.id}>{t('编辑标题与说明', 'Edit title and notes')}</button>
           </article>;
         })}
       </div>}
       {!profiles.length && !videos.length && <p class="interest-empty">{t('尚未添加公开主页或精选视频。', 'No public profiles or selected videos have been added yet.')}</p>}
+      <dialog class="video-editor" data-video-editor data-original={JSON.stringify(credits)} data-remote={creditsRaw}
+        data-english={String(english)} aria-labelledby="video-editor-heading">
+        <form method="dialog" class="video-editor-header">
+          <h3 id="video-editor-heading">{t('编辑标题与说明', 'Edit title and notes')}</h3>
+          <button type="submit">{t('关闭', 'Close')}</button>
+        </form>
+        <form data-credit-form class="video-credit-fields">
+          <label>{t('编舞者', 'Choreographer')}<input name="choreographer" maxlength="100" /></label>
+          <label>{t('歌曲', 'Song')}<input name="song" maxlength="160" /></label>
+          <label>{t('歌手', 'Artist')}<input name="artist" maxlength="160" /></label>
+          <label>{t('中文说明', 'Chinese notes')}<textarea name="zh" rows="2" maxlength="600"></textarea></label>
+          <label>{t('英文说明', 'English notes')}<textarea name="en" rows="2" maxlength="600"></textarea></label>
+          <p class="video-credit-preview" data-credit-preview aria-live="polite"></p>
+          <div class="video-editor-actions">
+            <button type="submit" disabled>{t('复制待发布内容', 'Copy changes for publishing')}</button>
+            <a href={githubEdit} target="_blank" rel="noopener noreferrer" data-credit-publish hidden>{t('去 GitHub 确认发布', 'Confirm publication on GitHub')}</a>
+          </div>
+          <p data-credit-status role="status" class="video-credit-status"></p>
+          <textarea data-credit-copy aria-label={t('待发布内容', 'Content to publish')} rows="4" readonly hidden></textarea>
+        </form>
+      </dialog>
     </section>
   </main>
 </BaseLayout>
 
 <script>
+  type Credit = { choreographer?: string; song?: { title: string; artist?: string }; description?: { zh: string; en?: string } };
+  type Credits = Record<string, Credit>;
+
+  function editVideo(button: HTMLElement) {
+    const editor = button.closest('section')?.querySelector<HTMLDialogElement>('[data-video-editor]');
+    if (!editor || editor.open) return;
+    const id = button.dataset.videoEdit!;
+    const form = editor.querySelector<HTMLFormElement>('[data-credit-form]')!;
+    const preview = form.querySelector<HTMLElement>('[data-credit-preview]')!;
+    const status = form.querySelector<HTMLElement>('[data-credit-status]')!;
+    const publish = form.querySelector<HTMLAnchorElement>('[data-credit-publish]')!;
+    const copy = form.querySelector<HTMLTextAreaElement>('[data-credit-copy]')!;
+    const submit = form.querySelector<HTMLButtonElement>('[type="submit"]')!;
+    const t = (zh: string, en: string) => editor.dataset.english === 'true' ? en : zh;
+    const original: Credits = JSON.parse(editor.dataset.original!);
+    const credit = original[id];
+    const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLTextAreaElement;
+    const value = (name: string) => field(name).value.trim();
+    const request = new AbortController();
+    let current: Credits;
+
+    function refreshPreview() {
+      publish.hidden = true;
+      copy.hidden = true;
+      copy.value = '';
+      const author = value('choreographer');
+      const song = value('song');
+      const choreography = author ? t(`${author} 编舞`, `Choreography by ${author}`) : t('编舞待补', 'Choreographer to be added');
+      const track = song ? t(`《${song}》`, song) : t('曲名待确认', 'Track to be confirmed');
+      preview.textContent = `${choreography} · ${track}`;
+      if (current) status.textContent = '';
+    }
+
+    field('choreographer').value = credit?.choreographer ?? '';
+    field('song').value = credit?.song?.title ?? '';
+    field('artist').value = credit?.song?.artist ?? '';
+    field('zh').value = credit?.description?.zh ?? '';
+    field('en').value = credit?.description?.en ?? '';
+    submit.disabled = true;
+    refreshPreview();
+    status.textContent = t('正在核对 GitHub 上的最新版本…', 'Checking the latest version on GitHub…');
+    editor.showModal();
+    editor.addEventListener('close', () => { request.abort(); form.oninput = null; form.onsubmit = null; }, { once: true });
+    form.oninput = refreshPreview;
+
+    fetch(editor.dataset.remote!, { cache: 'no-store', signal: AbortSignal.any([request.signal, AbortSignal.timeout(8000)]) })
+      .then((response) => {
+        if (!response.ok) throw new Error('Unable to read the source');
+        return response.json() as Promise<Credits>;
+      }).then((latest) => {
+        if (request.signal.aborted) return;
+        if (JSON.stringify(latest[id]) !== JSON.stringify(credit)) {
+          status.textContent = t('这条视频在 GitHub 上已有更新。请刷新页面后重新编辑。', 'This video has changed on GitHub. Refresh the page before editing.');
+          return;
+        }
+        current = latest;
+        submit.disabled = false;
+        status.textContent = '';
+      }).catch(() => {
+        if (!request.signal.aborted) status.textContent = t('暂时无法读取 GitHub，请关闭后重试。', 'GitHub is temporarily unavailable. Reopen the editor to retry.');
+      });
+
+    form.onsubmit = async (event) => {
+      event.preventDefault();
+      if (!current) return;
+      const song = value('song');
+      const artist = value('artist');
+      const english = value('en');
+      const updated: Credit = {
+        ...current[id], choreographer: value('choreographer'),
+        song: song ? { title: song, artist: artist || undefined } : undefined,
+        description: { zh: value('zh'), en: english || undefined },
+      };
+      copy.value = `${JSON.stringify({ ...current, [id]: updated }, null, 2)}\n`;
+      try {
+        await navigator.clipboard.writeText(copy.value);
+        if (!request.signal.aborted) status.textContent = t('已复制。点击 GitHub 链接，用复制的内容替换文件，再提交到 main。', 'Copied. Open GitHub, replace the file with the copied content, and commit to main.');
+      } catch {
+        if (request.signal.aborted) return;
+        copy.hidden = false;
+        copy.focus();
+        copy.select();
+        status.textContent = t('浏览器未自动复制。请长按复制下方内容，再到 GitHub 提交。', 'Copy the selected text, then use GitHub to commit.');
+      }
+      if (!request.signal.aborted) publish.hidden = false;
+    };
+  }
+
   document.addEventListener('click', (event) => {
     if (!(event.target instanceof Element)) return;
+    const edit = event.target.closest<HTMLElement>('[data-video-edit]');
+    if (edit) return editVideo(edit);
     const preview = event.target.closest('[data-video-play]')?.parentElement;
     const player = preview?.querySelector<HTMLTemplateElement>('template[data-video-player]')?.content.querySelector('iframe');
     if (!preview || !player) return;
@@ -168,7 +281,20 @@ const categories = [
   .interest-card li { border-top: 1px solid var(--paper-line); padding: .3rem 0; }
   .interest-card time, .interest-pick { margin-inline-end: .38rem; color: var(--paper-ink-soft); }
   .video-section-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1rem; }
-  .video-section-heading a { color: var(--paper-accent); font-size: .81rem; }
+  .video-edit { margin-inline-start: .5rem; padding: .22rem .4rem; border: 0; background: transparent; color: var(--paper-accent); font-size: .82rem; }
+  .video-edit:hover, .video-edit:focus-visible { text-decoration: underline; }
+  .video-editor { width: min(30rem, calc(100% - 1.5rem)); max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 1px solid var(--paper-line); border-radius: .65rem; background: var(--paper-bg); color: var(--paper-ink); }
+  .video-editor::backdrop { background: #12121272; }
+  .video-editor-header, .video-editor-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+  .video-editor-header h3 { margin: 0; }
+  .video-credit-fields { display: grid; gap: .5rem; margin-block-start: .6rem; }
+  .video-credit-fields label { display: grid; gap: .16rem; font-size: .84rem; }
+  .video-editor input, .video-editor textarea { box-sizing: border-box; width: 100%; padding: .27rem .4rem; border: 1px solid var(--paper-line); border-radius: .3rem; background: var(--paper-control); color: var(--paper-ink); font: inherit; font-size: 1rem; }
+  .video-editor button { padding: .32rem .48rem; border: 1px solid var(--paper-line); border-radius: .3rem; background: var(--paper-control); }
+  .video-editor-actions a { color: var(--paper-accent); font-size: .87rem; }
+  .video-credit-preview, .video-credit-status { margin: 0; overflow-wrap: anywhere; }
+  .video-credit-preview { font-weight: 600; }
+  .video-credit-status { color: var(--paper-ink-soft); font-size: .82rem; }
   .video-grid { align-items: start; }
   .video-grid time, .video-song-artist { font-size: .8rem; color: var(--paper-ink-soft); }
   .video-preview {

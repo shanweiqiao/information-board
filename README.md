@@ -20,7 +20,7 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 ## 爱好页视频
 
-「我的视频与主页」中的「编辑编舞与说明」会打开 GitHub 的作品资料文件。用有仓库写入权限的账号修改对应视频的 `choreographer`、`song.title` 或 `description.zh`，提交到 `main` 后网站自动更新。英文说明用 `description.en`，留空时显示中文原文。 [作品资料](site/src/data/hobby-video-credits.json)
+在「我的视频与主页」的视频卡片上点击「编辑标题与说明」，可以填写编舞者、歌曲、歌手及中英文说明，并预览标题。点「复制待发布内容」，再点「去 GitHub 确认发布」，用已复制的资料替换 GitHub 编辑器里的内容。用有仓库写入权限的账号提交到 `main`，等待 Pages 部署后即可在其他设备看到。英文说明留空时显示中文原文。 [作品资料](site/src/data/hobby-video-credits.json)
 
 ## 阅读与订阅
 
