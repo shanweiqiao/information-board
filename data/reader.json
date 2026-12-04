@@ -2,6 +2,11 @@
   "catalog": {
     "spaces": [
       {
+        "title": "从子串到词：无监督分词的边界校准",
+        "url": "https://spaces.ac.cn/archives/12036",
+        "date": "2026-12-04"
+      },
+      {
         "title": "如何让GDN2更稳定一些？（二）",
         "url": "https://spaces.ac.cn/archives/12029",
         "date": "2026-12-02"
@@ -10,11 +15,6 @@
         "title": "Bytepiece 0.8.0：更高效的Unigram Tokenizer",
         "url": "https://spaces.ac.cn/archives/12024",
         "date": "2026-11-28"
-      },
-      {
-        "title": "Muon背后的优化理论：1. 全量、随机与动量",
-        "url": "https://spaces.ac.cn/archives/12014",
-        "date": "2026-11-23"
       }
     ],
     "lil-log": [
@@ -272,8 +272,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "lil-log": {
       "localDay": "2026-12-04",
@@ -296,8 +296,8 @@
       "checkedAt": "2026-12-04T06:23:06Z"
     },
     "hylee": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "stronger-by-science": {
       "localDay": "2026-12-04",
@@ -324,40 +324,40 @@
       "checkedAt": "2026-12-04T06:23:06Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-04",
@@ -368,32 +368,32 @@
       "checkedAt": "2026-12-04T08:03:11Z"
     },
     "wechat-qbitai": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-aiera": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "qwen-models": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "qwen-audio-models": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "deepseek-models": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "glm-models": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "openai-blog": {
       "localDay": "2026-12-04",
@@ -532,36 +532,36 @@
       "checkedAt": "2026-12-04T06:23:06Z"
     },
     "wechat-paperweekly": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-giantpandallm": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-qingke-ai": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-ml-nlp": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-msra": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-zhuanzhi": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-xixiaoyao": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     },
     "wechat-extrememart": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-04T16:28:26Z"
     }
   },
   "stream": [
@@ -4142,6 +4142,51 @@
     }
   ],
   "social": [
+    {
+      "source": "wechat-zhuanzhi",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA%3D%3D&mid=2247675947&idx=3&sn=ab75b03b7673c80db873508feaf83871",
+      "title": "2026必看AI干货!《大模型/AIGC/GPT-4/Transformer/DL/KG/NLP/CV AI+X》集合",
+      "publishedAt": "2026-12-04T08:00:50Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "【导读】专知整理2025年来在DeepSeek/Sora/ChatGPT/GPT-4/Transformer/扩散模型/深度学习/机器学习/知识图谱/NLP/C…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "【导读】专知整理2025年来在DeepSeek/Sora/ChatGPT/GPT-4/Transformer/扩散模型/深度学习/机器学习/知识图谱/NLP/CV/因果推理的综述论文，欢迎大家查看！"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T16:28:26Z"
+    },
+    {
+      "source": "wechat-giantpandallm",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ%3D%3D&mid=2247532992&idx=1&sn=4cb918955f681e25b46c3d51d401c78a",
+      "title": "Qwen4-35B-A3B 本地部署：RTX 5090、PRO 6000、DGX Spark 上的 SGLang 跑法",
+      "publishedAt": "2026-12-04T05:23:00Z",
+      "topics": [
+        "open-model"
+      ],
+      "excerpt": "出处本文整理自知乎问题「Qwen4-35B-A3B 炸裂发布，大家用起来怎么样了？」下的回答（https://www.zhihu.com/question/21…",
+      "reading": {},
+      "firstSeenAt": "2026-12-04T16:28:26Z"
+    },
+    {
+      "source": "wechat-aigc-community",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Mzg5MjY3Nw%3D%3D&mid=2247527475&idx=1&sn=85527c94e086dd53793228438fc71012",
+      "title": "技术、企业、创作齐聚：AI创新训练营即将迎来收官",
+      "publishedAt": "2026-12-04T04:35:44Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！从AI视频创作启幕，到大模型行业交流…",
+      "reading": {},
+      "firstSeenAt": "2026-12-04T16:28:26Z"
+    },
     {
       "source": "wechat-xixiaoyao",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ%3D%3D&mid=2247624012&idx=1&sn=e2cb65bc1620508ddbcd88bfdda4a1a6",
