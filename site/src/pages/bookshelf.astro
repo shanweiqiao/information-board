@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import FavoriteButton from '../components/FavoriteButton.astro';
 import { Play } from 'lucide-astro';
 import { isEnglish, languageText, siteLink } from '../utils/site-language';
+import { videoCreditTitle } from '../utils/video-credit-title.mjs';
 import config from '../../../data/reader-sources.json';
 import snapshot from '../../../data/reader.json';
 import descriptions from '../../../data/library-english.json';
@@ -12,10 +13,10 @@ import videoCredits from '../data/hobby-video-credits.json';
 const english = isEnglish(Astro.url.pathname);
 const t = languageText(Astro.url.pathname);
 const englishDescriptions: Record<string, string> = descriptions;
-type Entry = { url: string; title: string; date?: string };
+type Entry = { url: string; title: string; titleEn?: string; date?: string };
 type LibrarySource = { id: string; name: string; url: string; category: string; description: string; links?: Entry[] };
 type Video = {
-  title: string;
+  title?: string;
   url: string;
   id: string;
   publishedAt?: string;
@@ -50,7 +51,7 @@ const videos = (social.videos as Video[])
   .sort((a, b) => (Date.parse(b.publishedAt ?? '') || 0) - (Date.parse(a.publishedAt ?? '') || 0));
 const categories = [
   ['learning', t('深度学习', 'Deep learning')], ['universe', t('物理与宇宙', 'Physics and the universe')],
-  ['street-dance', t('街舞与 Urban 编舞', 'Street dance and urban choreography')],
+  ['street-dance', t('街舞训练与运动保护', 'Street dance training and injury prevention')],
   ['fitness', t('运动健身', 'Fitness')], ['courses', t('课程与教程', 'Courses and tutorials')],
 ];
 ---
@@ -80,12 +81,15 @@ const categories = [
                 <h3><a href={source.url}>{source.name}</a><FavoriteButton url={source.url} title={source.name} source={t('爱好', 'Interests')} summary={description} /></h3>
                 <p>{description}</p>
                 {entries.length > 0 && <ul>
-                  {entries.map((entry) => <li>
-                    {id === 'learning' && links.includes(entry) && <span class="interest-pick">{t('代表作', 'Selected')}</span>}
-                    {entry.date && <time datetime={entry.date}>{entry.date}</time>}
-                    <a href={entry.url}>{entry.title}</a>
-                    <FavoriteButton url={entry.url} title={entry.title} source={source.name} date={entry.date} />
-                  </li>)}
+                  {entries.map((entry) => {
+                    const title = english ? entry.titleEn ?? entry.title : entry.title;
+                    return <li>
+                      {id === 'learning' && links.includes(entry) && <span class="interest-pick">{t('代表作', 'Selected')}</span>}
+                      {entry.date && <time datetime={entry.date}>{entry.date}</time>}
+                      <a href={entry.url}>{title}</a>
+                      <FavoriteButton url={entry.url} title={title} source={source.name} date={entry.date} />
+                    </li>;
+                  })}
                 </ul>}
               </article>
             );
@@ -103,25 +107,21 @@ const categories = [
       </div>}
       {videos.length > 0 && <div class="video-grid">
         {videos.map((video) => {
-          const credit = video.choreographer?.trim();
-          const song = video.song?.title?.trim();
-          const choreographer = credit ? t(`${credit} 编舞`, `Choreography by ${credit}`) : t('编舞待补', 'Choreographer to be added');
-          const track = song ? t(`《${song}》`, song) : t('曲名待确认', 'Track to be confirmed');
-          const title = video.choreographer !== undefined || video.song ? `${choreographer} · ${track}` : video.title;
+          const title = videoCreditTitle(video, english) || video.title?.trim();
+          const play = title ? t(`播放「${title}」`, `Play “${title}”`) : t('播放视频', 'Play video');
           const note = english ? video.description?.en || video.description?.zh : video.description?.zh;
-          return <article class="interest-card" id={`video-${video.id}`}>
-            <h3 data-video-title>{title}</h3>
+          return <article class="interest-card" id={`video-${video.id}`} data-original-title={video.title}>
+            <h3 data-video-title hidden={!title}>{title}</h3>
             {video.publishedAt && <time datetime={video.publishedAt}>{video.publishedAt.slice(0, 10)}</time>}
             <span class="video-song-artist" data-video-artist hidden={!video.song?.artist}>{video.song?.artist}</span>
             <p data-video-note hidden={!note}>{note}</p>
             <div class="video-preview" style={video.width && video.height ? `--video-aspect-ratio: ${video.width} / ${video.height}` : undefined}>
-              <button type="button" class="video-cover" data-video-play
-                aria-label={t(`播放「${title}」`, `Play “${title}”`)}>
+              <button type="button" class="video-cover" data-video-play aria-label={play}>
                 {video.cover && <img src={siteLink(`/images/douyin-covers/${video.cover}`)} alt="" loading="lazy" decoding="async" />}
                 <span class="video-play-icon"><Play size={24} fill="currentColor" aria-hidden="true" /></span>
               </button>
               <template data-video-player>
-                <iframe title={title} src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=1`}
+                <iframe title={title || play} src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=1`}
                   allow="autoplay; encrypted-media; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
               </template>
             </div>
@@ -160,11 +160,13 @@ const categories = [
 
 <script>
   import { saveVideoCredit, type Credit, type Credits } from '../utils/video-credit-store';
+  import { videoCreditTitle } from '../utils/video-credit-title.mjs';
 
   function editVideo(button: HTMLElement) {
     const editor = button.closest('section')?.querySelector<HTMLDialogElement>('[data-video-editor]');
     if (!editor || editor.open) return;
     const id = button.dataset.videoEdit!;
+    const card = button.closest('article')!;
     const form = editor.querySelector<HTMLFormElement>('[data-credit-form]')!;
     const preview = form.querySelector<HTMLElement>('[data-credit-preview]')!;
     const status = form.querySelector<HTMLElement>('[data-credit-status]')!;
@@ -172,7 +174,8 @@ const categories = [
     const submit = form.querySelector<HTMLButtonElement>('[type="submit"]')!;
     const close = editor.querySelector<HTMLButtonElement>('.video-editor-header button')!;
     const fields = form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input, textarea');
-    const t = (zh: string, en: string) => editor.dataset.english === 'true' ? en : zh;
+    const english = editor.dataset.english === 'true';
+    const t = (zh: string, en: string) => english ? en : zh;
     const original: Credits = JSON.parse(editor.dataset.original!);
     const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLTextAreaElement;
     const value = (name: string) => field(name).value.trim();
@@ -181,11 +184,9 @@ const categories = [
     let saving = false;
 
     function refreshPreview() {
-      const author = value('choreographer');
-      const song = value('song');
-      const choreography = author ? t(`${author} 编舞`, `Choreography by ${author}`) : t('编舞待补', 'Choreographer to be added');
-      const track = song ? t(`《${song}》`, song) : t('曲名待确认', 'Track to be confirmed');
-      preview.textContent = `${choreography} · ${track}`;
+      const title = videoCreditTitle({ choreographer: value('choreographer'), song: { title: value('song') } }, english);
+      preview.textContent = title || card.dataset.originalTitle || '';
+      preview.hidden = !preview.textContent;
     }
 
     function populate(credit?: Credit) {
@@ -244,11 +245,12 @@ const categories = [
       }
       const song = value('song');
       const artist = value('artist');
-      const english = value('en');
+      const noteZh = value('zh');
+      const noteEn = value('en');
       const updated: Credit = {
         ...before, choreographer: value('choreographer'),
         song: song || artist ? { title: song, artist: artist || undefined } : undefined,
-        description: { zh: value('zh'), en: english || undefined },
+        description: noteZh || noteEn ? { zh: noteZh, en: noteEn || undefined } : undefined,
       };
       const title = preview.textContent ?? '';
       saving = true;
@@ -268,17 +270,19 @@ const categories = [
         if (result === 'error') throw new Error('GitHub save failed');
 
         before = updated;
-        const card = button.closest('article')!;
-        card.querySelector('[data-video-title]')!.textContent = title;
+        const heading = card.querySelector<HTMLElement>('[data-video-title]')!;
+        heading.textContent = title;
+        heading.hidden = !title;
         const artistLabel = card.querySelector<HTMLElement>('[data-video-artist]')!;
         artistLabel.textContent = updated.song?.artist ?? '';
         artistLabel.hidden = !updated.song?.artist;
         const notes = card.querySelector<HTMLElement>('[data-video-note]')!;
         notes.textContent = t(updated.description?.zh ?? '', updated.description?.en || updated.description?.zh || '');
         notes.hidden = !notes.textContent;
-        card.querySelector('[data-video-play]')?.setAttribute('aria-label', t(`播放「${title}」`, `Play “${title}”`));
+        const play = title ? t(`播放「${title}」`, `Play “${title}”`) : t('播放视频', 'Play video');
+        card.querySelector('[data-video-play]')?.setAttribute('aria-label', play);
         const frame = card.querySelector('iframe') ?? card.querySelector<HTMLTemplateElement>('template[data-video-player]')?.content.querySelector('iframe');
-        if (frame) frame.title = title;
+        if (frame) frame.title = title || play;
         editor.dataset.original = JSON.stringify({ ...original, [id]: updated });
         status.textContent = result === 'saved'
           ? t('已提交。网站部署后会同步到其他设备。', 'Committed. Other devices will update after the site deploys.')

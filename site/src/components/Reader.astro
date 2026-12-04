@@ -365,18 +365,18 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
       <button type="submit">{t('关闭', 'Close')}</button>
     </form>
     <p class="chat-title" data-chat-heading></p>
-    <p class="muted">{t('打开官方聊天窗口后，粘贴指令开始对话。手机浏览器可能会改用新标签页。', 'Paste the prompt into the official chat window to begin. Mobile browsers may open a new tab instead.')}</p>
+    <p class="muted">{t('先复制指令。电脑 Chrome 中，右键下面的 ChatGPT 链接，选「在拆分视图中打开链接」。在右侧粘贴提问。', 'Copy the prompt. In desktop Chrome, right-click the ChatGPT link below and choose “Open link in split view.” Paste the prompt on the right.')}</p>
     <textarea rows="6" data-chat-prompt aria-label={t('阅读指令', 'Reading prompt')}></textarea>
     <div class="chat-actions">
-      <a class="article-chat" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-chat-open>{t('复制并打开 ChatGPT', 'Copy and open ChatGPT')}</a>
-      <a href="https://chatgpt.com/codex" target="_blank" rel="noopener noreferrer" data-chat-open>{t('复制并打开 Codex', 'Copy and open Codex')}</a>
-      <button class="article-chat" type="button" data-chat-copy>{t('只复制指令', 'Copy prompt only')}</button>
+      <button class="article-chat" type="button" data-chat-copy>{t('复制指令', 'Copy prompt')}</button>
+      <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a>
+      <a href="https://chatgpt.com/codex" target="_blank" rel="noopener noreferrer">Codex</a>
     </div>
     <p class="muted" data-chat-status role="status"></p>
   </dialog>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=16`}></script>
+<script is:inline type="module" src={`${base}/live/reader.mjs?v=17`}></script>
 
 <style>
   .reader {
@@ -525,7 +525,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
   }
   .reader :global(.article-chat) { color: var(--paper-accent); font-size: .8rem; padding: .22rem .52rem; margin-inline: .24rem; border: 1px solid var(--paper-line); border-radius: .35rem; background: var(--paper-control); }
   .reader :global(.article-chat:hover) { background: var(--paper-control-hover); }
-  .article-chat-dialog { max-width: min(36rem, calc(100vw - 1.5rem)); }
+  .article-chat-dialog { position: fixed; inset: auto .75rem .75rem auto; margin: 0; z-index: 30; max-width: min(29rem, calc(100vw - 1.5rem)); }
   .article-chat-dialog h2 { margin: 0; font-size: 1.1rem; }
   .chat-title { font-weight: 600; overflow-wrap: anywhere; }
   .article-chat-dialog textarea { box-sizing: border-box; width: 100%; min-height: 6rem; resize: vertical; padding: .5rem; border: 1px solid var(--paper-line); border-radius: .35rem; background: var(--paper-control); color: var(--paper-ink); font: inherit; font-size: .95rem; }

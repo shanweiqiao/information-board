@@ -7,6 +7,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual, parseArgs } from 'node:util';
+import { videoCreditTitle } from '../site/src/utils/video-credit-title.mjs';
 
 const repo = fileURLToPath(new URL('../', import.meta.url));
 const source = join(repo, 'site');
@@ -176,7 +177,15 @@ function sync(homepage, sections, apply, dependencyRoot = source) {
     writeJson('src/data/library-english.json', jsonAt(repo, 'data/library-english.json'));
     const social = jsonAt(repo, 'data/hobby-social.json');
     const videoCredits = jsonAt(source, 'src/data/hobby-video-credits.json');
-    social.videos = social.videos.map((video) => ({ ...video, ...videoCredits[video.id] }));
+    social.videos = social.videos.map((video) => {
+      const credited = { ...video, ...videoCredits[video.id] };
+      const { description } = credited;
+      return {
+        ...credited,
+        title: videoCreditTitle(credited, false) || video.title,
+        description: description ? { ...description, en: description.en || description.zh } : undefined,
+      };
+    });
     writeJson('src/data/hobby-social.json', social);
     for (const { cover } of social.videos) {
       if (!cover) continue;

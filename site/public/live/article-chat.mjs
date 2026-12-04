@@ -35,7 +35,7 @@ export function initArticleChat(root) {
     title.textContent = button.dataset.chatTitle;
     prompt.value = readingPrompt(button.dataset);
     status.textContent = '';
-    dialog.showModal();
+    if (!dialog.open) dialog.show();
   });
   async function copyPrompt() {
     try {
@@ -49,13 +49,5 @@ export function initArticleChat(root) {
     }
   }
   dialog.querySelector('[data-chat-copy]').addEventListener('click', copyPrompt);
-  dialog.querySelectorAll('[data-chat-open]').forEach((link) => {
-    link.addEventListener('click', (event) => {
-      void copyPrompt();
-      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || matchMedia('(pointer: coarse)').matches) return;
-      event.preventDefault();
-      window.open(link.href, '_blank', 'popup,width=720,height=800,noopener,noreferrer');
-    });
-  });
   dialog.addEventListener('close', () => { prompt.value = ''; });
 }

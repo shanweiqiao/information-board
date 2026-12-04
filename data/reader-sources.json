@@ -177,53 +177,21 @@
       "zone": "America/New_York"
     },
     {
-      "id": "tianbao",
-      "name": "Tianbao · 天宝",
+      "id": "healthy-dancer-canada",
+      "name": "Healthy Dancer Canada",
       "category": "street-dance",
-      "description": "Urban 编舞与课堂练习 · 作品检索",
-      "url": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%AE%9D%E7%BC%96%E8%88%9E",
+      "description": "舞蹈动作学习、练习反馈与休息恢复的公开资料",
+      "url": "https://www.healthydancercanada.org/open-access-dance-resources.html",
       "links": [
         {
-          "title": "《Throw a Fit》编舞检索",
-          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%AE%9D%E7%BC%96%E8%88%9E%20Throw%20a%20Fit"
+          "title": "舞者的动作学习与练习策略",
+          "titleEn": "Motor Learning for Dance Teachers and Performers",
+          "url": "https://www.healthydancercanada.org/uploads/4/7/1/3/47130231/hdc_motorlearningfordanceteachersandperfomers_rp_2024.pdf"
         },
         {
-          "title": "《UNMB》片段 · 天宝编舞",
-          "url": "https://www.douyin.com/video/7689661039000588645"
-        }
-      ]
-    },
-    {
-      "id": "yebai",
-      "name": "野白",
-      "category": "street-dance",
-      "description": "Urban 编舞与课堂片段 · 作品检索",
-      "url": "https://search.bilibili.com/all?keyword=%E9%87%8E%E7%99%BD%E7%BC%96%E8%88%9E",
-      "links": [
-        {
-          "title": "《Only One》编舞课 · HeyGirls",
-          "url": "https://www.douyin.com/video/7701298591567250923"
-        },
-        {
-          "title": "《Amnesia》课堂片段",
-          "url": "https://www.douyin.com/video/7680602103899960164"
-        }
-      ]
-    },
-    {
-      "id": "feixian",
-      "name": "飞现",
-      "category": "street-dance",
-      "description": "飞现的 B 站主页、齐舞作品与翻跳",
-      "url": "https://space.bilibili.com/1023583262",
-      "links": [
-        {
-          "title": "《关于老师、关于校园、关于青春》齐舞",
-          "url": "https://www.bilibili.com/video/BV14g411q7sn/"
-        },
-        {
-          "title": "《风吹一夏》· 小孟编舞，飞现翻跳",
-          "url": "https://www.bilibili.com/video/BV12S4y1S7ob/"
+          "title": "舞者的休息与恢复",
+          "titleEn": "The Art of Rest",
+          "url": "https://www.healthydancercanada.org/uploads/4/7/1/3/47130231/hdc_artrest_rp_2015.pdf"
         }
       ]
     },
@@ -231,63 +199,89 @@
       "id": "steezy",
       "name": "STEEZY Blog",
       "category": "street-dance",
-      "description": "街舞基本功、律动和独立练习",
+      "description": "街舞基本功、音乐性、拆段练习与录影回看",
       "url": "https://www.steezy.co/blog",
       "links": [
         {
-          "title": "Hip Hop 入门 · 节拍、律动与动作",
+          "title": "Hip Hop 基础 · 节拍、律动和身体控制",
+          "titleEn": "Hip-Hop foundations, musicality, and body awareness",
           "url": "https://www.steezy.co/posts/how-to-dance-hip-hop-for-beginners"
         },
         {
-          "title": "如何练基本功",
+          "title": "怎么练基本功",
+          "titleEn": "How to train your dance foundations",
           "url": "https://www.steezy.co/posts/how-to-train-your-foundation-fundamentals-2"
         },
         {
-          "title": "如何安排自己的练舞时间",
-          "url": "https://www.steezy.co/posts/how-to-practice-dancing"
-        }
-      ]
-    },
-    {
-      "id": "fhylin",
-      "name": "Fhylin 飞霖 · 街舞教学",
-      "category": "street-dance",
-      "description": "中文 Hip Hop 基础与身体运用",
-      "url": "https://space.bilibili.com/1507802217",
-      "links": [
-        {
-          "title": "Hip Hop 基础 · 跟着街舞片段练身体运用",
-          "url": "https://www.bilibili.com/video/BV1gT411w7CL/"
-        }
-      ]
-    },
-    {
-      "id": "one-million",
-      "name": "1MILLION Dance Studio",
-      "category": "street-dance",
-      "description": "首尔舞室的编舞、课堂与作品示范",
-      "url": "https://www.youtube.com/@1MILLION_Dance_Studio",
-      "links": [
-        {
-          "title": "浏览编舞与课堂视频",
-          "url": "https://www.youtube.com/@1MILLION_Dance_Studio/videos"
-        }
-      ]
-    },
-    {
-      "id": "danceusa",
-      "name": "Dance/USA · 舞者健康",
-      "category": "street-dance",
-      "description": "长期训练、交叉训练和舞者体能",
-      "url": "https://www.danceusa.org/informational-papers",
-      "links": [
-        {
-          "title": "舞者交叉训练视频",
-          "url": "https://www.danceusa.org/aboutthetaskforce/cross-training-workout-videos-for-dancers"
+          "title": "记编舞 · 拆段、音乐提示和录像复盘",
+          "titleEn": "Choreography retention through sections, musical cues, and video review",
+          "url": "https://www.steezy.co/posts/10-tips-to-improve-choreo-retention"
         },
         {
-          "title": "热身、补水与伤病预防 · NYU Harkness",
+          "title": "从音乐到动作段落 · 编舞入门",
+          "titleEn": "How to choreograph a dance routine",
+          "url": "https://www.steezy.co/posts/how-to-choreograph-a-dance"
+        }
+      ]
+    },
+    {
+      "id": "nsw-dance-composition",
+      "name": "NSW Department of Education",
+      "category": "street-dance",
+      "description": "编舞练习，从一个动作母题发展动作句，再练段落和衔接",
+      "url": "https://education.nsw.gov.au/teaching-and-learning/curriculum/creative-arts/creative-arts-curriculum-resources-k-12/7-10-curriculum-resources/constructing-a-composition-work",
+      "links": [
+        {
+          "title": "舞蹈元素 · 空间、时间和力度",
+          "titleEn": "Elements of dance: space, time, and dynamics",
+          "url": "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/creative-arts/media/documents/creative-arts-s4-s5-dance-elements-of-dance.pdf"
+        },
+        {
+          "title": "用重复、变化和对比发展动作母题",
+          "titleEn": "Develop a movement motif through repetition, variation, and contrast",
+          "url": "https://education.nsw.gov.au/teaching-and-learning/curriculum/creative-arts/creative-arts-curriculum-resources-k-12/7-10-curriculum-resources/dance-s5-what-moves-you"
+        }
+      ]
+    },
+    {
+      "id": "choreography-learning-research",
+      "name": "Choreography Learning Research",
+      "category": "street-dance",
+      "description": "排练中用小幅度过动作，以及学习编舞时的动作想象与注意力研究",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23863756/",
+      "links": [
+        {
+          "title": "学编舞时的动作想象与注意力 · 现代舞实验",
+          "titleEn": "Motor imagery and attention when learning modern dance choreography",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6405914/"
+        }
+      ]
+    },
+    {
+      "id": "nyu-harkness",
+      "name": "NYU Harkness Center",
+      "category": "street-dance",
+      "description": "舞蹈医学中心的运动损伤预防项目，涵盖热身、交叉训练和场地安全",
+      "url": "https://nyulangone.org/care-services/harkness-center-for-dance-injuries",
+      "links": [
+        {
+          "title": "舞蹈损伤预防与舞者评估",
+          "titleEn": "Dance injury prevention and dancer assessment",
           "url": "https://nyulangone.org/care-services/harkness-center-for-dance-injuries/dance-injury-prevention-programs"
+        }
+      ]
+    },
+    {
+      "id": "hip-hop-injury-research",
+      "name": "Hip-Hop Dance Injury Research",
+      "category": "street-dance",
+      "description": "竞技街舞舞者伤病的前瞻研究，以及不同街舞风格的受伤情况调查",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6747187/",
+      "links": [
+        {
+          "title": "舞者伤病调查 · Hip Hop、Popping、Locking、House 和 Breaking",
+          "titleEn": "Injury survey across hip-hop, popping, locking, house, and breaking",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32456761/"
         }
       ]
     },
