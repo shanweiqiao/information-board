@@ -4,7 +4,7 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-03T12:53:21+00:00",
+      "checkedAt": "2026-12-04T02:42:53+00:00",
       "items": [
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -59,7 +59,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-03T12:53:21+00:00",
+      "checkedAt": "2026-12-04T02:42:53+00:00",
       "items": [
         {
           "title": "Introducing GPT-6.2 Astra and Sol",
@@ -150,8 +150,14 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-03T12:53:21+00:00",
+      "checkedAt": "2026-12-04T02:42:53+00:00",
       "items": [
+        {
+          "title": "Looking back on the 2026 midterms",
+          "url": "https://www.anthropic.com/research/2026-midterms/",
+          "date": "2026-12-03",
+          "kind": "research"
+        },
         {
           "title": "Wellbeing and AI use: A study of 2,000 Claude users",
           "url": "https://www.anthropic.com/research/wellbeing-ai-use/",
@@ -229,19 +235,13 @@
           "url": "https://www.anthropic.com/research/agents-judgment-calls/",
           "date": "2026-10-27",
           "kind": "research"
-        },
-        {
-          "title": "Early progress on accelerating drug development with Claude",
-          "url": "https://www.anthropic.com/research/early-progress-drug-development/",
-          "date": "2026-10-27",
-          "kind": "research"
         }
       ]
     },
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-03T12:53:21+00:00",
+      "checkedAt": "2026-12-04T02:42:53+00:00",
       "items": [
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",

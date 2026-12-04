@@ -272,8 +272,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "lil-log": {
       "localDay": "2026-12-03",
@@ -296,8 +296,8 @@
       "checkedAt": "2026-12-03T07:01:48Z"
     },
     "hylee": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "stronger-by-science": {
       "localDay": "2026-12-03",
@@ -324,40 +324,40 @@
       "checkedAt": "2026-12-03T07:01:48Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-03",
@@ -368,32 +368,32 @@
       "checkedAt": "2026-12-03T08:04:28Z"
     },
     "wechat-qbitai": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "wechat-aiera": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "qwen-models": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "qwen-audio-models": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "deepseek-models": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "glm-models": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:01:48Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "openai-blog": {
       "localDay": "2026-12-03",
@@ -404,12 +404,12 @@
       "checkedAt": "2026-12-03T08:04:28Z"
     },
     "deepmind-blog": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:06:07Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "mistral-blog": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:06:07Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-03",
@@ -424,8 +424,8 @@
       "checkedAt": "2026-12-03T08:04:28Z"
     },
     "hf-blog": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:06:07Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "simon-blog": {
       "localDay": "2026-12-03",
@@ -460,12 +460,12 @@
       "checkedAt": "2026-12-03T08:04:28Z"
     },
     "x-deepmind": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:10:28Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "x-mistral": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T07:10:28Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "x-bengio": {
       "localDay": "2026-12-03",
@@ -508,12 +508,12 @@
       "checkedAt": "2026-12-03T12:43:04Z"
     },
     "jay-mody": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T12:43:04Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "desh-raj": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T12:43:04Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "tim-dettmers": {
       "localDay": "2026-12-03",
@@ -524,12 +524,12 @@
       "checkedAt": "2026-12-03T12:43:04Z"
     },
     "eugene-yan": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T12:43:52Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     },
     "chip-huyen": {
-      "localDay": "2026-12-03",
-      "checkedAt": "2026-12-03T12:43:52Z"
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T02:42:04Z"
     }
   },
   "stream": [
@@ -2977,6 +2977,65 @@
   ],
   "social": [
     {
+      "source": "wechat-caai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODIwNjEzNQ%3D%3D&mid=2649933166&idx=1&sn=7bc736b0a11dea89121b15d4a0bff0e3",
+      "title": "倒计时2天丨十一载智途同行：中国人工智能大会的时代见证之路",
+      "publishedAt": "2026-12-03T10:19:40Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "自2015年肇始，中国人工智能大会（CCAI）便与中国人工智能事业同频生长。从深度学习初兴到大模型浪潮席卷，从技术追赶到自立自强，从单点突破到千行百业赋能，十一…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "自2015年肇始，中国人工智能大会（CCAI）便与中国人工智能事业同频生长。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "wechat-frontier",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619628&idx=1&sn=45ba48ee7bd71ad49afaaac217fbb0e4",
+      "title": "TetherAI放出VisionPsy2！模型大小不到1B，手机即可部署，视觉性能却超Qwen3.5-2B",
+      "publishedAt": "2026-12-03T09:16:21Z",
+      "topics": [
+        "open-model"
+      ],
+      "excerpt": "Tether AI 在 12 月 3 日放出 VisionPsy2-850M。三星 Galaxy S26+ 上，一张 512 见方的图，它不到 4 秒答完，内存…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "Tether AI 在 12 月 3 日放出 VisionPsy2-850M。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651077872&idx=2&sn=734b781a44d891a9abc40230c14f4263",
+      "title": "为机器人造出数万个世界，横扫15项导航SOTA",
+      "publishedAt": "2026-12-03T06:57:48Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "机器之心发布让世界成为训练基础设施：亮源 LightNav-0.5 探索具身智能数据新范式。大模型的 Scaling，已经形成了一套相对成熟的研究框架：扩大模型…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "机器之心发布让世界成为训练基础设施：亮源 LightNav-0.5 探索具身智能数据新范式。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
       "source": "wechat-qbitai",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247959410&idx=2&sn=2bef7ce12815da5e476fca8cc48afe08",
       "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”生意",
@@ -3015,6 +3074,52 @@
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "qwen-models",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "title": "Qwen4-35B-A3B-FP8",
+      "publishedAt": "2026-12-03T02:46:44Z",
+      "topics": [
+        "llm",
+        "open-model"
+      ],
+      "excerpt": "已在 Qwen 官方账号验证到可下载的模型权重。模型卡标注的许可证为 apache-2.0。 查看权重文件与许可证",
+      "reading": {
+        "kind": "官方发布摘编",
+        "points": [],
+        "images": [],
+        "links": [
+          {
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/tree/main",
+            "label": "查看权重文件与许可证"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "qwen-models",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "Qwen4-35B-A3B",
+      "publishedAt": "2026-12-03T02:45:46Z",
+      "topics": [
+        "llm",
+        "open-model"
+      ],
+      "excerpt": "已在 Qwen 官方账号验证到可下载的模型权重。模型卡标注的许可证为 apache-2.0。 查看权重文件与许可证",
+      "reading": {
+        "kind": "官方发布摘编",
+        "points": [],
+        "images": [],
+        "links": [
+          {
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main",
+            "label": "查看权重文件与许可证"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
     },
     {
       "source": "wechat-aiera",
@@ -3781,6 +3886,169 @@
   ],
   "overseas": [
     {
+      "source": "hf-blog",
+      "url": "https://huggingface.co/blog/qwen4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "x-deepmind",
+      "url": "https://x.com/GoogleDeepMind/status/2128562410038399436",
+      "title": "AI has the potential to accelerate economic growth, yet its broad impact on GDP is still uncertain. On our podc…",
+      "publishedAt": "2026-12-03T18:49:59Z",
+      "topics": [],
+      "excerpt": "AI has the potential to accelerate economic growth, yet its broad impact on GDP…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "AI has the potential to accelerate economic growth, yet its broad impact on GDP is still uncertain.",
+          "On our podcast, Director of AGI Economics and author for the DeepMind Institute @alexolegimas explores what happens when new technologies start to diffuse through the economy –… pic.twitter.com/rgiaFTahHM"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://x.com/alexolegimas?ref_src=twsrc%5Etfw",
+            "label": "@alexolegimas"
+          },
+          {
+            "url": "https://t.co/rgiaFTahHM",
+            "label": "pic.twitter.com/rgiaFTahHM"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "x-deepmind",
+      "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+      "title": "MedGemma 2 is our most advanced multimodal open model for health AI developers. Built on Gemma 4, it helps team…",
+      "publishedAt": "2026-12-03T17:08:08Z",
+      "topics": [
+        "llm",
+        "multimodal"
+      ],
+      "excerpt": "MedGemma 2 is our most advanced multimodal open model for health AI developers.…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "MedGemma 2 is our most advanced multimodal open model for health AI developers.",
+          "Built on Gemma 4, it helps teams create apps with clinical oversight that allow providers to pull from authorized patient records and cite care guidelines they can verify. pic.twitter.com/5nbYbdNwzB"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://t.co/5nbYbdNwzB",
+            "label": "pic.twitter.com/5nbYbdNwzB"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "deepmind-blog",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "title": "The latest AI news we announced in November 2026",
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "topics": [],
+      "excerpt": "Here are Google’s latest AI updates from November 2026",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Here are Google’s latest AI updates from November 2026"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "hf-blog",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "publishedAt": "2026-12-03T15:55:32Z",
+      "topics": [
+        "llm",
+        "multimodal"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "x-mistral",
+      "url": "https://x.com/MistralAI/status/2128490064321679480",
+      "title": "Introducing Mistral Crash Dynamics, aka Crashtral: our first physics foundation model that predicts a vehicle’s…",
+      "publishedAt": "2026-12-03T14:02:31Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "Introducing Mistral Crash Dynamics, aka Crashtral: our first physics foundation…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Introducing Mistral Crash Dynamics, aka Crashtral: our first physics foundation model that predicts a vehicle’s full crash trajectory in just seconds.",
+          "It’s the next model in our Forged family, joining Timestral and Clipstral in tackling hard, real-world engineering challenges in… pic.twitter.com/8rgERqAAEK"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://t.co/8rgERqAAEK",
+            "label": "pic.twitter.com/8rgERqAAEK"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "mistral-blog",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "publishedAt": "2026-12-03T12:00:09Z",
+      "topics": [],
+      "excerpt": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "x-mistral",
+      "url": "https://x.com/MistralAI/status/2128416994567348586",
+      "title": "How do you know whether a text or a file was generated by AI? Today, Mistral is making output marking and detec…",
+      "publishedAt": "2026-12-03T09:12:10Z",
+      "topics": [
+        "inference"
+      ],
+      "excerpt": "How do you know whether a text or a file was generated by AI? Today, Mistral is…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "How do you know whether a text or a file was generated by AI?",
+          "Today, Mistral is making output marking and detection available across its products and inference layer.",
+          "Marking is on by default in Vibe, and in your hands in Studio and the API."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://t.co/uoPsRt7Jfh",
+            "label": "pic.twitter.com/uoPsRt7Jfh"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
       "source": "simon-blog",
       "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
       "title": "Quoting Matthew Prince",
@@ -4083,6 +4351,38 @@
         "links": []
       },
       "firstSeenAt": "2026-12-03T07:01:48Z"
+    },
+    {
+      "source": "x-deepmind",
+      "url": "https://x.com/GoogleDeepMind/status/2128176062198661539",
+      "title": "Both bring over 2,000 expressive voices to @GoogleAIStudio and the Gemini Live API. With proactive video, Gemin…",
+      "publishedAt": "2026-12-02T17:14:47Z",
+      "topics": [],
+      "excerpt": "Both bring over 2,000 expressive voices to @GoogleAIStudio and the Gemini Live A…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Both bring over 2,000 expressive voices to @GoogleAIStudio and the Gemini Live API.",
+          "With proactive video, Gemini 4 Live can watch a camera or screen and chime in only when helpful. @Airaio is piloting it alongside human interpreters to assist blind and low-vision users.",
+          "Gemini… pic.twitter.com/D4Ck54RCMH"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://x.com/GoogleAIStudio?ref_src=twsrc%5Etfw",
+            "label": "@GoogleAIStudio"
+          },
+          {
+            "url": "https://x.com/airaio?ref_src=twsrc%5Etfw",
+            "label": "@Airaio"
+          },
+          {
+            "url": "https://t.co/D4Ck54RCMH",
+            "label": "pic.twitter.com/D4Ck54RCMH"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
     },
     {
       "source": "x-deepmind",
@@ -4612,6 +4912,33 @@
     },
     {
       "source": "x-mistral",
+      "url": "https://x.com/MistralAI/status/2127405092378947755",
+      "title": "14 open-weight encoders. 37 benchmarks. One protocol. No model we evaluated is both faster and higher-scoring.…",
+      "publishedAt": "2026-11-30T14:11:13Z",
+      "topics": [
+        "reasoning",
+        "open-model"
+      ],
+      "excerpt": "14 open-weight encoders. 37 benchmarks. One protocol. No model we evaluated is b…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "No model we evaluated is both faster and higher-scoring.",
+          "Image retrieval: 80.2 mean R@1, best up to 4B.",
+          "Long-text retrieval: 71.2 R@1, best up to 4B."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://t.co/jPZkXXOW9G",
+            "label": "pic.twitter.com/jPZkXXOW9G"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "x-mistral",
       "url": "https://x.com/MistralAI/status/2127405079850271079",
       "title": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and…",
       "publishedAt": "2026-11-30T14:11:10Z",
@@ -4772,6 +5099,18 @@
         ]
       },
       "firstSeenAt": "2026-12-03T07:01:48Z"
+    },
+    {
+      "source": "hf-blog",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "title": "Evaluating agents entirely on the Hub",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "topics": [
+        "agents"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "firstSeenAt": "2026-12-04T02:42:04Z"
     },
     {
       "source": "hn-discovery",

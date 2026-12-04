@@ -1,14 +1,14 @@
 {
   "topics": {
     "learning": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "papers": [
         {
           "id": "W2970971581",
           "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
           "url": "https://arxiv.org/abs/1912.01703",
           "date": "2019-12-08",
-          "citations": 68336,
+          "citations": 68440,
           "authors": [
             {
               "name": "Adam Paszke",
@@ -22,14 +22,14 @@
               ]
             }
           ],
-          "recentCitations": 1025
+          "recentCitations": 1041
         },
         {
           "id": "W2899283552",
           "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
           "url": "https://doi.org/10.1016/j.jcp.2018.10.045",
           "date": "2018-11-03",
-          "citations": 29204,
+          "citations": 29301,
           "authors": [
             {
               "name": "Maziar Raissi",
@@ -43,14 +43,14 @@
               ]
             }
           ],
-          "recentCitations": 1051
+          "recentCitations": 1081
         },
         {
           "id": "W2531409750",
           "title": "Xception: Deep Learning with Depthwise Separable Convolutions",
           "url": "https://doi.org/10.1109/cvpr.2017.195",
           "date": "2017-07-01",
-          "citations": 24509,
+          "citations": 24545,
           "authors": [
             {
               "name": "Francois Chollet",
@@ -64,14 +64,14 @@
               ]
             }
           ],
-          "recentCitations": 170
+          "recentCitations": 171
         },
         {
           "id": "W2257979135",
           "title": "Mastering the game of Go with deep neural networks and tree search",
           "url": "https://doi.org/10.1038/nature16961",
           "date": "2016-01-27",
-          "citations": 23173,
+          "citations": 23198,
           "authors": [
             {
               "name": "David Silver",
@@ -85,14 +85,14 @@
               ]
             }
           ],
-          "recentCitations": 104
+          "recentCitations": 102
         },
         {
           "id": "W2581082771",
           "title": "Dermatologist-level classification of skin cancer with deep neural networks",
           "url": "https://doi.org/10.1038/nature21056",
           "date": "2017-01-25",
-          "citations": 19031,
+          "citations": 19061,
           "authors": [
             {
               "name": "Andre Esteva",
@@ -106,7 +106,7 @@
               ]
             }
           ],
-          "recentCitations": 171
+          "recentCitations": 165
         },
         {
           "id": "W4407684077",
@@ -134,7 +134,7 @@
           "title": "Trajectory Data Management and Mining: A Survey From Deep Learning to the LLM Era",
           "url": "https://arxiv.org/abs/2403.14151",
           "date": "2026-07-31",
-          "citations": 93,
+          "citations": 94,
           "authors": [
             {
               "name": "Wei Chen",
@@ -148,7 +148,7 @@
               ]
             }
           ],
-          "recentCitations": 3
+          "recentCitations": 4
         },
         {
           "id": "W4321648656",
@@ -214,14 +214,14 @@
       ]
     },
     "llm": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "papers": [
         {
           "id": "W7133224126",
           "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
           "url": "https://arxiv.org/abs/2201.11903",
           "date": "2022-01-01",
-          "citations": 40857,
+          "citations": 40981,
           "authors": [
             {
               "name": "Jason Wei",
@@ -229,14 +229,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 867
+          "recentCitations": 896
         },
         {
           "id": "W3168867926",
           "title": "LoRA: Low-Rank Adaptation of Large Language Models",
           "url": "https://arxiv.org/abs/2106.09685",
           "date": "2022-04-25",
-          "citations": 40237,
+          "citations": 40599,
           "authors": [
             {
               "name": "J. Edward Hu",
@@ -250,14 +250,14 @@
               ]
             }
           ],
-          "recentCitations": 1658
+          "recentCitations": 1806
         },
         {
           "id": "W4323655724",
           "title": "ChatGPT for good? On opportunities and challenges of large language models for education",
           "url": "https://doi.org/10.1016/j.lindif.2023.102274",
           "date": "2023-03-09",
-          "citations": 16236,
+          "citations": 16328,
           "authors": [
             {
               "name": "Enkelejda Kasneci",
@@ -271,14 +271,14 @@
               ]
             }
           ],
-          "recentCitations": 895
+          "recentCitations": 915
         },
         {
           "id": "W3177813494",
           "title": "Evaluating Large Language Models Trained on Code",
           "url": "https://arxiv.org/abs/2107.03374",
           "date": "2021-07-07",
-          "citations": 16005,
+          "citations": 16097,
           "authors": [
             {
               "name": "Mark I-Cheng Chen",
@@ -292,14 +292,14 @@
               ]
             }
           ],
-          "recentCitations": 374
+          "recentCitations": 382
         },
         {
           "id": "W7133239970",
           "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
           "url": "https://arxiv.org/abs/2306.05685",
           "date": "2023-01-01",
-          "citations": 15993,
+          "citations": 16089,
           "authors": [
             {
               "name": "Lianmin Zheng",
@@ -307,14 +307,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 742
+          "recentCitations": 791
         },
         {
           "id": "W7125861034",
           "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
           "url": "https://arxiv.org/abs/2601.18734",
           "date": "2026-09-29",
-          "citations": 771,
+          "citations": 780,
           "authors": [
             {
               "name": "Siyan Zhao",
@@ -322,14 +322,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 77
+          "recentCitations": 83
         },
         {
           "id": "W4364320763",
           "title": "Can ChatGPT forecast stock price movements? Return predictability and large language models",
           "url": "https://arxiv.org/abs/2304.07619",
           "date": "2026-07-24",
-          "citations": 742,
+          "citations": 745,
           "authors": [
             {
               "name": "Alejandro Lopez-Lira",
@@ -343,14 +343,14 @@
               ]
             }
           ],
-          "recentCitations": 50
+          "recentCitations": 52
         },
         {
           "id": "W4407570917",
           "title": "AgentSociety: Large-scale simulation of LLM-driven generative agents advances understanding of human behaviors and society",
           "url": "https://arxiv.org/abs/2502.08691",
           "date": "2026-07-01",
-          "citations": 413,
+          "citations": 414,
           "authors": [
             {
               "name": "Jinghua Piao",
@@ -364,14 +364,14 @@
               ]
             }
           ],
-          "recentCitations": 25
+          "recentCitations": 26
         },
         {
           "id": "W7154505894",
           "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
           "url": "https://arxiv.org/abs/2604.13016",
           "date": "2026-11-01",
-          "citations": 392,
+          "citations": 395,
           "authors": [
             {
               "name": "Yaxuan Li",
@@ -390,14 +390,14 @@
               ]
             }
           ],
-          "recentCitations": 40
+          "recentCitations": 42
         },
         {
           "id": "W4416249188",
           "title": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
           "url": "https://arxiv.org/abs/2407.00079",
           "date": "2026-08-17",
-          "citations": 372,
+          "citations": 374,
           "authors": [
             {
               "name": "Ruoyu Qin",
@@ -411,19 +411,19 @@
               ]
             }
           ],
-          "recentCitations": 29
+          "recentCitations": 28
         }
       ]
     },
     "conditional": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "papers": [
         {
           "id": "W2242818861",
           "title": "Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation",
           "url": "https://arxiv.org/abs/1308.3432",
           "date": "2013-08-15",
-          "citations": 5040,
+          "citations": 5078,
           "authors": [
             {
               "name": "Yoshua Bengio",
@@ -437,14 +437,14 @@
               ]
             }
           ],
-          "recentCitations": 125
+          "recentCitations": 133
         },
         {
           "id": "W3040573126",
           "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
           "url": "https://arxiv.org/abs/2006.16668",
           "date": "2020-06-30",
-          "citations": 1975,
+          "citations": 1982,
           "authors": [
             {
               "name": "Dmitry Lepikhin",
@@ -452,14 +452,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 34
+          "recentCitations": 37
         },
         {
           "id": "W2325237720",
           "title": "Adaptive Computation Time for Recurrent Neural Networks",
           "url": "https://arxiv.org/abs/1603.08983",
           "date": "2016-03-29",
-          "citations": 1116,
+          "citations": 1134,
           "authors": [
             {
               "name": "Alex Graves",
@@ -467,14 +467,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 54
+          "recentCitations": 56
         },
         {
           "id": "W3122317902",
           "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
           "url": "https://openalex.org/W3122317902",
           "date": "2021-05-03",
-          "citations": 1051,
+          "citations": 1055,
           "authors": [
             {
               "name": "Dmitry Lepikhin",
@@ -488,14 +488,14 @@
               ]
             }
           ],
-          "recentCitations": 45
+          "recentCitations": 46
         },
         {
           "id": "W2962944050",
           "title": "BlockDrop: Dynamic Inference Paths in Residual Networks",
           "url": "https://arxiv.org/abs/1711.08393",
           "date": "2018-06-01",
-          "citations": 636,
+          "citations": 637,
           "authors": [
             {
               "name": "Zuxuan Wu",
@@ -516,7 +516,7 @@
           "title": "AC2-VLA: Action-Context-Aware Adaptive Computation in Vision-Language-Action Models for Efficient Robotic Manipulation",
           "url": "https://arxiv.org/abs/2601.19634",
           "date": "2026-09-01",
-          "citations": 12,
+          "citations": 14,
           "authors": [
             {
               "name": "Wenda Yu",
@@ -530,7 +530,7 @@
               ]
             }
           ],
-          "recentCitations": 2
+          "recentCitations": 3
         },
         {
           "id": "W7126229854",
@@ -617,19 +617,19 @@
               ]
             }
           ],
-          "recentCitations": 5
+          "recentCitations": 4
         }
       ]
     },
     "moe": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "papers": [
         {
           "id": "W2581624817",
           "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
           "url": "https://arxiv.org/abs/1701.06538",
           "date": "2017-01-23",
-          "citations": 7505,
+          "citations": 7535,
           "authors": [
             {
               "name": "Noam Shazeer",
@@ -643,14 +643,14 @@
               ]
             }
           ],
-          "recentCitations": 302
+          "recentCitations": 310
         },
         {
           "id": "W3119866685",
           "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
           "url": "https://arxiv.org/abs/2101.03961",
           "date": "2021-01-11",
-          "citations": 5333,
+          "citations": 5359,
           "authors": [
             {
               "name": "William Fedus",
@@ -664,14 +664,14 @@
               ]
             }
           ],
-          "recentCitations": 174
+          "recentCitations": 178
         },
         {
           "id": "W4390723197",
           "title": "Mixtral of Experts",
           "url": "https://arxiv.org/abs/2401.04088",
           "date": "2024-01-08",
-          "citations": 5008,
+          "citations": 5024,
           "authors": [
             {
               "name": "Albert Qiaochu Jiang",
@@ -679,14 +679,29 @@
               "institutions": []
             }
           ],
-          "recentCitations": 93
+          "recentCitations": 95
+        },
+        {
+          "id": "W4396815229",
+          "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+          "url": "https://arxiv.org/abs/2405.04434",
+          "date": "2024-05-07",
+          "citations": 2147,
+          "authors": [
+            {
+              "name": "DeepSeek-AI",
+              "id": "A5093670579",
+              "institutions": []
+            }
+          ],
+          "recentCitations": 86
         },
         {
           "id": "W2809290718",
           "title": "Modeling Task Relationships in Multi-task Learning with Multi-gate Mixture-of-Experts",
           "url": "https://doi.org/10.1145/3219819.3220007",
           "date": "2018-07-19",
-          "citations": 2139,
+          "citations": 2143,
           "authors": [
             {
               "name": "Jiaqi Ma",
@@ -700,29 +715,14 @@
               ]
             }
           ],
-          "recentCitations": 56
-        },
-        {
-          "id": "W4396815229",
-          "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
-          "url": "https://arxiv.org/abs/2405.04434",
-          "date": "2024-05-07",
-          "citations": 2136,
-          "authors": [
-            {
-              "name": "DeepSeek-AI",
-              "id": "A5093670579",
-              "institutions": []
-            }
-          ],
-          "recentCitations": 81
+          "recentCitations": 62
         },
         {
           "id": "W7164944187",
           "title": "Nemotron 3 Ultra: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning",
           "url": "https://arxiv.org/abs/2606.15007",
           "date": "2026-06-12",
-          "citations": 72,
+          "citations": 74,
           "authors": [
             {
               "name": "NVIDIA",
@@ -734,14 +734,14 @@
               ]
             }
           ],
-          "recentCitations": 12
+          "recentCitations": 14
         },
         {
           "id": "W4404308452",
           "title": "ExpertFlow: Efficient Mixture-of-Experts Inference via Predictive Expert Caching and Token Scheduling",
           "url": "https://arxiv.org/abs/2410.17954",
           "date": "2026-07-26",
-          "citations": 58,
+          "citations": 59,
           "authors": [
             {
               "name": "Xin He",
@@ -755,14 +755,14 @@
               ]
             }
           ],
-          "recentCitations": 4
+          "recentCitations": 5
         },
         {
           "id": "W7167854203",
           "title": "Scaling Mixture-of-Experts Video Pretraining for Embodied Intelligence",
           "url": "https://arxiv.org/abs/2607.07675",
           "date": "2026-07-08",
-          "citations": 31,
+          "citations": 32,
           "authors": [
             {
               "name": "Shuailei Ma",
@@ -770,7 +770,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 8
+          "recentCitations": 9
         },
         {
           "id": "W7118409140",
@@ -811,14 +811,14 @@
       ]
     },
     "early-exit": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "papers": [
         {
           "id": "W2962677625",
           "title": "BranchyNet: Fast inference via early exiting from deep neural networks",
           "url": "https://doi.org/10.1109/icpr.2016.7900006",
           "date": "2016-12-01",
-          "citations": 2008,
+          "citations": 2020,
           "authors": [
             {
               "name": "Surat Teerapittayanon",
@@ -832,14 +832,14 @@
               ]
             }
           ],
-          "recentCitations": 43
+          "recentCitations": 47
         },
         {
           "id": "W3035038672",
           "title": "DeeBERT: Dynamic Early Exiting for Accelerating BERT Inference",
           "url": "https://arxiv.org/abs/2004.12993",
           "date": "2020-01-01",
-          "citations": 730,
+          "citations": 732,
           "authors": [
             {
               "name": "Ji Xin",
@@ -853,14 +853,14 @@
               ]
             }
           ],
-          "recentCitations": 25
+          "recentCitations": 26
         },
         {
           "id": "W4402671987",
           "title": "LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding",
           "url": "https://arxiv.org/abs/2404.16710",
           "date": "2024-01-01",
-          "citations": 511,
+          "citations": 516,
           "authors": [
             {
               "name": "Mostafa Elhoushi",
@@ -868,14 +868,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 33
+          "recentCitations": 36
         },
         {
           "id": "W3033737024",
           "title": "BERT Loses Patience: Fast and Robust Inference with Early Exit",
           "url": "https://arxiv.org/abs/2006.04152",
           "date": "2020-12-06",
-          "citations": 474,
+          "citations": 479,
           "authors": [
             {
               "name": "Wangchunshu Zhou",
@@ -889,7 +889,7 @@
               ]
             }
           ],
-          "recentCitations": 8
+          "recentCitations": 10
         },
         {
           "id": "W3168652588",
@@ -999,7 +999,7 @@
           "title": "On-Device Multimodal Small Language Models for Privacy- Preserving Edge Intelligence Through Quantization Pruning Distillation and Energy-Efficient Inference",
           "url": "https://doi.org/10.56201/wjimt.v9.no12.2025.pg271.302",
           "date": "2026-10-05",
-          "citations": 12,
+          "citations": 13,
           "authors": [
             {
               "name": "Stanley Nwakamma",
@@ -1019,14 +1019,14 @@
       ]
     },
     "audio": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "papers": [
         {
           "id": "W4388718054",
           "title": "Qwen-Audio: Advancing Universal Audio Understanding via Unified Large-Scale Audio-Language Models",
           "url": "https://arxiv.org/abs/2311.07919",
           "date": "2023-11-14",
-          "citations": 1105,
+          "citations": 1107,
           "authors": [
             {
               "name": "Yunfei Chu",
@@ -1041,7 +1041,7 @@
           "title": "AIR-Bench: Benchmarking Large Audio-Language Models via Generative Comprehension",
           "url": "https://arxiv.org/abs/2402.07729",
           "date": "2024-01-01",
-          "citations": 387,
+          "citations": 388,
           "authors": [
             {
               "name": "Qian Yang",
@@ -1055,14 +1055,14 @@
               ]
             }
           ],
-          "recentCitations": 13
+          "recentCitations": 14
         },
         {
           "id": "W7133212838",
           "title": "Pengi: An Audio Language Model for Audio Tasks",
           "url": "https://doi.org/10.52202/075280-0795",
           "date": "2023-01-01",
-          "citations": 343,
+          "citations": 344,
           "authors": [
             {
               "name": "Soham Deshmukh",
@@ -1070,14 +1070,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 11
+          "recentCitations": 10
         },
         {
           "id": "W4391591726",
           "title": "Audio Flamingo: A Novel Audio Language Model with Few-Shot Learning and Dialogue Abilities",
           "url": "https://arxiv.org/abs/2402.01831",
           "date": "2024-07-08",
-          "citations": 335,
+          "citations": 338,
           "authors": [
             {
               "name": "Zhifeng Kong",
@@ -1091,14 +1091,14 @@
               ]
             }
           ],
-          "recentCitations": 9
+          "recentCitations": 8
         },
         {
           "id": "W4404784428",
           "title": "GAMA: A Large Audio-Language Model with Advanced Audio Understanding and Complex Reasoning Abilities",
           "url": "https://arxiv.org/abs/2406.11768",
           "date": "2024-01-01",
-          "citations": 278,
+          "citations": 281,
           "authors": [
             {
               "name": "Sreyan Ghosh",
@@ -1112,7 +1112,7 @@
               ]
             }
           ],
-          "recentCitations": 8
+          "recentCitations": 9
         },
         {
           "id": "W4406880159",
@@ -1222,77 +1222,101 @@
       ]
     },
     "loop": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "papers": [
         {
           "id": "W4407310640",
           "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
           "url": "https://arxiv.org/abs/2502.05171",
           "date": "2025-01-01",
-          "citations": 657,
+          "citations": 667,
           "authors": [
             {
               "name": "Jonas Geiping",
               "id": "A5049400969",
               "institutions": [
-                "Tübingen AI Center",
-                "ELLIS Institute Tübingen"
+                {
+                  "name": "Tübingen AI Center",
+                  "url": "https://openalex.org/I4401726832",
+                  "country": "DE"
+                },
+                {
+                  "name": "ELLIS Institute Tübingen",
+                  "url": "https://openalex.org/I4405263145",
+                  "country": "DE"
+                }
               ]
             }
           ],
-          "recentCitations": 67
+          "recentCitations": 73
         },
         {
           "id": "W4318719568",
           "title": "Looped Transformers as Programmable Computers",
           "url": "https://arxiv.org/abs/2301.13196",
           "date": "2023-07-03",
-          "citations": 391,
+          "citations": 397,
           "authors": [
             {
               "name": "Angeliki Giannou",
               "id": "A5003972879",
               "institutions": [
-                "University of Wisconsin–Madison",
-                "Princeton University"
-              ]
-            }
-          ],
-          "recentCitations": 29
-        },
-        {
-          "id": "W4414850566",
-          "title": "Reasoning with Latent Thoughts: On the Power of Looped Transformers",
-          "url": "https://arxiv.org/abs/2502.17416",
-          "date": "2025-05-01",
-          "citations": 375,
-          "authors": [
-            {
-              "name": "Nikunj Saunshi",
-              "id": "A5066076737",
-              "institutions": [
-                "Google (United States)"
+                {
+                  "name": "University of Wisconsin–Madison",
+                  "url": "https://openalex.org/I135310074",
+                  "country": "US"
+                },
+                {
+                  "name": "Princeton University",
+                  "url": "https://openalex.org/I20089843",
+                  "country": "US"
+                }
               ]
             }
           ],
           "recentCitations": 35
         },
         {
+          "id": "W4414850566",
+          "title": "Reasoning with Latent Thoughts: On the Power of Looped Transformers",
+          "url": "https://arxiv.org/abs/2502.17416",
+          "date": "2025-05-01",
+          "citations": 379,
+          "authors": [
+            {
+              "name": "Nikunj Saunshi",
+              "id": "A5066076737",
+              "institutions": [
+                {
+                  "name": "Google (United States)",
+                  "url": "https://openalex.org/I1291425158",
+                  "country": "US"
+                }
+              ]
+            }
+          ],
+          "recentCitations": 38
+        },
+        {
           "id": "W4388962886",
           "title": "Looped Transformers are Better at Learning Learning Algorithms",
           "url": "https://arxiv.org/abs/2311.12424",
           "date": "2024-05-31",
-          "citations": 186,
+          "citations": 189,
           "authors": [
             {
               "name": "Yang Liu",
               "id": "A5100325590",
               "institutions": [
-                "University of Wisconsin–Madison"
+                {
+                  "name": "University of Wisconsin–Madison",
+                  "url": "https://openalex.org/I135310074",
+                  "country": "US"
+                }
               ]
             }
           ],
-          "recentCitations": 15
+          "recentCitations": 18
         },
         {
           "id": "W4403788968",
@@ -1305,7 +1329,11 @@
               "name": "Fan, Ying",
               "id": "",
               "institutions": [
-                "University of Wisconsin–Madison"
+                {
+                  "name": "University of Wisconsin–Madison",
+                  "url": "https://openalex.org/I135310074",
+                  "country": "US"
+                }
               ]
             }
           ],
@@ -1322,13 +1350,25 @@
               "name": "Sajad Movahedi",
               "id": "A5073176511",
               "institutions": [
-                "Max Planck Institute for Intelligent Systems",
-                "Tübingen AI Center",
-                "ELLIS Institute Tübingen"
+                {
+                  "name": "Max Planck Institute for Intelligent Systems",
+                  "url": "https://openalex.org/I4210135521",
+                  "country": "DE"
+                },
+                {
+                  "name": "Tübingen AI Center",
+                  "url": "https://openalex.org/I4401726832",
+                  "country": "DE"
+                },
+                {
+                  "name": "ELLIS Institute Tübingen",
+                  "url": "https://openalex.org/I4405263145",
+                  "country": "DE"
+                }
               ]
             }
           ],
-          "recentCitations": 11
+          "recentCitations": 10
         },
         {
           "id": "W4416191651",
@@ -1341,7 +1381,11 @@
               "name": "Tianyu Fu",
               "id": "A5101765987",
               "institutions": [
-                "Tsinghua University"
+                {
+                  "name": "Tsinghua University",
+                  "url": "https://openalex.org/I99065089",
+                  "country": "CN"
+                }
               ]
             }
           ],
@@ -1360,37 +1404,43 @@
               "institutions": []
             }
           ],
-          "recentCitations": 7
+          "recentCitations": 6
         },
         {
           "id": "W7154180940",
           "title": "ELT: Elastic Looped Transformers for Visual Generation",
           "url": "https://arxiv.org/abs/2604.09168",
           "date": "2026-09-16",
-          "citations": 25,
+          "citations": 28,
           "authors": [
             {
               "name": "Sahil Goyal",
               "id": "A5091199866",
               "institutions": [
-                "Google DeepMind (United Kingdom)"
+                {
+                  "name": "Google DeepMind (United Kingdom)",
+                  "url": "https://openalex.org/I4210090411",
+                  "country": "GB"
+                }
               ]
             }
           ],
-          "recentCitations": 9
+          "recentCitations": 12
         },
         {
           "id": "W7169794564",
           "title": "Looped Latent Attention: Cross-Loop KV Compression for Looped Transformers",
           "url": "https://arxiv.org/abs/2607.15456",
           "date": "2026-07-16",
-          "citations": 21,
+          "citations": 22,
           "authors": [
             {
               "name": "James O’ Neill",
               "id": "A5108832334",
               "institutions": [
-                "Fin AI Research"
+                {
+                  "name": "Fin AI Research"
+                }
               ]
             }
           ],
@@ -1399,24 +1449,28 @@
       ]
     },
     "voice-agent": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "papers": [
         {
           "id": "W4404390495",
           "title": "Freeze-Omni: A Smart and Low Latency Speech-to-speech Dialogue Model with Frozen LLM",
           "url": "https://arxiv.org/abs/2411.00774",
           "date": "2025-10-06",
-          "citations": 240,
+          "citations": 243,
           "authors": [
             {
               "name": "Xiong Wang",
               "id": "A5115595174",
               "institutions": [
-                "Northwestern Polytechnical University"
+                {
+                  "name": "Northwestern Polytechnical University",
+                  "url": "https://openalex.org/I17145004",
+                  "country": "CN"
+                }
               ]
             }
           ],
-          "recentCitations": 8
+          "recentCitations": 10
         },
         {
           "id": "W4409749042",
@@ -1429,7 +1483,11 @@
               "name": "Chao Liu",
               "id": "A5060036625",
               "institutions": [
-                "The Hong Kong University of Science and Technology (Guangzhou)"
+                {
+                  "name": "The Hong Kong University of Science and Technology (Guangzhou)",
+                  "url": "https://openalex.org/I4405261251",
+                  "country": "CN"
+                }
               ]
             }
           ],
@@ -1446,8 +1504,16 @@
               "name": "Scott Adams",
               "id": "A5002196140",
               "institutions": [
-                "Royal University Hospital",
-                "University of Saskatchewan"
+                {
+                  "name": "Royal University Hospital",
+                  "url": "https://openalex.org/I2801053234",
+                  "country": "CA"
+                },
+                {
+                  "name": "University of Saskatchewan",
+                  "url": "https://openalex.org/I32625721",
+                  "country": "CA"
+                }
               ]
             }
           ],
@@ -1464,7 +1530,11 @@
               "name": "Shu Zhong",
               "id": "A5012790743",
               "institutions": [
-                "University College London"
+                {
+                  "name": "University College London",
+                  "url": "https://openalex.org/I45129253",
+                  "country": "GB"
+                }
               ]
             }
           ],
@@ -1481,7 +1551,11 @@
               "name": "Jianing Yang",
               "id": "A5128710294",
               "institutions": [
-                "The University of Tokyo"
+                {
+                  "name": "The University of Tokyo",
+                  "url": "https://openalex.org/I74801974",
+                  "country": "JP"
+                }
               ]
             }
           ],
@@ -1498,7 +1572,9 @@
               "name": "Anupam Purwar",
               "id": "A5128913995",
               "institutions": [
-                "Sprinklr AI Bengaluru , India"
+                {
+                  "name": "Sprinklr AI Bengaluru , India"
+                }
               ]
             }
           ],
@@ -1515,11 +1591,13 @@
               "name": "Soham Ray",
               "id": "A5090320425",
               "institutions": [
-                "Sierra.ai , San Francisco , USA"
+                {
+                  "name": "Sierra.ai , San Francisco , USA"
+                }
               ]
             }
           ],
-          "recentCitations": 10
+          "recentCitations": 9
         },
         {
           "id": "W7165373555",
@@ -1532,7 +1610,9 @@
               "name": "Ahmad Salimi",
               "id": "A5135925491",
               "institutions": [
-                "Boson AI Toronto , ON , Canada"
+                {
+                  "name": "Boson AI Toronto , ON , Canada"
+                }
               ]
             }
           ],
@@ -1564,7 +1644,11 @@
               "name": "Ke Xu",
               "id": "A5133849897",
               "institutions": [
-                "Shanghai Jiao Tong University"
+                {
+                  "name": "Shanghai Jiao Tong University",
+                  "url": "https://openalex.org/I183067930",
+                  "country": "CN"
+                }
               ]
             }
           ],
@@ -1573,31 +1657,35 @@
       ]
     },
     "speculative-decoding": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "papers": [
         {
           "id": "W4310561894",
           "title": "Fast Inference from Transformers via Speculative Decoding",
           "url": "https://arxiv.org/abs/2211.17192",
           "date": "2023-07-03",
-          "citations": 2347,
+          "citations": 2374,
           "authors": [
             {
               "name": "Yaniv Leviathan",
               "id": "A5003826475",
               "institutions": [
-                "Google (United States)"
+                {
+                  "name": "Google (United States)",
+                  "url": "https://openalex.org/I1291425158",
+                  "country": "US"
+                }
               ]
             }
           ],
-          "recentCitations": 139
+          "recentCitations": 157
         },
         {
           "id": "W4319166707",
           "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
           "url": "https://arxiv.org/abs/2302.01318",
           "date": "2023-02-02",
-          "citations": 1501,
+          "citations": 1517,
           "authors": [
             {
               "name": "Charlie Chen",
@@ -1605,14 +1693,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 94
+          "recentCitations": 98
         },
         {
           "id": "W4391335474",
           "title": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty",
           "url": "https://arxiv.org/abs/2401.15077",
           "date": "2024-07-08",
-          "citations": 879,
+          "citations": 891,
           "authors": [
             {
               "name": "Yuhui Li",
@@ -1620,14 +1708,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 56
+          "recentCitations": 59
         },
         {
           "id": "W4402671987",
           "title": "LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding",
           "url": "https://arxiv.org/abs/2404.16710",
           "date": "2024-01-01",
-          "citations": 511,
+          "citations": 516,
           "authors": [
             {
               "name": "Mostafa Elhoushi",
@@ -1635,59 +1723,73 @@
               "institutions": []
             }
           ],
-          "recentCitations": 33
+          "recentCitations": 36
         },
         {
           "id": "W4402683901",
           "title": "Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding",
           "url": "https://arxiv.org/abs/2401.07851",
           "date": "2024-01-01",
-          "citations": 434,
+          "citations": 438,
           "authors": [
             {
               "name": "Heming Xia",
               "id": "A5103220384",
               "institutions": [
-                "Hong Kong Polytechnic University"
+                {
+                  "name": "Hong Kong Polytechnic University",
+                  "url": "https://openalex.org/I14243506",
+                  "country": "HK"
+                }
               ]
             }
           ],
-          "recentCitations": 23
+          "recentCitations": 25
         },
         {
           "id": "W7128006584",
           "title": "DFlash: Block Diffusion for Flash Speculative Decoding",
           "url": "https://arxiv.org/abs/2602.06036",
           "date": "2026-09-29",
-          "citations": 247,
+          "citations": 253,
           "authors": [
             {
               "name": "Jian Chen",
               "id": "A5125115803",
               "institutions": [
-                "https:// - lab.ai/projects/dflash"
+                {
+                  "name": "https:// - lab.ai/projects/dflash"
+                }
               ]
             }
           ],
-          "recentCitations": 48
+          "recentCitations": 52
         },
         {
           "id": "W7167612858",
           "title": "DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation",
           "url": "https://arxiv.org/abs/2607.05147",
           "date": "2026-07-06",
-          "citations": 127,
+          "citations": 133,
           "authors": [
             {
               "name": "Xin Cheng",
               "id": "A5140174895",
               "institutions": [
-                "Peking University",
-                "DeepSeek (China)"
+                {
+                  "name": "Peking University",
+                  "url": "https://openalex.org/I20231570",
+                  "country": "CN"
+                },
+                {
+                  "name": "DeepSeek (China)",
+                  "url": "https://openalex.org/I4405257960",
+                  "country": "CN"
+                }
               ]
             }
           ],
-          "recentCitations": 30
+          "recentCitations": 34
         },
         {
           "id": "W7164860173",
@@ -1700,7 +1802,11 @@
               "name": "Teng Dai",
               "id": "A5019326844",
               "institutions": [
-                "University of Illinois Urbana-Champaign"
+                {
+                  "name": "University of Illinois Urbana-Champaign",
+                  "url": "https://openalex.org/I157725225",
+                  "country": "US"
+                }
               ]
             }
           ],
