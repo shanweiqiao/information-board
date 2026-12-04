@@ -2,7 +2,8 @@
 
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { lstatSync, mkdirSync, readFileSync, readdirSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, lstatSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual, parseArgs } from 'node:util';
@@ -11,6 +12,7 @@ const repo = fileURLToPath(new URL('../', import.meta.url));
 const source = join(repo, 'site');
 const siteUrl = 'https://shanweiqiao.github.io/';
 const homepageRepo = 'shanweiqiao/shanweiqiao.github.io';
+const homepageRemote = `https://github.com/${homepageRepo}.git`;
 const configPath = 'src/config/site.toml';
 const groups = ['home', 'projects', 'interests'];
 const navigation = ['/', '/projects', '/bookshelf'];
@@ -20,6 +22,7 @@ const usage = `Usage: node scripts/sync_personal_homepage.mjs [options]
   --homepage <dir>  Checkout of the homepage-source branch
   --sections <list> Comma-separated sections (default: ${groups.join(',')})
   --apply           Write the planned changes to that checkout
+  --publish         Sync, build, verify, and publish the personal homepage
   --verify <dist>   Check the generated homepage before publishing
   --help            Show this message
 
@@ -96,7 +99,7 @@ function verifyBuild(dist) {
   console.log(`Verified ${routes.length} pages with the homepage navigation and fixed weather sidebar.`);
 }
 
-function sync(homepage, sections, apply) {
+function sync(homepage, sections, apply, dependencyRoot = source) {
   const remote = git(homepage, 'config', '--get', 'remote.origin.url');
   const expectedRemotes = [
     `https://github.com/${homepageRepo}`, `git@github.com:${homepageRepo}`,
@@ -112,7 +115,7 @@ function sync(homepage, sections, apply) {
   const put = (path, data) => plan.set(path, Buffer.isBuffer(data) ? data : Buffer.from(data));
   const copy = (path) => put(path, readFileSync(join(source, path)));
   const writeJson = (path, data) => put(path, `${JSON.stringify(data, null, 2)}\n`);
-  const { parse, stringify } = createRequire(join(source, 'package.json'))('smol-toml');
+  const { parse, stringify } = createRequire(join(dependencyRoot, 'package.json'))('smol-toml');
   const originalConfig = readFileSync(destination(homepage, configPath), 'utf8');
   const config = parse(originalConfig);
   const upstream = parse(readFileSync(join(source, configPath), 'utf8')).config;
@@ -183,12 +186,12 @@ function sync(homepage, sections, apply) {
   });
   if (!changes.length) {
     console.log('The selected sections already match.');
-    return;
+    return false;
   }
   for (const { name, before } of changes) console.log(`${before ? 'update' : 'add   '} ${name}`);
   if (!apply) {
     console.log('Preview only. Use --apply to write the changes.');
-    return;
+    return false;
   }
   if (git(homepage, 'status', '--porcelain')) throw new Error('Review or commit existing homepage edits before applying the sync.');
   const written = [];
@@ -205,7 +208,66 @@ function sync(homepage, sections, apply) {
     }
     throw error;
   }
-  console.log(`Updated ${changes.length} files. Build, verify, and review the homepage before publishing.`);
+  console.log(`Updated ${changes.length} homepage source files.`);
+  return true;
+}
+
+function publish(sections) {
+  const temporary = realpathSync(mkdtempSync(join(tmpdir(), 'personal-homepage-publish-')));
+  const homepage = join(temporary, 'source');
+  const release = join(temporary, 'release');
+  const run = (cwd, command, args, env = process.env) =>
+    execFileSync(command, args, { cwd, env, stdio: 'inherit' });
+
+  try {
+    run(temporary, 'git', [
+      'clone', '--quiet', '--no-tags', '--depth=1', '--no-single-branch',
+      '--branch', 'homepage-source', homepageRemote, homepage,
+    ]);
+    run(homepage, 'bun', ['install', '--frozen-lockfile', '--ignore-scripts']);
+    const sourceChanged = sync(homepage, sections, true, homepage);
+    if (sourceChanged) {
+      git(homepage, 'add', '--all');
+      git(homepage, 'commit', '--quiet', '-m', `Sync personal homepage: ${sections.join(', ')}`);
+    }
+    const revision = git(homepage, 'rev-parse', 'HEAD');
+    const provenance = `Built from homepage-source at ${revision}.`;
+    const releaseMessage = git(homepage, 'log', '-1', '--format=%B', 'origin/master');
+    if (!sourceChanged && releaseMessage.split('\n').includes(provenance)) {
+      console.log('The selected changes are already published.');
+      return;
+    }
+
+    run(homepage, process.execPath, ['node_modules/.bin/astro', 'build'], {
+      ...process.env, SITE_URL: siteUrl, SITE_BASE: '/', ASTRO_TELEMETRY_DISABLED: '1',
+    });
+    const dist = join(homepage, 'dist');
+    verifyBuild(dist);
+
+    git(homepage, 'worktree', 'add', '--quiet', '--detach', release, 'origin/master');
+    if (!regularFile(join(release, '.nojekyll')) || !regularFile(join(release, 'index.html'))) {
+      throw new Error('Expected an existing static Pages deployment on master.');
+    }
+    git(release, 'rm', '-qr', '--', '.');
+    for (const name of readdirSync(dist)) {
+      if (name === '.git') throw new Error('The build must not contain .git.');
+      cpSync(join(dist, name), join(release, name), { recursive: true });
+    }
+    git(release, 'add', '--all');
+    const releaseChanged = Boolean(git(release, 'status', '--porcelain'));
+    if (releaseChanged) {
+      git(release, 'commit', '--quiet', '-m', 'Publish the synced personal homepage', '-m', provenance);
+    }
+    if (sourceChanged || releaseChanged) {
+      const releaseRevision = git(release, 'rev-parse', 'HEAD');
+      run(homepage, 'git', ['push', '--atomic', 'origin', 'HEAD:refs/heads/homepage-source', `${releaseRevision}:refs/heads/master`]);
+      console.log(`Pushed the homepage update. GitHub Pages will deploy it to ${siteUrl}`);
+    } else {
+      console.log('The personal homepage already matches this build.');
+    }
+  } finally {
+    rmSync(temporary, { recursive: true, force: true });
+  }
 }
 
 try {
@@ -214,19 +276,25 @@ try {
       homepage: { type: 'string' },
       sections: { type: 'string' },
       apply: { type: 'boolean' },
+      publish: { type: 'boolean' },
       verify: { type: 'string' },
       help: { type: 'boolean', short: 'h' },
     },
   });
   if (values.help) console.log(usage);
   else if (values.verify) {
-    if (values.homepage || values.sections || values.apply) throw new Error('--verify takes only the build directory.');
+    if (values.homepage || values.sections || values.apply || values.publish) throw new Error('--verify takes only the build directory.');
     verifyBuild(resolve(values.verify));
   } else {
-    if (!values.homepage) throw new Error('Supply --homepage <dir> or --verify <dist>. Run --help for usage.');
     const sections = values.sections?.split(',').map((item) => item.trim()) ?? groups;
     if (sections.some((item) => !groups.includes(item))) throw new Error(`Choose sections from ${groups.join(', ')}.`);
-    sync(realpathSync(values.homepage), sections, values.apply);
+    if (values.publish) {
+      if (values.homepage || values.apply) throw new Error('--publish uses its own temporary checkout.');
+      publish(sections);
+    } else {
+      if (!values.homepage) throw new Error('Supply --homepage <dir>, --publish, or --verify <dist>. Run --help for usage.');
+      sync(realpathSync(values.homepage), sections, values.apply);
+    }
   }
 } catch (error) {
   console.error(error.message);

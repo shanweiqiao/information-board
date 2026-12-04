@@ -47,6 +47,18 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 [同步脚本](scripts/sync_personal_homepage.mjs)按需迁移主页简介及代表论文、项目资料和爱好书架。爱好使用当前信息板快照中的书架目录。个人主页的导航、天气、主题与布局由精简版维护。项目列表中的「个人信息板」卡片在精简版维护，以保留它的项目说明和代码入口。
 
+### 手动一键发布
+
+在信息板仓库根目录运行以下命令。终端需要 Node.js 22.12 或以上版本、Bun，以及能推送个人主页仓库的 Git 凭证。
+
+```sh
+node scripts/sync_personal_homepage.mjs --publish
+```
+
+只更新爱好时，追加 `--sections interests`。脚本读取当前信息板检出中的内容，在临时目录同步并构建个人主页，验证通过后一次推送 `homepage-source` 和 `master`。GitHub Pages 随后发布个人主页。运行信息板日常构建或定时采集时，个人主页发布流程不会启动。
+
+### 分步预览与发布
+
 从信息板仓库根目录执行。首次准备时，将 [个人主页仓库](https://github.com/shanweiqiao/shanweiqiao.github.io) 的 `homepage-source` 与 `master` 分支分别检出到两个目录。使用 Node.js 22.12 或以上版本，先安装信息板 `site/` 的依赖。
 
 ```sh
