@@ -530,6 +530,38 @@
     "chip-huyen": {
       "localDay": "2026-12-04",
       "checkedAt": "2026-12-04T02:42:04Z"
+    },
+    "wechat-paperweekly": {
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T04:59:02Z"
+    },
+    "wechat-giantpandallm": {
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T04:59:02Z"
+    },
+    "wechat-qingke-ai": {
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T04:59:02Z"
+    },
+    "wechat-ml-nlp": {
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T04:59:02Z"
+    },
+    "wechat-msra": {
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T04:59:02Z"
+    },
+    "wechat-zhuanzhi": {
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T04:59:02Z"
+    },
+    "wechat-xixiaoyao": {
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T04:59:02Z"
+    },
+    "wechat-extrememart": {
+      "localDay": "2026-12-04",
+      "checkedAt": "2026-12-04T04:59:02Z"
     }
   },
   "stream": [
@@ -2977,6 +3009,67 @@
   ],
   "social": [
     {
+      "source": "wechat-xixiaoyao",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ%3D%3D&mid=2247624012&idx=1&sn=e2cb65bc1620508ddbcd88bfdda4a1a6",
+      "title": "实测MiniMax-M4：5小时一次直出3D声场，3T国模把前端手感拉满了",
+      "publishedAt": "2026-12-04T02:48:34Z",
+      "topics": [
+        "llm",
+        "learning",
+        "open-model"
+      ],
+      "excerpt": "家人们，MiniMax刚刚把新一代旗舰基座MiniMax-M4端出来了。这是一个3万亿参数（3T）量级的开源大模型，同时也是目前唯一支持大规模强化学习（RL）的…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "家人们，MiniMax刚刚把新一代旗舰基座MiniMax-M4端出来了。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-qingke-ai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ%3D%3D&mid=2247521800&idx=1&sn=7e7cb7723787cbbed5ba99271409a9e3",
+      "title": "什么是 Scaling Law？从算力分配到超参数预测",
+      "publishedAt": "2026-12-04T02:05:00Z",
+      "topics": [
+        "learning"
+      ],
+      "excerpt": "主页：http://qingkeai.online/ 作者：Purshowhttps://zhuanlan.zhihu.com/p/21013339215940…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "主页：http://qingkeai.online/ 作者：Purshowhttps://zhuanlan.zhihu.com/p/2101333921594…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-ml-nlp",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MDYzNzg4Mw%3D%3D&mid=2247582627&idx=1&sn=0b09f1bec25b9fb2c8a81028e91297ad",
+      "title": "2026年LoopTransformer十大论文：大模型为何开始「循环」？",
+      "publishedAt": "2026-12-03T16:00:00Z",
+      "topics": [
+        "loop",
+        "llm",
+        "learning"
+      ],
+      "excerpt": "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。社区的愿景是促进国内外自然语言处理，机器学习学术界…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
       "source": "wechat-caai",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODIwNjEzNQ%3D%3D&mid=2649933166&idx=1&sn=7bc736b0a11dea89121b15d4a0bff0e3",
       "title": "倒计时2天丨十一载智途同行：中国人工智能大会的时代见证之路",
@@ -3034,6 +3127,28 @@
         "links": []
       },
       "firstSeenAt": "2026-12-04T02:42:04Z"
+    },
+    {
+      "source": "wechat-paperweekly",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw%3D%3D&mid=2247724314&idx=2&sn=dd6c3524f03723b5ce879079cbb5acfb",
+      "title": "GLM-5.4引爆Loop架构之后，流水线并行瓶颈怎么破？",
+      "publishedAt": "2026-12-03T04:32:24Z",
+      "topics": [
+        "loop",
+        "llm",
+        "learning",
+        "open-model"
+      ],
+      "excerpt": "针对 GLM-5.4 同类深度循环（Loop）大模型无法直接适配原生 1F1B 流水线并行的问题，我们提出 Loop-PP——通过编译器解耦逻辑循环与物理权重，…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "针对 GLM-5.4 同类深度循环（Loop）大模型无法直接适配原生 1F1B 流水线并行的问题，我们提出 Loop-PP——通过编译器解耦逻辑循环与物理权重…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
     },
     {
       "source": "wechat-qbitai",
@@ -3182,6 +3297,85 @@
       "firstSeenAt": "2026-12-03T06:14:47Z"
     },
     {
+      "source": "wechat-ml-nlp",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MDYzNzg4Mw%3D%3D&mid=2247582610&idx=4&sn=7fd97ac7f9ef404e5724068851ec2478",
+      "title": "深度解析投机解码：在线自适应、扩散草稿模型、因果树搜索与推理加速",
+      "publishedAt": "2026-12-02T16:00:00Z",
+      "topics": [
+        "speculative-decoding"
+      ],
+      "excerpt": "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。社区的愿景是促进国内外自然语言处理，机器学习学术界…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-paperweekly",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw%3D%3D&mid=2247724275&idx=1&sn=b0cdbf05ed31dd6178f647114e238806",
+      "title": "DeepSeek加个「外挂」，就能变身Loop Transformer？",
+      "publishedAt": "2026-12-02T15:59:17Z",
+      "topics": [
+        "loop",
+        "llm",
+        "learning"
+      ],
+      "excerpt": "只训练一个小适配器，就让 DeepSeek 多了一轮内部计算。Loop Transformer，已经可以直接加到训练好的大模型上了？最近，Thinking Ma…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "只训练一个小适配器，就让 DeepSeek 多了一轮内部计算。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-extrememart",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5MDUyMDIxNA%3D%3D&mid=2247720728&idx=2&sn=b76705caa6b7cdb145f7b1ead43de927",
+      "title": "连中 CVPR/ICML/NeurIPS'26！从黑盒寻优、机制稀疏到动静协同，系统破解模型合并“三重门”",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "↑ 点击蓝字 关注极市平台来源丨我爱计算机视觉编辑丨极市平台在大模型后训练时代，开源社区与企业内部沉淀了海量针对数学、代码、安全、视觉等垂直领域微调出的“专家模…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "↑ 点击蓝字 关注极市平台来源丨我爱计算机视觉编辑丨极市平台在大模型后训练时代，开源社区与企业内部沉淀了海量针对数学、代码、安全、视觉等垂直领域微调出的“专家…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-extrememart",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5MDUyMDIxNA%3D%3D&mid=2247720728&idx=3&sn=51b48d35c37626ba728d27ada1e9b225",
+      "title": "GeoNeM: NVIDIA发布面向地理空间智能体的开放工具",
+      "publishedAt": "2026-12-02T14:00:00Z",
+      "topics": [
+        "learning"
+      ],
+      "excerpt": "↑ 点击蓝字 关注极市平台来源丨遥感与深度学习编辑丨极市平台极市导读 NVIDIA 发布 GeoNeMo，一套面向地理空间基础模型与智能体的开放工具包，覆盖地面…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "↑ 点击蓝字 关注极市平台来源丨遥感与深度学习编辑丨极市平台极市导读 NVIDIA 发布 GeoNeMo，一套面向地理空间基础模型与智能体的开放工具包，覆盖地…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
       "source": "wechat-frontier",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619619&idx=1&sn=3ca010ead256ea5cd221905392d1b798",
       "title": "DeepMind发布细胞模型，单显卡即可运行！",
@@ -3301,6 +3495,25 @@
       "firstSeenAt": "2026-12-03T02:25:00Z"
     },
     {
+      "source": "wechat-msra",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwMTA3MzM4Nw%3D%3D&mid=2649509087&idx=1&sn=d52ab2380c8df92a1da899f3631a4264",
+      "title": "NeurIPS上新 | 基础模型与智能体：学得更好、想得更巧、评得更准",
+      "publishedAt": "2026-12-02T09:00:00Z",
+      "topics": [
+        "learning"
+      ],
+      "excerpt": "（本文阅读时间：15分钟）编者按：欢迎阅读“科研上新”栏目！这里汇聚了微软亚洲研究院最新的创新成果与科研动态，助你快速捕捉前沿技术脉搏，保持对AI领域发展的敏锐…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "（本文阅读时间：15分钟）编者按：欢迎阅读“科研上新”栏目！"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
       "source": "wechat-ai-frontline",
       "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247669908&idx=2&sn=8a5db6b5a9834ede83bb14c0282c16a6",
       "title": "Quick BI 数据分析智能体的可靠工程实践",
@@ -3359,6 +3572,126 @@
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "wechat-qingke-ai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ%3D%3D&mid=2247521732&idx=1&sn=0b8e0259e0f943a72c124d0226d34858",
+      "title": "深度解析投机解码：在线自适应、扩散草稿模型、因果树搜索与推理加速",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "topics": [
+        "llm",
+        "learning",
+        "speculative-decoding"
+      ],
+      "excerpt": "主页：http://qingkeai.online/ 大语言模型的推理成本，卡在自回归解码这一层：一次 forward 只出一个 token，GPU 大部分时间…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "主页：http://qingkeai.online/ 大语言模型的推理成本，卡在自回归解码这一层：一次 forward 只出一个 token，GPU 大部分时…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-ml-nlp",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MDYzNzg4Mw%3D%3D&mid=2247582588&idx=2&sn=58c584bc90f1995fb9cbb920e6afdbe4",
+      "title": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "topics": [
+        "llm",
+        "open-model"
+      ],
+      "excerpt": "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。社区的愿景是促进国内外自然语言处理，机器学习学术界…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-paperweekly",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw%3D%3D&mid=2247724263&idx=1&sn=47b27411a8df29e00b8844a8e238ed6f",
+      "title": "斯坦福新研究火了，下一个word2vec来了？",
+      "publishedAt": "2026-12-01T15:56:34Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "无需梯度训练，研究者已经开始尝试在不同大模型之间传递信息、移植知识。从互借记忆到知识移植。无需梯度训练，研究者已经开始尝试在不同大模型之间传递信息、移植知识。2…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "无需梯度训练，研究者已经开始尝试在不同大模型之间传递信息、移植知识。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-zhuanzhi",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA%3D%3D&mid=2247675926&idx=1&sn=263973056b4dd2fa8693e68a03c27efa",
+      "title": "清华、北大等综述｜自我改进的具身智能体：如何从虚拟世界走向现实？",
+      "publishedAt": "2026-12-01T15:05:54Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "导读语言模型已经能够在软件环境中操作工具、修改代码、保存经验，但这些能力能否迁移到真实机器人？最大的障碍不只是模型是否“懂物理”，还包括练习环境如何构建、失败如…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "导读语言模型已经能够在软件环境中操作工具、修改代码、保存经验，但这些能力能否迁移到真实机器人？"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-zhuanzhi",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA%3D%3D&mid=2247675926&idx=3&sn=a8e08b56b74ee70f785bdd0a5dead5a2",
+      "title": "2026必看AI干货!《大模型/AIGC/GPT-4/Transformer/DL/KG/NLP/CV AI+X》集合",
+      "publishedAt": "2026-12-01T15:05:54Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "【导读】专知整理2025年来在DeepSeek/Sora/ChatGPT/GPT-4/Transformer/扩散模型/深度学习/机器学习/知识图谱/NLP/C…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "【导读】专知整理2025年来在DeepSeek/Sora/ChatGPT/GPT-4/Transformer/扩散模型/深度学习/机器学习/知识图谱/NLP/…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-extrememart",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5MDUyMDIxNA%3D%3D&mid=2247720719&idx=1&sn=bb752682092f2ea46ced4c5005c8bf9c",
+      "title": "仅改变分类头初始化，AI ⽣成图⽚检测在野外基准上接近满分",
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "topics": [
+        "learning"
+      ],
+      "excerpt": "↑ 点击蓝字 关注极市平台编辑丨极市平台极市导读 不改动主干网络，不加专用检测模块，也不增加任何推理开销，现有的视觉-语言基础模型做 AI 生成图片检测，能做到…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "↑ 点击蓝字 关注极市平台编辑丨极市平台极市导读 不改动主干网络，不加专用检测模块，也不增加任何推理开销，现有的视觉-语言基础模型做 AI 生成图片检测，能做…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
     },
     {
       "source": "wechat-frontier",
@@ -3438,6 +3771,46 @@
         "links": []
       },
       "firstSeenAt": "2026-12-02T13:23:30Z"
+    },
+    {
+      "source": "wechat-qingke-ai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ%3D%3D&mid=2247521711&idx=1&sn=771ed6a2dfadc4de5ffa948dc8ce48fc",
+      "title": "在 Qwen 的半年研究:走向模型原生的视觉 Token 压缩",
+      "publishedAt": "2026-11-30T16:00:00Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "主页：http://qingkeai.online/ 作者：FFFYhttps://zhuanlan.zhihu.com/p/21090373812822232…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "主页：http://qingkeai.online/ 作者：FFFYhttps://zhuanlan.zhihu.com/p/2109037381282223…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-paperweekly",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw%3D%3D&mid=2247724228&idx=1&sn=cebd1bb1553da2b19baa5a207e6ac7bf",
+      "title": "2026年Loop Transformer十大论文：大模型为何开始「循环」？",
+      "publishedAt": "2026-11-30T15:59:03Z",
+      "topics": [
+        "loop",
+        "llm",
+        "learning"
+      ],
+      "excerpt": "智谱、Meta、字节接连入局，循环计算正成为大模型新热点。同一组 Transformer 层，反复计算两次、三次，甚至更多次，模型会变得更聪明吗？2026 年，…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "智谱、Meta、字节接连入局，循环计算正成为大模型新热点。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
     },
     {
       "source": "qwen-audio-models",
@@ -3633,6 +4006,27 @@
       "firstSeenAt": "2026-12-02T13:20:54Z"
     },
     {
+      "source": "wechat-giantpandallm",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ%3D%3D&mid=2247532977&idx=1&sn=bf12b5b02911e1edc5db4ba109e36a11",
+      "title": "Humming 接入 SGLang：DeepSeek-V4.1-Flash 的 4 bit 权重，进寄存器才变成 FP8",
+      "publishedAt": "2026-11-29T12:14:29Z",
+      "topics": [
+        "moe",
+        "llm",
+        "open-model"
+      ],
+      "excerpt": "原文与说明原文：LMSYS 博客《Humming in SGLang: Flexible Low-Bit Kernels for Efficient MoE S…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "原文与说明原文：LMSYS 博客《Humming in SGLang: Flexible Low-Bit Kernels for Efficient MoE…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
       "source": "wechat-jiqizhixin",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651076952&idx=3&sn=1e119fcc11a8b03b3a04e9b02d6d5d8f",
       "title": "新国立开源ForceHarness，让大模型用上机械臂的力",
@@ -3692,6 +4086,65 @@
       "firstSeenAt": "2026-12-02T13:23:30Z"
     },
     {
+      "source": "wechat-zhuanzhi",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA%3D%3D&mid=2247675917&idx=1&sn=6d848700b5582ae1822c7b62b34c9fcb",
+      "title": "【ICLR2027投稿满分论文】上下文语言模型：让智能体自己编辑上下文，长任务不再只靠摘要",
+      "publishedAt": "2026-11-29T03:00:00Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "导读智能体持续搜索、运行代码和调用工具时，上下文会不断增长。常见做法是由外部运行框架决定何时摘要、保留哪些消息、什么时候检索。但任务需求并不固定：有时必须逐字保…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "导读智能体持续搜索、运行代码和调用工具时，上下文会不断增长。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-zhuanzhi",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA%3D%3D&mid=2247675917&idx=2&sn=0b9fe7d12c96c77058355da363098ad3",
+      "title": "NeurIPS 2026口头报告｜技能越多越有用？统一目标强化学习与无监督技能预训练",
+      "publishedAt": "2026-11-29T03:00:00Z",
+      "topics": [
+        "learning"
+      ],
+      "excerpt": "导读无监督强化学习希望先学会一批可复用技能，再把技能用于下游任务。一个常见思路是最大化技能与行为之间的互信息：不同技能产生不同的行为，观察者便能判断智能体执行了…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "导读无监督强化学习希望先学会一批可复用技能，再把技能用于下游任务。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-zhuanzhi",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2OTA0NzE2NA%3D%3D&mid=2247675917&idx=4&sn=253a9750264c5e3eebce67bb6616d19b",
+      "title": "2026必看AI干货!《大模型/AIGC/GPT-4/Transformer/DL/KG/NLP/CV AI+X》集合",
+      "publishedAt": "2026-11-29T03:00:00Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "【导读】专知整理2025年来在DeepSeek/Sora/ChatGPT/GPT-4/Transformer/扩散模型/深度学习/机器学习/知识图谱/NLP/C…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "【导读】专知整理2025年来在DeepSeek/Sora/ChatGPT/GPT-4/Transformer/扩散模型/深度学习/机器学习/知识图谱/NLP/…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
       "source": "wechat-qbitai",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247949614&idx=1&sn=3b19a82877fee1f1c415a7ed46fb67e6",
       "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
@@ -3710,6 +4163,83 @@
         "links": []
       },
       "firstSeenAt": "2026-12-03T06:32:35Z"
+    },
+    {
+      "source": "wechat-ml-nlp",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MDYzNzg4Mw%3D%3D&mid=2247582515&idx=3&sn=bcb0e2a4823e72abeead4b8d7cb78638",
+      "title": "业界首个！800B大模型参与，跨词表OPD跑通编程Agent",
+      "publishedAt": "2026-11-27T16:00:00Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。社区的愿景是促进国内外自然语言处理，机器学习学术界…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-extrememart",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5MDUyMDIxNA%3D%3D&mid=2247720694&idx=2&sn=5a7b485604cd53b0b7f7ccc0581643a3",
+      "title": "延迟不会说谎：Jev 很可能基于 Qwen3.5-35B-A3B",
+      "publishedAt": "2026-11-27T14:00:00Z",
+      "topics": [
+        "open-model"
+      ],
+      "excerpt": "↑ 点击蓝字 关注极市平台来源丨AINLP编辑丨极市平台极市导读 TypeSafe 的判断模型 Jev 发布以来架构成谜。Modaic 团队从延迟曲线、分词器计…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "↑ 点击蓝字 关注极市平台来源丨AINLP编辑丨极市平台极市导读 TypeSafe 的判断模型 Jev 发布以来架构成谜。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-extrememart",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5MDUyMDIxNA%3D%3D&mid=2247720694&idx=1&sn=6a5ec829c57ed0af1c0c811f9dd650dd",
+      "title": "Agent 自我进化的瓶颈：光会做题不够，详解 DeepSeek 与顶会都在卷的 RL 自验证",
+      "publishedAt": "2026-11-27T14:00:00Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "↑ 点击蓝字 关注极市平台作者丨rumor来源丨李rumor编辑丨极市平台“一个模型能生成理想的答案，并不代表它有验证能力。本文看点01生成≠验证：判题与做题要…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "↑ 点击蓝字 关注极市平台作者丨rumor来源丨李rumor编辑丨极市平台“一个模型能生成理想的答案，并不代表它有验证能力。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
+    },
+    {
+      "source": "wechat-giantpandallm",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ%3D%3D&mid=2247532957&idx=1&sn=71e9ffe7c7df2011b8b2a7696930fb84",
+      "title": "DeepSeek 同一天更新四个底层库：读 DeepGEMM 的一万行改动",
+      "publishedAt": "2026-11-27T10:49:26Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "AI 总结本文由 AI 阅读 DeepGEMM 公开仓库的源码和 PR 之后总结，发布前由人看过。文中的代码片段都和源码逐行核对过，但没有编译，也没有实测性能。…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "AI 总结本文由 AI 阅读 DeepGEMM 公开仓库的源码和 PR 之后总结，发布前由人看过。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-04T04:59:02Z"
     },
     {
       "source": "wechat-qbitai",

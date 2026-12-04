@@ -499,6 +499,70 @@
       "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_b7682654f4a3.xml"
     },
     {
+      "id": "wechat-paperweekly",
+      "name": "PaperWeekly",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIwMTc4ODE0Mw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_5138cebd4585.xml"
+    },
+    {
+      "id": "wechat-giantpandallm",
+      "name": "GiantPandaLLM",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzA4MjY4NTk0NQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_f24964232d76.xml"
+    },
+    {
+      "id": "wechat-qingke-ai",
+      "name": "青稞AI",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzI1MzEwMzIwOQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_a6b95715466b.xml"
+    },
+    {
+      "id": "wechat-ml-nlp",
+      "name": "机器学习算法与自然语言处理",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzI4MDYzNzg4Mw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_0e70efc7cfde.xml"
+    },
+    {
+      "id": "wechat-msra",
+      "name": "微软亚洲研究院",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzAwMTA3MzM4Nw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_96f9f52be5e3.xml"
+    },
+    {
+      "id": "wechat-zhuanzhi",
+      "name": "专知",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzU2OTA0NzE2NA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_a2e4af93e6cf.xml"
+    },
+    {
+      "id": "wechat-xixiaoyao",
+      "name": "夕小瑶科技说",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIwNzc2NTk0NQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_9bd170629475.xml"
+    },
+    {
+      "id": "wechat-extrememart",
+      "name": "极市平台",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzI5MDUyMDIxNA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_3bb902f05720.xml"
+    },
+    {
       "id": "xiaohongshu-public",
       "name": "小红书",
       "platform": "xiaohongshu",
