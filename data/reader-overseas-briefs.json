@@ -565,6 +565,24 @@
       "titleZh": "OpenAI 基金会投入 1 亿美元，支持非营利组织应用 AI",
       "summaryEn": "Through Frontier for All, the OpenAI Foundation will provide funding, embedded engineers, and technical support, with nonprofits free to choose the AI tools they use.",
       "summaryZh": "OpenAI 基金会为 Frontier for All 承诺投入 1 亿美元，以资金、派驻工程师和技术支持帮助非营利组织部署 AI。参与机构可自行选择适合的工具。"
+    },
+    "https://fariszr.com/benchmarks/": {
+      "sourceKey": "4f01c5742809516ad0aa10bba5f6eb94acbc0d6b12151b033b5a66973cec8b1b",
+      "sourceTitle": "What's the best coding agent harness? I built a benchmark to find out",
+      "scope": "headline",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hacker News announces a new benchmark to evaluate the best coding agent harness.",
+      "titleZh": "什么才是最好的编码代理工具？我构建了一个基准测试来验证",
+      "summaryZh": "Hacker News 宣布了一项新基准测试，以评估最佳编码代理工具"
+    },
+    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
+      "sourceKey": "5ac51053c7f455e585a7015087ea00e25eb63924b83c278e0c1a32a50355cd10",
+      "sourceTitle": "How Far Behind Are Open-Weight Models?",
+      "scope": "article",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Sebastian Raschka reports that open-weight models lag behind proprietary LLMs by 2 to 6 months, with specific examples showing Llama 3.1 405B lagging 71 days and DeepSeek-R1 lagging 130 days, as of December 3, 2026.",
+      "titleZh": "开放模型落后于专有模型多久？",
+      "summaryZh": "塞巴斯蒂安·拉施卡报告，开放模型落后于专有LLM约2至6个月，具体例子显示Llama 3.1 405B落后71天，DeepSeek-R1落后130天，截至2026年12月3日。"
     }
   }
 }
