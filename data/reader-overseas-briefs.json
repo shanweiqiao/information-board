@@ -646,6 +646,24 @@
       "summaryEn": "Google DeepMind will attend #NeurIPS2026, with its teams hosting multiple sessions at the @Google booth, including an overview of the DeepMind Institute and presentations from its genomics, weather, and robotics teams.",
       "titleZh": "Google DeepMind 将参加 #NeurIPS2026",
       "summaryZh": "Google DeepMind 将参加 #NeurIPS2026，其团队将在 @Google 展位上举办多个 sessions，包括 DeepMind 研究院概述和 genomics、天气及机器人团队的演讲。"
+    },
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig/": {
+      "sourceKey": "21647c9bbf21b6c7ed3e83533deb20ec0ed40e4bbe1d668ef09de5088d27508d",
+      "sourceTitle": "Quoting Lawrence Lessig",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Simon Willison quotes Lawrence Lessig, noting that society operates with individuals relying on others for writing and speaking, and that everyone has adapted to this reality.",
+      "titleZh": "引用拉里·佩奇",
+      "summaryZh": "西蒙·威尔逊引用拉里·佩奇，指出社会运作中个体依赖他人进行写作和演讲，每个人已适应这一现实。"
+    },
+    "https://vektormemory.com/blog/ai-coding-agents-2027": {
+      "sourceKey": "0b1715183ec2baad82fc85163fcc0942e80d771aea6634d3deb483a33109321c",
+      "sourceTitle": "AI coding agents in 2027: market report on 40 tools",
+      "scope": "headline",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hacker News announces a market report on 40 AI coding agents set to launch in 2027.",
+      "titleZh": "2027年AI编码代理市场报告：40款工具即将发布",
+      "summaryZh": "Hacker News宣布2027年将发布40款AI编码代理工具的市场报告。"
     }
   }
 }
