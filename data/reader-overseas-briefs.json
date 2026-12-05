@@ -664,6 +664,24 @@
       "summaryEn": "Hacker News announces a market report on 40 AI coding agents set to launch in 2027.",
       "titleZh": "2027年AI编码代理市场报告：40款工具即将发布",
       "summaryZh": "Hacker News宣布2027年将发布40款AI编码代理工具的市场报告。"
+    },
+    "https://actgreen.org/support": {
+      "sourceKey": "e22c6985a881115cdf333f15651bd5eae23f5811bbec24307a53fa3ca7045a6b",
+      "sourceTitle": "Show HN: Made an LLM Resistant Captcha",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hacker News announces an LLM-resistant captcha developed by the publisher, attributing the announcement to the speaker.",
+      "titleZh": "Show HN: 由出版商开发的LLM抗验证码",
+      "summaryZh": "Hacker News宣布由出版商开发的LLM抗验证码，该公告由发言人宣布。"
+    },
+    "https://x.com/AnthropicAI/status/2128932614069444731": {
+      "sourceKey": "e80130b9f065538c97a8337eada8686c856b890583b0e73b737187d06e5fe7cf",
+      "sourceTitle": "OpenAI’s @merettm recently shared the pretraining loss trend for their models.",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "OpenAI's @merettm recently shared the pretraining loss trend for their models, with Jared Kaplan also sharing it, discussing the advantages and drawbacks of loss as a measure for pacing the frontier.",
+      "titleZh": "OpenAI 的模型预训练损失趋势分享",
+      "summaryZh": "OpenAI 的 @merettm 最近分享了其模型的预训练损失趋势，首席科学官 Jared Kaplan 也分享了相关内容，讨论了损失作为衡量前沿的优缺点。"
     }
   }
 }

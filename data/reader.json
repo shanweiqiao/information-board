@@ -272,8 +272,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "lil-log": {
       "localDay": "2026-12-05",
@@ -296,8 +296,8 @@
       "checkedAt": "2026-12-05T13:43:58Z"
     },
     "hylee": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "stronger-by-science": {
       "localDay": "2026-12-05",
@@ -324,40 +324,40 @@
       "checkedAt": "2026-12-05T13:43:58Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-05",
@@ -368,32 +368,32 @@
       "checkedAt": "2026-12-05T13:43:58Z"
     },
     "wechat-qbitai": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-aiera": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "qwen-models": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "qwen-audio-models": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "deepseek-models": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "glm-models": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "openai-blog": {
       "localDay": "2026-12-05",
@@ -532,36 +532,36 @@
       "checkedAt": "2026-12-05T04:37:15Z"
     },
     "wechat-paperweekly": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-giantpandallm": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-qingke-ai": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-ml-nlp": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-msra": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-zhuanzhi": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-xixiaoyao": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     },
     "wechat-extrememart": {
-      "localDay": "2026-12-05",
-      "checkedAt": "2026-12-04T16:28:26Z"
+      "localDay": "2026-12-06",
+      "checkedAt": "2026-12-05T16:50:22Z"
     }
   },
   "stream": [
@@ -4406,6 +4406,19 @@
       "firstSeenAt": "2026-12-05T13:43:58Z"
     },
     {
+      "source": "wechat-frontier",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619646&idx=1&sn=08ba39388a7a2cf9b85120a4b0cd976f",
+      "title": "Qwen4-35B-A3B正式开源！能力稳步上升",
+      "publishedAt": "2026-12-05T07:04:53Z",
+      "topics": [
+        "llm",
+        "open-model"
+      ],
+      "excerpt": "12 月 4 日，通义把 Qwen 4 的第一份能下载的模型放上 Hugging Face，名字叫 Qwen4-35B-A3B。Hugging Face 在一台…",
+      "reading": {},
+      "firstSeenAt": "2026-12-05T16:50:22Z"
+    },
+    {
       "source": "pipecat-releases",
       "url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
       "title": "v1.18.0",
@@ -4446,6 +4459,40 @@
       "firstSeenAt": "2026-12-05T13:43:58Z"
     },
     {
+      "source": "wechat-ai-frontline",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247670007&idx=1&sn=d20de802001fac32cefbad3f028c578e",
+      "title": "中美算力差16倍，模型却只差半年：OpenAI、Anthropic核心供应商揭秘5亿美元“隐形捷径”",
+      "publishedAt": "2026-12-05T02:37:49Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "作者 | 飞野、青和 编辑 | 四月 眼下国内大模型厂商正面临严峻的英伟达高端算力短缺，买卡和海外租卡的通道接连收窄。12 月 1 日，硅谷 AI 数据服务商…",
+      "reading": {},
+      "firstSeenAt": "2026-12-05T16:50:22Z"
+    },
+    {
+      "source": "wechat-paperweekly",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw%3D%3D&mid=2247724381&idx=1&sn=2f6e446237d17c3804787a17472647cb",
+      "title": "大模型的下一轮Scaling，MiniMax M4押注RL",
+      "publishedAt": "2026-12-05T01:02:51Z",
+      "topics": [
+        "llm",
+        "learning",
+        "open-model"
+      ],
+      "excerpt": "2.74 万亿参数、百万上下文，MiniMax M4 将 RL 推向更大规模。这两天，国内外网友用一款国产新模型，玩出了不少花样。有网友拿它和 Fable 5.…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "2.74 万亿参数、百万上下文，MiniMax M4 将 RL 推向更大规模。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-05T16:50:22Z"
+    },
+    {
       "source": "livekit-agents-releases",
       "url": "https://github.com/livekit/agents/releases/tag/longc%2Fdelegation-e2e-m1",
       "title": "longc/delegation-e2e-m1",
@@ -4463,6 +4510,56 @@
         "links": []
       },
       "firstSeenAt": "2026-12-05T13:43:58Z"
+    },
+    {
+      "source": "wechat-ainlp",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ%3D%3D&mid=2650458197&idx=1&sn=5a7e9628691ef1e958b6da43d33aa1f9",
+      "title": "MiniMax-M4技术报告深度解读！！",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "topics": [
+        "open-model"
+      ],
+      "excerpt": "MiniMax-M4技术报告详解，非常值得一阅：深度拆解MiniMax-M4 技术报告",
+      "reading": {},
+      "firstSeenAt": "2026-12-05T16:50:22Z"
+    },
+    {
+      "source": "wechat-extrememart",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5MDUyMDIxNA%3D%3D&mid=2247720742&idx=1&sn=7a267b6c971641f3b51ae8a073460eb3",
+      "title": "刚刚！DeepSeek首次写明：什么时候不开源！",
+      "publishedAt": "2026-12-04T14:00:00Z",
+      "topics": [
+        "open-model"
+      ],
+      "excerpt": "↑ 点击蓝字 关注极市平台作者丨Datawhale来源丨Datawhale编辑丨极市平台就在刚刚，DeepSeek低调更新官网「透明度中心」，挂出两份文件：《模…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "↑ 点击蓝字 关注极市平台作者丨Datawhale来源丨Datawhale编辑丨极市平台就在刚刚，DeepSeek低调更新官网「透明度中心」，挂出两份文件：《模型原理与训练方法说明》和《系统性风险管理"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-05T16:50:22Z"
+    },
+    {
+      "source": "wechat-sota",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzcwMDIyMQ%3D%3D&mid=2247504252&idx=1&sn=2bd9fc84efd6d536470c3573e2c00da0",
+      "title": "SOTA 日报｜MiniMax 发布 M4，八家科技公司呼吁加快密码系统迁移",
+      "publishedAt": "2026-12-04T13:30:00Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "MiniMax 发布 2.74 万亿参数的多模态模型 M4，率先开放 API。OpenAI、苹果等八家公司联合呼吁机构加快采用后量子密码标准。千问开放百万 to…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "MiniMax 发布 2.74 万亿参数的多模态模型 M4，率先开放 API。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-05T16:50:22Z"
     },
     {
       "source": "wechat-zhuanzhi",
