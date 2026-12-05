@@ -404,8 +404,8 @@
       "checkedAt": "2026-12-04T08:03:11Z"
     },
     "deepmind-blog": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-05T04:37:15Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-05",
@@ -460,12 +460,12 @@
       "checkedAt": "2026-12-04T08:03:11Z"
     },
     "x-deepmind": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-05T04:37:15Z"
     },
     "x-mistral": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-05T04:37:15Z"
     },
     "x-bengio": {
       "localDay": "2026-12-04",
@@ -508,12 +508,12 @@
       "checkedAt": "2026-12-04T08:33:53Z"
     },
     "jay-mody": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-05T04:37:15Z"
     },
     "desh-raj": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-05T04:37:15Z"
     },
     "tim-dettmers": {
       "localDay": "2026-12-04",
@@ -524,12 +524,12 @@
       "checkedAt": "2026-12-04T08:03:11Z"
     },
     "eugene-yan": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-05T04:37:15Z"
     },
     "chip-huyen": {
-      "localDay": "2026-12-04",
-      "checkedAt": "2026-12-04T06:23:06Z"
+      "localDay": "2026-12-05",
+      "checkedAt": "2026-12-05T04:37:15Z"
     },
     "wechat-paperweekly": {
       "localDay": "2026-12-05",
@@ -845,7 +845,7 @@
         "source": "https://arxiv.org/abs/2612.06298",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.06243",
@@ -1120,7 +1120,7 @@
         "source": "https://arxiv.org/abs/2612.06223",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.06215",
@@ -1179,7 +1179,7 @@
         "source": "https://arxiv.org/abs/2612.06215",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.06207",
@@ -1316,7 +1316,7 @@
         "source": "https://arxiv.org/abs/2612.06192",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.06063",
@@ -1425,7 +1425,7 @@
         "source": "https://arxiv.org/abs/2612.06059",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.06029",
@@ -1588,7 +1588,7 @@
         "source": "https://arxiv.org/abs/2612.05958",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.05930",
@@ -1683,7 +1683,7 @@
         "source": "https://arxiv.org/abs/2612.05919",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.05914",
@@ -1805,7 +1805,7 @@
         "source": "https://arxiv.org/abs/2612.05848",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.05834",
@@ -1887,7 +1887,7 @@
         "source": "https://arxiv.org/abs/2612.05689",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.05681",
@@ -2054,7 +2054,7 @@
         "source": "https://arxiv.org/abs/2612.05507",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.05410",
@@ -2132,7 +2132,7 @@
         "source": "https://arxiv.org/abs/2612.05293",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.05252",
@@ -2293,7 +2293,7 @@
         "source": "https://arxiv.org/abs/2612.05048",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.04990",
@@ -2332,7 +2332,7 @@
         "source": "https://arxiv.org/abs/2612.04990",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.04869",
@@ -2647,7 +2647,7 @@
         "source": "https://arxiv.org/abs/2612.04309",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.04294",
@@ -2771,7 +2771,7 @@
         "source": "https://arxiv.org/abs/2612.04258",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.04220",
@@ -3011,7 +3011,7 @@
         "source": "https://arxiv.org/abs/2612.03907",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-04"
+      "authorshipChecked": "2026-12-05"
     },
     {
       "url": "https://arxiv.org/abs/2612.03678",
@@ -5627,6 +5627,67 @@
   ],
   "overseas": [
     {
+      "source": "x-deepmind",
+      "url": "https://x.com/GoogleDeepMind/status/2128949248779833491",
+      "title": "Heading to #NeurIPS2026 ? 🇦🇺 We’ll see you there. 👋 Our teams are hosting a range of sessions at the @Google booth, including an overview of the DeepMind Institute with @ShaneLegg , and presentations with our genomics, weather and robotics teams.",
+      "publishedAt": "2026-12-04T20:27:09Z",
+      "topics": [],
+      "excerpt": "Heading to #NeurIPS2026 ? 🇦🇺 We’ll see you there. 👋 Our teams are hosting a rang…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Heading to #NeurIPS2026 ? 🇦🇺 We’ll see you there. 👋 Our teams are hosting a range of sessions at the @Google booth, including an overview of the DeepMind Institute with @ShaneLegg , and presentations with our…",
+          "See our full schedule →… pic.twitter.com/8bfnTbFZWE"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://x.com/hashtag/NeurIPS2026?src=hash&ref_src=twsrc%5Etfw",
+            "label": "#NeurIPS2026"
+          },
+          {
+            "url": "https://x.com/Google?ref_src=twsrc%5Etfw",
+            "label": "@Google"
+          },
+          {
+            "url": "https://x.com/ShaneLegg?ref_src=twsrc%5Etfw",
+            "label": "@ShaneLegg"
+          },
+          {
+            "url": "https://t.co/8bfnTbFZWE",
+            "label": "pic.twitter.com/8bfnTbFZWE"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-05T04:37:15Z"
+    },
+    {
+      "source": "x-mistral",
+      "url": "https://x.com/MistralAI/status/2128882023507128820",
+      "title": "Mistral Multimodal Embed, aka Clipstral, is our Forged model for visual search, here in action for aerial change search.",
+      "publishedAt": "2026-12-04T16:00:01Z",
+      "topics": [
+        "multimodal"
+      ],
+      "excerpt": "Mistral Multimodal Embed, aka Clipstral, is our Forged model for visual search,…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Mistral Multimodal Embed, aka Clipstral, is our Forged model for visual search, here in action for aerial change search.",
+          "With Mistral Forge, observation teams can tune a model to the domains they monitor and the changes they track.",
+          "That means… pic.twitter.com/xv585mToTJ"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://t.co/xv585mToTJ",
+            "label": "pic.twitter.com/xv585mToTJ"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-05T04:37:15Z"
+    },
+    {
       "source": "hf-blog",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "title": "Ash: a leading Physical AI model built for the edge",
@@ -5635,6 +5696,30 @@
       "excerpt": "",
       "reading": {},
       "firstSeenAt": "2026-12-04T23:27:04Z"
+    },
+    {
+      "source": "x-mistral",
+      "url": "https://x.com/MistralAI/status/2128797376907206781",
+      "title": "Mistral Crash Dynamics (Crashtral), in an existing engineering workflow. 👇 The original design had a flaw in the front frame.",
+      "publishedAt": "2026-12-04T10:23:40Z",
+      "topics": [],
+      "excerpt": "Mistral Crash Dynamics (Crashtral), in an existing engineering workflow. 👇 The o…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Mistral Crash Dynamics (Crashtral), in an existing engineering workflow. 👇 The original design had a flaw in the front frame.",
+          "So we asked Vibe: \"Crash-test my custom pickup prototype.\" It ran the crash and answered with links that open it in 3D.",
+          "We isolated the front rails and… pic.twitter.com/SHwugt8Hah"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://t.co/SHwugt8Hah",
+            "label": "pic.twitter.com/SHwugt8Hah"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-05T04:37:15Z"
     },
     {
       "source": "hf-blog",

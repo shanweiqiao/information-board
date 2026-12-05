@@ -637,6 +637,15 @@
       "summaryEn": "Hugging Face Blog announces Ash, a compact Vision-Language-Action model built by Multiverse Computing using CompactifAI technology, offering improved performance and efficiency for edge computing.",
       "titleZh": "Ash：专为边缘计算打造的领先物理AI模型",
       "summaryZh": "Hugging Face Blog宣布Ash，Multiverse Computing使用CompactifAI技术构建的紧凑型视觉-语言-动作模型，为边缘计算提供更优的性能和效率。"
+    },
+    "https://x.com/GoogleDeepMind/status/2128949248779833491": {
+      "sourceKey": "da40935df57d33da98d39b0d8c2c1bee3efb9db4eb30b467b39caec09a9fa5c9",
+      "sourceTitle": "Heading to #NeurIPS2026 ? 🇦🇺 We’ll see you there. 👋 Our teams are hosting a range of sessions at the @Google booth, including an overview of the DeepMind Institute with @ShaneLegg , and presentations with our genomics, weather and robotics teams.",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Google DeepMind will attend #NeurIPS2026, with its teams hosting multiple sessions at the @Google booth, including an overview of the DeepMind Institute and presentations from its genomics, weather, and robotics teams.",
+      "titleZh": "Google DeepMind 将参加 #NeurIPS2026",
+      "summaryZh": "Google DeepMind 将参加 #NeurIPS2026，其团队将在 @Google 展位上举办多个 sessions，包括 DeepMind 研究院概述和 genomics、天气及机器人团队的演讲。"
     }
   }
 }
