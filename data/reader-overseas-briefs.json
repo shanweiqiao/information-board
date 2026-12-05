@@ -682,6 +682,24 @@
       "summaryEn": "OpenAI's @merettm recently shared the pretraining loss trend for their models, with Jared Kaplan also sharing it, discussing the advantages and drawbacks of loss as a measure for pacing the frontier.",
       "titleZh": "OpenAI 的模型预训练损失趋势分享",
       "summaryZh": "OpenAI 的 @merettm 最近分享了其模型的预训练损失趋势，首席科学官 Jared Kaplan 也分享了相关内容，讨论了损失作为衡量前沿的优缺点。"
+    },
+    "https://simonwillison.net/2026/Dec/4/november/": {
+      "sourceKey": "6cfb3d898636e8c8add842c0a4da4fdd05dca99f9a0702dc1f2c924fbc532994",
+      "sourceTitle": "November sponsors-only newsletter",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Simon Willison announces the November edition of his sponsors-only newsletter, available for access here, with a preview of October's content.",
+      "titleZh": "十一月赞助人专属新闻通讯",
+      "summaryZh": "Simon Willison宣布十一月版他的赞助人专属新闻通讯已发布，可在此处访问，包含十月内容的预告。"
+    },
+    "https://x.com/theworldlabs/status/2128900951885091194": {
+      "sourceKey": "e75d6431649750723ba95503820c40ed76f337f1f2456601d6fb8807c81f548b",
+      "sourceTitle": "Watch the Viewfinder walkthrough to see how to build your own world.",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "World Labs releases a walkthrough for Viewfinder to guide users in building their own world, and also allows users to build worlds with their agent using the Atlas API.",
+      "titleZh": "World Labs 发布 Viewfinder 教程",
+      "summaryZh": "World Labs 发布 Viewfinder 教程，指导用户如何构建自己的世界，同时可通过 Atlas API 使用代理构建世界。"
     }
   }
 }
