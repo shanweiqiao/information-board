@@ -1,0 +1,22 @@
+{
+  "name": "单韦乔 · 信息板",
+  "short_name": "信息板",
+  "description": "单韦乔的个人主页、AI 动态与阅读订阅。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdfdf9",
+  "theme_color": "#fdfdf9",
+  "icons": [
+    {
+      "src": "web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
