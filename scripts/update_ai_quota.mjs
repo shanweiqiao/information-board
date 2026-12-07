@@ -23,6 +23,7 @@ if (process.env.GITHUB_ACTIONS === 'true') {
   const run = promisify(execFile);
   const force = process.env.GITHUB_EVENT_NAME === 'workflow_dispatch' ? ['--force'] : [];
   const tasks = [
+    { script: './update_library.py', label: 'Public bookshelf', snapshot: 'data/library.json' },
     { script: './update_academic_events.py', label: 'Academic events', snapshot: 'data/academic-events.json' },
     { script: './update_models.py', label: 'Free model directory', snapshot: 'data/models.json' },
     { script: './update_ai_briefing.py', label: 'AI briefing sources', snapshot: 'data/ai-briefing.json' },
