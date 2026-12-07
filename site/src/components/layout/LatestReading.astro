@@ -1,0 +1,26 @@
+---
+import { isEnglish, languageText, siteLink } from '../../utils/site-language';
+import syncConfig from '../../config/memo-sync.json';
+
+const t = languageText(Astro.url.pathname);
+const english = isEnglish(Astro.url.pathname);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<div data-private-latest data-language={english ? 'en' : 'zh'} data-url={syncConfig.url}
+  data-key={syncConfig.publishableKey} data-base={base}>
+  <a data-reading-link href={siteLink('/reading/', english)}>{t('阅读与订阅', 'Reading')}</a>
+</div>
+
+<style>
+  [data-reading-link] {
+    display: inline-block;
+    margin: .55rem 0 0;
+    font-size: .8rem;
+    color: var(--paper-ink);
+  }
+</style>
+
+<script>
+  import '../../utils/private-reading.mjs';
+</script>

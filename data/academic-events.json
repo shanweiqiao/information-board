@@ -1,0 +1,357 @@
+{
+  "checks": {
+    "mlnlp": {
+      "localDay": "2026-12-07",
+      "checkedAt": "2026-12-06T16:50:53Z"
+    },
+    "ellis": {
+      "localDay": "2026-12-07",
+      "checkedAt": "2026-12-07T01:02:18Z"
+    },
+    "stanford-hai": {
+      "localDay": "2026-12-07",
+      "checkedAt": "2026-12-07T09:43:00Z"
+    }
+  },
+  "events": [
+    {
+      "title": "第 83 期 MLNLP 学术Talk",
+      "url": "https://mlnlpworld.com/activity.html?type=3&id=83",
+      "kind": "talk",
+      "startDay": "2026-06-13",
+      "startAt": "2026-06-13T01:00:00Z",
+      "replay": "https://www.bilibili.com/video/BV1ye7A6bEts",
+      "source": "mlnlp"
+    },
+    {
+      "title": "第 84 期 MLNLP 学术Talk",
+      "url": "https://mlnlpworld.com/activity.html?type=3&id=84",
+      "kind": "talk",
+      "startDay": "2026-06-27",
+      "startAt": "2026-06-27T01:00:00Z",
+      "replay": "https://www.bilibili.com/video/BV1TH7H6JE3P",
+      "source": "mlnlp"
+    },
+    {
+      "title": "第 41 期 MLNLP 学术研讨会",
+      "url": "https://mlnlpworld.com/activity.html?type=2&id=41",
+      "kind": "workshop",
+      "startDay": "2026-06-28",
+      "startAt": "2026-06-28T01:00:00Z",
+      "replay": "https://www.bilibili.com/video/BV15iTK6tEwU",
+      "source": "mlnlp"
+    },
+    {
+      "title": "第 85 期 MLNLP 学术Talk",
+      "url": "https://mlnlpworld.com/activity.html?type=3&id=85",
+      "kind": "talk",
+      "startDay": "2026-07-04",
+      "startAt": "2026-07-04T01:00:00Z",
+      "replay": "https://www.bilibili.com/video/BV1RFNX6DEca",
+      "source": "mlnlp"
+    },
+    {
+      "title": "第 86 期 MLNLP 学术Talk",
+      "url": "https://mlnlpworld.com/activity.html?type=3&id=86",
+      "kind": "talk",
+      "startDay": "2026-07-11",
+      "startAt": "2026-07-11T01:00:00Z",
+      "replay": "https://www.bilibili.com/video/BV1FJNA6REre",
+      "source": "mlnlp"
+    },
+    {
+      "title": "第 87 期 MLNLP 学术Talk",
+      "url": "https://mlnlpworld.com/activity.html?type=3&id=87",
+      "kind": "talk",
+      "startDay": "2026-07-18",
+      "startAt": "2026-07-18T01:00:00Z",
+      "topic": " 从记忆到自主研究：构建可持续演化的长程智能体 ",
+      "replay": "https://www.bilibili.com/video/BV1GzKF6MEqo",
+      "source": "mlnlp"
+    },
+    {
+      "title": "HAI & AI Governance Lab | A Conversation with Jacob Coxon & Rob Reich",
+      "url": "https://hai.stanford.edu/events/a-conversation-with-jacob-coxon-rob-reich",
+      "startDay": "2026-11-09",
+      "kind": "talk",
+      "startAt": "2026-11-10T00:30:00Z",
+      "endDay": "2026-11-09",
+      "endAt": "2026-11-10T01:30:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "Marlowe | AI + Data for Science with Alex Pentland",
+      "url": "https://hai.stanford.edu/events/marlowe-ai-data-for-science-with-mohsen-bayati-1111-430pm-at-coda-e160",
+      "startDay": "2026-11-11",
+      "kind": "talk",
+      "startAt": "2026-11-12T00:30:00Z",
+      "endDay": "2026-11-11",
+      "endAt": "2026-11-12T01:30:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "Khaoula Chehbouni | Best Practices for the Use of LLMs as Judges",
+      "url": "https://hai.stanford.edu/events/khaoula-chehbouni-best-practices-for-the-use-of-llms-as-judges",
+      "startDay": "2026-11-13",
+      "kind": "talk",
+      "startAt": "2026-11-13T21:00:00Z",
+      "endDay": "2026-11-13",
+      "endAt": "2026-11-13T22:15:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "Special Seminar and Fireside Chat: Understanding Work Using AI",
+      "url": "https://hai.stanford.edu/events/special-seminar-and-fireside-chat-understanding-work-using-ai",
+      "startDay": "2026-11-13",
+      "kind": "talk",
+      "startAt": "2026-11-13T22:00:00Z",
+      "endDay": "2026-11-13",
+      "endAt": "2026-11-14T00:00:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "Christopher Ong | Research Acceleration: The View Inside OpenAI",
+      "url": "https://hai.stanford.edu/events/christopher-ong-research-acceleration-the-view-inside-openai",
+      "startDay": "2026-11-16",
+      "kind": "talk",
+      "startAt": "2026-11-16T20:00:00Z",
+      "endDay": "2026-11-16",
+      "endAt": "2026-11-16T21:00:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "ELLIS Sites NeurIPS Fest 2026: Celebrate, Connect, Collaborate",
+      "url": "https://ellis.eu/events/ellis-sites-neurips-fest-2026",
+      "kind": "conference",
+      "startDay": "2026-11-18",
+      "endDay": "2026-12-23",
+      "location": "Multiple Locations",
+      "source": "ellis"
+    },
+    {
+      "title": "AI100 | AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "url": "https://hai.stanford.edu/events/hai-seminar-the-ai-100",
+      "startDay": "2026-11-18",
+      "kind": "talk",
+      "startAt": "2026-11-18T20:00:00Z",
+      "endDay": "2026-11-18",
+      "endAt": "2026-11-18T21:15:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "Marlowe | AI + Data for Science with Andreas Tolias",
+      "url": "https://hai.stanford.edu/events/marlowe-ai-data-for-science-with-andreas-tolias-1118-430pm-at-coda-e160",
+      "startDay": "2026-11-18",
+      "kind": "talk",
+      "startAt": "2026-11-19T00:30:00Z",
+      "endDay": "2026-11-18",
+      "endAt": "2026-11-19T01:30:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "Richard Socher | The Eureka Machine: Why AI is the Key to Unlocking a New Era of Scientific Discoveries",
+      "url": "https://hai.stanford.edu/events/richard-socher-the-eureka-machine-why-ai-is-the-key-to-unlocking-a-new-era-of-scientific-discoveries",
+      "startDay": "2026-11-30",
+      "kind": "talk",
+      "startAt": "2026-11-30T20:00:00Z",
+      "endDay": "2026-11-30",
+      "endAt": "2026-11-30T21:00:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "Marlowe | AI + Data for Science with Leonidas Guibas",
+      "url": "https://hai.stanford.edu/events/marlowe-ai-data-for-science-with-leonidas-guibas-122-430pm-at-coda-e160",
+      "startDay": "2026-12-02",
+      "kind": "talk",
+      "startAt": "2026-12-03T00:30:00Z",
+      "endDay": "2026-12-02",
+      "endAt": "2026-12-03T01:30:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "NVIDIA & Marlowe | Accelerating Biological Discovery with AI — Youssef Nashed",
+      "url": "https://hai.stanford.edu/events/nvidia-marlowe-accelerating-biological-discovery-with-ai-youssef-nashed",
+      "startDay": "2026-12-02",
+      "kind": "talk",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "ELLIS Sites NeurIPS Fest 2026 - Unit Heidelberg",
+      "url": "https://ellis.eu/events/ellis-sites-neurips-2026-heidelberg",
+      "kind": "conference",
+      "startDay": "2026-12-04",
+      "endDay": "2026-12-04",
+      "location": "IWR Heidelberg",
+      "source": "ellis"
+    },
+    {
+      "title": "Unit Paris: MANOLO Workshop on Growing Neural Networks",
+      "url": "https://ellis.eu/events/manolo-workshop-on-growing-neural-networks",
+      "kind": "workshop",
+      "startDay": "2026-12-07",
+      "endDay": "2026-12-07",
+      "location": "Université Paris 1 Panthéon-Sorbonne, Centre La Chapelle, Paris",
+      "source": "ellis"
+    },
+    {
+      "title": "ELLIS UnConference 2026",
+      "url": "https://ellis.eu/events/ellis-unconference-2026",
+      "kind": "conference",
+      "startDay": "2026-12-08",
+      "endDay": "2026-12-08",
+      "location": "Palais des Congrès de Paris",
+      "source": "ellis"
+    },
+    {
+      "title": "ELLIS Unit Grenoble Inaugural Event",
+      "url": "https://ellis.eu/events/ellis-unit-grenoble-inaugural-event",
+      "kind": "workshop",
+      "startDay": "2026-12-08",
+      "endDay": "2026-12-08",
+      "location": "Grenoble",
+      "source": "ellis"
+    },
+    {
+      "title": "Angèle Christin & Hannah Zeavin | Gurus, Hucksters, Entertainers: How Influencers Reshaped Social Media",
+      "url": "https://hai.stanford.edu/events/angele-christin-hannah-zeavin-gurus-hucksters-entertainers-how-influencers-reshaped-social-media",
+      "startDay": "2026-12-09",
+      "kind": "talk",
+      "startAt": "2026-12-09T20:00:00Z",
+      "endDay": "2026-12-09",
+      "endAt": "2026-12-09T21:15:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "Bob Sutton & Rebecca Hinds | Flattening Your Organization: How to Minimize the Mess",
+      "url": "https://hai.stanford.edu/events/bob-sutton-rebecca-hinds-flattening-your-organization-how-to-minimize-the-mess",
+      "startDay": "2026-12-09",
+      "kind": "talk",
+      "mode": "online",
+      "startAt": "2026-12-09T18:00:00Z",
+      "endDay": "2026-12-09",
+      "endAt": "2026-12-09T19:00:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "ELLIS Sites NeurIPS Fest 2026 - Unit Graz",
+      "url": "https://ellis.eu/events/ellis-sites-neurips-2026-graz",
+      "kind": "conference",
+      "startDay": "2026-12-10",
+      "endDay": "2026-12-10",
+      "location": "Institute of Machine Learning and Neural Computation Inffeldgasse 16b/I 8010 Graz",
+      "source": "ellis"
+    },
+    {
+      "title": "ELLIS Units Paris & Oxford: NeurIPS 2026 Workshop - Foundations of LLM Post-Training in Changing Environments",
+      "url": "https://ellis.eu/events/neurips-2026-workshop-foundations-of-llm-post-training-in-changing-environments",
+      "kind": "workshop",
+      "startDay": "2026-12-12",
+      "endDay": "2026-12-13",
+      "location": "NeurIPS Paris",
+      "source": "ellis"
+    },
+    {
+      "title": "Annie Liang: AI and the Production of Ideas",
+      "url": "https://hai.stanford.edu/events/annie-liang-ai-and-the-production-of-ideas",
+      "startDay": "2026-12-14",
+      "kind": "talk",
+      "startAt": "2026-12-14T20:00:00Z",
+      "endDay": "2026-12-14",
+      "endAt": "2026-12-14T21:00:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "YoungJu Jo | Data-driven Discovery and Control of Neural Computations",
+      "url": "https://hai.stanford.edu/events/youngju-jo-data-driven-discovery-and-control-of-neural-computations",
+      "startDay": "2026-12-14",
+      "kind": "talk",
+      "startAt": "2026-12-15T00:00:00Z",
+      "endDay": "2026-12-14",
+      "endAt": "2026-12-15T01:30:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "ELLIS Sites NeurIPS Fest 2026 - Unit Barcelona",
+      "url": "https://ellis.eu/events/ellis-sites-neurips-2026-barcelona",
+      "kind": "conference",
+      "startDay": "2026-12-21",
+      "endDay": "2026-12-21",
+      "location": "Vèrtex building, UPC, Barcelona",
+      "register": "https://sites.google.com/view/dlbcn2026/registration?authuser=0",
+      "source": "ellis"
+    },
+    {
+      "url": "https://mlnlp.org/mlnlp2026/",
+      "mode": "online",
+      "register": "https://event.baai.ac.cn/event/1114",
+      "title": "MLNLP 2026 · 第五届机器学习算法与自然语言处理大会",
+      "kind": "conference",
+      "startDay": "2026-12-26",
+      "endDay": "2026-12-27",
+      "topic": "多模态大模型 · 语音大模型 · 大模型智能体 · 学生研讨会 · 大模型安全 · 多语言大模型 · 大模型推理",
+      "source": "mlnlp"
+    },
+    {
+      "title": "CNDS Symposium 2027: Neural data science across disciplines",
+      "url": "https://hai.stanford.edu/events/cnds-symposium-2027-neural-data-science-across-disciplines",
+      "startDay": "2027-01-19",
+      "kind": "talk",
+      "startAt": "2027-01-19T20:00:00Z",
+      "endDay": "2027-01-19",
+      "endAt": "2027-01-20T02:00:00Z",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "ELLIS Winter School at Unit Trento",
+      "url": "https://ellis.eu/events/ellis-winter-school-at-unit-trento-2027",
+      "kind": "workshop",
+      "startDay": "2027-01-25",
+      "endDay": "2027-01-29",
+      "location": "NOBIS, Brunico/Bruneck",
+      "source": "ellis"
+    },
+    {
+      "title": "ELLIS Winter School at Unit Jena",
+      "url": "https://ellis.eu/events/ellis-winter-school-at-unit-jena-2027",
+      "kind": "workshop",
+      "startDay": "2027-03-01",
+      "endDay": "2027-03-05",
+      "location": "Friedrich-Schiller-University, Jena",
+      "source": "ellis"
+    },
+    {
+      "title": "EACL 2027",
+      "url": "https://2027.eacl.org/",
+      "kind": "conference",
+      "startDay": "2027-03-09",
+      "endDay": "2027-03-14",
+      "location": "Athens, Greece",
+      "source": "acl"
+    },
+    {
+      "title": "2027 Conference on Physics and AI (PhyStat 2027)",
+      "url": "https://hai.stanford.edu/events/2027-conference-on-physics-and-ai-phystat-2027",
+      "startDay": "2027-05-24",
+      "kind": "conference",
+      "source": "stanford-hai"
+    },
+    {
+      "title": "ELLIS Unit Sweden: Learning for Dynamics and Control (L4DC) Conference 2027",
+      "url": "https://ellis.eu/events/learning-for-dynamics-and-control-l4dc-conference-2027",
+      "kind": "conference",
+      "startDay": "2027-06-16",
+      "endDay": "2027-06-18",
+      "location": "Stockholm",
+      "source": "ellis"
+    },
+    {
+      "title": "ACL 2027",
+      "url": "https://2027.aclweb.org/",
+      "kind": "conference",
+      "startDay": "2027-08-17",
+      "endDay": "2027-08-22",
+      "location": "Kyoto, Japan",
+      "source": "acl"
+    }
+  ]
+}

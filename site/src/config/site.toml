@@ -1,0 +1,102 @@
+[config.site]
+title = "单韦乔"
+description = "单韦乔（Weiqiao Shan）的个人主页，记录语音大模型、条件计算与机器翻译研究。"
+pageTitle = "单韦乔 · Weiqiao Shan"
+pageDescription = "单韦乔（Weiqiao Shan）的研究经历、代表论文和公开项目。"
+url = "https://shanweiqiao.github.io/information-board/"
+repository = "https://github.com/shanweiqiao/information-board"
+footerNote = "使用 Navfolio"
+
+[config.theme]
+palette = "green-soft"
+lang = "zh-CN"
+
+[config.fonts]
+en = "Maple Mono"
+code = "Menlo"
+zh = "Board Rounded UI"
+file = "/fonts/board-rounded-ui.woff2"
+
+[config.search]
+enabled = false
+
+[config.pages.projects]
+title = "项目"
+subtitle = "语音大模型、条件计算、机器翻译与个人工具。"
+note = ""
+kicker = ""
+
+[config.profile]
+name = "单韦乔"
+handle = "Weiqiao Shan"
+role = "东北大学 · 计算机科学与技术博士研究生"
+affiliation = "蚂蚁百灵 · 音频组"
+email = "shanweiqiao96@gmail.com"
+website = "https://shanweiqiao.github.io/information-board/"
+github = "https://github.com/shanweiqiao"
+avatar = "/images/weiqiao-shan.jpg"
+
+[[config.topNav.links]]
+label = "主页"
+href = "/"
+
+[[config.topNav.links]]
+label = "项目"
+module = "projects"
+
+[[config.topNav.links]]
+label = "学术活动"
+href = "/academic-events/"
+
+[[config.topNav.links]]
+label = "AI 动态"
+href = "/ai-watch/"
+
+[[config.topNav.links]]
+label = "阅读与订阅"
+href = "/reading/"
+
+[[config.topNav.links]]
+label = "爱好"
+href = "/bookshelf/"
+
+[[config.topNav.links]]
+label = "收藏"
+href = "/favorites/"
+
+[[config.topNav.links]]
+label = "大模型接入"
+href = "/model-access/"
+
+[config.home]
+doing = []
+navigation = []
+
+[config.home.quote]
+text = ["该做的都做好，认真活着。"]
+
+[config.home.intro]
+title = "这里是单韦乔"
+name = "单韦乔"
+body = [
+  "我在东北大学攻读计算机科学与技术博士学位，预计 2027 年 1 月毕业。研究方向包括语音大模型、条件计算和机器翻译。",
+  "近期工作关注数据受限的 MoE Upcycling、多编码器融合和 Transformer 早退。我也参与过公开语音基础模型训练与 WMT 系统研发。",
+]
+
+[[config.home.links]]
+label = "GitHub"
+icon = "github"
+tooltip = "https://github.com/shanweiqiao"
+copy = false
+
+[[config.home.links]]
+label = "Google Scholar"
+icon = "book"
+tooltip = "https://scholar.google.com/citations?user=zsXzXD4AAAAJ&hl=zh-CN"
+copy = false
+
+[[config.home.links]]
+label = "电子邮件"
+icon = "mail"
+tooltip = "mailto:shanweiqiao96@gmail.com"
+copy = false

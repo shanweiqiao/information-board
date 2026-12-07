@@ -1,0 +1,91 @@
+---
+import snapshot from '../../../data/ai-briefing.json';
+import { languageText } from '../utils/site-language';
+import FavoriteButton from './FavoriteButton.astro';
+import AiAccess from './AiAccess.astro';
+
+const t = languageText(Astro.url.pathname);
+const { benchmarks } = snapshot;
+const dateFormat = new Intl.DateTimeFormat(t('zh-CN', 'en'), {
+  timeZone: 'Asia/Shanghai', year: 'numeric', month: 'short', day: 'numeric',
+});
+const formatDate = (value: string) => dateFormat.format(new Date(value));
+const suites = [
+  ['overall', t('综合', 'Overall')],
+  ['coding', t('编程', 'Coding')],
+  ['agentic', t('长程智能体', 'Long-horizon agents')],
+  ['reasoning', t('推理', 'Reasoning')],
+  ['research', t('研究', 'Research')],
+  ['dataAnalysis', t('数据分析', 'Data analysis')],
+  ['browser', t('浏览器操作', 'Browser use')],
+  ['design', t('设计', 'Design')],
+] as const;
+const modelFamily = { OpenAI: 'GPT', Google: 'Gemini', Anthropic: 'Claude' };
+---
+
+<AiAccess />
+
+<section class="briefing" aria-labelledby="model-comparison-heading">
+  <header class="briefing-heading">
+    <h2 id="model-comparison-heading">{t('模型性能对比', 'Model performance comparison')}</h2>
+    {benchmarks.checkedAt && <span class="briefing-meta">{t('最近核验', 'Checked')} <time datetime={benchmarks.checkedAt}>{formatDate(benchmarks.checkedAt)}</time></span>}
+  </header>
+  <p class="briefing-note">{t('同一批 LiveBench 2.0 任务的公开结果。每个模型系列展示综合得分最高的已评测配置，最后一行列出编程得分最高的配置。', 'Public results from one LiveBench 2.0 release. Each model family shows its highest overall tested configuration. The last row shows its highest coding configuration.')}</p>
+  {benchmarks.providers?.length > 0 && <>
+    <div class="benchmark-scroll" role="region" aria-label={t('可横向滚动的对比表', 'Scrollable comparison table')} tabindex="0">
+      <table class="benchmark-table">
+        <caption>
+          <a href={benchmarks.url}>LiveBench 2.0</a>
+          <span>{t('评测批次', 'Benchmark release')} <time datetime={benchmarks.release}>{benchmarks.release}</time></span>
+          <span>{t('得分 / 100', 'Scores out of 100')}</span>
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">{t('评测维度', 'Dimension')}</th>
+            {benchmarks.providers.map(({ provider, overall }) => <th scope="col">
+              <span class="benchmark-provider">{modelFamily[provider as keyof typeof modelFamily] ?? overall.name}</span>
+              <span class="benchmark-model">{overall.name}</span>
+              {overall.effort && <span class="benchmark-effort">{t('推理档', 'Effort')} {overall.effort}</span>}
+            </th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {suites.map(([id, label]) => <tr>
+            <th scope="row">{label}</th>
+            {benchmarks.providers.map(({ overall }) => <td>{overall.scores[id].toFixed(1)}</td>)}
+          </tr>)}
+          <tr class="benchmark-coding">
+            <th scope="row">{t('编程单项最高', 'Best coding')}</th>
+            {benchmarks.providers.map(({ coding }) => <td>
+              <strong>{coding.score.toFixed(1)}</strong>
+              <span class="benchmark-model">{coding.name}</span>
+              {coding.effort && <span class="benchmark-effort">{t('推理档', 'Effort')} {coding.effort}</span>}
+            </td>)}
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="briefing-note">{t('分数反映 LiveBench 的任务和测试环境。Codex、Claude Code 和 Gemini CLI 的实际表现也受工具、权限及推理设置影响。', 'These scores reflect LiveBench tasks and its test environment. Codex, Claude Code, and Gemini CLI performance also depends on tooling, permissions, and settings.')} <a href={benchmarks.dataset}>{t('原始分数 CSV', 'Source scores (CSV)')}</a> <FavoriteButton url={benchmarks.url} title={t('LiveBench 2.0 模型评测', 'LiveBench 2.0 model benchmark')} source="LiveBench" date={benchmarks.release} /></p>
+  </>}
+</section>
+
+<style>
+  .briefing { margin-block-start: clamp(2.1rem, 4vw, 3rem); }
+  .briefing-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .35rem .9rem; margin-block-end: .55rem; }
+  .briefing-heading h2 { font: 600 1.38rem var(--font-page-heading); }
+  .briefing a { color: var(--paper-accent); }
+  .briefing-meta, .briefing-note { color: var(--paper-ink-soft); font-size: .85rem; }
+  .briefing-note { margin: .48rem 0; }
+  .benchmark-scroll { max-width: 100%; overflow-x: auto; scrollbar-width: thin; }
+  .benchmark-table { width: 100%; min-width: 35rem; border-collapse: collapse; font-size: .88rem; line-height: 1.55; }
+  .benchmark-table caption { padding-block: .42rem; text-align: start; color: var(--paper-ink-soft); font-size: .8rem; }
+  .benchmark-table caption span { display: inline-block; margin-inline-start: .65rem; }
+  .benchmark-table :is(th, td) { text-align: start; padding: .45rem .55rem; border-block-end: 1px solid var(--paper-line); vertical-align: top; }
+  .benchmark-table thead th, .benchmark-coding th, .benchmark-coding td { background: var(--paper-control); }
+  .benchmark-table tbody th { font-weight: 500; width: 21%; }
+  .benchmark-table th:first-child { position: sticky; inset-inline-start: 0; background: var(--paper-bg); }
+  .benchmark-table td { font-variant-numeric: tabular-nums; width: 26%; }
+  .benchmark-provider, .benchmark-model, .benchmark-effort { display: block; }
+  .benchmark-provider, .benchmark-effort { color: var(--paper-ink-soft); font-size: .74rem; font-weight: 500; }
+  .benchmark-model { font-size: .83rem; }
+</style>

@@ -1,0 +1,50 @@
+{
+  "codex": [
+    {
+      "tags": [
+        "已确认刷新"
+      ],
+      "summary": "My dot just confirmed that the reset is done",
+      "id": "2128395632465576043",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "account": "thsottiaux",
+      "at": "2026-12-03T07:47:17.115Z"
+    },
+    {
+      "tags": [
+        "已确认刷新",
+        "下一轮预告"
+      ],
+      "summary": "Tibo 确认这轮全局重置已经完成。他同时预告，美西时间 12 月 2 日结束前会再重置一次，约为北京时间 12 月 3 日 16:00 前。具体时刻以原帖后续为准。",
+      "id": "2127987172976529572",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "account": "thsottiaux",
+      "at": "2026-12-02T04:44:12.784Z",
+      "nextResetBy": "2026-12-03T08:00:00Z"
+    },
+    {
+      "tags": [
+        "官方预告"
+      ],
+      "summary": "Tibo 预告美西时间 12 月 1 日 16:00 左右进行全局重置，对应北京时间 12 月 2 日 08:00 左右。",
+      "id": "2127647342405054646",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "account": "thsottiaux",
+      "at": "2026-12-01T06:13:50.862Z",
+      "estimatedResetAt": "2026-12-02T00:00:00Z"
+    }
+  ],
+  "claude": [
+    {
+      "tags": [
+        "赠送重置次数"
+      ],
+      "summary": "Claude Developers 赠送 Pro、Max、Ultra 和 Team 用户一次完整重置，覆盖模型和用量限制。可在美西时间 12 月 10 日 14:00 前使用，对应北京时间 12 月 11 日 06:00 前。",
+      "expiresAt": "2026-12-10T22:00:00Z",
+      "id": "2120275296637321476",
+      "url": "https://x.com/claudedevs/status/2120275296637321476",
+      "account": "claudedevs",
+      "at": "2026-11-10T21:59:58.185Z"
+    }
+  ]
+}

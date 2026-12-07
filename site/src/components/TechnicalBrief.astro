@@ -1,0 +1,59 @@
+---
+import { isEnglish, languageText } from '../utils/site-language';
+
+type Work = { title: string; url: string };
+export interface Brief {
+  sourceTitle: string;
+  paperTitle: string;
+  paperUrl: string;
+  projectUrl?: string;
+  model: string;
+  sections: Record<string, { zh: string; en: string }>;
+  authors?: { name: string; affiliation: string; profile: string; works: Work[] }[];
+}
+
+const { brief } = Astro.props as { brief: Brief };
+const t = languageText(Astro.url.pathname);
+const lang = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
+const labels = [
+  ['background', t('背景', 'Background')],
+  ['motivation', t('动机', 'Motivation')],
+  ['problem', t('解决的问题', 'Problem')],
+  ['contribution', t('主要贡献', 'Contributions')],
+  ['results', t('实验结果与条件', 'Results and conditions')],
+];
+---
+
+<div class="technical-brief">
+  <p class="paper-source">{brief.model === 'Codex'
+    ? t('技术摘要依据', 'Technical summary based on')
+    : t('根据论文摘要生成', 'Model summary from the paper abstract')} <a href={brief.paperUrl}>{brief.paperTitle}</a>
+    {brief.projectUrl && <> · <a href={brief.projectUrl}>{t('项目主页', 'Project site')}</a></>}
+  </p>
+  <dl>
+    {labels.map(([key, label]) => brief.sections[key] && <>
+      <dt>{label}</dt>
+      <dd>{brief.sections[key][lang]}</dd>
+    </>)}
+  </dl>
+  {!!brief.authors?.length && <details class="brief-authors">
+    <summary>{t('共同第一作者与代表性近期工作', 'Co-first authors and recent work')}</summary>
+    {brief.authors.map((author) => <div>
+      <p><a href={author.profile}>{author.name}</a> · {author.affiliation}</p>
+      <ul>{author.works.map(({title, url}) => <li><a href={url}>{title}</a></li>)}</ul>
+    </div>)}
+  </details>}
+</div>
+
+<style>
+  .technical-brief { font-size: .86rem; line-height: 1.65; }
+  .paper-source { margin: .3rem 0 .5rem; color: var(--paper-ink-soft); }
+  .technical-brief a, .brief-authors > summary { color: var(--paper-accent); }
+  .technical-brief dt { margin-top: .4rem; font-weight: 600; }
+  .technical-brief dd { margin: 0; }
+  .technical-brief dl { margin: 0 0 .65rem; }
+  .brief-authors > summary { cursor: pointer; }
+  .brief-authors p { margin: .4rem 0 0; }
+  .brief-authors ul { margin: 0; padding-inline-start: 1.15rem; }
+  .brief-authors li { padding-block: .12rem; border: 0; }
+</style>

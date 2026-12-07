@@ -1,0 +1,282 @@
+---
+import FavoriteDialog from '../FavoriteDialog.astro';
+import LatestReading from './LatestReading.astro';
+import { languageText, isEnglish, siteLink } from '../../utils/site-language';
+import memoSync from '../../config/memo-sync.json';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const t = languageText(Astro.url.pathname);
+const locale = isEnglish(Astro.url.pathname) ? 'en' : 'zh';
+const syncEnabled = /^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(memoSync.url)
+  && /^sb_publishable_[\w-]+$/.test(memoSync.publishableKey);
+---
+
+<div class="site-workspace">
+  <aside class="workspace-rail memo-rail" aria-label={t('备忘录与最新动态', 'Notes and latest updates')}>
+    <details class="workspace-panel" data-memo-panel transition:persist={`site-memo-panel-${locale}`}>
+      <summary>{t('备忘录', 'Notes')}</summary>
+      <div class="panel-body">
+        <ul class="memo-list" data-memo-list></ul>
+        <button type="button" data-add-memo disabled>{t('新增备忘', 'Add note')}</button>
+        <form data-memo-form class="memo-form" data-astro-reload hidden>
+          <label for="personal-memo">{t('内容', 'Note')}</label>
+          <textarea id="personal-memo" name="text" rows="3" placeholder={t('写点什么…', 'Write a note…')} required></textarea>
+          <label for="memo-priority">{t('优先级', 'Priority')}</label>
+          <select id="memo-priority" name="priority">
+            <option value="normal">{t('普通', 'Normal')}</option>
+            <option value="high">{t('高', 'High')}</option>
+            <option value="low">{t('低', 'Low')}</option>
+          </select>
+          <label for="memo-deadline">{t('截止日', 'Due date')}</label>
+          <input id="memo-deadline" name="deadline" type="date" />
+          <div class="panel-actions">
+            <button type="submit">{t('保存', 'Save')}</button>
+            <button class="text-button" type="button" data-cancel-memo>{t('取消', 'Cancel')}</button>
+            <button class="text-button memo-remove" type="button" data-remove-memo hidden>{t('删除', 'Delete')}</button>
+          </div>
+        </form>
+        <p class="panel-status" data-memo-status role="status">{t('保存在当前浏览器', 'Stored in this browser')}</p>
+        {syncEnabled && <details class="memo-sync" data-memo-sync data-url={memoSync.url} data-key={memoSync.publishableKey}>
+          <summary>{t('实时同步', 'Real-time sync')}</summary>
+          <form class="memo-form" data-memo-login data-astro-reload>
+            <label for="memo-sync-email">{t('邮箱', 'Email')}</label>
+            <input id="memo-sync-email" type="email" autocomplete="username" required />
+            <label for="memo-sync-password">{t('密码', 'Password')}</label>
+            <input id="memo-sync-password" type="password" autocomplete="current-password" required />
+            <p class="panel-status">{t('登录后，此浏览器的备忘会自动加入同步。', 'Signing in automatically syncs notes from this browser.')}</p>
+            <div class="panel-actions"><button type="submit" disabled>{t('登录同步', 'Sign in to sync')}</button></div>
+          </form>
+          <div class="panel-actions" data-memo-account hidden>
+            <button type="button" data-memo-signout>{t('退出登录', 'Sign out')}</button>
+          </div>
+          <p class="panel-status" data-memo-sync-feedback role="status"></p>
+        </details>}
+      </div>
+    </details>
+    <LatestReading />
+  </aside>
+
+  <aside class="workspace-rail weather-rail" aria-label={t('时间与天气', 'Time and weather')}>
+    <details class="workspace-panel" data-weather-panel transition:persist={`site-weather-panel-${locale}`}>
+      <summary><span>{t('时间与天气', 'Weather')}</span><time data-device-clock aria-label={t('设备当地时间', 'Device local time')}>--:--</time></summary>
+      <div class="panel-body">
+        <p class="device-date" data-device-date></p>
+        <ul class="weather-list" data-weather-list></ul>
+        <p class="panel-status" data-weather-status role="status" hidden></p>
+        <div class="panel-actions">
+          <button type="button" data-add-place disabled>{t('添加地点', 'Add location')}</button>
+          <button type="button" data-use-position disabled>{t('当前位置', 'Use my location')}</button>
+        </div>
+        <form data-place-search hidden>
+          <label for="weather-city" data-search-label>{t('搜索城市', 'Search cities')}</label>
+          <div class="panel-actions search-fields">
+            <input id="weather-city" type="search" placeholder={t('例如沈阳、Hangzhou', 'e.g. Shenyang or London')} autocomplete="off" required />
+            <button type="submit">{t('搜索', 'Search')}</button>
+          </div>
+          <ul class="place-results" data-place-results></ul>
+          <button class="text-button" type="button" data-cancel-search>{t('取消', 'Cancel')}</button>
+        </form>
+        <div class="panel-actions">
+          <button type="button" data-share-weather-places={siteLink('/', locale === 'en')} disabled>{t('复制地点链接', 'Copy locations link')}</button>
+        </div>
+        <input class="weather-share-link" type="url" data-weather-share-link aria-label={t('地点链接', 'Locations link')} readonly hidden />
+        <div class="weather-import" data-weather-import hidden>
+          <p class="panel-status">{t('将这些城市添加到此设备？', 'Add these cities on this device?')} <span data-weather-import-names></span></p>
+          <div class="panel-actions">
+            <button type="button" data-weather-import-submit>{t('导入地点', 'Import locations')}</button>
+            <button type="button" class="text-button" data-weather-import-cancel>{t('取消', 'Cancel')}</button>
+          </div>
+        </div>
+        <a class="weather-source" href="https://open-meteo.com/">{t('天气资料 Open-Meteo', 'Weather by Open-Meteo')}</a>
+      </div>
+    </details>
+  </aside>
+
+  <div class="workspace-content"><slot /></div>
+</div>
+
+<FavoriteDialog />
+<script is:inline type="module" src={`${base}/live/site-workspace.mjs?v=8`}></script>
+
+<script>
+  import '../../utils/memo-panel.mjs';
+</script>
+<script is:inline type="module" src={`${base}/live/favorites.mjs?v=1`}></script>
+
+<style is:global>
+  .site-workspace {
+    --workspace-rail-width: clamp(12rem, 16vw, 16rem);
+    box-sizing: border-box;
+    display: grid;
+    grid-template-areas: "memo content weather";
+    grid-template-columns: var(--workspace-rail-width) minmax(0, 1fr) var(--workspace-rail-width);
+    align-items: start;
+    gap: .45rem;
+    width: min(100%, calc(var(--layout-shell-width, 72rem) + 34rem));
+    margin-inline: auto;
+    padding-inline: clamp(.75rem, 1.3vw, 1.4rem);
+  }
+  .workspace-content { grid-area: content; min-width: 0; }
+  .workspace-rail {
+    min-width: 0;
+    position: sticky;
+    z-index: 1;
+    top: 5rem;
+    margin-block-start: var(--layout-page-top, 2rem);
+    max-height: calc(100dvh - 6rem);
+    overflow: auto;
+    scrollbar-width: thin;
+  }
+  .memo-rail { grid-area: memo; }
+  .weather-rail { grid-area: weather; }
+  .workspace-panel {
+    border: 1px solid var(--paper-line);
+    border-radius: 8px;
+    background: linear-gradient(180deg, var(--paper-card-wash-top), var(--paper-card-wash-bottom));
+    color: var(--paper-ink);
+    font: .82rem var(--font-body);
+  }
+  .workspace-panel [hidden] { display: none !important; }
+  .workspace-panel summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .35rem;
+    padding: .6rem .65rem;
+    color: var(--paper-ink);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .workspace-panel summary > span { white-space: nowrap; }
+  .workspace-panel summary::-webkit-details-marker { display: none; }
+  .workspace-panel summary::after {
+    content: '+';
+    color: var(--paper-accent);
+    margin-inline-start: auto;
+    font-weight: 400;
+  }
+  .workspace-panel[open] summary::after { content: '−'; }
+  .workspace-panel summary time {
+    font-family: var(--font-meta);
+    font-size: .95rem;
+    color: var(--paper-accent);
+    font-variant-numeric: tabular-nums;
+  }
+  .workspace-panel .panel-body { padding: 0 .6rem .65rem; }
+  .workspace-panel textarea, .workspace-panel input, .workspace-panel select {
+    box-sizing: border-box;
+    max-width: 100%;
+    border: 1px solid var(--paper-line);
+    border-radius: 5px;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    font: inherit;
+    padding: .35rem .42rem;
+  }
+  .workspace-panel textarea { width: 100%; display: block; line-height: 1.55; resize: vertical; }
+  .workspace-panel button {
+    padding: .19rem .36rem;
+    border: 1px solid var(--paper-line);
+    border-radius: 5px;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    font: inherit;
+    cursor: pointer;
+  }
+  .workspace-panel button:disabled { opacity: .65; cursor: default; }
+  .workspace-panel button:hover:not(:disabled) { background: var(--paper-control-hover); }
+  .workspace-panel .panel-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .32rem; margin-block-start: .42rem; }
+  .workspace-panel .panel-status, .workspace-panel .device-date {
+    margin: .15rem 0 .35rem;
+    color: var(--paper-ink-soft);
+    font-size: .72rem;
+    line-height: 1.55;
+  }
+  .workspace-panel .memo-list { display: grid; gap: .35rem; list-style: none; padding: 0; margin: 0 0 .45rem; }
+  .workspace-panel .memo-list:empty { margin: 0; }
+  .workspace-panel .memo-entry {
+    width: 100%;
+    padding: .32rem .43rem;
+    border-inline-start-width: 2px;
+    text-align: start;
+  }
+  .workspace-panel .memo-entry[data-priority="high"] { border-inline-start-color: var(--memo-urgent); }
+  .workspace-panel .memo-entry[data-priority="normal"] { border-inline-start-color: var(--paper-accent); }
+  .workspace-panel .memo-entry-content {
+    display: block;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+  }
+  .workspace-panel .memo-meta {
+    display: flex;
+    gap: .15rem .45rem;
+    flex-wrap: wrap;
+    margin-block-start: .15rem;
+    font-size: .7rem;
+    color: var(--paper-ink-soft);
+  }
+  .workspace-panel .memo-meta time { font-variant-numeric: tabular-nums; }
+  .workspace-panel .memo-meta [data-overdue], .workspace-panel .memo-entry[data-priority="high"] .memo-priority { color: var(--memo-urgent); }
+  .workspace-panel .memo-form { display: grid; gap: .18rem; margin-block-start: .4rem; }
+  .workspace-panel .memo-form label { margin-block-start: .22rem; color: var(--paper-ink-soft); }
+  .workspace-panel .memo-form input, .workspace-panel .memo-form select { min-inline-size: 0; width: 100%; }
+  .workspace-panel .memo-form .memo-remove { margin-inline-start: auto; color: var(--memo-urgent); }
+  .workspace-panel .memo-sync { margin-top: .45rem; border-top: 1px solid var(--paper-line); padding-top: .35rem; }
+  .workspace-panel .memo-sync summary { color: var(--paper-accent); font-size: .83rem; }
+  .workspace-panel .memo-sync [role="status"]:empty { display: none; }
+  .memo-rail { --memo-urgent: #8d252e; }
+  :root[data-theme='dark'] .memo-rail { --memo-urgent: #f1a6ae; }
+  .workspace-panel .weather-list, .workspace-panel .place-results { list-style: none; padding: 0; margin: 0; }
+  .workspace-panel .weather-list li, .workspace-panel .place-results li { padding-block: .4rem; border-top: 1px solid var(--paper-line); }
+  .workspace-panel .weather-place, .workspace-panel .weather-line { display: flex; justify-content: space-between; align-items: baseline; gap: .35rem; }
+  .workspace-panel .weather-place span:first-child { font-weight: 600; overflow-wrap: anywhere; }
+  .workspace-panel .weather-temperature { color: var(--paper-accent); white-space: nowrap; }
+  .workspace-panel .weather-line { color: var(--paper-ink-soft); font-size: .71rem; line-height: 1.45; }
+  .workspace-panel .weather-line time { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .workspace-panel .place-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .28rem; }
+  .workspace-panel .place-actions button, .workspace-panel .text-button {
+    border: 0;
+    padding: .1rem .15rem;
+    background: transparent;
+    color: var(--paper-accent);
+    font-size: .72rem;
+  }
+  .workspace-panel [data-place-search] { margin-block-start: .55rem; }
+  .workspace-panel .search-fields input { width: 100%; }
+  .workspace-panel .weather-share-link { width: 100%; margin-block-start: .35rem; }
+  .workspace-panel .weather-import { border-block-start: 1px solid var(--paper-line); margin-block-start: .4rem; padding-block-start: .35rem; }
+  .workspace-panel .place-results button { text-align: start; overflow-wrap: anywhere; }
+  .workspace-panel .weather-source {
+    display: inline-block;
+    color: var(--paper-ink-soft);
+    margin-top: .4rem;
+    font-size: .68rem;
+    text-underline-offset: .18em;
+  }
+  @media (max-width: 71.99rem) {
+    .site-workspace {
+      grid-template-areas: "memo weather" "content content";
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .65rem;
+      padding-inline: 0;
+      padding-block-start: 4.8rem;
+    }
+    .site-workspace .workspace-content > main { padding-block-start: 1.65rem; }
+    .workspace-rail { position: static; max-height: none; overflow: visible; margin-top: .7rem; }
+    .memo-rail { margin-inline-start: var(--layout-page-gutter, .85rem); }
+    .weather-rail { margin-inline-end: var(--layout-page-gutter, .85rem); }
+  }
+  @media (max-width: 36rem) {
+    .workspace-panel summary { padding-inline: .5rem; gap: .2rem; }
+    .workspace-panel summary time { font-size: .83rem; }
+    .site-workspace:has(.workspace-panel[open]) {
+      grid-template-areas: "memo" "weather" "content";
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .site-workspace:has(.workspace-panel[open]) .workspace-rail { margin-inline: var(--layout-page-gutter, .85rem); }
+  }
+  @media (max-width: 22rem) {
+    .memo-rail { margin-inline-start: .75rem; }
+    .weather-rail { margin-inline-end: .75rem; }
+  }
+</style>

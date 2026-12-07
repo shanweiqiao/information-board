@@ -1,0 +1,187 @@
+{
+  "subscriptionsChecked": "2026-12-03",
+  "subscriptions": [
+    {
+      "family": "GPT",
+      "plans": [
+        {
+          "name": "Plus",
+          "monthly": 20
+        },
+        {
+          "name": "Pro",
+          "monthly": 100
+        },
+        {
+          "name": "Pro",
+          "monthly": 200
+        },
+        {
+          "name": "Pro",
+          "monthly": 500
+        }
+      ],
+      "note": [
+        "通过 ChatGPT 订阅使用，模型和用量因档位而异。",
+        "Available through ChatGPT subscriptions, with model access and allowances depending on the plan."
+      ],
+      "url": "https://chatgpt.com/pricing/"
+    },
+    {
+      "family": "Claude",
+      "plans": [
+        {
+          "name": "Pro",
+          "monthly": 20
+        },
+        {
+          "name": "Max",
+          "monthly": 100
+        },
+        {
+          "name": "Ultra",
+          "monthly": 200
+        }
+      ],
+      "note": [
+        "Pro 月付 $20，年付 $200。各档 Fable 用量规则不同。",
+        "Pro costs $20/month or $200/year. Fable allowances vary by plan."
+      ],
+      "url": "https://claude.com/pricing"
+    },
+    {
+      "family": "Gemini",
+      "plans": [
+        {
+          "name": "AI Plus",
+          "monthly": 4.99
+        },
+        {
+          "name": "AI Pro",
+          "monthly": 19.99
+        },
+        {
+          "name": "AI Ultra 5×",
+          "monthly": 99.99
+        },
+        {
+          "name": "AI Ultra 20×",
+          "monthly": 199.99
+        }
+      ],
+      "note": [
+        "Google AI 个人订阅的模型与用量随档位变化。Workspace 按席位计费。",
+        "Google AI subscriptions vary in model access and allowances. Workspace is billed separately per seat."
+      ],
+      "url": "https://gemini.google/us/subscriptions/?hl=en"
+    }
+  ],
+  "claudeResearchChecked": "2026-12-03",
+  "claudeResearchNote": [
+    "本次搜索未核实到同时满足地区政策、模型身份和长期稳定性证据的大陆使用渠道。",
+    "This review found no mainland option with verified regional eligibility, model identity, and evidence of long-term reliability."
+  ],
+  "claude": [
+    {
+      "title": [
+        "Bedrock 上的 Claude Fable 5.2",
+        "Claude Fable 5.2 on Bedrock"
+      ],
+      "source": "AWS",
+      "kind": "guide",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html",
+      "summary": [
+        "官方模型卡列出了模型 ID、推理配置与可用区域。适用资格仍受 Claude 模型的地区政策约束。",
+        "The model card lists model IDs, inference profiles, and regions. Claude’s supported-regions policy still applies."
+      ],
+      "date": "2026-12-03",
+      "dateKind": "checked"
+    },
+    {
+      "title": [
+        "Foundry 上的 Claude 模型与账单地区要求",
+        "Claude models and billing-region requirements on Foundry"
+      ],
+      "source": "Microsoft Learn",
+      "kind": "guide",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/how-to/use-foundry-models-claude",
+      "summary": [
+        "文档说明 Azure 账单账户须位于可购买 Claude 模型的国家或地区，并列出部署及订阅资格问题。",
+        "The guide requires an Azure billing account in an eligible country or region and documents deployment and subscription eligibility."
+      ],
+      "date": "2026-12-03",
+      "dateKind": "checked"
+    },
+    {
+      "title": [
+        "国内开发者讨论 Claude 模型 API 的接入资格",
+        "Mainland developers’ guide to Claude API eligibility"
+      ],
+      "source": "腾讯云开发者社区 · AI调研官",
+      "kind": "community",
+      "date": "2026-11-09",
+      "url": "https://cloud.tencent.com/developer/article/2779739",
+      "summary": [
+        "作者梳理官方 API、托管服务和第三方接口的差异，并给出核查模型版本、错误率和 P95 延迟的方法。地区资格以现行官方政策为准。",
+        "The author compares the direct API, managed services, and third-party endpoints and describes checking version identity, errors, and p95 latency. The current official policy governs eligibility."
+      ]
+    },
+    {
+      "title": [
+        "V2EX 用户讨论 Claude 的模型体验与使用中断",
+        "V2EX discussion of Claude model experience and interruptions"
+      ],
+      "source": "V2EX",
+      "kind": "community",
+      "date": "2026-11-27",
+      "url": "https://www.v2ex.com/t/1260233",
+      "summary": [
+        "用户讨论 Claude 在实际编程任务中的表现，以及账号或服务中断对日常使用的影响。帖子中的经历为个人自述。",
+        "Users share their experiences with Claude on coding tasks and the disruption caused by losing access. The experiences in the thread are self-reported."
+      ]
+    }
+  ],
+  "gemini": [
+    {
+      "title": [
+        "Gemini 网页版的中国大陆适用范围",
+        "Gemini web app eligibility in mainland China"
+      ],
+      "source": "Google 帮助中心",
+      "kind": "guide",
+      "url": "https://support.google.com/gemini/answer/13575153?hl=zh-Hans",
+      "summary": [
+        "Google 将中国大陆列为仅限 Workspace。可由组织管理员确认账号、版本与功能是否启用。",
+        "Google lists mainland China as Workspace-only for the web app. Check account, edition, and enablement with your administrator."
+      ]
+    },
+    {
+      "title": [
+        "Workspace 管理员如何开启 Gemini",
+        "Turn on Gemini for a Workspace organization"
+      ],
+      "source": "Google Workspace 帮助",
+      "kind": "guide",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-the-gemini-app-on-or-off",
+      "summary": [
+        "管理员在控制台核对 Gemini 应用的服务状态，并按组织权限为适用的成员启用。",
+        "Administrators can check the Gemini app’s service status and enable it for eligible members in the Admin console."
+      ]
+    },
+    {
+      "title": [
+        "中国大陆用户讨论 AI Studio 的 403 报错",
+        "Mainland user reports an AI Studio 403"
+      ],
+      "source": "Google AI Developers Forum",
+      "kind": "community",
+      "date": "2026-11-22",
+      "url": "https://discuss.ai.google.dev/t/ai-studio-generatecontent-http-403-caller-does-not-have-permission-despite-owner-role-and-direct-api-success/203841",
+      "summary": [
+        "发帖者说明了实际所在地及遇到的 AI Studio 权限错误。API 可用范围请以官方清单为准。",
+        "The thread describes an AI Studio permission error and the user’s location. The published region list governs API availability."
+      ]
+    }
+  ],
+  "geminiApiRegions": "https://aistudio.google.com/docs/available-regions"
+}

@@ -1,0 +1,47 @@
+{
+  "douyin": "",
+  "xiaohongshu": "",
+  "videos": [
+    {
+      "title": "再来一遍还是软绵绵的",
+      "url": "https://www.douyin.com/video/7713546478002858490",
+      "id": "7713546478002858490",
+      "cover": "7713546478002858490.webp",
+      "publishedAt": "2026-11-29T18:59:51+08:00",
+      "width": 1080,
+      "height": 2114
+    },
+    {
+      "url": "https://www.douyin.com/video/7696905595094627770",
+      "id": "7696905595094627770",
+      "cover": "7696905595094627770.webp",
+      "publishedAt": "2026-10-15T22:44:44+08:00",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "url": "https://www.douyin.com/video/7692774808602087153",
+      "id": "7692774808602087153",
+      "cover": "7692774808602087153.webp",
+      "publishedAt": "2026-10-04T19:35:10+08:00",
+      "width": 1080,
+      "height": 2114
+    },
+    {
+      "url": "https://www.douyin.com/video/7671671463406417521",
+      "id": "7671671463406417521",
+      "cover": "7671671463406417521.webp",
+      "publishedAt": "2026-08-08T22:43:25+08:00",
+      "width": 1080,
+      "height": 2114
+    },
+    {
+      "url": "https://www.douyin.com/video/7656840088323728825",
+      "id": "7656840088323728825",
+      "cover": "7656840088323728825.webp",
+      "publishedAt": "2026-06-29T23:30:06+08:00",
+      "width": 1080,
+      "height": 2114
+    }
+  ]
+}

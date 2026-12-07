@@ -1,0 +1,25 @@
+@import './fonts.css';
+
+body { isolation: isolate; }
+
+body::after {
+  content: '';
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  top: -11rem;
+  right: 0;
+  width: min(48rem, 92vw);
+  height: min(35rem, 82vh);
+  background: radial-gradient(ellipse at center, color-mix(in srgb, var(--paper-accent) 11%, transparent), transparent 70%);
+  animation: paper-light-drift 26s ease-in-out infinite alternate;
+}
+
+@keyframes paper-light-drift {
+  from { transform: translate3d(-.5rem, 0, 0); }
+  to { transform: translate3d(-2.75rem, 2rem, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::after { animation: none; }
+}

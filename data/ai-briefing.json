@@ -1,0 +1,123 @@
+{
+  "claude": {
+    "url": "https://www.anthropic.com/legal/supported-regions",
+    "effectiveOn": "2026-11-12",
+    "mainlandSupported": false,
+    "changedAt": "2026-12-03T07:32:40+00:00",
+    "checkedAt": "2026-12-07T09:43:00+00:00",
+    "localDay": "2026-12-07"
+  },
+  "benchmarks": {
+    "url": "https://livebench.ai/",
+    "dataset": "https://livebench.ai/data/20261106/table.csv?v=1796428554",
+    "release": "2026-11-06",
+    "providers": [
+      {
+        "provider": "OpenAI",
+        "overall": {
+          "id": "gpt-6.2-astra",
+          "name": "GPT-6.2 Astra",
+          "provider": "OpenAI",
+          "effort": "max",
+          "scores": {
+            "overall": 84.9,
+            "coding": 91.9,
+            "agentic": 70.8,
+            "reasoning": 91.6,
+            "research": 91.5,
+            "dataAnalysis": 84.1,
+            "browser": 93.0,
+            "design": 82.8
+          }
+        },
+        "coding": {
+          "id": "gpt-6.2-astra",
+          "name": "GPT-6.2 Astra",
+          "effort": "max",
+          "score": 91.9
+        }
+      },
+      {
+        "provider": "Google",
+        "overall": {
+          "id": "gemini-4-neon",
+          "name": "Gemini 4 Neon",
+          "provider": "Google",
+          "effort": "xhigh",
+          "scores": {
+            "overall": 87.4,
+            "coding": 89.7,
+            "agentic": 82.6,
+            "reasoning": 89.6,
+            "research": 94.5,
+            "dataAnalysis": 85.3,
+            "browser": 95.6,
+            "design": 81.5
+          }
+        },
+        "coding": {
+          "id": "gemini-4-carbon",
+          "name": "Gemini 4 Carbon",
+          "effort": "high",
+          "score": 91.0
+        }
+      },
+      {
+        "provider": "Anthropic",
+        "overall": {
+          "id": "claude-fable-5.2",
+          "name": "Claude Fable 5.2",
+          "provider": "Anthropic",
+          "effort": "xhigh",
+          "scores": {
+            "overall": 84.9,
+            "coding": 79.2,
+            "agentic": 82.9,
+            "reasoning": 88.8,
+            "research": 94.5,
+            "dataAnalysis": 81.5,
+            "browser": 86.9,
+            "design": 85.1
+          }
+        },
+        "coding": {
+          "id": "claude-fable-5.1",
+          "name": "Claude Fable 5.1",
+          "effort": "max",
+          "score": 89.7
+        }
+      }
+    ],
+    "changedAt": "2026-12-05T04:37:15+00:00",
+    "checkedAt": "2026-12-07T01:02:18+00:00",
+    "localDay": "2026-12-07"
+  },
+  "apiCosts": {
+    "models": [
+      {
+        "provider": "openai",
+        "model": "GPT-6.2 Astra",
+        "inputPrice": 8.0,
+        "outputPrice": 40.0,
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+      },
+      {
+        "provider": "claude",
+        "model": "Claude Fable 5.2",
+        "inputPrice": 8.0,
+        "outputPrice": 40.0,
+        "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview"
+      },
+      {
+        "provider": "gemini",
+        "model": "Gemini 4 Neon",
+        "inputPrice": 3.0,
+        "outputPrice": 15.0,
+        "url": "https://aistudio.google.com/docs/pricing"
+      }
+    ],
+    "changedAt": "2026-12-03T08:20:06+00:00",
+    "checkedAt": "2026-12-07T01:02:18+00:00",
+    "localDay": "2026-12-07"
+  }
+}

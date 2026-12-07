@@ -1,0 +1,71 @@
+---
+import { languageText } from '../utils/site-language';
+import TechnicalBrief from './TechnicalBrief.astro';
+import type { Brief } from './TechnicalBrief.astro';
+const t = languageText(Astro.url.pathname);
+const kindLabels: Record<string, string> = {
+  '公开正文摘编': t('公开正文摘编', 'Highlights from the public article'),
+  '论文摘要摘编': t('论文摘要摘编', 'Highlights from the abstract'),
+  '公开索引摘编': t('公开索引摘编', 'Excerpt from the public index'),
+  '公开来源摘编': t('公开来源摘编', 'Highlights from the public source'),
+  '官方发布摘编': t('官方发布摘编', 'Highlights from the official release'),
+  '技术要点 · 原帖与官方资料': t('技术要点 · 原帖与官方资料', 'Technical highlights from the post and official material'),
+};
+interface Props {
+  title?: string;
+  url?: string;
+  label?: string;
+  originalTitle?: string;
+  secondaryTitle?: string;
+  technical?: Brief;
+  paragraph?: boolean;
+  originalAbstract?: string;
+  reading?: {
+    kind: string;
+    points: string[];
+    images: { url: string; caption: string }[];
+    links: { url: string; label: string }[];
+  };
+}
+const { title = '', url = '', label = t('查看摘要', 'View summary'), originalTitle, secondaryTitle, reading, technical, paragraph, originalAbstract } = Astro.props;
+---
+
+<details class="article-details" data-article-details data-reading-paragraph={paragraph ? '' : undefined} data-article-title={title} data-article-url={url}>
+  <summary>{label}{secondaryTitle && <span class="title-original" data-original-title>{secondaryTitle}</span>}</summary>
+  <div class="article-body">
+    {originalTitle && <p class="article-original-title">{t('原文标题', 'Original title')} · {originalTitle}</p>}
+    {technical && <TechnicalBrief brief={technical} />}
+    <p class="article-origin" data-reading-origin hidden={!!technical}>{reading?.points.length ? kindLabels[reading.kind] ?? reading.kind : t('暂未取得公开摘要。', 'No public summary is available.')}</p>
+    {paragraph ? (
+      <p class="article-points" data-reading-points hidden={!reading?.points.length || !!technical}>{reading?.points.join(' ')}</p>
+    ) : (
+      <ul class="article-points" data-reading-points hidden={!reading?.points.length || !!technical}>
+        {reading?.points.map((point) => <li>{point}</li>)}
+      </ul>
+    )}
+    {originalAbstract && <details class="paper-original-abstract">
+      <summary>{t('查看英文原摘要', 'View the original abstract')}</summary>
+      <p lang="en">{originalAbstract}</p>
+    </details>}
+    {!!reading?.images.length && <div class="article-images">
+      {reading.images.map((image) => (
+        <figure>
+          <a href={image.url} target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
+            <img data-reading-image={image.url} loading="lazy" decoding="async" referrerpolicy="no-referrer" alt={image.caption || t('原文配图', 'Image from the source')} />
+            <span hidden>{t('在新标签页打开原文配图', 'Open the source image')}</span>
+          </a>
+          {image.caption && <figcaption>{image.caption}</figcaption>}
+        </figure>
+      ))}
+    </div>}
+    {!!reading?.links.length && <div class="article-links" aria-label={t('相关链接', 'Related links')}>
+      {reading.links.map((link) => <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}
+    </div>}
+    <div class="article-actions">
+      <button type="button" data-codex-export disabled={!reading?.points.length}>{t('导出给 Codex', 'Export to Codex')}</button>
+      <label>{t('导入 Codex 摘要', 'Import Codex summary')}<input type="file" accept=".json,application/json" data-codex-import /></label>
+    </div>
+    <p class="article-origin" data-codex-status role="status" hidden></p>
+    <p class="article-codex" data-codex-result hidden></p>
+  </div>
+</details>

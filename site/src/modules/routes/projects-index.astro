@@ -1,0 +1,97 @@
+---
+import { getCollection } from 'astro:content';
+import BlogArticle from '../../layouts/BlogArticle.astro';
+import { getSiteConfig } from '../../data/site';
+import navfolioConfig from '../../../navfolio.config';
+import { getPageModuleRoute } from '../../plugins/config';
+import { sortByDateDesc } from '../../utils/content-dates';
+import { isEnglish, languageText, siteLink } from '../../utils/site-language';
+import { projectText } from '../../data/project-text';
+
+const english = isEnglish(Astro.url.pathname);
+const t = languageText(Astro.url.pathname);
+const { pages } = await getSiteConfig(Astro.url.pathname);
+const entries = await getCollection('projects');
+const index = entries.find(({ id }) => id === 'index');
+if (!index) throw new Error('Missing projects index.');
+const projects = sortByDateDesc(entries.filter(({ id, data }) => id !== 'index' && !data.draft));
+const translations = new Map(english ? (await getCollection('projectsEnglish')).map(({ id, data }) => [id, data]) : []);
+const route = getPageModuleRoute(navfolioConfig, 'projects');
+const years = new Map<number, typeof projects>();
+for (const project of projects) {
+  const year = project.data.date.getUTCFullYear();
+  if (!years.has(year)) years.set(year, []);
+  years.get(year)!.push(project);
+}
+const month = new Intl.DateTimeFormat(english ? 'en' : 'zh-CN', { timeZone: 'UTC', year: 'numeric', month: 'long' });
+const day = new Intl.DateTimeFormat(english ? 'en' : 'zh-CN', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' });
+const post = {
+  ...index,
+  data: { ...index.data, title: pages.projects.title, description: pages.projects.subtitle },
+};
+---
+
+<BlogArticle post={post} sidebar={{ enable: false }} headerVariant="archive" contentFont="ui" hideArchiveMetadata>
+  <section class="project-timeline" aria-label={t('项目时间线', 'Project timeline')}>
+    <p class="timeline-note">{t('按论文发表、模型公开或站点上线时间倒序。', 'Ordered by publication, model release, or site launch.')}</p>
+    {[...years].map(([year, items]) => (
+      <section class="timeline-year" aria-labelledby={`year-${year}`}>
+        <h2 id={`year-${year}`}>{year}</h2>
+        {items.map((project) => {
+          const { date, datePrecision, title, description, authors, categories, tags, links } = project.data;
+          const copy = translations.get(project.id);
+          const fullDate = datePrecision === 'day';
+          return (
+            <article class="project-card">
+              <time class="project-date" datetime={date.toISOString().slice(0, fullDate ? 10 : 7)}>
+                {(fullDate ? day : month).format(date)}
+              </time>
+              <div class="project-summary">
+                <h3><a href={siteLink(`${route}/${project.id}/`, english)}>{copy?.title ?? title}</a></h3>
+                <p>{copy?.description ?? description}</p>
+                <div class="project-byline">
+                  {categories.map((category) => <span>{projectText(category, english)}</span>)}
+                  {authors.map((author) => author.url
+                    ? <a href={author.url}>{projectText(author.name, english)}</a>
+                    : <span>{projectText(author.name, english)}</span>)}
+                </div>
+                {tags.length > 0 && <ul class="project-tags" aria-label={t('项目标签', 'Project tags')}>
+                  {tags.map((tag) => <li>{projectText(tag, english)}</li>)}
+                </ul>}
+                {links.length > 0 && <div class="project-links">
+                  {links.map((link) => <a href={link.href} target="_blank" rel="noopener noreferrer">{projectText(link.label, english)}</a>)}
+                </div>}
+              </div>
+            </article>
+          );
+        })}
+      </section>
+    ))}
+  </section>
+</BlogArticle>
+
+<style>
+  .project-timeline { margin-top: 1rem; }
+  .timeline-note { color: var(--paper-ink-soft); font-size: .86rem; margin: 1rem 0 1.3rem; }
+  .timeline-year > h2 { font: 650 1.45rem var(--font-page-heading); margin: 1.45rem 0 .5rem; }
+  .project-card {
+    display: grid;
+    grid-template-columns: minmax(8.6rem, 16%) minmax(0, 1fr);
+    gap: .8rem 1.25rem;
+    padding: .95rem 0 1.05rem;
+    border-top: 1px solid var(--paper-line);
+    align-items: baseline;
+  }
+  .project-date { color: var(--paper-ink-soft); font-size: .85rem; font-variant-numeric: tabular-nums; }
+  .project-summary h3 { margin: 0; font: 650 1.12rem var(--font-page-heading); line-height: 1.35; }
+  .project-summary h3 a { color: var(--paper-ink); }
+  .project-summary p { margin: .36rem 0; color: var(--paper-ink-soft); font-size: .92rem; line-height: 1.58; }
+  .project-byline, .project-links, .project-tags { display: flex; flex-wrap: wrap; gap: .3rem .65rem; font-size: .79rem; }
+  .project-byline { color: var(--paper-ink-soft); }
+  .project-tags { margin: .45rem 0; list-style: none; padding: 0; }
+  .project-tags li { display: block; max-width: 100%; padding: .05rem .42rem; border: 1px solid var(--paper-line); border-radius: .3rem; overflow-wrap: anywhere; }
+  .project-links a { color: var(--paper-accent); }
+  @media (max-width: 630px) {
+    .project-card { grid-template-columns: minmax(0, 1fr); gap: .24rem; }
+  }
+</style>

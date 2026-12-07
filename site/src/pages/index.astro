@@ -1,0 +1,179 @@
+---
+import IntroCard from '../components/cards/IntroCard.astro';
+import ConnectCard from '../components/cards/ConnectCard.astro';
+import NavigationCard from '../components/cards/NavigationCard.astro';
+import ProfileCard from '../components/cards/ProfileCard.astro';
+import DashboardFlow from '../components/layout/DashboardFlow.astro';
+import { getSiteConfig } from '../data/site';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Content as AboutChinese } from '../content/about.md';
+import { Content as AboutEnglish } from '../content/about.en.md';
+import { isEnglish, languageText } from '../utils/site-language';
+
+const { home, profile, site } = await getSiteConfig(Astro.url.pathname);
+const english = isEnglish(Astro.url.pathname);
+const t = languageText(Astro.url.pathname);
+const About = english ? AboutEnglish : AboutChinese;
+const navigation = home.navigation.map((item) => ({
+  ...item, href: english && item.href.startsWith('/') ? `/en${item.href}` : item.href,
+}));
+const publications = [
+  {
+    title: 'SPRI: SVD-Partitioned Residual Initialization for Data-Constrained MoE Upcycling in Speech-to-Text Translation',
+    venue: 'EMNLP',
+    year: '2026',
+    role: '第一作者',
+    url: 'https://aclanthology.org/2026.emnlp-main.2047/',
+  },
+  {
+    title: 'When Scaling Fails: Mitigating Audio Perception Decay of LALMs via Multi-Step Perception-Aware Reasoning',
+    venue: 'EMNLP',
+    year: '2026',
+    role: '合作',
+    url: 'https://aclanthology.org/2026.emnlp-main.495/',
+  },
+  {
+    title: 'Enhancing Speech Large Language Models with Prompt-Aware Mixture of Audio Encoders',
+    venue: 'EMNLP',
+    year: '2025',
+    role: '第一作者',
+    url: 'https://aclanthology.org/2025.emnlp-main.974/',
+  },
+  {
+    title: 'Optimizing Speech Multi-View Feature Fusion through Conditional Computation',
+    venue: 'ICASSP',
+    year: '2025',
+    role: '第一作者',
+    url: 'https://doi.org/10.1109/ICASSP49660.2025.10890091',
+  },
+  {
+    title: 'Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation',
+    venue: 'Findings of ACL',
+    year: '2025',
+    role: '合作',
+    url: 'https://aclanthology.org/2025.findings-acl.75/',
+  },
+  {
+    title: 'HW-TSC 2024 Submission for the Quality Estimation Shared Task',
+    venue: 'WMT',
+    year: '2024',
+    role: '第一作者',
+    url: 'https://aclanthology.org/2024.wmt-1.39/',
+  },
+  {
+    title: 'Early Exit Is a Natural Capability in Transformer-based Models',
+    venue: 'arXiv',
+    year: '2024',
+    role: '第一作者',
+    url: 'https://arxiv.org/abs/2412.01455',
+  },
+  {
+    title: 'PartialFormer: Modeling Part Instead of Whole for Machine Translation',
+    venue: 'Findings of ACL',
+    year: '2024',
+    role: '合作',
+    url: 'https://aclanthology.org/2024.findings-acl.434/',
+  },
+];
+---
+
+<BaseLayout title={site.pageTitle} description={site.pageDescription}>
+  <div class="publication-bg" aria-hidden="true"></div>
+  <DashboardFlow>
+    <Fragment slot="profile"><ProfileCard profile={profile} /></Fragment>
+    <Fragment slot="intro"><IntroCard intro={home.intro} quote={home.quote} /></Fragment>
+    <Fragment slot="doing">
+      <section class="featured-publications doing-card" aria-labelledby="publications-title">
+        <h2 id="publications-title">{t('代表论文', 'Selected publications')}</h2>
+        <ul>
+          {publications.map((paper) => (
+            <li>
+              <a href={paper.url} lang="en">{paper.title}</a>
+              <span lang="en">{paper.venue}</span>
+              <time datetime={paper.year}>{paper.year}</time>
+              <span>{paper.role === '第一作者' ? t('第一作者', 'First author') : t('合作', 'Co-author')}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section id="about" class="home-about doing-card" aria-labelledby="about-title">
+        <h2 id="about-title">{t('关于我', 'About me')}</h2>
+        <About />
+      </section>
+    </Fragment>
+    <Fragment slot="navigation">{navigation.length > 0 && <NavigationCard items={navigation} />}</Fragment>
+    <Fragment slot="connect"><ConnectCard links={home.links} /></Fragment>
+  </DashboardFlow>
+</BaseLayout>
+
+<style>
+  .home-about { container-type: inline-size; width: 100%; border-top: 1px solid var(--paper-line); padding-block: 1.3rem; scroll-margin-top: 6rem; line-height: 1.65; }
+  .home-about > h2 { margin: 0 0 .9rem; font: 650 1.18rem var(--font-page-heading); }
+  .home-about :global(h2:not(#about-title)) { margin: 1.3rem 0 .35rem; font: 600 1rem var(--font-page-heading); }
+  .home-about :global(ul) { padding-inline-start: 1.2rem; margin: .3rem 0 .85rem; }
+  .home-about :global(li) { margin-block: .32rem; }
+  .home-about :global(ul:has(> li > .career-date)) {
+    display: grid;
+    grid-template-columns: 9.35rem minmax(0, 1fr);
+    column-gap: .8rem;
+    padding: 0;
+    list-style: none;
+  }
+  .home-about :global(li:has(> .career-date)) {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    align-items: baseline;
+    row-gap: .25rem;
+    margin: 0;
+    padding-block: .42rem;
+  }
+  .home-about :global(.career-date) {
+    justify-self: start;
+    white-space: nowrap;
+    padding: .1rem .4rem;
+    border: 1px solid var(--paper-line);
+    border-radius: 4px;
+    background: var(--paper-control);
+    color: var(--paper-ink-soft);
+    font: .79rem/1.45 var(--font-meta);
+    font-variant-numeric: tabular-nums;
+  }
+  @container (max-width: 32rem) {
+    .home-about :global(ul:has(> li > .career-date)) { grid-template-columns: minmax(0, 1fr); }
+  }
+  .home-about :global(a) { color: var(--paper-accent); overflow-wrap: anywhere; text-underline-offset: .2em; }
+  .featured-publications {
+    container-type: inline-size;
+    width: 100%;
+    border-top: 1px solid var(--paper-line);
+    padding-block: 1.5rem;
+  }
+  .featured-publications h2 { font-size: 1rem; margin: 0 0 .75rem; }
+  .featured-publications ul {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content max-content max-content;
+    column-gap: .85rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .featured-publications li {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    row-gap: .2rem;
+    align-items: baseline;
+    padding-block: .65rem;
+    border-bottom: 1px solid var(--paper-line);
+    font-size: .95rem;
+    line-height: 1.55;
+  }
+  .featured-publications li a { color: var(--paper-ink); overflow-wrap: anywhere; }
+  .featured-publications li :is(span, time) { color: var(--paper-ink-soft); font-size: .875rem; }
+  .featured-publications li time { font-variant-numeric: tabular-nums; }
+  @container (max-width: 30rem) {
+    .featured-publications ul { grid-template-columns: max-content max-content minmax(0, 1fr); }
+    .featured-publications li a { grid-column: 1 / -1; }
+  }
+</style>

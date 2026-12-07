@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="浏览来自不同公开来源的最新消息。">
+  <title>信息看板</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101418;
+      --panel: #171f24;
+      --border: #303d44;
+      --text: #ebf4f7;
+      --muted: #a9bbc4;
+      --accent: #9ce5c6;
+      --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      font: 100%/1.55 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--text); background: var(--bg); }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    button { font: inherit; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--border); }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; min-height: 4.25rem; padding-block: .65rem; }
+    .brand { display: inline-flex; gap: .7rem; align-items: center; font-weight: 650; }
+    .brand::before { content: ""; width: .8rem; height: .8rem; border: 2px solid var(--accent); border-radius: 3px; transform: rotate(45deg); }
+    .top nav { display: flex; gap: .55rem; flex-wrap: wrap; font-size: .92rem; }
+    main { padding-block: clamp(2rem, 5vw, 4.5rem) 2rem; }
+    .hero { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 1.5rem 3rem; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(2.1rem, 6vw, 4rem); letter-spacing: -.05em; line-height: 1.12; }
+    .intro p { margin-top: .85rem; color: var(--muted); }
+    .featured { border: 1px solid #3f685e; border-radius: 1rem; padding: 1.35rem; background: linear-gradient(120deg, #1c302d, var(--panel) 82%); }
+    .feature-meta { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-bottom: .65rem; }
+    .feature-title { color: var(--accent); font-size: .9rem; font-weight: 650; }
+    .feature-date, .entry-time { color: var(--muted); font-family: var(--mono); font-size: .875rem; }
+    .featured h2 { font-size: 1.4rem; }
+    .featured p { margin-top: .3rem; color: var(--muted); overflow-wrap: anywhere; }
+    .source-link { display: inline-block; margin-top: .8rem; }
+    .warning { margin-top: 1.5rem; color: #ffd49c; padding: .8rem 1rem; background: #322919; border-radius: .65rem; }
+    .feed { margin-top: clamp(2rem, 6vw, 4rem); }
+    .feed-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+    .feed-head p { color: var(--muted); font-size: .875rem; text-align: right; }
+    .filters { display: flex; flex-wrap: wrap; gap: .45rem; margin-block: .85rem 1.05rem; }
+    .filters[hidden], [hidden] { display: none !important; }
+    .filters button { background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: .55rem; padding: .42rem .85rem; cursor: pointer; }
+    .filters button:hover { border-color: var(--accent); }
+    .filters button[aria-pressed="true"] { color: var(--bg); background: var(--accent); border-color: var(--accent); font-weight: 650; }
+    .entries { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
+    .entry { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1rem; padding: 1.05rem 0; border-bottom: 1px solid var(--border); }
+    .entry-time { padding-top: .18rem; }
+    .entry-meta { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin-bottom: .4rem; color: var(--muted); font-size: .875rem; }
+    .chip { border-radius: .35rem; background: #26353c; padding: .06rem .45rem; color: #d5e4ea; }
+    [data-kind="quota"] .chip { background: #223d34; color: var(--accent); }
+    [data-kind="release"] .chip { background: #27344f; color: #cbd9ff; }
+    .entry h3 { font-size: 1.075rem; }
+    .entry h3 a { color: var(--text); text-decoration: none; overflow-wrap: anywhere; }
+    .entry h3 a:hover { color: var(--accent); text-decoration: underline; }
+    .entry article p { margin-top: .25rem; color: var(--muted); overflow-wrap: anywhere; }
+    .empty { color: var(--muted); padding-block: 1rem; }
+    footer { border-top: 1px solid var(--border); }
+    footer .wrap { padding-block: 1.25rem; color: var(--muted); font-size: .875rem; }
+    @media (max-width: 46rem) { .hero { grid-template-columns: 1fr; } }
+    @media (max-width: 34rem) { .entry { grid-template-columns: 1fr; gap: .35rem; } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap top">
+    <span class="brand">公开来源</span>
+    <nav aria-label="相关链接"><a href="https://chatgpt.com/codex/settings/usage">我的 Codex 用量</a> · <a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex">OpenAI 额度重置规则</a></nav>
+  </div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="intro">
+        <h1 id="page-title">信息看板</h1>
+        <p>浏览来自不同公开来源的最新消息。</p>
+      </div>
+      <section class="featured" aria-label="最新额度消息">
+        <div class="feature-meta"><span class="feature-title">焦点动态</span><span class="feature-date"><time datetime="2026-12-02T04:44:12+00:00">2026-12-02 12:44</time></span></div><h2>Codex 额度动态</h2><p>Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and…</p><a class="source-link" href="https://x.com/thsottiaux/status/2127987172976529572">查看原文</a>
+      </section>
+    </section>
+
+    <section class="feed" aria-labelledby="feed-title">
+      <div class="feed-head"><h2 id="feed-title">动态记录</h2><p>北京时间 UTC+8</p></div>
+      <div class="filters" role="group" aria-label="筛选动态" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="quota" aria-pressed="false">额度公告</button>
+<button type="button" data-filter="status" aria-pressed="false">服务状态</button>
+<button type="button" data-filter="release" aria-pressed="false">版本发布</button>
+      </div>
+      <ol class="entries" aria-label="按时间倒序排列的动态">
+        <li class="entry" data-kind="quota"><div class="entry-time"><time datetime="2026-12-02T04:44:12+00:00">2026-12-02 12:44</time></div><article><div class="entry-meta"><span class="chip">额度公告</span><span>Tibo · X</span></div><h3><a href="https://x.com/thsottiaux/status/2127987172976529572">Codex 额度动态</a></h3><p>Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and…</p></article></li>
+<li class="entry" data-kind="release"><div class="entry-time"><time datetime="2026-12-02T02:19:06+00:00">2026-12-02 10:19</time></div><article><div class="entry-meta"><span class="chip">版本发布</span><span>OpenAI · GitHub</span></div><h3><a href="https://github.com/openai/codex/releases/tag/rust-v0.173.0">Codex CLI 0.173.0</a></h3></article></li>
+<li class="entry" data-kind="status"><div class="entry-time"><time datetime="2026-12-01T15:18:04+00:00">2026-12-01 23:18</time></div><article><div class="entry-meta"><span class="chip">已解决</span><span>OpenAI Status</span></div><h3><a href="https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z">Elevated errors with ChatGPT conversations and Codex thread creation and resumption</a></h3><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your…</p></article></li>
+<li class="entry" data-kind="quota"><div class="entry-time"><time datetime="2026-12-01T06:13:50+00:00">2026-12-01 14:13</time></div><article><div class="entry-meta"><span class="chip">额度公告</span><span>Tibo · X</span></div><h3><a href="https://x.com/thsottiaux/status/2127647342405054646">全局重置动态</a></h3><p>Global reset tomorrow around 4pm PST. We&#x27;re so back</p></article></li>
+<li class="entry" data-kind="status"><div class="entry-time"><time datetime="2026-11-30T14:50:30+00:00">2026-11-30 22:50</time></div><article><div class="entry-meta"><span class="chip">已解决</span><span>OpenAI Status</span></div><h3><a href="https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0">Elevated errors when loading or resuming conversations in ChatGPT Work and Codex</a></h3><p>All impacted services have now fully recovered.</p></article></li>
+<li class="entry" data-kind="status"><div class="entry-time"><time datetime="2026-11-26T14:07:54+00:00">2026-11-26 22:07</time></div><article><div class="entry-meta"><span class="chip">已解决</span><span>OpenAI Status</span></div><h3><a href="https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H">Elevated errors with Codex GitHub reviews and pull request merges</a></h3><p>The GitHub service disruption has been resolved. Codex automated GitHub pull request reviews and merges are…</p></article></li>
+<li class="entry" data-kind="quota"><div class="entry-time"><time datetime="2026-11-26T07:26:16+00:00">2026-11-26 15:26</time></div><article><div class="entry-meta"><span class="chip">额度公告</span><span>Tibo · X</span></div><h3><a href="https://x.com/thsottiaux/status/2125853628250599730">预存重置动态</a></h3><p>Banked reset is online</p></article></li>
+<li class="entry" data-kind="quota"><div class="entry-time"><time datetime="2026-11-26T02:50:10+00:00">2026-11-26 10:50</time></div><article><div class="entry-meta"><span class="chip">额度公告</span><span>Tibo · X</span></div><h3><a href="https://x.com/thsottiaux/status/2125784147889393806">预存重置动态</a></h3><p>We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most…</p></article></li>
+<li class="entry" data-kind="status"><div class="entry-time"><time datetime="2026-11-25T16:12:21+00:00">2026-11-26 00:12</time></div><article><div class="entry-meta"><span class="chip">已解决</span><span>OpenAI Status</span></div><h3><a href="https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8">ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors</a></h3><p>All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your…</p></article></li>
+<li class="entry" data-kind="quota"><div class="entry-time"><time datetime="2026-11-24T18:44:13+00:00">2026-11-25 02:44</time></div><article><div class="entry-meta"><span class="chip">额度公告</span><span>Tibo · X</span></div><h3><a href="https://x.com/thsottiaux/status/2125299467691987445">Codex 额度动态</a></h3><p>Sign up for ChatGPT Business:</p></article></li>
+<li class="entry" data-kind="quota"><div class="entry-time"><time datetime="2026-11-24T18:44:06+00:00">2026-11-25 02:44</time></div><article><div class="entry-meta"><span class="chip">额度公告</span><span>Tibo · X</span></div><h3><a href="https://x.com/thsottiaux/status/2125299436964479474">Codex 额度动态</a></h3></article></li>
+<li class="entry" data-kind="quota"><div class="entry-time"><time datetime="2026-11-24T18:43:21+00:00">2026-11-25 02:43</time></div><article><div class="entry-meta"><span class="chip">额度公告</span><span>Tibo · X</span></div><h3><a href="https://x.com/thsottiaux/status/2125299248782778588">预存重置动态</a></h3><p>To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no…</p></article></li>
+<li class="entry" data-kind="quota"><div class="entry-time"><time datetime="2026-11-23T17:45:33+00:00">2026-11-24 01:45</time></div><article><div class="entry-meta"><span class="chip">额度公告</span><span>Tibo · X</span></div><h3><a href="https://x.com/thsottiaux/status/2124922313019953319">Codex 额度动态</a></h3><p>New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec…</p></article></li>
+      </ol>
+      <p class="empty" role="status" hidden>暂无此类动态。</p>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    <a href="https://codex-reset.com/">Codex Reset 公开数据</a>
+  </div></footer>
+  <script>
+    const filters = document.querySelector('.filters');
+    const buttons = filters.querySelectorAll('button');
+    const entries = document.querySelectorAll('.entry');
+    const empty = document.querySelector('.empty');
+
+    filters.hidden = false;
+    empty.hidden = entries.length > 0;
+    filters.addEventListener('click', event => {
+      const button = event.target.closest('button[data-filter]');
+      if (!button) return;
+
+      const selected = button.dataset.filter;
+      buttons.forEach(option => option.setAttribute('aria-pressed', String(option === button)));
+      let visible = 0;
+      entries.forEach(entry => {
+        entry.hidden = selected !== 'all' && entry.dataset.kind !== selected;
+        if (!entry.hidden) visible += 1;
+      });
+      empty.hidden = visible > 0;
+    });
+  </script>
+</body>
+</html>

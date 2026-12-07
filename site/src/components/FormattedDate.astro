@@ -1,0 +1,21 @@
+---
+import { format } from 'date-fns';
+
+import { getSiteConfig } from '../data/site';
+import { isEnglish } from '../utils/site-language';
+
+interface Props {
+  date: Date;
+  precision?: 'day' | 'month';
+}
+
+const { date, precision = 'day' } = Astro.props;
+const { pages } = await getSiteConfig(Astro.url.pathname);
+const formattedDate = precision === 'month'
+  ? new Intl.DateTimeFormat(isEnglish(Astro.url.pathname) ? 'en' : 'zh-CN', {
+      timeZone: 'UTC', year: 'numeric', month: 'long',
+    }).format(date)
+  : format(date, pages.blog.dateFormat);
+---
+
+<time datetime={precision === 'month' ? date.toISOString().slice(0, 7) : date.toISOString()}>{formattedDate}</time>

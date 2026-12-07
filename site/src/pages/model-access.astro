@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import providers from '../../../data/model-providers.json';
+import snapshot from '../../../data/models.json';
+import FavoriteButton from '../components/FavoriteButton.astro';
+import { isEnglish, languageText, siteLink } from '../utils/site-language';
+
+const english = isEnglish(Astro.url.pathname);
+const t = languageText(Astro.url.pathname);
+const offers: Record<string, string> = {
+  openrouter: 'Use models marked :free or let openrouter/free route the request. Daily and per-minute limits apply.',
+  gemini: 'Some Gemini text and multimodal models have a free tier. Availability and limits depend on your region and account.',
+  groq: 'Free accounts can use the text models in the rate-limit table. Limits vary by model and account plan.',
+  cloudflare: 'Workers AI provides a daily free allowance measured in neurons. The REST API requires an account ID and API token.',
+};
+
+type Model = { id: string; name: string };
+const verified: Record<string, { checkedAt: string; models?: Model[] }> = snapshot;
+const dateLabel = new Intl.DateTimeFormat(t('zh-CN', 'en'), { timeZone: 'Asia/Shanghai', dateStyle: 'medium' });
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title={t('大模型接入', 'Model Access')} description={t('免费大模型 API 目录与 Codex 的单次授权入口。', 'A directory of free model APIs and per-run Codex authorization.')}>
+  <main class="model-access">
+    <header class="archive-header-shared">
+      <div class="archive-header-main"><h1 class="archive-title">{t('大模型接入', 'Model Access')}</h1></div>
+      <div class="archive-copy">
+        <p class="archive-subtitle">{t('免费接口与 Codex 单次授权。', 'Free APIs and per-run Codex authorization.')}</p>
+        <p class="archive-note"><a href="#codex">{t('跳到 Codex', 'Jump to Codex')}</a></p>
+      </div>
+    </header>
+    <section aria-labelledby="free-apis">
+      <h2 id="free-apis">{t('免费接口', 'Free APIs')}</h2>
+      <p class="muted">{t('每天核验官方目录。实际可用额度取决于地区、账号和模型。', 'Official directories are checked daily. Actual limits depend on your region, account, and model.')}</p>
+      <div class="providers">
+        {providers.map((provider) => {
+          const entry = verified[provider.id];
+          return (
+            <article class="provider">
+              <div class="provider-heading">
+                <h3>{provider.name}</h3>
+                {entry
+                  ? <time datetime={entry.checkedAt}>{t('核验于', 'Checked')} {dateLabel.format(new Date(entry.checkedAt))}</time>
+                  : <span>{t('等待核验', 'Awaiting verification')}</span>}
+              </div>
+              <p>{english ? offers[provider.id] ?? provider.offer : provider.offer}</p>
+              <code class="endpoint">{provider.endpoint}</code>
+              <div class="links">
+                <a href={provider.docs}>{t('官方额度说明', 'Official free-tier details')}</a>
+                <a href={provider.access}>{t('官方控制台', 'Provider console')}</a>
+              </div>
+              {entry?.models && <details class="free-models">
+                <summary>{entry.models.length} {t('个已收录的免费文本模型', 'free text models')}</summary>
+                <ul>
+                  {entry.models.map((model) => (
+                    <li><a href={`https://openrouter.ai/${model.id}`} title={model.id}>{model.name}</a><code>{model.id}</code><FavoriteButton url={`https://openrouter.ai/${model.id}`} title={model.name} source={provider.name} /></li>
+                  ))}
+                </ul>
+              </details>}
+            </article>
+          );
+        })}
+      </div>
+    </section>
+
+    <section id="codex" class="codex" aria-labelledby="codex-heading">
+      <h2 id="codex-heading">{t('Codex 单次授权', 'Codex per-run authorization')}</h2>
+      <p>{t('每次生成摘要都在本机新建一次会话，并在 ChatGPT 官方页面批准设备登录。授权文件保存在本机临时目录，运行结束后清理。', 'Each summary starts a fresh local session and requires approval on the official ChatGPT device login page. Temporary credential files are cleared when the run ends.')}</p>
+      <ol>
+        <li>{t('安装 Codex CLI，并在 ChatGPT 安全设置中启用设备码登录。', 'Install the Codex CLI and enable device-code login in your ChatGPT security settings.')}</li>
+        <li>{t('在', 'In ')}<a href={siteLink('/reading/', english)}>{t('阅读与订阅', 'Reading')}</a>{t('展开条目，点「导出给 Codex」。同时下载下方脚本。', ', expand an entry and select Export to Codex. Download the script below as well.')}</li>
+        <li>{t('在下载目录运行命令。按终端提示打开 OpenAI 官方页面授权，生成后回到同一条目点「导入 Codex 摘要」。', 'Run the command in your downloads folder. Follow the terminal instructions to approve access on OpenAI’s website, then import the result back into the same entry.')}</li>
+      </ol>
+      <pre><code>python3 reading-codex.py reading-codex-request.json</code></pre>
+      <div class="links">
+        <a href={`${base}/tools/reading-codex.py`} download>{t('下载本机接入脚本', 'Download the local script')}</a>
+        <a href="https://developers.openai.com/codex/cli/">{t('安装 Codex CLI', 'Install the Codex CLI')}</a>
+        <a href="https://learn.chatgpt.com/docs/auth#login-on-headless-devices">{t('官方设备授权说明', 'Official device-login instructions')}</a>
+      </div>
+      <p class="muted">{t('导入结果仅显示在当前页面。文章要点会在你授权后由本机 Codex 发给 OpenAI。', 'Imported results appear on this page. Your local Codex client sends the article highlights to OpenAI after approval.')}</p>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  .model-access {
+    width: min(100%, var(--layout-shell-width));
+    margin-inline: auto;
+    padding: var(--layout-page-top) var(--layout-page-gutter) var(--layout-page-bottom);
+    color: var(--paper-ink);
+    font: 1rem var(--font-body);
+  }
+  .archive-header-shared { margin-block-end: clamp(1.5rem, 3vw, 2.35rem); }
+  .archive-copy { align-self: center; }
+  .model-access h2 { margin: 0 0 .3rem; font: 600 1.52rem var(--font-page-heading); }
+  .model-access p { margin: .25rem 0 .7rem; line-height: 1.65; }
+  .model-access a { color: var(--paper-accent); overflow-wrap: anywhere; text-underline-offset: .24em; }
+  .model-access a:hover, .model-access a:focus-visible { text-decoration: underline; }
+  .muted, time, .provider-heading span { color: var(--paper-ink-soft); font-size: .83rem; }
+  .providers { display: grid; margin-top: .85rem; border-top: 1px solid var(--paper-line); }
+  .provider { border-bottom: 1px solid var(--paper-line); padding-block: .85rem; }
+  .provider-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem 1rem; }
+  .provider h3 { margin: 0; font: 600 1.15rem var(--font-page-heading); }
+  .provider p { font-size: .9rem; }
+  .endpoint, pre {
+    display: block;
+    padding: .4rem .6rem;
+    border: 1px solid var(--paper-line);
+    border-radius: .35rem;
+    background: var(--paper-control);
+    font-size: .8rem;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .links { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-block: .55rem; font-size: .83rem; }
+  .free-models { margin-top: .65rem; font-size: .85rem; }
+  .free-models summary { cursor: pointer; color: var(--paper-accent); }
+  .free-models ul { list-style: none; padding: .4rem 0 0 1rem; margin: 0; }
+  .free-models li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .65rem; padding: .22rem 0; }
+  .free-models li code { color: var(--paper-ink-soft); overflow-wrap: anywhere; }
+  .codex { margin-top: clamp(2rem, 5vw, 3rem); scroll-margin-top: 5rem; }
+  .codex ol { padding-inline-start: 1.3rem; }
+  .codex li { padding-block: .22rem; }
+  .codex li a { margin-inline: .2em; }
+</style>

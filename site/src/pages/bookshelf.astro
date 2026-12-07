@@ -1,0 +1,385 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FavoriteButton from '../components/FavoriteButton.astro';
+import { Play } from 'lucide-astro';
+import { isEnglish, languageText, siteLink } from '../utils/site-language';
+import { videoCreditTitle } from '../utils/video-credit-title.mjs';
+import bookshelf from '../../../data/library.json';
+import descriptions from '../../../data/library-english.json';
+import social from '../../../data/hobby-social.json';
+import videoCredits from '../data/hobby-video-credits.json';
+
+const english = isEnglish(Astro.url.pathname);
+const t = languageText(Astro.url.pathname);
+const englishDescriptions: Record<string, string> = descriptions;
+type Entry = { url: string; title: string; titleEn?: string; date?: string };
+type LibrarySource = { id: string; name: string; url: string; category: string; description: string; links?: Entry[] };
+type Video = {
+  title?: string;
+  url: string;
+  id: string;
+  publishedAt?: string;
+  choreographer?: string;
+  song?: { title: string; artist?: string };
+  description?: { zh: string; en?: string };
+  cover?: string;
+  width?: number;
+  height?: number;
+};
+const credits: Record<string, Pick<Video, 'choreographer' | 'song' | 'description'>> = videoCredits;
+const creditsPath = 'site/src/data/hobby-video-credits.json';
+const creditsRaw = `https://raw.githubusercontent.com/shanweiqiao/information-board/main/${creditsPath}`;
+const library: LibrarySource[] = bookshelf.library;
+const catalog: Record<string, Entry[]> = bookshelf.catalog;
+function profileUrl(value: string, domain: string) {
+  try {
+    const url = new URL(value);
+    const matches = url.hostname === domain || url.hostname.endsWith(`.${domain}`);
+    return url.protocol === 'https:' && matches && !url.username && !url.password ? url.href : '';
+  } catch {
+    return '';
+  }
+}
+const profiles = [
+  { label: t('我的抖音', 'My Douyin'), url: profileUrl(social.douyin, 'douyin.com') },
+  { label: t('我的小红书', 'My Xiaohongshu'), url: profileUrl(social.xiaohongshu, 'xiaohongshu.com') },
+].filter((profile) => profile.url);
+const videos = (social.videos as Video[])
+  .filter((video) => profileUrl(video.url, 'douyin.com') && /^\d{15,22}$/.test(video.id))
+  .map((video) => ({ ...video, ...credits[video.id] }))
+  .sort((a, b) => (Date.parse(b.publishedAt ?? '') || 0) - (Date.parse(a.publishedAt ?? '') || 0));
+const categories = [
+  ['learning', t('深度学习', 'Deep learning')], ['universe', t('物理与宇宙', 'Physics and the universe')],
+  ['street-dance', t('街舞训练与运动保护', 'Street dance training and injury prevention')],
+  ['fitness', t('运动健身', 'Fitness')], ['courses', t('课程与教程', 'Courses and tutorials')],
+];
+---
+
+<BaseLayout title={t('爱好', 'Interests')} description={t('深度学习博客、街舞、健身、物理与课程收藏。', 'Explore deep-learning blogs, dance, fitness, physics, and courses.')}>
+  <main class="interests">
+    <header class="archive-header-shared">
+      <div class="archive-header-main"><h1 class="archive-title">{t('爱好', 'Interests')}</h1></div>
+      <div class="archive-copy"><p class="archive-subtitle">{t('常读的网站、练习资料和精选视频。', 'Reading, practice resources, and selected videos.')}</p></div>
+    </header>
+    <nav class="interest-nav" aria-label={t('爱好分类', 'Interest categories')}>
+      {categories.map(([id, label]) => <a href={`#reader-category-${id}`}>{label}</a>)}
+      <a href="#my-videos">{t('我的视频与主页', 'My videos and profiles')}</a>
+    </nav>
+
+    {categories.map(([id, label]) => (
+      <section class="interest-section" id={`reader-category-${id}`} aria-labelledby={`heading-${id}`}>
+        <h2 id={`heading-${id}`}>{label}</h2>
+        <div class="interest-grid">
+          {library.filter((source) => source.category === id).map((source) => {
+            const links = source.links ?? [];
+            const updates = (catalog[source.id] ?? []).filter((entry) => !links.some((link) => link.url === entry.url));
+            const entries = [...links, ...updates];
+            const description = english ? englishDescriptions[source.id] ?? source.description : source.description;
+            return (
+              <article class="interest-card">
+                <h3><a href={source.url}>{source.name}</a><FavoriteButton url={source.url} title={source.name} source={t('爱好', 'Interests')} summary={description} /></h3>
+                <p>{description}</p>
+                {entries.length > 0 && <ul>
+                  {entries.map((entry) => {
+                    const title = english ? entry.titleEn ?? entry.title : entry.title;
+                    return <li>
+                      {id === 'learning' && links.includes(entry) && <span class="interest-pick">{t('代表作', 'Selected')}</span>}
+                      {entry.date && <time datetime={entry.date}>{entry.date}</time>}
+                      <a href={entry.url}>{title}</a>
+                      <FavoriteButton url={entry.url} title={title} source={source.name} date={entry.date} />
+                    </li>;
+                  })}
+                </ul>}
+              </article>
+            );
+          })}
+        </div>
+      </section>
+    ))}
+
+    <section class="interest-section" id="my-videos" aria-labelledby="my-videos-heading">
+      <header class="video-section-heading">
+        <h2 id="my-videos-heading">{t('我的视频与主页', 'My videos and profiles')}</h2>
+      </header>
+      {profiles.length > 0 && <div class="interest-nav">
+        {profiles.map(({ label, url }) => <a href={url} target="_blank" rel="noopener noreferrer">{label}</a>)}
+      </div>}
+      {videos.length > 0 && <div class="video-grid">
+        {videos.map((video) => {
+          const title = videoCreditTitle(video, english) || video.title?.trim();
+          const play = title ? t(`播放「${title}」`, `Play “${title}”`) : t('播放视频', 'Play video');
+          const note = english ? video.description?.en || video.description?.zh : video.description?.zh;
+          return <article class="interest-card" id={`video-${video.id}`} data-original-title={video.title}>
+            <h3 data-video-title hidden={!title}>{title}</h3>
+            {video.publishedAt && <time datetime={video.publishedAt}>{video.publishedAt.slice(0, 10)}</time>}
+            <span class="video-song-artist" data-video-artist hidden={!video.song?.artist}>{video.song?.artist}</span>
+            <p data-video-note hidden={!note}>{note}</p>
+            <div class="video-preview" style={video.width && video.height ? `--video-aspect-ratio: ${video.width} / ${video.height}` : undefined}>
+              <button type="button" class="video-cover" data-video-play aria-label={play}>
+                {video.cover && <img src={siteLink(`/images/douyin-covers/${video.cover}`)} alt="" loading="lazy" decoding="async" />}
+                <span class="video-play-icon"><Play size={24} fill="currentColor" aria-hidden="true" /></span>
+              </button>
+              <template data-video-player>
+                <iframe title={title || play} src={`https://open.douyin.com/player/video?vid=${video.id}&autoplay=1`}
+                  allow="autoplay; encrypted-media; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+              </template>
+            </div>
+            <a href={video.url} target="_blank" rel="noopener noreferrer">{t('在抖音打开', 'Open in Douyin')}</a>
+            <button type="button" class="video-edit" data-video-edit={video.id}>{t('编辑标题与说明', 'Edit title and notes')}</button>
+          </article>;
+        })}
+      </div>}
+      {!profiles.length && !videos.length && <p class="interest-empty">{t('尚未添加公开主页或精选视频。', 'No public profiles or selected videos have been added yet.')}</p>}
+      <dialog class="video-editor" data-video-editor data-original={JSON.stringify(credits)} data-remote={creditsRaw}
+        data-english={String(english)} aria-labelledby="video-editor-heading">
+        <form method="dialog" class="video-editor-header">
+          <h3 id="video-editor-heading">{t('编辑标题与说明', 'Edit title and notes')}</h3>
+          <button type="submit">{t('关闭', 'Close')}</button>
+        </form>
+        <form method="dialog" data-credit-form class="video-credit-fields">
+          <label>{t('编舞者', 'Choreographer')}<input name="choreographer" maxlength="100" /></label>
+          <label>{t('歌曲', 'Song')}<input name="song" maxlength="160" /></label>
+          <label>{t('歌手', 'Artist')}<input name="artist" maxlength="160" /></label>
+          <label>{t('中文说明', 'Chinese notes')}<textarea name="zh" rows="2" maxlength="600"></textarea></label>
+          <label>{t('英文说明', 'English notes')}<textarea name="en" rows="2" maxlength="600"></textarea></label>
+          <p class="video-credit-preview" data-credit-preview aria-live="polite"></p>
+          <label>{t('GitHub 发布授权', 'GitHub publishing token')}<input type="password" data-credit-token spellcheck="false"
+            autocomplete="off" autocapitalize="none" maxlength="256" placeholder="github_pat_…" required /></label>
+          <p class="video-credit-status">{t('使用仅限 information-board 仓库的细粒度令牌，授予 Contents 读写。每次保存后会清除输入。', 'Use a fine-grained token restricted to information-board with Contents read and write access. The field is cleared after each save.')}
+            <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">{t('创建令牌', 'Create token')}</a></p>
+          <div class="video-editor-actions">
+            <button type="submit" disabled>{t('保存并同步', 'Save and sync')}</button>
+          </div>
+          <p data-credit-status role="status" class="video-credit-status"></p>
+        </form>
+      </dialog>
+    </section>
+  </main>
+</BaseLayout>
+
+<script>
+  import { saveVideoCredit, type Credit, type Credits } from '../utils/video-credit-store';
+  import { videoCreditTitle } from '../utils/video-credit-title.mjs';
+
+  function editVideo(button: HTMLElement) {
+    const editor = button.closest('section')?.querySelector<HTMLDialogElement>('[data-video-editor]');
+    if (!editor || editor.open) return;
+    const id = button.dataset.videoEdit!;
+    const card = button.closest('article')!;
+    const form = editor.querySelector<HTMLFormElement>('[data-credit-form]')!;
+    const preview = form.querySelector<HTMLElement>('[data-credit-preview]')!;
+    const status = form.querySelector<HTMLElement>('[data-credit-status]')!;
+    const credential = form.querySelector<HTMLInputElement>('[data-credit-token]')!;
+    const submit = form.querySelector<HTMLButtonElement>('[type="submit"]')!;
+    const close = editor.querySelector<HTMLButtonElement>('.video-editor-header button')!;
+    const fields = form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input, textarea');
+    const english = editor.dataset.english === 'true';
+    const t = (zh: string, en: string) => english ? en : zh;
+    const original: Credits = JSON.parse(editor.dataset.original!);
+    const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLTextAreaElement;
+    const value = (name: string) => field(name).value.trim();
+    const request = new AbortController();
+    let before: Credit | undefined = original[id];
+    let saving = false;
+
+    function refreshPreview() {
+      const title = videoCreditTitle({ choreographer: value('choreographer'), song: { title: value('song') } }, english);
+      preview.textContent = title || card.dataset.originalTitle || '';
+      preview.hidden = !preview.textContent;
+    }
+
+    function populate(credit?: Credit) {
+      field('choreographer').value = credit?.choreographer ?? '';
+      field('song').value = credit?.song?.title ?? '';
+      field('artist').value = credit?.song?.artist ?? '';
+      field('zh').value = credit?.description?.zh ?? '';
+      field('en').value = credit?.description?.en ?? '';
+      refreshPreview();
+    }
+
+    populate(before);
+    credential.value = '';
+    submit.disabled = true;
+    fields.forEach((input) => { input.disabled = true; });
+    status.textContent = t('正在核对 GitHub 上的最新版本…', 'Checking the latest version on GitHub…');
+    editor.showModal();
+    const stopClose = (event: Event) => { if (saving) event.preventDefault(); };
+    editor.addEventListener('cancel', stopClose);
+    editor.addEventListener('close', () => {
+      request.abort();
+      credential.value = '';
+      form.oninput = null;
+      form.onsubmit = null;
+      editor.removeEventListener('cancel', stopClose);
+    }, { once: true });
+    form.oninput = refreshPreview;
+
+    const latestUrl = new URL(editor.dataset.remote!);
+    latestUrl.searchParams.set('updated', String(Date.now()));
+    fetch(latestUrl, { cache: 'no-store', signal: AbortSignal.any([request.signal, AbortSignal.timeout(8000)]) })
+      .then((response) => {
+        if (!response.ok) throw new Error('Unable to read the source');
+        return response.json() as Promise<Credits>;
+      }).then((latest) => {
+        if (request.signal.aborted) return;
+        if (JSON.stringify(latest[id]) !== JSON.stringify(before)) populate(latest[id]);
+        before = latest[id];
+        submit.disabled = false;
+        status.textContent = '';
+      }).catch(() => {
+        if (!request.signal.aborted) status.textContent = t('暂时无法读取 GitHub，请关闭后重试。', 'GitHub is temporarily unavailable. Reopen the editor to retry.');
+      }).finally(() => {
+        if (!request.signal.aborted) fields.forEach((input) => { input.disabled = false; });
+      });
+
+    form.onsubmit = async (event) => {
+      event.preventDefault();
+      if (submit.disabled) return;
+      const token = credential.value.trim();
+      credential.value = '';
+      if (!/^github_pat_[A-Za-z0-9_]+$/.test(token)) {
+        status.textContent = t('请使用 GitHub 细粒度令牌。', 'Enter a fine-grained GitHub token.');
+        credential.focus();
+        return;
+      }
+      const song = value('song');
+      const artist = value('artist');
+      const noteZh = value('zh');
+      const noteEn = value('en');
+      const updated: Credit = {
+        ...before, choreographer: value('choreographer'),
+        song: song || artist ? { title: song, artist: artist || undefined } : undefined,
+        description: noteZh || noteEn ? { zh: noteZh, en: noteEn || undefined } : undefined,
+      };
+      const title = preview.textContent ?? '';
+      saving = true;
+      submit.disabled = close.disabled = true;
+      fields.forEach((input) => { input.disabled = true; });
+      status.textContent = t('正在保存到 GitHub…', 'Saving to GitHub…');
+      try {
+        const result = await saveVideoCredit(id, before, updated, token);
+        if (result === 'permission') {
+          status.textContent = t('GitHub 拒绝了这次授权。请检查令牌有效期和仓库的 Contents 读写权限。', 'GitHub denied access. Check the token expiry and Contents read and write permission.');
+          return;
+        }
+        if (result === 'conflict') {
+          status.textContent = t('GitHub 上有更新，请重新打开编辑器核对后再保存。', 'The file changed on GitHub. Reopen the editor before saving.');
+          return;
+        }
+        if (result === 'error') throw new Error('GitHub save failed');
+
+        before = updated;
+        const heading = card.querySelector<HTMLElement>('[data-video-title]')!;
+        heading.textContent = title;
+        heading.hidden = !title;
+        const artistLabel = card.querySelector<HTMLElement>('[data-video-artist]')!;
+        artistLabel.textContent = updated.song?.artist ?? '';
+        artistLabel.hidden = !updated.song?.artist;
+        const notes = card.querySelector<HTMLElement>('[data-video-note]')!;
+        notes.textContent = t(updated.description?.zh ?? '', updated.description?.en || updated.description?.zh || '');
+        notes.hidden = !notes.textContent;
+        const play = title ? t(`播放「${title}」`, `Play “${title}”`) : t('播放视频', 'Play video');
+        card.querySelector('[data-video-play]')?.setAttribute('aria-label', play);
+        const frame = card.querySelector('iframe') ?? card.querySelector<HTMLTemplateElement>('template[data-video-player]')?.content.querySelector('iframe');
+        if (frame) frame.title = title || play;
+        editor.dataset.original = JSON.stringify({ ...original, [id]: updated });
+        status.textContent = result === 'saved'
+          ? t('已提交。网站部署后会同步到其他设备。', 'Committed. Other devices will update after the site deploys.')
+          : t('GitHub 已有这项修改。', 'GitHub already has this version.');
+      } catch {
+        status.textContent = t('未能确认保存结果，请重新打开编辑器检查。', 'Could not confirm the save. Reopen the editor to check.');
+      } finally {
+        close.disabled = submit.disabled = saving = false;
+        fields.forEach((input) => { input.disabled = false; });
+      }
+    };
+  }
+
+  document.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
+    const edit = event.target.closest<HTMLElement>('[data-video-edit]');
+    if (edit) return editVideo(edit);
+    const preview = event.target.closest('[data-video-play]')?.parentElement;
+    const player = preview?.querySelector<HTMLTemplateElement>('template[data-video-player]')?.content.querySelector('iframe');
+    if (!preview || !player) return;
+    preview.replaceChildren(player);
+    player.focus({ preventScroll: true });
+  });
+</script>
+
+<style>
+  .interests {
+    width: min(100%, var(--layout-shell-width));
+    margin-inline: auto;
+    padding: var(--layout-page-top) var(--layout-page-gutter) var(--layout-page-bottom);
+    color: var(--paper-ink);
+    font: 1rem var(--font-body);
+  }
+  .archive-header-shared { margin-block-end: 1.35rem; }
+  .interests a { color: var(--paper-ink); text-underline-offset: .22em; overflow-wrap: anywhere; }
+  .interests a:hover, .interests a:focus-visible { color: var(--paper-accent); text-decoration: underline; }
+  .interest-nav { display: flex; flex-wrap: wrap; gap: .4rem .85rem; font-size: .85rem; margin-bottom: 1.25rem; }
+  .interest-nav a { color: var(--paper-accent); text-decoration: underline; }
+  .interest-section { border-top: 1px solid var(--paper-line); padding-block: 1.15rem; scroll-margin-top: 5.5rem; }
+  .interest-section h2 { margin: 0 0 .7rem; font: 650 1.3rem var(--font-page-heading); }
+  .interest-grid, .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .7rem; }
+  .interest-card { min-width: 0; border: 1px solid var(--paper-line); border-radius: 7px; padding: .72rem; }
+  .interest-card h3 { margin: 0 0 .25rem; font: 650 .97rem var(--font-page-heading); }
+  .interest-card p, .interest-empty { color: var(--paper-ink-soft); margin: .3rem 0; font-size: .87rem; line-height: 1.5; }
+  .interest-card ul { list-style: none; padding: 0; margin: .55rem 0 0; font-size: .8rem; }
+  .interest-card li { border-top: 1px solid var(--paper-line); padding: .3rem 0; }
+  .interest-card time, .interest-pick { margin-inline-end: .38rem; color: var(--paper-ink-soft); }
+  .video-section-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1rem; }
+  .video-edit { margin-inline-start: .5rem; padding: .22rem .4rem; border: 0; background: transparent; color: var(--paper-accent); font-size: .82rem; }
+  .video-edit:hover, .video-edit:focus-visible { text-decoration: underline; }
+  .video-editor { width: min(30rem, calc(100% - 1.5rem)); max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 1px solid var(--paper-line); border-radius: .65rem; background: var(--paper-bg); color: var(--paper-ink); }
+  .video-editor::backdrop { background: #12121272; }
+  .video-editor-header, .video-editor-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+  .video-editor-header h3 { margin: 0; }
+  .video-credit-fields { display: grid; gap: .5rem; margin-block-start: .6rem; }
+  .video-credit-fields label { display: grid; gap: .16rem; font-size: .84rem; }
+  .video-editor input, .video-editor textarea { box-sizing: border-box; width: 100%; padding: .27rem .4rem; border: 1px solid var(--paper-line); border-radius: .3rem; background: var(--paper-control); color: var(--paper-ink); font: inherit; font-size: 1rem; }
+  .video-editor button { padding: .32rem .48rem; border: 1px solid var(--paper-line); border-radius: .3rem; background: var(--paper-control); }
+  .video-editor-actions a { color: var(--paper-accent); font-size: .87rem; }
+  .video-credit-preview, .video-credit-status { margin: 0; overflow-wrap: anywhere; }
+  .video-credit-preview { font-weight: 600; }
+  .video-credit-status { color: var(--paper-ink-soft); font-size: .82rem; }
+  .video-grid { align-items: start; }
+  .video-grid time, .video-song-artist { font-size: .8rem; color: var(--paper-ink-soft); }
+  .video-preview {
+    width: 100%;
+    max-width: 24rem;
+    margin-block: .5rem;
+    aspect-ratio: var(--video-aspect-ratio, 9 / 16);
+  }
+  .video-preview iframe, .video-cover {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: .35rem;
+  }
+  .video-cover {
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    padding: 0;
+    background: #171717;
+    color: #fff;
+    cursor: pointer;
+  }
+  .video-cover:focus-visible { outline: 2px solid var(--paper-accent); outline-offset: 3px; }
+  .video-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .video-play-icon {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border: 1px solid #fff8;
+    border-radius: 50%;
+    background: #171717b3;
+  }
+  .video-cover:hover .video-play-icon, .video-cover:focus-visible .video-play-icon { background: #171717ed; }
+</style>

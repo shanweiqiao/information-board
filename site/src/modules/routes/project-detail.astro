@@ -1,0 +1,39 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import BlogArticle from '../../layouts/BlogArticle.astro';
+import ProjectDossier from '../../components/ProjectDossier.astro';
+import { isEnglish } from '../../utils/site-language';
+import { projectText } from '../../data/project-text';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects', ({ id, data }) => id !== 'index' && !data.draft);
+
+  return projects.map((project) => ({
+    params: { slug: project.id },
+    props: project,
+  }));
+}
+
+const project = Astro.props;
+const english = isEnglish(Astro.url.pathname);
+const translation = english ? await getEntry('projectsEnglish', project.id) : undefined;
+const { Content, headings } = await render(translation ?? project);
+const localized = translation ? {
+  ...project, body: translation.body, data: {
+    ...project.data, ...translation.data,
+    tags: project.data.tags.map((tag) => projectText(tag, english)),
+    categories: project.data.categories.map((category) => projectText(category, english)),
+  },
+} : project;
+---
+
+<BlogArticle
+  post={localized}
+  datePrecision={project.data.datePrecision}
+  hideReadingStats
+  headings={headings}
+  sidebar={{ enable: false, ...project.data.sidebar }}
+>
+  <Content />
+  <ProjectDossier id={project.id} />
+</BlogArticle>

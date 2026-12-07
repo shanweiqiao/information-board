@@ -1,0 +1,58 @@
+---
+import { languageText } from '../utils/site-language';
+const t = languageText(Astro.url.pathname);
+---
+<dialog class="favorite-dialog" data-favorite-dialog aria-labelledby="favorite-dialog-title">
+  <form data-favorite-form>
+    <h2 id="favorite-dialog-title">{t('收藏到', 'Save to')}</h2>
+    <p class="favorite-preview" data-favorite-preview></p>
+    <label>{t('收藏夹', 'Folder')}
+      <select name="folder" data-favorite-folders></select>
+    </label>
+    <label data-favorite-new hidden>{t('新收藏夹名称', 'New folder name')}
+      <input name="name" type="text" maxlength="60" autocomplete="off" />
+    </label>
+    <p data-favorite-error role="alert" hidden></p>
+    <div class="favorite-actions">
+      <button type="button" data-favorite-close>{t('取消', 'Cancel')}</button>
+      <button type="submit">{t('收藏', 'Save')}</button>
+    </div>
+  </form>
+</dialog>
+<p class="sr-only" data-favorite-status role="status"></p>
+<style is:global>
+  .favorite-button, .favorite-dialog :is(button, select, input), .favorites-page select {
+    border: 1px solid var(--paper-line);
+    border-radius: .35rem;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    font: inherit;
+  }
+  .favorite-button { padding: .13rem .45rem; margin-inline-start: .45rem; font-size: .77rem; cursor: pointer; white-space: nowrap; }
+  .favorite-button:hover, .favorite-button[aria-pressed="true"] {
+    border-color: var(--paper-line-strong);
+    color: var(--paper-accent);
+    background: var(--paper-control-hover);
+  }
+  .favorite-button[hidden], .favorite-dialog [hidden], .favorites-page [hidden] { display: none !important; }
+  .favorite-dialog {
+    box-sizing: border-box;
+    max-width: min(26rem, calc(100vw - 2rem));
+    width: 100%;
+    border: 1px solid var(--paper-line-strong);
+    border-radius: .55rem;
+    padding: 1rem;
+    background: var(--paper-control);
+    color: var(--paper-ink);
+    font: .9rem var(--font-body);
+  }
+  .favorite-dialog::backdrop { background: rgb(13 20 16 / .48); }
+  .favorite-dialog h2 { margin: 0 0 .45rem; font: 600 1.25rem var(--font-page-heading); }
+  .favorite-dialog p { margin: 0 0 .65rem; overflow-wrap: anywhere; }
+  .favorite-dialog .favorite-preview { color: var(--paper-ink-soft); }
+  .favorite-dialog label { display: grid; gap: .22rem; margin-block: .55rem; }
+  .favorite-dialog :is(select, input, button), .favorites-page select { padding: .32rem .52rem; }
+  .favorite-dialog button { cursor: pointer; }
+  .favorite-dialog button[type="submit"] { color: var(--paper-accent); border-color: var(--paper-line-strong); }
+  .favorite-actions { display: flex; justify-content: end; gap: .45rem; margin-top: .65rem; }
+</style>

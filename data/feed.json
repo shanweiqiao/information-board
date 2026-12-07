@@ -1,0 +1,112 @@
+{
+  "reset": {
+    "state": "ok",
+    "items": [
+      {
+        "id": "2127987172976529572",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "at": "2026-12-02T04:44:12+00:00",
+        "title": "Codex 额度动态",
+        "summary": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and…"
+      },
+      {
+        "id": "2127647342405054646",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "at": "2026-12-01T06:13:50+00:00",
+        "title": "全局重置动态",
+        "summary": "Global reset tomorrow around 4pm PST. We're so back"
+      },
+      {
+        "id": "2125853628250599730",
+        "url": "https://x.com/thsottiaux/status/2125853628250599730",
+        "at": "2026-11-26T07:26:16+00:00",
+        "title": "预存重置动态",
+        "summary": "Banked reset is online"
+      },
+      {
+        "id": "2125784147889393806",
+        "url": "https://x.com/thsottiaux/status/2125784147889393806",
+        "at": "2026-11-26T02:50:10+00:00",
+        "title": "预存重置动态",
+        "summary": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most…"
+      },
+      {
+        "id": "2125299467691987445",
+        "url": "https://x.com/thsottiaux/status/2125299467691987445",
+        "at": "2026-11-24T18:44:13+00:00",
+        "title": "Codex 额度动态",
+        "summary": "Sign up for ChatGPT Business:"
+      },
+      {
+        "id": "2125299436964479474",
+        "url": "https://x.com/thsottiaux/status/2125299436964479474",
+        "at": "2026-11-24T18:44:06+00:00",
+        "title": "Codex 额度动态",
+        "summary": ""
+      },
+      {
+        "id": "2125299248782778588",
+        "url": "https://x.com/thsottiaux/status/2125299248782778588",
+        "at": "2026-11-24T18:43:21+00:00",
+        "title": "预存重置动态",
+        "summary": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no…"
+      },
+      {
+        "id": "2124922313019953319",
+        "url": "https://x.com/thsottiaux/status/2124922313019953319",
+        "at": "2026-11-23T17:45:33+00:00",
+        "title": "Codex 额度动态",
+        "summary": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec…"
+      }
+    ]
+  },
+  "incident": {
+    "state": "ok",
+    "items": [
+      {
+        "id": "01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+        "url": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+        "at": "2026-12-01T15:18:04+00:00",
+        "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+        "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your…",
+        "label": "已解决"
+      },
+      {
+        "id": "01M8PEZ6ST0071XMVZ4067FTR0",
+        "url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0",
+        "at": "2026-11-30T14:50:30+00:00",
+        "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+        "summary": "All impacted services have now fully recovered.",
+        "label": "已解决"
+      },
+      {
+        "id": "01M89RGC3STKK2MT53TXHFMY4H",
+        "url": "https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H",
+        "at": "2026-11-26T14:07:54+00:00",
+        "title": "Elevated errors with Codex GitHub reviews and pull request merges",
+        "summary": "The GitHub service disruption has been resolved. Codex automated GitHub pull request reviews and merges are…",
+        "label": "已解决"
+      },
+      {
+        "id": "01M898HVZGXFV2XC4775CG9GF8",
+        "url": "https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8",
+        "at": "2026-11-25T16:12:21+00:00",
+        "title": "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors",
+        "summary": "All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your…",
+        "label": "已解决"
+      }
+    ]
+  },
+  "release": {
+    "state": "ok",
+    "items": [
+      {
+        "id": "tag:github.com,2008:Repository/965415649/rust-v0.173.0",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+        "at": "2026-12-02T02:19:06+00:00",
+        "title": "Codex CLI 0.173.0",
+        "summary": ""
+      }
+    ]
+  }
+}
