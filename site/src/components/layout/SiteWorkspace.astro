@@ -35,15 +35,13 @@ const syncEnabled = /^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(memoSync.url)
           </div>
         </form>
         <p class="panel-status" data-memo-status role="status">{t('保存在当前浏览器', 'Stored in this browser')}</p>
-        {syncEnabled && <details class="memo-sync" data-memo-sync data-url={memoSync.url} data-key={memoSync.publishableKey}>
+        {syncEnabled && <details class="memo-sync" data-memo-sync data-base={base} data-url={memoSync.url} data-key={memoSync.publishableKey}>
           <summary>{t('实时同步', 'Real-time sync')}</summary>
           <form class="memo-form" data-memo-login data-astro-reload>
             <label for="memo-sync-email">{t('邮箱', 'Email')}</label>
-            <input id="memo-sync-email" type="email" autocomplete="username" required />
-            <label for="memo-sync-password">{t('密码', 'Password')}</label>
-            <input id="memo-sync-password" type="password" autocomplete="current-password" required />
+            <input id="memo-sync-email" type="email" autocomplete="off" required />
             <p class="panel-status">{t('登录后，此浏览器的备忘会自动加入同步。', 'Signing in automatically syncs notes from this browser.')}</p>
-            <div class="panel-actions"><button type="submit" disabled>{t('登录同步', 'Sign in to sync')}</button></div>
+            <div class="panel-actions"><button type="submit" disabled>{t('发送登录链接', 'Send sign-in link')}</button></div>
           </form>
           <div class="panel-actions" data-memo-account hidden>
             <button type="button" data-memo-signout>{t('退出登录', 'Sign out')}</button>

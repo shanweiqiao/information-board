@@ -1,3 +1,4 @@
+import { bindEmailLogin, sessionKey } from './email-login.mjs';
 import { localMemoKey, localMemos, priorities } from './memo-state.mjs';
 
 let currentPanel;
@@ -27,7 +28,7 @@ function mount(panel) {
   const controller = new AbortController();
   const signal = controller.signal;
   const namespace = settings && 'information-board:memo-sync:' + new URL(settings.dataset.url).hostname;
-  const authKey = namespace ? namespace + ':session' : '';
+  const authKey = namespace ? sessionKey(settings.dataset.url) : '';
   let notes = localMemos();
   let editing = null;
   let cloud;
@@ -183,32 +184,15 @@ function mount(panel) {
   }
 
   if (settings) {
-    const submit = login.querySelector('button[type="submit"]');
-    const emailInput = login.querySelector('input[type="email"]');
-    const passwordInput = login.querySelector('input[type="password"]');
     settings.addEventListener('toggle', () => {
       if (settings.open) initialize().catch(() => {
         feedback.textContent = t('暂时无法打开备忘同步', 'Note sync is unavailable.');
       });
     }, { signal });
-    login.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      const email = emailInput.value.trim();
-      const password = passwordInput.value;
-      passwordInput.value = '';
-      submit.disabled = true;
-      try {
-        feedback.textContent = t('正在登录…', 'Signing in…');
-        const client = await initialize();
-        const { error } = await client.auth.signInWithPassword({ email, password });
-        if (error) throw error;
-      } catch {
-        feedback.textContent = t('登录失败，请检查账号、密码或网络', 'Sign-in failed. Check your credentials or connection.');
-      } finally {
-        submit.disabled = false;
-      }
-    }, { signal });
-    submit.disabled = false;
+    bindEmailLogin(login, {
+      initialize, url: settings.dataset.url, base: settings.dataset.base, t, signal,
+      message: (text) => { feedback.textContent = text; },
+    });
     document.addEventListener('board:session', () => void initialize().catch(() => {}), { signal });
     account.querySelector('[data-memo-signout]').addEventListener('click', async () => {
       try {

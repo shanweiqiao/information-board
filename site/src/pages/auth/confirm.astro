@@ -1,0 +1,81 @@
+---
+import sync from '../../config/memo-sync.json';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <title>登录信息板 · Sign in to Information Board</title>
+  </head>
+  <body>
+    <main data-confirm-login data-url={sync.url} data-key={sync.publishableKey} data-base={base}>
+      <h1 data-confirm-heading>正在登录</h1>
+      <p data-confirm-status role="status">正在确认邮件里的登录链接。</p>
+      <a href={`${base}/reading/`} data-confirm-return hidden>返回信息板</a>
+    </main>
+  </body>
+</html>
+
+<style is:global>
+  body {
+    margin: clamp(2rem, 10vh, 6rem) auto;
+    width: min(32rem, calc(100% - 2rem));
+    font: 1rem/1.6 system-ui, sans-serif;
+    color-scheme: light dark;
+  }
+  h1 { font-size: 1.4rem; }
+</style>
+
+<script>
+  import { returnPath, sessionKey } from '../../utils/email-login.mjs';
+
+  const page = document.querySelector<HTMLElement>('[data-confirm-login]')!;
+  const { base, url, key } = page.dataset as Record<string, string>;
+  const storageKey = sessionKey(url);
+  const params = new URL(location.href).searchParams;
+  const code = params.get('code');
+  history.replaceState(null, '', location.pathname);
+
+  let previousPage;
+  try {
+    previousPage = localStorage.getItem(storageKey + ':return');
+    localStorage.removeItem(storageKey + ':return');
+  } catch {}
+  const target = returnPath(base, previousPage);
+  const english = target.startsWith(`${base}/en/`);
+  const t = (zh: string, en: string) => english ? en : zh;
+  if (english) document.documentElement.lang = 'en';
+  const heading = page.querySelector<HTMLElement>('[data-confirm-heading]')!;
+  const status = page.querySelector<HTMLElement>('[data-confirm-status]')!;
+  const back = page.querySelector<HTMLAnchorElement>('[data-confirm-return]')!;
+  heading.textContent = t('正在登录', 'Signing in');
+  status.textContent = t('正在确认邮件里的登录链接。', 'Checking your sign-in link.');
+
+  async function confirmEmail() {
+    try {
+      if (!code) throw new Error('Missing code');
+      const { connectMemos } = await import('../../utils/memo-cloud.mjs');
+      const client = connectMemos(url, key, storageKey);
+      const { error } = await client.auth.exchangeCodeForSession(code);
+      if (error) throw error;
+      location.replace(target);
+    } catch {
+      heading.textContent = t('请重新发送登录链接', 'Request a new sign-in link');
+      status.textContent = t(
+        '链接可能已用过、已过期，或在另一浏览器打开。请回到信息板重新发送。',
+        'The link may have expired, been used, or opened in a different browser. Return to the board to request a new link.',
+      );
+      back.href = target;
+      back.textContent = t('返回信息板', 'Back to the board');
+      back.hidden = false;
+    }
+  }
+
+  void confirmEmail();
+</script>

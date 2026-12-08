@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import providers from '../../../data/model-providers.json';
 import snapshot from '../../../data/models.json';
 import FavoriteButton from '../components/FavoriteButton.astro';
-import { isEnglish, languageText, siteLink } from '../utils/site-language';
+import { isEnglish, languageText } from '../utils/site-language';
 
 const english = isEnglish(Astro.url.pathname);
 const t = languageText(Astro.url.pathname);
@@ -17,15 +17,14 @@ const offers: Record<string, string> = {
 type Model = { id: string; name: string };
 const verified: Record<string, { checkedAt: string; models?: Model[] }> = snapshot;
 const dateLabel = new Intl.DateTimeFormat(t('zh-CN', 'en'), { timeZone: 'Asia/Shanghai', dateStyle: 'medium' });
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<BaseLayout title={t('大模型接入', 'Model Access')} description={t('免费大模型 API 目录与 Codex 的单次授权入口。', 'A directory of free model APIs and per-run Codex authorization.')}>
+<BaseLayout title={t('大模型接入', 'Model Access')} description={t('免费大模型 API 目录与官方使用入口。', 'A directory of free model APIs and official tools.')}>
   <main class="model-access">
     <header class="archive-header-shared">
       <div class="archive-header-main"><h1 class="archive-title">{t('大模型接入', 'Model Access')}</h1></div>
       <div class="archive-copy">
-        <p class="archive-subtitle">{t('免费接口与 Codex 单次授权。', 'Free APIs and per-run Codex authorization.')}</p>
+        <p class="archive-subtitle">{t('免费接口与官方使用入口。', 'Free APIs and official tools.')}</p>
         <p class="archive-note"><a href="#codex">{t('跳到 Codex', 'Jump to Codex')}</a></p>
       </div>
     </header>
@@ -64,20 +63,13 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     </section>
 
     <section id="codex" class="codex" aria-labelledby="codex-heading">
-      <h2 id="codex-heading">{t('Codex 单次授权', 'Codex per-run authorization')}</h2>
-      <p>{t('每次生成摘要都在本机新建一次会话，并在 ChatGPT 官方页面批准设备登录。授权文件保存在本机临时目录，运行结束后清理。', 'Each summary starts a fresh local session and requires approval on the official ChatGPT device login page. Temporary credential files are cleared when the run ends.')}</p>
-      <ol>
-        <li>{t('安装 Codex CLI，并在 ChatGPT 安全设置中启用设备码登录。', 'Install the Codex CLI and enable device-code login in your ChatGPT security settings.')}</li>
-        <li>{t('在', 'In ')}<a href={siteLink('/reading/', english)}>{t('阅读与订阅', 'Reading')}</a>{t('展开条目，点「导出给 Codex」。同时下载下方脚本。', ', expand an entry and select Export to Codex. Download the script below as well.')}</li>
-        <li>{t('在下载目录运行命令。按终端提示打开 OpenAI 官方页面授权，生成后回到同一条目点「导入 Codex 摘要」。', 'Run the command in your downloads folder. Follow the terminal instructions to approve access on OpenAI’s website, then import the result back into the same entry.')}</li>
-      </ol>
-      <pre><code>python3 reading-codex.py reading-codex-request.json</code></pre>
+      <h2 id="codex-heading">{t('ChatGPT 与 Codex', 'ChatGPT and Codex')}</h2>
+      <p>{t('在阅读页点「聊这篇」复制指令，再在官方服务或本机安装的 Codex CLI 中提问。', 'Copy a prompt using “Discuss this article,” then ask on the official service or in the locally installed Codex CLI.')}</p>
       <div class="links">
-        <a href={`${base}/tools/reading-codex.py`} download>{t('下载本机接入脚本', 'Download the local script')}</a>
-        <a href="https://developers.openai.com/codex/cli/">{t('安装 Codex CLI', 'Install the Codex CLI')}</a>
-        <a href="https://learn.chatgpt.com/docs/auth#login-on-headless-devices">{t('官方设备授权说明', 'Official device-login instructions')}</a>
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a>
+        <a href="https://chatgpt.com/codex" target="_blank" rel="noopener noreferrer">Codex</a>
+        <a href="https://developers.openai.com/codex/cli/">{t('Codex CLI 官方文档', 'Official Codex CLI documentation')}</a>
       </div>
-      <p class="muted">{t('导入结果仅显示在当前页面。文章要点会在你授权后由本机 Codex 发给 OpenAI。', 'Imported results appear on this page. Your local Codex client sends the article highlights to OpenAI after approval.')}</p>
     </section>
   </main>
 </BaseLayout>

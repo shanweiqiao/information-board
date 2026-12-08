@@ -20,13 +20,13 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 ### 备忘录实时同步
 
-可选用 Supabase 同步备忘录。在项目中运行 [数据库配置](supabase/memo-sync.sql)，并在 Authentication 中创建自己的邮箱账号、关闭开放注册。在 [网页配置](site/src/config/memo-sync.json) 填写项目 URL 和 Publishable Key，再发布网站。管理密钥和账号密码属于 Supabase 项目和个人登录凭证。
+可选用 Supabase 同步备忘录。在项目中运行 [数据库配置](supabase/memo-sync.sql)，并在 Authentication 中创建自己的邮箱用户、关闭开放注册。在项目的 URL Configuration 中添加 `https://shanweiqiao.github.io/information-board/auth/confirm/` 到 Redirect URLs。Magic Link 邮件使用 Supabase 的 `{{ .ConfirmationURL }}`。网页配置只填写项目 URL 和 Publishable Key。[Supabase 免密码登录](https://supabase.com/docs/guides/auth/auth-email-passwordless)
 
-各设备首次使用时在侧栏「实时同步」用同一账号登录。浏览器已有的备忘会自动加入同步，之后新增、编辑和删除也会同步到其他已登录设备。离线修改留在本机队列，恢复连接后上传。两台设备同时编辑同一条时保留两份内容，同时编辑与删除时保留编辑后的内容。
+在「实时同步」填写已开通的邮箱，把邮件里的登录链接在发起请求的浏览器中打开。后续自动同步沿用同一用户与当前浏览器会话。旧备忘会自动加入同步，离线修改留在本机队列，恢复连接后上传。两台设备并发编辑同一条时保留两份内容。
 
 ## 爱好页视频
 
-在「我的视频与主页」的视频卡片上点击「编辑标题与说明」，可以填写编舞者、歌曲、歌手及中英文说明。用仅限本仓库并具有 `Contents: Read and write` 权限的 GitHub 细粒度令牌，点「保存并同步」，页面会将该条修改提交到 `main`。令牌只用于当次请求，不写入浏览器存储。页面会立即更新这张卡片，其他设备在 Pages 部署完成后看到新内容。视频只使用本人填写的说明，英文说明留空时显示中文原文。 [作品资料](site/src/data/hobby-video-credits.json)
+点击视频卡片的「编辑标题与说明」可编辑和预览。草稿保存在当前浏览器。要公开发布，可以复制此条 JSON，在 GitHub 修改同一视频的资料并提交。视频说明使用作者填写的内容，英文说明留空时显示中文原文。 [作品资料](site/src/data/hobby-video-credits.json)
 
 ## 阅读与订阅
 
@@ -42,7 +42,7 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 [模型接口目录](data/model-providers.json)每日通过同一工作流核验官方来源，并从 OpenRouter 的公开模型接口收录零费率的免费文本模型。
 
-阅读页支持导出条目，配合[本机脚本](site/public/tools/reading-codex.py)生成摘要并导回该条目。每次运行在独立临时目录使用 Codex CLI 的官方设备授权。授权文件会随临时目录清理，公开站点及工作流无需 Codex 凭证。
+阅读页的「聊这篇」可复制文章与提问指令。ChatGPT 在官方网页使用，Codex CLI 由用户从官方渠道安装并自行登录。
 
 ## 本地构建
 

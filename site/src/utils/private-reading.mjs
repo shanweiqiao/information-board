@@ -1,3 +1,5 @@
+import { bindEmailLogin, sessionKey } from './email-login.mjs';
+
 let mounted;
 let dispose;
 
@@ -12,15 +14,13 @@ function mount(latest, reading) {
   const controller = new AbortController();
   const { signal } = controller;
   const { url, key, language, base } = latest.dataset;
-  const namespace = 'information-board:memo-sync:' + new URL(url).hostname;
-  const authKey = namespace + ':session';
+  const authKey = sessionKey(url);
   const t = (zh, en) => language === 'en' ? en : zh;
   const link = latest.querySelector('[data-reading-link]');
   const access = reading?.querySelector('[data-reading-access]');
   const content = reading?.querySelector('[data-reading-content]');
   const status = reading?.querySelector('[data-reading-status]');
   const form = reading?.querySelector('[data-reading-login]');
-  const submit = form?.querySelector('button');
   const logout = reading?.querySelector('[data-reading-logout]');
   let initializePromise;
   let auth;
@@ -100,24 +100,7 @@ function mount(latest, reading) {
     return initializePromise;
   }
 
-  form?.addEventListener('submit', async (event) => {
-    event.preventDefault();
-    submit.disabled = true;
-    const email = form.querySelector('input[type=email]').value.trim();
-    const input = form.querySelector('input[type=password]');
-    const password = input.value;
-    input.value = '';
-    message(t('正在登录…', 'Signing in…'));
-    try {
-      const client = await initialize();
-      const { error } = await client.auth.signInWithPassword({ email, password });
-      if (error) throw error;
-    } catch {
-      message(t('登录失败，请检查账号或网络。', 'Sign-in failed. Check your account and connection.'));
-    } finally {
-      submit.disabled = false;
-    }
-  }, { signal });
+  if (form) bindEmailLogin(form, { initialize, url, base, t, message, signal });
   logout?.addEventListener('click', async () => {
     try {
       const client = await initialize();
@@ -127,7 +110,6 @@ function mount(latest, reading) {
       message(t('暂时无法退出登录。', 'Could not sign out.'));
     }
   }, { signal });
-  if (submit) submit.disabled = false;
   try {
     if (localStorage.getItem(authKey)) void initialize().catch(() => {
       message(t('暂时无法打开阅读内容。', 'Reading is unavailable.'));

@@ -4,9 +4,44 @@ import { applyMemoChanges, localMemoKey, memoJournal, queueLocalMemos, validateM
 const table = 'information_board_memos';
 let client;
 
+function storedSession(value) {
+  try {
+    const { access_token, refresh_token, expires_at, expires_in, token_type, user } = JSON.parse(value);
+    if (!access_token || !refresh_token) return null;
+    return JSON.stringify({
+      access_token, refresh_token, expires_at, expires_in, token_type,
+      user: user?.id ? { id: user.id } : undefined,
+    });
+  } catch {
+    return null;
+  }
+}
+
 export function connectMemos(url, publishableKey, storageKey) {
   return client ??= createClient(url, publishableKey, {
-    auth: { storageKey, detectSessionInUrl: false },
+    auth: {
+      storageKey,
+      flowType: 'pkce',
+      detectSessionInUrl: false,
+      storage: {
+        getItem(key) {
+          const value = localStorage.getItem(key);
+          if (key !== storageKey || value === null) return value;
+          const session = storedSession(value);
+          if (session === null) localStorage.removeItem(key);
+          else if (session !== value) localStorage.setItem(key, session);
+          return session;
+        },
+        setItem(key, value) {
+          const content = key === storageKey ? storedSession(value) : value;
+          if (content === null) localStorage.removeItem(key);
+          else localStorage.setItem(key, content);
+        },
+        removeItem(key) {
+          localStorage.removeItem(key);
+        },
+      },
+    },
   });
 }
 
