@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ConferenceAwards from '../components/ConferenceAwards.astro';
 import DeadlineRows from '../components/DeadlineRows.astro';
-import { deadlinePeriod } from '../utils/conference-deadlines';
+import { deadlinePeriod, roundCutoff, submissionRound } from '../utils/conference-deadlines';
 import { isEnglish, languageText } from '../utils/site-language';
 import snapshot from '../../../data/conference-deadlines.json';
 
@@ -19,8 +19,12 @@ const deadlines = snapshot.deadlines;
 const years = [...new Set(deadlines.map(({ year }) => year))].sort((a, b) => b - a);
 const conferences = [...new Set(deadlines.map(({ conference }) => conference))].sort();
 const now = Date.now();
-const periods = Map.groupBy(deadlines, ({ cutoff }) => deadlinePeriod((Date.parse(cutoff) - now) / 1e3));
-const pastByYear = Map.groupBy([...(periods.get('past') ?? [])].reverse(), ({ year }) => year);
+const rounds = [...Map.groupBy(deadlines, submissionRound).values()].map((stages) => ({
+  stages,
+  cutoff: roundCutoff(stages.map(({ cutoff }) => Date.parse(cutoff)), now),
+})).sort((a, b) => a.cutoff - b.cutoff);
+const periods = Map.groupBy(rounds, ({ cutoff }) => deadlinePeriod((cutoff - now) / 1e3));
+const pastByYear = Map.groupBy([...(periods.get('past') ?? [])].reverse(), ({ stages }) => stages[0].year);
 const upcomingGroups = [
   { id: 'week', title: t('7 天内截止', 'Due in 7 days') },
   { id: 'month', title: t('7–30 天后截止', 'Due in 7–30 days') },
@@ -32,8 +36,8 @@ const views = [
   { id: 'paper-awards', title: t('获奖论文', 'Awards') },
 ] as const;
 const stageLabels = {
-  abstract: t('摘要投稿', 'Abstract submission'),
-  paper: t('正文投稿', 'Paper submission'),
+  abstract: t('摘要截止', 'Abstract deadline'),
+  paper: t('全文截止', 'Full paper deadline'),
   arr: t('ARR 投稿', 'ARR submission'),
   commitment: t('承诺', 'Commitment'),
 };
@@ -113,7 +117,7 @@ const filters = [
 </BaseLayout>
 
 <script>
-  import { daySeconds, deadlinePeriod } from '../utils/conference-deadlines';
+  import { daySeconds, deadlinePeriod, roundCutoff } from '../utils/conference-deadlines';
 
   let dispose: (() => void) | undefined;
 
@@ -128,12 +132,21 @@ const filters = [
     const selects = [...deadlineFilters.querySelectorAll<HTMLSelectElement>('select')];
     const lists = [...root.querySelectorAll<HTMLOListElement>('[data-period], [data-past-year]')];
     const listsByKey = new Map(lists.map((list) => [list.dataset.period ?? list.dataset.pastYear!, list]));
-    const rows = [...root.querySelectorAll<HTMLElement>('[data-cutoff]')].map((row) => ({
-      row,
-      cutoff: Date.parse(row.dataset.cutoff!),
-      clock: row.querySelector<HTMLElement>('[data-clock]')!,
-      values: [] as HTMLElement[],
-    })).sort((a, b) => a.cutoff - b.cutoff);
+    const cards = [...root.querySelectorAll<HTMLElement>('[data-deadline-card]')].map((card) => {
+      const stages = [...card.querySelectorAll<HTMLElement>('[data-cutoff]')].map((row) => ({
+        row,
+        cutoff: Date.parse(row.dataset.cutoff!),
+        clock: row.querySelector<HTMLElement>('[data-clock]')!,
+        closed: row.querySelector<HTMLElement>('[data-closed-label]')!,
+        values: [] as HTMLElement[],
+      }));
+      return {
+        card, stages, cutoffs: stages.map(({ cutoff }) => cutoff).sort((a, b) => a - b),
+        sortTime: Number(card.dataset.sortTime),
+        nextTime: Number(card.dataset.sortTime),
+      };
+    });
+    const cardByElement = new Map(cards.map((entry) => [entry.card, entry]));
 
     const awardFilters = root.querySelector<HTMLElement>('[data-award-filters]')!;
     const awardYear = awardFilters.querySelector<HTMLSelectElement>('[data-award-select="year"]')!;
@@ -163,52 +176,66 @@ const filters = [
       }
     }
 
+    function updateClock(
+      entry: (typeof cards)[number]['stages'][number], now: number, archived: boolean,
+    ) {
+      const { row, clock, closed, cutoff } = entry;
+      const remaining = Math.ceil((cutoff - now) / 1000);
+      const expired = remaining <= 0;
+      if (closed.hidden !== (!expired || archived)) closed.hidden = !expired || archived;
+      if (clock.hidden !== expired) clock.hidden = expired;
+      if (expired) return;
+      if (!entry.values.length) {
+        clock.append(clockTemplate.content.cloneNode(true));
+        entry.values = [...clock.querySelectorAll<HTMLElement>('[data-clock-value]')];
+      }
+      const units = [
+        Math.floor(remaining / daySeconds),
+        Math.floor(remaining % daySeconds / 3600),
+        Math.floor(remaining % 3600 / 60),
+        remaining % 60,
+      ];
+      row.toggleAttribute('data-urgent', remaining <= 3 * daySeconds);
+      units.forEach((value, index) => {
+        const text = String(value).padStart(2, '0');
+        if (entry.values[index].textContent !== text) entry.values[index].textContent = text;
+      });
+    }
+
     function tick() {
       const now = Date.now();
-      let moved = false;
-      for (const entry of rows) {
-        const { row, cutoff, clock } = entry;
-        const remaining = Math.ceil((cutoff - now) / 1000);
-        const period = deadlinePeriod(remaining);
+      const changedLists = new Set<HTMLOListElement>();
+      for (const entry of cards) entry.nextTime = roundCutoff(entry.cutoffs, now);
+      for (const entry of cards) {
+        const { card, stages, nextTime } = entry;
+        const period = deadlinePeriod((nextTime - now) / 1000);
         const past = period === 'past';
-        const list = listsByKey.get(past ? row.dataset.year! : period)!;
-        if (row.parentElement !== list) {
-          const next = Array.from(list.children).find((sibling) => {
-            const other = Date.parse((sibling as HTMLElement).dataset.cutoff!);
-            return past ? other < cutoff : other > cutoff;
-          });
-          list.insertBefore(row, next ?? null);
-          moved = true;
+        const list = listsByKey.get(past ? card.dataset.year! : period)!;
+        if (card.parentElement !== list || entry.sortTime !== nextTime) {
+          changedLists.add(card.parentElement as HTMLOListElement);
+          changedLists.add(list);
+          if (card.parentElement !== list) list.append(card);
+          entry.sortTime = nextTime;
         }
-        if (past) {
-          if (!clock.hidden) clock.hidden = true;
-          continue;
+        if (!card.hidden && !controls.hidden) {
+          for (const stage of stages) updateClock(stage, now, past);
         }
-        if (row.hidden || controls.hidden) continue;
-        if (!entry.values.length) {
-          clock.append(clockTemplate.content.cloneNode(true));
-          entry.values = [...clock.querySelectorAll<HTMLElement>('[data-clock-value]')];
-        }
-        if (clock.hidden) clock.hidden = false;
-        const units = [
-          Math.floor(remaining / daySeconds),
-          Math.floor(remaining % daySeconds / 3600),
-          Math.floor(remaining % 3600 / 60),
-          remaining % 60,
-        ];
-        row.toggleAttribute('data-urgent', remaining <= 3 * daySeconds);
-        units.forEach((value, index) => {
-          const text = String(value).padStart(2, '0');
-          if (entry.values[index].textContent !== text) entry.values[index].textContent = text;
-        });
       }
-      if (moved) showMatchingGroups();
+      for (const list of changedLists) {
+        const direction = list.dataset.pastYear ? -1 : 1;
+        list.append(...Array.from(list.children).sort((a, b) => direction * (
+          cardByElement.get(a as HTMLElement)!.nextTime - cardByElement.get(b as HTMLElement)!.nextTime
+        )));
+      }
+      if (changedLists.size) showMatchingGroups();
     }
 
     function filterDeadlines() {
       const active = selects.filter(({ value }) => value);
-      for (const { row } of rows) {
-        row.hidden = active.some(({ dataset, value }) => row.dataset[dataset.filter!] !== value);
+      for (const { card, stages } of cards) {
+        card.hidden = active.some(({ dataset, value }) => dataset.filter === 'stage'
+          ? !stages.some(({ row }) => row.dataset.stage === value)
+          : card.dataset[dataset.filter!] !== value);
       }
       showMatchingGroups(active.some(({ dataset }) => dataset.filter === 'year'));
       tick();

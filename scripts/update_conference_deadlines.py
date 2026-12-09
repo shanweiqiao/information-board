@@ -51,8 +51,9 @@ def snapshot(archive):
                     if urlparse(url).scheme not in ("https", "http") or not urlparse(url).netloc:
                         continue
                     for slot in edition.get("timeline", []):
-                        for field, kind in (("abstract_deadline", "abstract"), ("deadline", "paper")):
-                            cutoff = deadline_time(slot.get(field), edition["timezone"])
+                        abstract = deadline_time(slot.get("abstract_deadline"), edition["timezone"])
+                        paper = deadline_time(slot.get("deadline"), edition["timezone"])
+                        for kind, cutoff, paired_cutoff in (("abstract", abstract, paper), ("paper", paper, abstract)):
                             if cutoff:
                                 entries.append({
                                     "conference": conference["title"],
@@ -61,6 +62,7 @@ def snapshot(archive):
                                     "kind": kind,
                                     "comment": slot.get("comment") or "",
                                     "cutoff": cutoff,
+                                    **({"pairedCutoff": paired_cutoff} if paired_cutoff else {}),
                                     "url": url,
                                     "source": f"{UPSTREAM}/blob/main/conference/AI/{filename}",
                                 })
