@@ -1,0 +1,79 @@
+---
+import { languageText } from '../utils/site-language';
+import awards from '../../../data/conference-awards.json';
+
+const t = languageText(Astro.url.pathname);
+const awardKinds = {
+  best: t('最佳论文', 'Best Papers'),
+  outstanding: t('杰出论文', 'Outstanding Papers'),
+  honorable: t('荣誉提名', 'Honorable Mentions'),
+};
+const conferences = [...new Set(awards.flatMap(({ editions }) => editions.map(({ conference }) => conference)))].sort();
+---
+<div data-award-filters class="award-filters" hidden>
+  <label>{t('届次年份', 'Conference year')}
+    <select data-award-select="year">
+      {awards.map(({ year }) => <option value={year}>{year}</option>)}
+    </select>
+  </label>
+  <label>{t('会议', 'Conference')}
+    <select data-award-select="conference">
+      <option value="">{t('全部会议', 'All conferences')}</option>
+      {conferences.map((conference) => <option>{conference}</option>)}
+    </select>
+  </label>
+</div>
+{awards.map(({ year, editions }) => (
+  <section class="award-year" data-award-year={year} aria-labelledby={`award-year-${year}`}>
+    <h3 id={`award-year-${year}`}>{year}</h3>
+    {editions.map(({ conference, source, papers }) => (
+      <details class="award-edition" data-award-conference={conference}>
+        <summary>
+          <span>{conference}</span>
+          <small>{t(`${papers.length} 篇`, `${papers.length} papers`)}</small>
+        </summary>
+        <div class="award-content">
+          <a class="award-source" href={source}>{t('官方获奖名单', 'Official award list')}</a>
+          {Object.entries(awardKinds).map(([kind, label]) => {
+            const group = papers.filter((paper) => paper.kind === kind);
+            return group.length > 0 && (
+              <section class="award-category">
+                <h4>{label}</h4>
+                <ul>{group.map(({ title, url }) => <li>{url ? <a href={url}>{title}</a> : title}</li>)}</ul>
+              </section>
+            );
+          })}
+        </div>
+      </details>
+    ))}
+  </section>
+))}
+<style>
+  .award-filters { display: flex; flex-wrap: wrap; gap: .55rem .8rem; margin-bottom: 1.25rem; }
+  .award-filters[hidden] { display: none; }
+  .award-filters label { display: grid; gap: .2rem; min-width: 8rem; font-size: .82rem; color: var(--paper-ink-soft); }
+  select {
+    padding: .38rem .5rem;
+    border: 1px solid var(--paper-line);
+    border-radius: .4rem;
+    background: var(--paper-bg);
+    color: var(--paper-ink);
+  }
+  h3 { margin: 0 0 .5rem; font: 650 1.12rem var(--font-page-heading); }
+  .award-year + .award-year { margin-top: 1.3rem; }
+  .award-edition {
+    margin: .45rem 0;
+    border: 1px solid var(--paper-line);
+    border-radius: .55rem;
+    padding-inline: .85rem;
+  }
+  summary { padding: .6rem 0; font-weight: 650; cursor: pointer; }
+  summary small { margin-inline-start: .55rem; font-size: .78rem; font-weight: 400; color: var(--paper-ink-soft); }
+  .award-content { border-top: 1px solid var(--paper-line); padding: .55rem 0 .9rem; }
+  .award-source { font-size: .82rem; color: var(--paper-accent); }
+  .award-category { margin: .65rem 0 0; }
+  .award-category h4 { font-size: .87rem; font-weight: 650; }
+  .award-category ul { margin: .32rem 0 0; padding-inline-start: 1.2rem; list-style: disc; }
+  .award-category li { margin: .25rem 0; font-size: .87rem; overflow-wrap: anywhere; }
+  a:hover { text-decoration: underline; }
+</style>

@@ -1,163 +1,306 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ConferenceAwards from '../components/ConferenceAwards.astro';
 import DeadlineRows from '../components/DeadlineRows.astro';
+import { deadlinePeriod } from '../utils/conference-deadlines';
 import { isEnglish, languageText } from '../utils/site-language';
 import snapshot from '../../../data/conference-deadlines.json';
-import awards from '../../../data/conference-awards.json';
 
 const english = isEnglish(Astro.url.pathname);
 const t = languageText(Astro.url.pathname);
 const title = t('会议投稿', 'Conference Deadlines');
-const description = t('查看 AI 会议投稿截止时间和 ACL、EMNLP、ICLR 获奖论文。',
-  'Track AI conference submission deadlines and award-winning papers from ACL, EMNLP, and ICLR.');
-const locale = english ? 'en-GB' : 'zh-CN';
-const formatter = new Intl.DateTimeFormat(locale, {
+const description = t('AI 会议投稿截止时间与 ACL、EMNLP、ICLR 历年奖项。',
+  'AI deadlines and annual awards from ACL, EMNLP, and ICLR.');
+const formatter = new Intl.DateTimeFormat(english ? 'en-GB' : 'zh-CN', {
   timeZone: 'Asia/Shanghai', dateStyle: 'medium', timeStyle: 'short',
 });
-const years = [...new Set(snapshot.deadlines.map(({ year }) => year))].sort((a, b) => b - a);
-const conferences = [...new Set(snapshot.deadlines.map(({ conference }) => conference))].sort();
+const units = english ? ['d', 'h', 'm', 's'] : ['天', '时', '分', '秒'];
+const deadlines = snapshot.deadlines;
+const years = [...new Set(deadlines.map(({ year }) => year))].sort((a, b) => b - a);
+const conferences = [...new Set(deadlines.map(({ conference }) => conference))].sort();
 const now = Date.now();
-const groups = [
-  { id: 'upcoming', title: t('即将截止', 'Upcoming deadlines'), entries: snapshot.deadlines.filter(({ cutoff }) => Date.parse(cutoff) > now) },
-  { id: 'past', title: t('历史截止时间', 'Past deadlines'), entries: snapshot.deadlines.filter(({ cutoff }) => Date.parse(cutoff) <= now).reverse() },
-];
-const awardKinds: Record<string, string> = {
-  best: t('最佳论文', 'Best Paper'), outstanding: t('杰出论文', 'Outstanding Paper'),
-  honorable: t('荣誉提名', 'Honorable Mention'),
+const periods = Map.groupBy(deadlines, ({ cutoff }) => deadlinePeriod((Date.parse(cutoff) - now) / 1e3));
+const pastByYear = Map.groupBy([...(periods.get('past') ?? [])].reverse(), ({ year }) => year);
+const upcomingGroups = [
+  { id: 'week', title: t('7 天内截止', 'Due in 7 days') },
+  { id: 'month', title: t('7–30 天后截止', 'Due in 7–30 days') },
+  { id: 'later', title: t('30 天后截止', 'Due after 30 days') },
+] as const;
+const views = [
+  { id: 'upcoming', title: t('即将截止', 'Upcoming') },
+  { id: 'past', title: t('历史截止', 'Past') },
+  { id: 'paper-awards', title: t('获奖论文', 'Awards') },
+] as const;
+const stageLabels = {
+  abstract: t('摘要投稿', 'Abstract submission'),
+  paper: t('正文投稿', 'Paper submission'),
+  arr: t('ARR 投稿', 'ARR submission'),
+  commitment: t('承诺', 'Commitment'),
 };
+const filters = [
+  { key: 'year', label: t('届次年份', 'Conference year'), all: t('全部年份', 'All years'), choices: years.map((year) => [year, year]) },
+  { key: 'conference', label: t('会议', 'Conference'), all: t('全部会议', 'All conferences'), choices: conferences.map((conference) => [conference, conference]) },
+  { key: 'rank', label: t('CCF 分级', 'CCF rank'), all: t('全部分级', 'All ranks'), choices: [['A', 'A'], ['B', 'B'], ['C', 'C'], ['N', t('未分级', 'Unranked')]] },
+  { key: 'stage', label: t('投稿阶段', 'Submission stage'), all: t('全部阶段', 'All stages'), choices: Object.entries(stageLabels) },
+];
 ---
 <BaseLayout title={title} description={description}>
-  <main class="conference-page" data-conference-page data-language={english ? 'en' : 'zh'}>
+  <main class="conference-page" data-conference-page>
     <header class="archive-header-shared">
       <div class="archive-header-main"><h1 class="archive-title">{title}</h1></div>
-      <div class="archive-copy">
-        <p class="archive-subtitle">{description}</p>
-        <p class="archive-note"><a href="#paper-awards">{t('获奖论文', 'Paper awards')}</a></p>
-      </div>
+      <div class="archive-copy"><p class="archive-subtitle">{description}</p></div>
     </header>
-    <p class="source-note">
-      {t('截止时间按北京时间显示。ARR 投稿与承诺等阶段见原始备注，提交前请核对会议官网。',
-        'Deadlines are shown in Beijing time. See source notes for ARR submission and commitment stages, and verify dates on the conference website.')}
-      <a href="https://ccfddl.com/">{t('数据来源 · CCF Deadlines', 'Data source · CCF Deadlines')}</a>
-    </p>
-    <div class="filters" data-filters hidden>
-      <label>{t('届次年份', 'Conference year')}
-        <select data-filter="year"><option value="">{t('全部年份', 'All years')}</option>
-          {years.map((year) => <option value={year}>{year}</option>)}
-        </select>
-      </label>
-      <label>{t('会议', 'Conference')}
-        <select data-filter="conference"><option value="">{t('全部会议', 'All conferences')}</option>
-          {conferences.map((conference) => <option>{conference}</option>)}
-        </select>
-      </label>
-      <label>{t('CCF 分级', 'CCF rank')}
-        <select data-filter="rank"><option value="">{t('全部分级', 'All ranks')}</option>
-          {['A', 'B', 'C'].map((rank) => <option>{rank}</option>)}
-          <option value="N">{t('未分级', 'Unranked')}</option>
-        </select>
-      </label>
+
+    <nav class="conference-views" aria-label={t('会议投稿视图', 'Conference views')}>
+      {views.map(({ id, title: label }) => <a href={`#${id}`} data-conference-view={id} data-astro-reload>{label}</a>)}
+    </nav>
+
+    <div data-deadline-controls>
+      <p class="source-note">
+        {t('北京时间（UTC+8）', 'Beijing time (UTC+8)')}
+        <span aria-hidden="true">·</span>
+        <a href="https://ccfddl.com/">CCF Deadlines</a>
+      </p>
+      <div class="filters" data-deadline-filters hidden>
+        {filters.map(({ key, label, all, choices }) => (
+          <label>{label}
+            <select data-filter={key}>
+              <option value="">{all}</option>
+              {choices.map(([value, label]) => <option value={value}>{label}</option>)}
+            </select>
+          </label>
+        ))}
+      </div>
     </div>
-    {groups.map(({ id, title: groupTitle, entries }) => (
-      <section aria-labelledby={id} class="conference-group">
-        <h2 id={id}>{groupTitle}</h2>
-        {id === 'past' ? <details data-history><summary>{t('展开历史记录', 'Show past deadlines')}</summary>
-          <ol data-list={id}><DeadlineRows entries={entries} locale={locale} formatter={formatter} /></ol>
-        </details> : <ol data-list={id}><DeadlineRows entries={entries} locale={locale} formatter={formatter} /></ol>}
-        <p data-empty={id} hidden={entries.length > 0}>{t('暂无符合条件的截止时间。', 'No deadlines match these filters.')}</p>
-      </section>
-    ))}
-    <section id="paper-awards" class="conference-group" aria-labelledby="paper-awards-heading">
-      <h2 id="paper-awards-heading">{t('获奖论文', 'Paper awards')}</h2>
-      {awards.map(({ year, editions }, index) => (
-        <details open={index === 0}>
-          <summary>{year}</summary>
-          {editions.map(({ conference, source, papers }) => (
-            <div class="award-edition">
-              <h3>{conference} <a class="source-note" href={source}>{t('官方获奖名单', 'Official awards')}</a></h3>
-              <ul>{papers.map(({ title: paper, url, kind }) => (
-                <li><span class="award-kind">{awardKinds[kind]}</span> {url ? <a href={url}>{paper}</a> : paper}</li>
-              ))}</ul>
-            </div>
-          ))}
-        </details>
-      ))}
+
+    <template data-clock-template>
+      {units.map((unit) => <span class="clock-tile"><span data-clock-value></span><span class="clock-unit">{unit}</span></span>)}
+    </template>
+
+    <section id="upcoming" data-conference-panel="upcoming" aria-labelledby="upcoming-heading">
+      <h2 id="upcoming-heading" class="sr-only">{views[0].title}</h2>
+      {upcomingGroups.map(({ id, title: label }) => {
+        const entries = periods.get(id) ?? [];
+        return (
+          <section class="deadline-group" data-deadline-group aria-labelledby={`deadline-${id}`} hidden={entries.length === 0}>
+            <h3 id={`deadline-${id}`}>{label}</h3>
+            <ol data-period={id}><DeadlineRows {entries} {formatter} {stageLabels} {english} /></ol>
+          </section>
+        );
+      })}
+      <p class="empty" data-deadline-empty hidden={upcomingGroups.some(({ id }) => periods.has(id))}>{t('没有符合条件的即将截止记录。', 'No upcoming deadlines match these filters.')}</p>
+    </section>
+
+    <section id="past" data-conference-panel="past" aria-labelledby="past-heading">
+      <h2 id="past-heading" class="sr-only">{t('历史截止', 'Past Deadlines')}</h2>
+      {years.map((year) => {
+        const entries = pastByYear.get(year) ?? [];
+        return (
+          <details class="history-year" data-deadline-group hidden={entries.length === 0}>
+            <summary>{year}</summary>
+            <ol data-past-year={year}><DeadlineRows {entries} {formatter} {stageLabels} {english} /></ol>
+          </details>
+        );
+      })}
+      <p class="empty" data-deadline-empty hidden={pastByYear.size > 0}>{t('没有符合条件的历史截止记录。', 'No past deadlines match these filters.')}</p>
+    </section>
+
+    <section id="paper-awards" data-conference-panel="paper-awards" aria-labelledby="paper-awards-heading">
+      <h2 id="paper-awards-heading" class="sr-only">{t('获奖论文', 'Paper Awards')}</h2>
+      <ConferenceAwards />
     </section>
   </main>
 </BaseLayout>
 
 <script>
-  let countdownTimer: number | undefined;
+  import { daySeconds, deadlinePeriod } from '../utils/conference-deadlines';
 
-  function initDeadlines() {
+  let dispose: (() => void) | undefined;
+
+  function initConferencePage() {
     const root = document.querySelector<HTMLElement>('[data-conference-page]');
-    const filters = root?.querySelector<HTMLElement>('[data-filters]');
-    if (!root || !filters?.hidden) return;
-    const english = root.dataset.language === 'en';
-    const upcoming = root.querySelector<HTMLOListElement>('[data-list="upcoming"]')!;
-    const past = root.querySelector<HTMLOListElement>('[data-list="past"]')!;
-    const history = root.querySelector<HTMLDetailsElement>('[data-history]')!;
-    const selects = [...filters.querySelectorAll<HTMLSelectElement>('select[data-filter]')];
+    const deadlineFilters = root?.querySelector<HTMLElement>('[data-deadline-filters]');
+    if (!root || !deadlineFilters?.hidden) return;
+    const controls = root.querySelector<HTMLElement>('[data-deadline-controls]')!;
+    const clockTemplate = root.querySelector<HTMLTemplateElement>('[data-clock-template]')!;
+    const views = [...root.querySelectorAll<HTMLAnchorElement>('[data-conference-view]')];
+    const panels = [...root.querySelectorAll<HTMLElement>('[data-conference-panel]')];
+    const selects = [...deadlineFilters.querySelectorAll<HTMLSelectElement>('select')];
+    const lists = [...root.querySelectorAll<HTMLOListElement>('[data-period], [data-past-year]')];
+    const listsByKey = new Map(lists.map((list) => [list.dataset.period ?? list.dataset.pastYear!, list]));
     const rows = [...root.querySelectorAll<HTMLElement>('[data-cutoff]')].map((row) => ({
-      row, cutoff: Date.parse(row.dataset.cutoff!), clock: row.querySelector<HTMLElement>('[data-clock]')!,
-    }));
+      row,
+      cutoff: Date.parse(row.dataset.cutoff!),
+      clock: row.querySelector<HTMLElement>('[data-clock]')!,
+      values: [] as HTMLElement[],
+    })).sort((a, b) => a.cutoff - b.cutoff);
 
-    function update(openMatchingHistory = false) {
-      const now = Date.now();
-      const filtersActive = selects.some(({ value }) => value);
-      let hasUpcoming = false;
-      let hasPast = false;
-      for (const { row, cutoff, clock } of rows) {
-        const minutes = Math.ceil((cutoff - now) / 60000);
-        const expired = cutoff <= now;
-        if (expired && row.parentElement === upcoming) past.prepend(row);
-        if (!expired && row.parentElement !== upcoming) {
-          const next = [...upcoming.children].find((child) => Date.parse((child as HTMLElement).dataset.cutoff!) > cutoff);
-          upcoming.insertBefore(row, next ?? null);
+    const awardFilters = root.querySelector<HTMLElement>('[data-award-filters]')!;
+    const awardYear = awardFilters.querySelector<HTMLSelectElement>('[data-award-select="year"]')!;
+    const awardConference = awardFilters.querySelector<HTMLSelectElement>('[data-award-select="conference"]')!;
+    const awardYears = [...root.querySelectorAll<HTMLElement>('[data-award-year]')];
+    const awardEditions = [...root.querySelectorAll<HTMLDetailsElement>('[data-award-conference]')];
+
+    function showMatchingAwards() {
+      for (const year of awardYears) year.hidden = year.dataset.awardYear !== awardYear.value;
+      for (const edition of awardEditions) {
+        edition.hidden = !!awardConference.value && edition.dataset.awardConference !== awardConference.value;
+        if (awardConference.value && !edition.hidden && !edition.closest('[data-award-year]')?.hasAttribute('hidden')) {
+          edition.open = true;
         }
-        clock.textContent = expired ? (english ? 'Closed' : '已截止') : english
-          ? `${Math.floor(minutes / 1440)}d ${Math.floor(minutes % 1440 / 60)}h ${minutes % 60}m`
-          : `${Math.floor(minutes / 1440)} 天 ${Math.floor(minutes % 1440 / 60)} 小时 ${minutes % 60} 分`;
-        const match = selects.every(({ value, dataset }) => !value || value === row.dataset[dataset.filter!]);
-        row.hidden = !match;
-        hasUpcoming ||= match && !expired;
-        hasPast ||= match && expired;
       }
-      root!.querySelector<HTMLElement>('[data-empty="upcoming"]')!.hidden = hasUpcoming;
-      root!.querySelector<HTMLElement>('[data-empty="past"]')!.hidden = hasPast;
-      history.hidden = !hasPast;
-      if (openMatchingHistory && filtersActive && hasPast && !hasUpcoming) history.open = true;
     }
 
-    filters.hidden = false;
-    filters.addEventListener('change', () => update(true));
-    update();
-    countdownTimer = window.setInterval(update, 15000);
+    function showMatchingGroups(openHistory = false) {
+      for (const list of lists) {
+        const group = list.closest<HTMLElement>('[data-deadline-group]')!;
+        group.hidden = !Array.from(list.children).some((row) => !row.hasAttribute('hidden'));
+        if (openHistory && !group.hidden && group instanceof HTMLDetailsElement) group.open = true;
+      }
+      for (const panel of panels) {
+        const empty = panel.querySelector<HTMLElement>('[data-deadline-empty]');
+        if (empty) empty.hidden = !!panel.querySelector('[data-deadline-group]:not([hidden])');
+      }
+    }
+
+    function tick() {
+      const now = Date.now();
+      let moved = false;
+      for (const entry of rows) {
+        const { row, cutoff, clock } = entry;
+        const remaining = Math.ceil((cutoff - now) / 1000);
+        const period = deadlinePeriod(remaining);
+        const past = period === 'past';
+        const list = listsByKey.get(past ? row.dataset.year! : period)!;
+        if (row.parentElement !== list) {
+          const next = Array.from(list.children).find((sibling) => {
+            const other = Date.parse((sibling as HTMLElement).dataset.cutoff!);
+            return past ? other < cutoff : other > cutoff;
+          });
+          list.insertBefore(row, next ?? null);
+          moved = true;
+        }
+        if (past) {
+          if (!clock.hidden) clock.hidden = true;
+          continue;
+        }
+        if (row.hidden || controls.hidden) continue;
+        if (!entry.values.length) {
+          clock.append(clockTemplate.content.cloneNode(true));
+          entry.values = [...clock.querySelectorAll<HTMLElement>('[data-clock-value]')];
+        }
+        if (clock.hidden) clock.hidden = false;
+        const units = [
+          Math.floor(remaining / daySeconds),
+          Math.floor(remaining % daySeconds / 3600),
+          Math.floor(remaining % 3600 / 60),
+          remaining % 60,
+        ];
+        row.toggleAttribute('data-urgent', remaining <= 3 * daySeconds);
+        units.forEach((value, index) => {
+          const text = String(value).padStart(2, '0');
+          if (entry.values[index].textContent !== text) entry.values[index].textContent = text;
+        });
+      }
+      if (moved) showMatchingGroups();
+    }
+
+    function filterDeadlines() {
+      const active = selects.filter(({ value }) => value);
+      for (const { row } of rows) {
+        row.hidden = active.some(({ dataset, value }) => row.dataset[dataset.filter!] !== value);
+      }
+      showMatchingGroups(active.some(({ dataset }) => dataset.filter === 'year'));
+      tick();
+    }
+
+    function showView() {
+      const hash = location.hash.slice(1);
+      const view = views.find((link) => link.dataset.conferenceView === hash)?.dataset.conferenceView ??
+        (hash === 'paper-awards-heading' ? 'paper-awards' : 'upcoming');
+      for (const panel of panels) panel.hidden = panel.dataset.conferencePanel !== view;
+      for (const link of views) {
+        if (link.dataset.conferenceView === view) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+      controls.hidden = view === 'paper-awards';
+      tick();
+    }
+
+    deadlineFilters.hidden = false;
+    awardFilters.hidden = false;
+    deadlineFilters.addEventListener('change', filterDeadlines);
+    awardFilters.addEventListener('change', showMatchingAwards);
+    window.addEventListener('hashchange', showView);
+    showMatchingAwards();
+    showView();
+    const timer = window.setInterval(tick, 1000);
+    dispose = () => {
+      window.clearInterval(timer);
+      window.removeEventListener('hashchange', showView);
+    };
   }
 
-  initDeadlines();
-  document.addEventListener('astro:page-load', initDeadlines);
-  document.addEventListener('astro:before-swap', () => window.clearInterval(countdownTimer));
+  initConferencePage();
+  document.addEventListener('astro:page-load', initConferencePage);
+  document.addEventListener('astro:before-swap', () => {
+    dispose?.();
+    dispose = undefined;
+  });
 </script>
 
 <style>
   .conference-page { max-width: 62rem; margin: 0 auto; }
-  .source-note { font-size: .85rem; color: var(--muted-foreground); }
-  .filters { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; margin: 1.25rem 0; }
+  .conference-views {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .24rem;
+    margin: 1.1rem 0 1.15rem;
+    padding: .24rem;
+    border: 1px solid var(--paper-line);
+    border-radius: .58rem;
+    background: color-mix(in srgb, var(--paper-accent) 5%, transparent);
+  }
+  .conference-views a {
+    display: grid;
+    place-items: center;
+    min-height: 2.32rem;
+    padding: .22rem .25rem;
+    border-radius: .36rem;
+    font-size: .88rem;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    color: var(--paper-ink-soft);
+  }
+  .conference-views a:hover { background: color-mix(in srgb, var(--paper-accent) 8%, transparent); }
+  .conference-views a[aria-current] {
+    background: color-mix(in srgb, var(--paper-accent) 15%, var(--paper-bg));
+    color: var(--paper-ink);
+  }
+  .source-note { display: flex; flex-wrap: wrap; gap: .45rem; font-size: .82rem; color: var(--paper-ink-soft); }
+  .source-note a { color: var(--paper-accent); }
+  .source-note a:hover { text-decoration: underline; }
+  .filters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem .8rem; margin: .8rem 0 1.25rem; }
   .filters[hidden] { display: none; }
-  .filters label { display: grid; gap: .25rem; font-size: .85rem; }
-  select { padding: .3rem .55rem; border: 1px solid var(--border); border-radius: .35rem; background: var(--background); color: inherit; }
-  .conference-group { margin: 1.75rem 0; }
-  h2 { font-size: 1.25rem; font-weight: 650; margin-bottom: .6rem; }
-  ol { margin: 0; padding: 0; list-style: none; }
-  details { padding: .5rem 0; border-top: 1px solid var(--border); }
-  summary { cursor: pointer; font-weight: 600; }
-  .award-edition { padding: .65rem 0 .65rem .65rem; }
-  .award-edition h3 { font-weight: 650; }
-  .award-edition h3 a { margin-left: .5rem; font-weight: 400; }
-  .award-edition ul { margin: .4rem 0 0; padding-left: 1.15rem; list-style: disc; }
-  .award-edition li { margin: .35rem 0; }
-  .award-kind { font-size: .8rem; color: var(--muted-foreground); margin-right: .35rem; }
-  a { text-underline-offset: .18em; }
-  a:hover { text-decoration: underline; }
+  .filters label { display: grid; gap: .2rem; min-width: 0; font-size: .82rem; color: var(--paper-ink-soft); }
+  select {
+    width: 100%;
+    padding: .38rem .48rem;
+    border: 1px solid var(--paper-line);
+    border-radius: .4rem;
+    background: var(--paper-bg);
+    color: var(--paper-ink);
+  }
+  .deadline-group, .history-year { scroll-margin-top: 4rem; }
+  .deadline-group { margin: 0 0 1rem; }
+  .deadline-group h3 { margin: 0 0 .2rem; font: 650 1.08rem var(--font-page-heading); }
+  .deadline-group ol, .history-year ol { margin: 0; padding: 0; list-style: none; }
+  .history-year { margin: .45rem 0; padding-inline: .85rem; border: 1px solid var(--paper-line); border-radius: .55rem; }
+  summary { padding: .6rem 0; cursor: pointer; font-weight: 650; }
+  .empty { font-size: .9rem; color: var(--paper-ink-soft); }
+  @media (max-width: 560px) {
+    .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .conference-views a { font-size: .82rem; }
+  }
 </style>

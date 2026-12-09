@@ -1,43 +1,76 @@
 ---
+import { submissionStage } from '../utils/conference-deadlines';
+
 interface Props {
   entries: {
     conference: string; year: number; rank: string | null; kind: string;
     comment: string; cutoff: string; url: string; source: string;
   }[];
-  locale: string;
   formatter: Intl.DateTimeFormat;
+  stageLabels: Record<ReturnType<typeof submissionStage>, string>;
+  english: boolean;
 }
 
-const { entries, locale, formatter } = Astro.props;
-const english = locale.startsWith('en');
-
-function deadlineLabel(kind: string, comment: string) {
-  if (kind === 'abstract') return english ? 'Abstract' : '摘要';
-  if (/\bcommitment\b/i.test(comment)) return english ? 'Commitment' : '承诺';
-  if (/\bARR\b/i.test(comment)) return english ? 'ARR submission' : 'ARR 投稿';
-  return english ? 'Paper submission' : '正文投稿';
-}
+const { entries, formatter, stageLabels, english } = Astro.props;
 ---
-{entries.map(({ conference, year, rank, kind, comment, cutoff, url, source }) => (
-  <li data-cutoff={cutoff} data-year={year} data-conference={conference} data-rank={rank ?? ''}>
-    <div class="deadline-title">
-      <a href={url}>{conference} {year}</a>
-      {rank && rank !== 'N' && <span>CCF {rank}</span>}
-      <span>{deadlineLabel(kind, comment)}</span>
-    </div>
-    <div class="deadline-meta">
-      <time datetime={cutoff}>{formatter.format(new Date(cutoff))}</time>
-      <span data-clock></span>
-      <a href={source}>{english ? 'Source' : '来源'}</a>
-    </div>
-    {comment && <p>{comment}</p>}
-  </li>
-))}
+{entries.map(({ conference, year, rank, kind, comment, cutoff, url, source }) => {
+  const stage = submissionStage(kind, comment);
+  return (
+    <li class="deadline-row" data-cutoff={cutoff} data-year={year} data-conference={conference} data-rank={rank ?? ''} data-stage={stage}>
+      <div class="deadline-copy">
+        <div class="deadline-title">
+          <a href={url}>{conference} {year}</a>
+          {rank && rank !== 'N' && <span class="rank">CCF {rank}</span>}
+        </div>
+        <div class="deadline-meta">
+          <span class="stage">{stageLabels[stage]}</span>
+          <time datetime={cutoff}>{formatter.format(new Date(cutoff))}</time>
+          <a href={source}>{english ? 'Source' : '来源'}</a>
+        </div>
+        {comment && <p>{comment}</p>}
+      </div>
+      <div class="deadline-clock" data-clock role="timer" aria-label={english ? 'Time remaining' : '剩余时间'} hidden></div>
+    </li>
+  );
+})}
 <style>
-  li { padding: .65rem 0; border-top: 1px solid var(--border); }
-  .deadline-title, .deadline-meta { display: flex; flex-wrap: wrap; gap: .25rem .65rem; align-items: baseline; }
-  .deadline-title > a { font-weight: 650; }
-  .deadline-title span, .deadline-meta, p { font-size: .85rem; color: var(--muted-foreground); }
-  [data-clock]:not(:empty) { font-weight: 650; color: var(--foreground); font-variant-numeric: tabular-nums; }
+  .deadline-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: .55rem 1rem;
+    align-items: center;
+    padding: .75rem 0;
+    border-top: 1px solid var(--paper-line);
+  }
+  .deadline-row[hidden], .deadline-clock[hidden] { display: none; }
+  .deadline-title, .deadline-meta { display: flex; flex-wrap: wrap; gap: .3rem .6rem; align-items: baseline; }
+  .deadline-title > a { color: var(--paper-ink); font: 650 1.08rem var(--font-page-heading); }
+  .deadline-copy { overflow-wrap: anywhere; }
+  .deadline-meta, p { font-size: .83rem; line-height: 1.5; color: var(--paper-ink-soft); }
+  .deadline-meta { margin-top: .22rem; }
+  .deadline-meta a { color: var(--paper-accent); }
+  p { margin: .2rem 0 0; }
+  .rank, .stage { padding: .03rem .38rem; border: 1px solid var(--paper-line); border-radius: .28rem; font-size: .75rem; }
+  .rank { background: color-mix(in srgb, var(--paper-accent) 10%, transparent); color: var(--paper-ink-soft); }
+  .deadline-clock { display: grid; grid-template-columns: repeat(4, minmax(2.45rem, auto)); gap: .24rem; }
+  .deadline-clock :global(.clock-tile) {
+    display: grid;
+    justify-items: center;
+    padding: .23rem .26rem .19rem;
+    border: 1px solid color-mix(in srgb, var(--paper-accent) 23%, var(--paper-line));
+    border-radius: .37rem;
+    background: color-mix(in srgb, var(--paper-accent) 8%, transparent);
+    color: var(--paper-ink);
+  }
+  [data-urgent] .deadline-clock :global(.clock-tile) {
+    border-color: color-mix(in srgb, #c46d39 35%, var(--paper-line));
+    background: color-mix(in srgb, #c46d39 13%, transparent);
+  }
+  .deadline-clock :global([data-clock-value]) { font: 650 1.01rem/1.25 var(--font-mono, monospace); font-variant-numeric: tabular-nums; }
+  .deadline-clock :global(.clock-unit) { font-size: .66rem; line-height: 1.25; color: var(--paper-ink-soft); }
   a:hover { text-decoration: underline; }
+  @media (max-width: 560px) {
+    .deadline-row { grid-template-columns: minmax(0, 1fr); }
+    .deadline-clock { justify-self: start; }
+  }
 </style>
