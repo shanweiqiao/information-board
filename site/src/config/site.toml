@@ -45,6 +45,10 @@ label = "项目"
 module = "projects"
 
 [[config.topNav.links]]
+label = "会议投稿"
+href = "/conference-deadlines/"
+
+[[config.topNav.links]]
 label = "学术活动"
 href = "/academic-events/"
 

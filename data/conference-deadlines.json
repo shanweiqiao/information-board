@@ -1,0 +1,5784 @@
+{
+  "deadlines": [
+    {
+      "conference": "WACV",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "First round",
+      "cutoff": "2020-06-25T06:59:59+00:00",
+      "url": "https://wacv2021.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2021,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "Regular round",
+      "cutoff": "2020-09-02T11:59:59+00:00",
+      "url": "https://aaai.org/Conferences/AAAI-21/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2021,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Regular round",
+      "cutoff": "2020-09-10T11:59:59+00:00",
+      "url": "https://aaai.org/Conferences/AAAI-21/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2021,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2020-09-28T15:00:00+00:00",
+      "url": "https://iclr.cc/Conferences/2021",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Second round",
+      "cutoff": "2020-09-30T06:59:59+00:00",
+      "url": "https://wacv2021.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2021,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "NeurIPS/EMNLP fast track",
+      "cutoff": "2020-09-30T11:59:59+00:00",
+      "url": "https://aaai.org/Conferences/AAAI-21/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2021,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "NeurIPS/EMNLP fast track",
+      "cutoff": "2020-09-30T11:59:59+00:00",
+      "url": "https://aaai.org/Conferences/AAAI-21/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "ALT",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-09-30T22:00:00+00:00",
+      "url": "https://algorithmiclearningtheory.org/alt2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/alt.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2021,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-10-02T15:00:00+00:00",
+      "url": "https://iclr.cc/Conferences/2021",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2021,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2020-10-03T11:59:59+00:00",
+      "url": "https://www.ifaamas.org/AAMAS/aamas2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "EACL",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-10-08T11:59:59+00:00",
+      "url": "https://2021.eacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2021,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2020-10-08T16:00:00+00:00",
+      "url": "https://aistats.org/aistats2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-10-10T11:59:59+00:00",
+      "url": "https://www.ifaamas.org/AAMAS/aamas2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-10-15T16:00:00+00:00",
+      "url": "https://aistats.org/aistats2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "ICRA",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "RA-L with ICRA option",
+      "cutoff": "2020-10-16T11:59:59+00:00",
+      "url": "https://web.archive.org/web/20210615211913/http://ieee-icra.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml"
+    },
+    {
+      "conference": "ICRA",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Conference papers",
+      "cutoff": "2020-11-01T11:59:59+00:00",
+      "url": "https://web.archive.org/web/20210615211913/http://ieee-icra.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2021,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2020-11-10T07:59:59+00:00",
+      "url": "https://cvpr2021.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "ProbML",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-11-14T11:59:59+00:00",
+      "url": "https://probml.cc/archives/2021/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/probml.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2021,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-11-17T07:59:59+00:00",
+      "url": "https://cvpr2021.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal track (soft deadline)",
+      "cutoff": "2020-11-19T11:59:00+00:00",
+      "url": "https://iapr.org/archives/icdar2021/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "EuroGP",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-11-20T11:59:59+00:00",
+      "url": "https://www.evostar.org/2021/eurogp/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eurogp.yml"
+    },
+    {
+      "conference": "EvoApplications",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-11-20T11:59:59+00:00",
+      "url": "https://www.evostar.org/2021/evoapps/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml"
+    },
+    {
+      "conference": "EvoCOP",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-11-20T11:59:59+00:00",
+      "url": "https://www.evostar.org/2021/evocop/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evocop.yml"
+    },
+    {
+      "conference": "EvoMUSART",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-11-20T11:59:59+00:00",
+      "url": "https://www.evostar.org/2021/evomusart/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml"
+    },
+    {
+      "conference": "NAACL",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-11-24T11:59:59+00:00",
+      "url": "https://2021.naacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2021,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2020-12-12T11:59:59+00:00",
+      "url": "https://icaps21.icaps-conference.org/Calls/main-track.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2020-12-19T11:59:59+00:00",
+      "url": "https://icaps21.icaps-conference.org/Calls/main-track.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2021,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-01-14T11:59:59+00:00",
+      "url": "https://ijcai-21.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-01-21T11:59:59+00:00",
+      "url": "https://ijcai-21.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2021,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-01-26T11:59:59+00:00",
+      "url": "https://2021.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2021,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-01-26T11:59:59+00:00",
+      "url": "https://2021.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2021,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-01-29T11:59:59+00:00",
+      "url": "https://gecco-2021.sigevo.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2021,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-01-29T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2021",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "COLT",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-01-30T00:00:00+00:00",
+      "url": "https://learningtheory.org/colt2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2021,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-02-03T11:59:59+00:00",
+      "url": "https://2021.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-02-03T11:59:59+00:00",
+      "url": "https://2021.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-02-05T11:59:59+00:00",
+      "url": "https://gecco-2021.sigevo.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2021,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-02-05T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2021",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "IJCNN",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-02-11T07:59:59+00:00",
+      "url": "https://neural.memberclicks.net/ijcnn-2021-sessions",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml"
+    },
+    {
+      "conference": "UAI",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-02-20T23:59:59+00:00",
+      "url": "http://auai.org/uai2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml"
+    },
+    {
+      "conference": "IEEE CEC",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-02-24T11:59:59+00:00",
+      "url": "https://cec2021.mini.pw.edu.pl/en/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference track",
+      "cutoff": "2021-02-25T07:59:59+00:00",
+      "url": "https://iapr.org/archives/icdar2021/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "IROS",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "RA-L with IROS option",
+      "cutoff": "2021-02-25T07:59:59+00:00",
+      "url": "https://www.iros2021.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
+    },
+    {
+      "conference": "RSS",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-03-02T11:59:59+00:00",
+      "url": "https://roboticsconference.org/2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml"
+    },
+    {
+      "conference": "IROS",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference papers",
+      "cutoff": "2021-03-06T07:59:59+00:00",
+      "url": "https://www.iros2021.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
+    },
+    {
+      "conference": "ICCV",
+      "year": 2021,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-03-11T07:59:00+00:00",
+      "url": "https://iccv2021.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml"
+    },
+    {
+      "conference": "ICCV",
+      "year": 2021,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-03-18T06:59:59+00:00",
+      "url": "https://iccv2021.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2021,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-03-25T11:59:59+00:00",
+      "url": "https://kr.org/KR2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-04-01T11:59:59+00:00",
+      "url": "https://kr.org/KR2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "IJCB",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-04-07T07:59:59+00:00",
+      "url": "https://ijcb2021.iapr-tc4.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml"
+    },
+    {
+      "conference": "EUVIP",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-04-09T11:59:59+00:00",
+      "url": "https://www-l2ti.univ-paris13.fr/euvip2020/Home.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/euvip.yml"
+    },
+    {
+      "conference": "ICANN",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-04-16T11:59:59+00:00",
+      "url": "https://e-nns.org/icann2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml"
+    },
+    {
+      "conference": "KSEM",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-05-01T11:59:59+00:00",
+      "url": "https://www.cloud-conf.net/ksem21/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Round 1",
+      "cutoff": "2021-05-02T06:59:59+00:00",
+      "url": "https://iab-rubric.org/fg2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "ICCBR",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-05-06T11:59:59+00:00",
+      "url": "https://www.iccbr.org/iccbr21/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2021,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Direct submission",
+      "cutoff": "2021-05-11T11:59:59+00:00",
+      "url": "https://2021.emnlp.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2021,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Journal Track",
+      "cutoff": "2021-05-15T06:59:59+00:00",
+      "url": "http://www.acml-conf.org/2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal Track",
+      "cutoff": "2021-05-15T06:59:59+00:00",
+      "url": "http://www.acml-conf.org/2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR May cycle",
+      "cutoff": "2021-05-16T11:59:59+00:00",
+      "url": "https://2022.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR pilot; reviews ready by July 29",
+      "cutoff": "2021-05-16T11:59:59+00:00",
+      "url": "https://2021.emnlp.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2021,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Direct submission",
+      "cutoff": "2021-05-18T11:59:59+00:00",
+      "url": "https://2021.emnlp.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "ESANN",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-05-18T11:59:59+00:00",
+      "url": "https://www.esann.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2021,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-05-21T20:00:00+00:00",
+      "url": "https://neurips.cc/Conferences/2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "PRICAI",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-05-24T11:59:59+00:00",
+      "url": "https://easychair.org/cfp/pricai-2021",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2021,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-05-28T20:00:00+00:00",
+      "url": "https://neurips.cc/Conferences/2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "NLPCC",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-06-08T15:59:59+00:00",
+      "url": "http://tcci.ccf.org.cn/conference/2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nlpcc.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "First round",
+      "cutoff": "2021-06-10T06:59:59+00:00",
+      "url": "https://wacv2022.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "CoNLL",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-06-15T11:59:59+00:00",
+      "url": "https://www.conll.org/2021",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR June cycle",
+      "cutoff": "2021-06-16T11:59:59+00:00",
+      "url": "https://2022.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2021,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-06-18T23:59:59+00:00",
+      "url": "https://bmva-archive.org.uk/bmvc/2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "CoRL",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-06-19T06:59:59+00:00",
+      "url": "https://2021.corl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-06-25T23:59:59+00:00",
+      "url": "https://bmva-archive.org.uk/bmvc/2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2021,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Regular papers",
+      "cutoff": "2021-06-28T11:59:59+00:00",
+      "url": "https://declarativeai2021.net/conference/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference Track",
+      "cutoff": "2021-07-03T06:59:59+00:00",
+      "url": "http://www.acml-conf.org/2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2021,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Regular papers",
+      "cutoff": "2021-07-03T11:59:59+00:00",
+      "url": "https://declarativeai2021.net/conference/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "ICONIP",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-07-14T16:59:59+00:00",
+      "url": "https://easychair.org/cfp/iconip2021",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR July cycle",
+      "cutoff": "2021-07-16T11:59:59+00:00",
+      "url": "https://2022.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "ICTAI",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-07-27T11:59:59+00:00",
+      "url": "https://ictai.computer.org/2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR August cycle",
+      "cutoff": "2021-08-16T11:59:59+00:00",
+      "url": "https://2022.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Second round",
+      "cutoff": "2021-08-19T06:59:59+00:00",
+      "url": "https://wacv2022.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Round 2",
+      "cutoff": "2021-08-21T06:59:59+00:00",
+      "url": "https://iab-rubric.org/fg2021/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2022,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "Regular round",
+      "cutoff": "2021-08-31T11:59:59+00:00",
+      "url": "https://aaai.org/Conferences/AAAI-22/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Regular round",
+      "cutoff": "2021-09-09T11:59:59+00:00",
+      "url": "https://aaai.org/Conferences/AAAI-22/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "ICRA",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "RA-L with ICRA option",
+      "cutoff": "2021-09-10T06:59:59+00:00",
+      "url": "https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2022/icra2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml"
+    },
+    {
+      "conference": "ICRA",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Conference papers",
+      "cutoff": "2021-09-16T06:59:59+00:00",
+      "url": "https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2022/icra2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-09-16T11:59:59+00:00",
+      "url": "https://2022.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2022,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-09-29T00:00:00+00:00",
+      "url": "https://iclr.cc/Conferences/2022",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "DAI",
+      "year": 2021,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-10-01T11:59:59+00:00",
+      "url": "https://adai.ai/dai/2021/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/dai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2022,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "NeurIPS fast track",
+      "cutoff": "2021-10-02T11:59:59+00:00",
+      "url": "https://aaai.org/Conferences/AAAI-22/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "NeurIPS fast track",
+      "cutoff": "2021-10-02T11:59:59+00:00",
+      "url": "https://aaai.org/Conferences/AAAI-22/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2022,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-10-02T11:59:59+00:00",
+      "url": "https://aamas2022-conference.auckland.ac.nz/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-10-06T00:00:00+00:00",
+      "url": "https://iclr.cc/Conferences/2022",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2022,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-10-09T11:59:00+00:00",
+      "url": "https://aistats.org/aistats2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-10-09T11:59:59+00:00",
+      "url": "https://aamas2022-conference.auckland.ac.nz/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-10-15T11:59:00+00:00",
+      "url": "https://aistats.org/aistats2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-10-16T11:59:59+00:00",
+      "url": "https://2022.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2022,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-11-10T07:59:59+00:00",
+      "url": "http://cvpr2022.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Final ARR submission",
+      "cutoff": "2021-11-16T11:59:59+00:00",
+      "url": "https://2022.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-11-18T19:59:00+00:00",
+      "url": "http://cvpr2022.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "ProbML",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-11-20T11:59:59+00:00",
+      "url": "https://probml.cc/archives/2022/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/probml.yml"
+    },
+    {
+      "conference": "EuroGP",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-11-25T11:59:59+00:00",
+      "url": "https://www.evostar.org/2022/eurogp/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eurogp.yml"
+    },
+    {
+      "conference": "EvoApplications",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-11-25T11:59:59+00:00",
+      "url": "https://www.evostar.org/2022/evoapps/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml"
+    },
+    {
+      "conference": "EvoCOP",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-11-25T11:59:59+00:00",
+      "url": "https://www.evostar.org/2022/evocop/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evocop.yml"
+    },
+    {
+      "conference": "EvoMUSART",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-11-25T11:59:59+00:00",
+      "url": "https://www.evostar.org/2022/evomusart/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2022,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2021-12-11T11:59:59+00:00",
+      "url": "https://icaps22.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2021-12-16T11:59:59+00:00",
+      "url": "https://icaps22.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2022,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Joint IJCAI-ECAI",
+      "cutoff": "2022-01-08T11:59:00+00:00",
+      "url": "https://ijcai-22.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2022,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Abstract: January 7, 23:59 AoE (UTC-12), converted to CET (UTC+1); full paper: January 14, 23:59 CET",
+      "cutoff": "2022-01-08T11:59:00+00:00",
+      "url": "https://ijcai-22.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Joint IJCAI-ECAI",
+      "cutoff": "2022-01-14T22:59:59+00:00",
+      "url": "https://ijcai-22.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Abstract: January 7, 23:59 AoE (UTC-12), converted to CET (UTC+1); full paper: January 14, 23:59 CET",
+      "cutoff": "2022-01-14T22:59:59+00:00",
+      "url": "https://ijcai-22.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR commitment; reviewed papers only",
+      "cutoff": "2022-01-16T11:59:59+00:00",
+      "url": "https://2022.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "NAACL",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR January cycle",
+      "cutoff": "2022-01-16T11:59:59+00:00",
+      "url": "https://2022.naacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml"
+    },
+    {
+      "conference": "ICPR",
+      "year": 2022,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-01-18T11:59:59+00:00",
+      "url": "https://iapr.org/archives/icpr2022/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2022,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "Mandatory abstract deadline on Jan 20, 2022.",
+      "cutoff": "2022-01-21T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2022",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "ICPR",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-01-25T11:59:59+00:00",
+      "url": "https://iapr.org/archives/icpr2022/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2022,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-01-28T11:59:59+00:00",
+      "url": "https://gecco-2022.sigevo.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Mandatory abstract deadline on Jan 20, 2022.",
+      "cutoff": "2022-01-28T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2022",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "IEEE CEC",
+      "year": 2022,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-02-01T11:59:59+00:00",
+      "url": "https://wcci2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml"
+    },
+    {
+      "conference": "IJCNN",
+      "year": 2022,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-02-01T11:59:59+00:00",
+      "url": "https://wcci2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2022,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-02-03T11:59:59+00:00",
+      "url": "https://kr.org/KR2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-02-04T11:59:59+00:00",
+      "url": "https://gecco-2022.sigevo.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "COLT",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-02-10T00:00:00+00:00",
+      "url": "https://learningtheory.org/colt2022/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-02-12T11:59:59+00:00",
+      "url": "https://kr.org/KR2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "IEEE CEC",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-02-15T11:59:59+00:00",
+      "url": "https://wcci2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml"
+    },
+    {
+      "conference": "IJCNN",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-02-15T11:59:59+00:00",
+      "url": "https://wcci2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml"
+    },
+    {
+      "conference": "IROS",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "RA-L with IROS option",
+      "cutoff": "2022-02-25T07:59:59+00:00",
+      "url": "https://iros2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
+    },
+    {
+      "conference": "UAI",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-02-26T11:59:59+00:00",
+      "url": "https://www.auai.org/uai2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml"
+    },
+    {
+      "conference": "IROS",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference papers",
+      "cutoff": "2022-03-02T07:59:59+00:00",
+      "url": "https://iros2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
+    },
+    {
+      "conference": "NAACL",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers reviewed by ARR",
+      "cutoff": "2022-03-07T11:59:59+00:00",
+      "url": "https://2022.naacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml"
+    },
+    {
+      "conference": "ECCV",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-03-07T19:59:00+00:00",
+      "url": "https://eccv2022.ecva.net/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eccv.yml"
+    },
+    {
+      "conference": "ICANN",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-04-14T11:59:59+00:00",
+      "url": "https://e-nns.org/icann2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml"
+    },
+    {
+      "conference": "PPSN",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-04-14T11:59:59+00:00",
+      "url": "https://easychair.org/cfp/PPSN2022",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ppsn.yml"
+    },
+    {
+      "conference": "KSEM",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-04-26T11:59:59+00:00",
+      "url": "https://ksem22.smart-conf.net/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml"
+    },
+    {
+      "conference": "ICCBR",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-05-02T11:59:59+00:00",
+      "url": "https://iccbr2022.loria.fr/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml"
+    },
+    {
+      "conference": "ESANN",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-05-10T11:59:59+00:00",
+      "url": "https://www.esann.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml"
+    },
+    {
+      "conference": "NLPCC",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-05-13T15:59:59+00:00",
+      "url": "http://tcci.ccf.org.cn/conference/2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nlpcc.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2022,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-05-16T20:00:00+00:00",
+      "url": "https://neurips.cc/Conferences/2022",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "IJCB",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-05-17T06:59:59+00:00",
+      "url": "https://iapr.org/archives/ijcb2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml"
+    },
+    {
+      "conference": "COLING",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-05-18T11:59:59+00:00",
+      "url": "https://coling2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2022,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-05-19T20:00:00+00:00",
+      "url": "https://neurips.cc/Conferences/2022",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2022,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Journal Track",
+      "cutoff": "2022-05-27T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal Track",
+      "cutoff": "2022-05-27T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "EUVIP",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-06-07T11:59:59+00:00",
+      "url": "https://www.euvip2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/euvip.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2022,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Direct submission",
+      "cutoff": "2022-06-18T11:59:59+00:00",
+      "url": "https://2022.emnlp.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2022,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Regular papers",
+      "cutoff": "2022-06-20T11:59:59+00:00",
+      "url": "https://2022.declarativeai.net/events/ruleml-rr/ruleml-rr-cfp",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "CICAI",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-06-22T11:59:59+00:00",
+      "url": "https://cicai2022.caai.cn/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cicai.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference Track",
+      "cutoff": "2022-06-24T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Regular papers",
+      "cutoff": "2022-06-24T11:59:59+00:00",
+      "url": "https://2022.declarativeai.net/events/ruleml-rr/ruleml-rr-cfp",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Direct submission",
+      "cutoff": "2022-06-25T11:59:59+00:00",
+      "url": "https://2022.emnlp.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "PRICAI",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-06-30T11:59:59+00:00",
+      "url": "https://2022.pricai.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml"
+    },
+    {
+      "conference": "CoNLL",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Direct submissions; ARR commitment deadline: August 1, 2022, 23:59 UTC-12",
+      "cutoff": "2022-07-01T11:59:59+00:00",
+      "url": "https://www.conll.org/2022",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml"
+    },
+    {
+      "conference": "ACCV",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-07-07T06:59:59+00:00",
+      "url": "https://web.archive.org/web/20221219093710/https://accv2022.org/en/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/accv.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2023,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "First round",
+      "cutoff": "2022-07-07T06:59:59+00:00",
+      "url": "https://wacv2023.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "First round",
+      "cutoff": "2022-07-13T18:59:00+00:00",
+      "url": "https://wacv2023.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-07-16T11:59:59+00:00",
+      "url": "https://fg2023.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Direct submission",
+      "cutoff": "2022-07-16T11:59:59+00:00",
+      "url": "https://www.aacl2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "ICMLA",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Main Conference Papers DDL.",
+      "cutoff": "2022-07-19T04:59:59+00:00",
+      "url": "https://www.icmla-conference.org/icmla22/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2022,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers reviewed by ARR",
+      "cutoff": "2022-07-25T11:59:59+00:00",
+      "url": "https://2022.emnlp.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2022,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-07-25T23:59:59+00:00",
+      "url": "https://bmvc2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "ICONIP",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-07-29T11:59:59+00:00",
+      "url": "https://www.apnns.org/ICONIP2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-07-29T23:59:59+00:00",
+      "url": "https://bmvc2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2023,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "Regular round",
+      "cutoff": "2022-08-09T11:59:59+00:00",
+      "url": "https://www.aaai.org/Conferences/AAAI-23/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "ICTAI",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-08-09T11:59:59+00:00",
+      "url": "https://ictai.computer.org/2022/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2023,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Regular round",
+      "cutoff": "2022-08-16T11:59:59+00:00",
+      "url": "https://www.aaai.org/Conferences/AAAI-23/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2022,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Reviewed-paper commitment",
+      "cutoff": "2022-08-22T11:59:59+00:00",
+      "url": "https://www.aacl2022.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2023,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Second round",
+      "cutoff": "2022-08-23T06:59:59+00:00",
+      "url": "https://wacv2023.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Second round",
+      "cutoff": "2022-08-29T18:59:00+00:00",
+      "url": "https://wacv2023.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "LOG",
+      "year": 2022,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Full-paper cutoff unresolved",
+      "cutoff": "2022-09-10T12:00:00+00:00",
+      "url": "https://proceedings.mlr.press/v198/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/log.yml"
+    },
+    {
+      "conference": "ICRA",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-09-16T07:59:59+00:00",
+      "url": "https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA%202023/www.icra2023.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2023,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "NeurIPS fast track",
+      "cutoff": "2022-09-17T11:59:59+00:00",
+      "url": "https://www.aaai.org/Conferences/AAAI-23/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2023,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "NeurIPS fast track",
+      "cutoff": "2022-09-17T11:59:59+00:00",
+      "url": "https://www.aaai.org/Conferences/AAAI-23/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2023,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-09-22T11:59:59+00:00",
+      "url": "https://iclr.cc/Conferences/2023",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2023,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-09-29T11:59:59+00:00",
+      "url": "https://iclr.cc/Conferences/2023",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2023,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-10-07T11:59:59+00:00",
+      "url": "https://aistats.org/aistats2023/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-10-14T11:59:59+00:00",
+      "url": "https://aistats.org/aistats2023/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "EACL",
+      "year": 2023,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Direct submission",
+      "cutoff": "2022-10-14T11:59:59+00:00",
+      "url": "https://2023.eacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml"
+    },
+    {
+      "conference": "DAI",
+      "year": 2022,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-10-16T11:59:59+00:00",
+      "url": "https://adai.ai/dai/2022/2022.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/dai.yml"
+    },
+    {
+      "conference": "EACL",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "ARR submission",
+      "cutoff": "2022-10-16T11:59:59+00:00",
+      "url": "https://2023.eacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml"
+    },
+    {
+      "conference": "EACL",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Direct submission",
+      "cutoff": "2022-10-21T11:59:59+00:00",
+      "url": "https://2023.eacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2023,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-10-22T11:59:59+00:00",
+      "url": "https://aamas2023.soton.ac.uk/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-10-29T11:59:59+00:00",
+      "url": "https://aamas2023.soton.ac.uk/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2023,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-11-05T06:59:00+00:00",
+      "url": "https://cvpr.thecvf.com/Conferences/2023",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2023,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-11-12T07:59:59+00:00",
+      "url": "https://cvpr.thecvf.com/Conferences/2023",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal track",
+      "cutoff": "2022-11-15T11:59:59+00:00",
+      "url": "https://iapr.org/archives/icdar2023/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "EuroGP",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-11-17T11:59:59+00:00",
+      "url": "https://www.evostar.org/2023/eurogp/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eurogp.yml"
+    },
+    {
+      "conference": "EvoApplications",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-11-17T11:59:59+00:00",
+      "url": "https://www.evostar.org/2023/evoapps/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml"
+    },
+    {
+      "conference": "EvoCOP",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-11-17T11:59:59+00:00",
+      "url": "https://www.evostar.org/2023/evocop/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evocop.yml"
+    },
+    {
+      "conference": "EvoMUSART",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-11-17T11:59:59+00:00",
+      "url": "https://www.evostar.org/2023/evomusart/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2023,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2022-11-26T11:59:59+00:00",
+      "url": "https://icaps23.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2022-12-01T11:59:59+00:00",
+      "url": "https://icaps23.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2023,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR submission",
+      "cutoff": "2022-12-16T11:59:59+00:00",
+      "url": "https://2023.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2023,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2023-01-12T11:59:59+00:00",
+      "url": "https://ijcai-23.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2023,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "Direct submission",
+      "cutoff": "2023-01-14T11:59:59+00:00",
+      "url": "https://2023.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-01-19T11:59:59+00:00",
+      "url": "https://ijcai-23.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2023,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Direct submission",
+      "cutoff": "2023-01-21T11:59:59+00:00",
+      "url": "https://2023.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2023,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Single paper deadline at 15:00 EST; no separate abstract deadline.",
+      "cutoff": "2023-01-26T19:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2023",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "IEEE CEC",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-01-28T11:59:59+00:00",
+      "url": "https://2023.ieee-cec.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2023,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2023-02-04T11:59:59+00:00",
+      "url": "https://gecco-2023.sigevo.org/HomePage.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2023,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Conference track",
+      "cutoff": "2023-02-04T11:59:59+00:00",
+      "url": "https://iapr.org/archives/icdar2023/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "RSS",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-02-04T11:59:59+00:00",
+      "url": "https://roboticsconference.org/2023/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml"
+    },
+    {
+      "conference": "IJCNN",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-02-08T11:59:59+00:00",
+      "url": "https://2023.ijcnn.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml"
+    },
+    {
+      "conference": "COLT",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-02-11T00:00:00+00:00",
+      "url": "https://learningtheory.org/colt2023/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-02-11T11:59:59+00:00",
+      "url": "https://gecco-2023.sigevo.org/HomePage.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference track",
+      "cutoff": "2023-02-11T11:59:59+00:00",
+      "url": "https://iapr.org/archives/icdar2023/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "UAI",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-02-18T11:59:59+00:00",
+      "url": "http://auai.org/uai2023/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml"
+    },
+    {
+      "conference": "IROS",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-03-03T07:59:59+00:00",
+      "url": "https://2023.ieee-iros.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2023,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2023-03-04T11:59:59+00:00",
+      "url": "https://kr.org/KR2023/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "ICCV",
+      "year": 2023,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-03-08T23:59:59+00:00",
+      "url": "https://iccv2023.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-03-15T11:59:59+00:00",
+      "url": "https://kr.org/KR2023/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2023,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR commitment; reviewed papers only",
+      "cutoff": "2023-03-18T11:59:59+00:00",
+      "url": "https://2023.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "ProbML",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-04-15T11:59:59+00:00",
+      "url": "https://probml.cc/archives/2023/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/probml.yml"
+    },
+    {
+      "conference": "ICANN",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-04-20T11:59:59+00:00",
+      "url": "https://e-nns.org/icann2023/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml"
+    },
+    {
+      "conference": "ICCBR",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-04-25T11:59:59+00:00",
+      "url": "https://www.iccbr2023.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2023,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2023-05-03T11:59:59+00:00",
+      "url": "https://ecai2023.eu/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2023,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2023-05-05T22:59:59+00:00",
+      "url": "https://www.bmvc2023.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "ESANN",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-05-06T11:59:59+00:00",
+      "url": "https://www.esann.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml"
+    },
+    {
+      "conference": "KSEM",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-05-06T11:59:59+00:00",
+      "url": "https://www.ksem2023.conferences.academy/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml"
+    },
+    {
+      "conference": "IJCB",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-05-09T06:59:59+00:00",
+      "url": "https://ijcb2023.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-05-09T11:59:59+00:00",
+      "url": "https://ecai2023.eu/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2023,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2023-05-11T20:00:00+00:00",
+      "url": "https://neurips.cc/Conferences/2023",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-05-12T22:59:59+00:00",
+      "url": "https://www.bmvc2023.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2023,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-05-17T20:00:00+00:00",
+      "url": "https://neurips.cc/Conferences/2023",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "NLPCC",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-05-18T15:59:59+00:00",
+      "url": "http://tcci.ccf.org.cn/conference/2023/index.php",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nlpcc.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Direct submission",
+      "cutoff": "2023-05-24T11:59:59+00:00",
+      "url": "https://www.afnlp.org/conferences/ijcnlp2023/wp/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "EUVIP",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-05-30T11:59:59+00:00",
+      "url": "https://www.euvip2023.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/euvip.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2023,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Journal Track",
+      "cutoff": "2023-06-03T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2023/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal Track",
+      "cutoff": "2023-06-03T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2023/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "CoRL",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-06-09T06:59:59+00:00",
+      "url": "https://www.corl2023.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml"
+    },
+    {
+      "conference": "PRICAI",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-06-13T11:59:59+00:00",
+      "url": "https://www.pricai.org/2023/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR submission",
+      "cutoff": "2023-06-16T11:59:59+00:00",
+      "url": "https://2023.emnlp.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2023,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Direct submission",
+      "cutoff": "2023-06-17T11:59:59+00:00",
+      "url": "https://2023.emnlp.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2023,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Regular papers",
+      "cutoff": "2023-06-18T11:59:59+00:00",
+      "url": "https://2023.declarativeai.net/events/ruleml-rr/ruleml-rr-cfp",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Regular papers",
+      "cutoff": "2023-06-18T11:59:59+00:00",
+      "url": "https://2023.declarativeai.net/events/ruleml-rr/ruleml-rr-cfp",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2024,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "First round",
+      "cutoff": "2023-06-21T18:59:00+00:00",
+      "url": "https://wacv2024.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Direct submission",
+      "cutoff": "2023-06-24T11:59:59+00:00",
+      "url": "https://2023.emnlp.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "First round",
+      "cutoff": "2023-06-28T18:59:00+00:00",
+      "url": "https://wacv2024.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "CICAI",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-06-30T15:59:59+00:00",
+      "url": "https://cicai.caai.cn/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cicai.yml"
+    },
+    {
+      "conference": "ICONIP",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-06-30T19:59:00+00:00",
+      "url": "https://www.apnns.org/conferences/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference Track",
+      "cutoff": "2023-07-01T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2023/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "CoNLL",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-07-01T11:59:59+00:00",
+      "url": "https://www.conll.org/2023",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml"
+    },
+    {
+      "conference": "ICMLA",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Main Conference Papers DDL.",
+      "cutoff": "2023-08-01T06:59:59+00:00",
+      "url": "https://www.icmla-conference.org/icmla23/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2024,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "Regular round",
+      "cutoff": "2023-08-09T11:59:59+00:00",
+      "url": "https://aaai.org/conference/aaai/aaai-24/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2024,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Regular round",
+      "cutoff": "2023-08-16T11:59:59+00:00",
+      "url": "https://aaai.org/conference/aaai/aaai-24/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2023,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Reviewed-paper commitment",
+      "cutoff": "2023-08-16T11:59:59+00:00",
+      "url": "https://www.afnlp.org/conferences/ijcnlp2023/wp/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "LOG",
+      "year": 2023,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Full-paper cutoff unresolved",
+      "cutoff": "2023-08-19T11:59:59+00:00",
+      "url": "https://log2023.logconference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/log.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2023,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers reviewed by ARR",
+      "cutoff": "2023-08-23T11:59:59+00:00",
+      "url": "https://2023.emnlp.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2024,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Second round",
+      "cutoff": "2023-08-23T18:59:00+00:00",
+      "url": "https://wacv2024.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "CPAL",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Proceedings Track",
+      "cutoff": "2023-08-29T11:59:59+00:00",
+      "url": "https://2024.cpal.cc/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cpal.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Second round",
+      "cutoff": "2023-08-30T18:59:00+00:00",
+      "url": "https://wacv2024.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "ICRA",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-09-16T07:59:59+00:00",
+      "url": "https://2024.ieee-icra.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml"
+    },
+    {
+      "conference": "DAI",
+      "year": 2023,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-09-16T11:59:59+00:00",
+      "url": "https://adai.ai/dai/2023/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/dai.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2024,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2023-09-24T11:59:59+00:00",
+      "url": "https://iclr.cc/Conferences/2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2024,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "NeurIPS fast track",
+      "cutoff": "2023-09-26T11:59:59+00:00",
+      "url": "https://aaai.org/conference/aaai/aaai-24/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2024,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "NeurIPS fast track",
+      "cutoff": "2023-09-26T11:59:59+00:00",
+      "url": "https://aaai.org/conference/aaai/aaai-24/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "ALT",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-09-27T11:59:59+00:00",
+      "url": "http://algorithmiclearningtheory.org/alt2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/alt.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2024,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-09-29T11:59:59+00:00",
+      "url": "https://iclr.cc/Conferences/2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Round 1",
+      "cutoff": "2023-10-03T07:59:59+00:00",
+      "url": "https://fg2024.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2024,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Main track",
+      "cutoff": "2023-10-03T11:59:59+00:00",
+      "url": "https://www.aamas2024-conference.auckland.ac.nz/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2024,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2023-10-07T11:59:59+00:00",
+      "url": "https://aistats.org/aistats2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Main track",
+      "cutoff": "2023-10-10T11:59:59+00:00",
+      "url": "https://www.aamas2024-conference.auckland.ac.nz/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "EACL",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2023-10-16T11:59:59+00:00",
+      "url": "https://2024.eacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-10-17T11:59:59+00:00",
+      "url": "https://aistats.org/aistats2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "COLING",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-10-21T11:59:59+00:00",
+      "url": "https://lrec-coling-2024.lrec-conf.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2024,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2023-11-04T06:59:00+00:00",
+      "url": "https://cvpr.thecvf.com/Conferences/2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal track",
+      "cutoff": "2023-11-15T11:59:59+00:00",
+      "url": "https://icdar2024.net/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "EuroGP",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2024/wp-content/uploads/2023/10/evo2024-conf-flyers-extended-deadline-eurogp-261023.pdf",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eurogp.yml"
+    },
+    {
+      "conference": "EvoApplications",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2024/wp-content/uploads/2023/10/evo2024-conf-flyers-extended-deadline-evoapp-261023.pdf",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml"
+    },
+    {
+      "conference": "EvoCOP",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2024/wp-content/uploads/2023/10/evo2024-conf-flyers-extended-deadline-evocop-261023.pdf",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evocop.yml"
+    },
+    {
+      "conference": "EvoMUSART",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-11-16T11:59:59+00:00",
+      "url": "https://easychair.org/cfp/EvoMUSART2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2024,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-11-18T07:59:59+00:00",
+      "url": "https://cvpr.thecvf.com/Conferences/2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2024,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2023-12-08T11:59:59+00:00",
+      "url": "https://icaps24.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2023-12-14T11:59:59+00:00",
+      "url": "https://icaps24.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "NAACL",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2023-12-16T11:59:59+00:00",
+      "url": "https://2024.naacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml"
+    },
+    {
+      "conference": "EACL",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers reviewed by ARR",
+      "cutoff": "2023-12-21T11:59:59+00:00",
+      "url": "https://2024.eacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "AAAI track",
+      "cutoff": "2024-01-09T11:59:59+00:00",
+      "url": "https://www.aamas2024-conference.auckland.ac.nz/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2024,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-01-11T11:59:59+00:00",
+      "url": "https://ijcai24.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-01-18T11:59:59+00:00",
+      "url": "https://ijcai24.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2024,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-01-26T11:59:59+00:00",
+      "url": "https://gecco-2024.sigevo.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Round 2",
+      "cutoff": "2024-01-27T07:59:59+00:00",
+      "url": "https://fg2024.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "IEEE CEC",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-01-30T11:59:59+00:00",
+      "url": "https://2024.ieeewcci.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml"
+    },
+    {
+      "conference": "IJCNN",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-01-30T11:59:59+00:00",
+      "url": "https://2024.ieeewcci.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-02-02T11:59:59+00:00",
+      "url": "https://gecco-2024.sigevo.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2024,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Conference track",
+      "cutoff": "2024-02-02T11:59:59+00:00",
+      "url": "https://icdar2024.net/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2024,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Paper Submissions Open on OpenReview Jan 09 2024 02:00 PM UTC",
+      "cutoff": "2024-02-02T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "RSS",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-02-03T11:59:59+00:00",
+      "url": "https://roboticsconference.org/2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml"
+    },
+    {
+      "conference": "COLT",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-02-09T21:00:00+00:00",
+      "url": "https://learningtheory.org/colt2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml"
+    },
+    {
+      "conference": "UAI",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-02-10T11:59:59+00:00",
+      "url": "http://auai.org/uai2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference track",
+      "cutoff": "2024-02-13T11:59:59+00:00",
+      "url": "https://icdar2024.net/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2024,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR submission",
+      "cutoff": "2024-02-16T11:59:59+00:00",
+      "url": "https://2024.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "NAACL",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers reviewed by ARR",
+      "cutoff": "2024-02-21T11:59:59+00:00",
+      "url": "https://2024.naacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml"
+    },
+    {
+      "conference": "ICCBR",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Early Submission",
+      "cutoff": "2024-02-26T06:00:00+00:00",
+      "url": "https://link.springer.com/book/10.1007/978-3-031-63646-2",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml"
+    },
+    {
+      "conference": "ECCV",
+      "year": 2024,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-02-29T21:00:00+00:00",
+      "url": "https://eccv.ecva.net/Conferences/2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eccv.yml"
+    },
+    {
+      "conference": "ECCV",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-03-07T21:00:00+00:00",
+      "url": "https://eccv.ecva.net/Conferences/2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eccv.yml"
+    },
+    {
+      "conference": "IROS",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-03-16T07:59:59+00:00",
+      "url": "http://iros2024-abudhabi.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
+    },
+    {
+      "conference": "COLM",
+      "year": 2024,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-03-23T11:59:59+00:00",
+      "url": "https://colmweb.org/2024/cfp.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colm.yml"
+    },
+    {
+      "conference": "ICANN",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "March 29 updates only",
+      "cutoff": "2024-03-27T11:59:59+00:00",
+      "url": "https://e-nns.org/icann2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml"
+    },
+    {
+      "conference": "COLM",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-03-30T11:59:59+00:00",
+      "url": "https://colmweb.org/2024/cfp.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colm.yml"
+    },
+    {
+      "conference": "ProbML",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-03-30T11:59:59+00:00",
+      "url": "https://probml.cc/archives/2024/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/probml.yml"
+    },
+    {
+      "conference": "ICCBR",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Late Submission",
+      "cutoff": "2024-04-02T06:00:00+00:00",
+      "url": "https://link.springer.com/book/10.1007/978-3-031-63646-2",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml"
+    },
+    {
+      "conference": "ICPR",
+      "year": 2024,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "First round",
+      "cutoff": "2024-04-11T06:59:59+00:00",
+      "url": "https://icpr2024.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
+    },
+    {
+      "conference": "KSEM",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-04-16T11:59:59+00:00",
+      "url": "https://ksem24.ai-edge.net/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml"
+    },
+    {
+      "conference": "ICPR",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "First round",
+      "cutoff": "2024-04-18T06:59:59+00:00",
+      "url": "https://icpr2024.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
+    },
+    {
+      "conference": "PPSN",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-04-19T11:59:59+00:00",
+      "url": "https://ppsn2024.fh-ooe.at/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ppsn.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2024,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-04-20T11:59:59+00:00",
+      "url": "https://www.ecai2024.eu/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2024,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR commitment; reviewed papers only",
+      "cutoff": "2024-04-21T11:59:59+00:00",
+      "url": "https://2024.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2024,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-04-25T11:59:59+00:00",
+      "url": "https://kr.org/KR2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-04-26T11:59:59+00:00",
+      "url": "https://www.ecai2024.eu/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2024,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-04-26T23:59:59+00:00",
+      "url": "https://bmvc2024.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "IJCB",
+      "year": 2024,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-05-01T06:59:59+00:00",
+      "url": "https://iapr.org/archives/ijcb2024/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml"
+    },
+    {
+      "conference": "IJCB",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-05-01T06:59:59+00:00",
+      "url": "https://iapr.org/archives/ijcb2024/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-05-02T11:59:59+00:00",
+      "url": "https://kr.org/KR2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "ESANN",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-05-07T11:59:59+00:00",
+      "url": "https://www.esann.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-05-10T23:59:59+00:00",
+      "url": "https://bmvc2024.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2024,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-05-15T20:00:00+00:00",
+      "url": "https://neurips.cc/Conferences/2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2024,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-05-22T20:00:00+00:00",
+      "url": "https://neurips.cc/Conferences/2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "EUVIP",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-05-25T11:59:59+00:00",
+      "url": "https://www.euvip2024.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/euvip.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2024,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Journal Track",
+      "cutoff": "2024-05-30T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2024/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal Track",
+      "cutoff": "2024-05-30T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2024/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "CoRL",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-06-07T11:59:59+00:00",
+      "url": "https://2024.corl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml"
+    },
+    {
+      "conference": "NLPCC",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-06-11T15:59:59+00:00",
+      "url": "http://tcci.ccf.org.cn/conference/2024/index.php",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nlpcc.yml"
+    },
+    {
+      "conference": "COLING",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR June cycle",
+      "cutoff": "2024-06-16T11:59:59+00:00",
+      "url": "https://coling2025.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2024-06-16T11:59:59+00:00",
+      "url": "https://2024.emnlp.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2024,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Regular papers",
+      "cutoff": "2024-06-16T11:59:59+00:00",
+      "url": "https://2024.declarativeai.net/events/ruleml-rr/cfp",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Regular papers",
+      "cutoff": "2024-06-16T11:59:59+00:00",
+      "url": "https://2024.declarativeai.net/events/ruleml-rr/cfp",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "PRICAI",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-06-27T11:59:59+00:00",
+      "url": "https://www.pricai.org/2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml"
+    },
+    {
+      "conference": "ACCV",
+      "year": 2024,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-07-03T21:00:00+00:00",
+      "url": "https://minhhoai.net/accv24/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/accv.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference Track",
+      "cutoff": "2024-07-04T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2024/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "ACCV",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-07-05T21:00:00+00:00",
+      "url": "https://minhhoai.net/accv24/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/accv.yml"
+    },
+    {
+      "conference": "CoNLL",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Direct submissions (extended); ARR commitment deadline: August 30, 2024, 23:59 UTC-12",
+      "cutoff": "2024-07-08T11:59:59+00:00",
+      "url": "https://www.conll.org/2024",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml"
+    },
+    {
+      "conference": "ICPR",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Second round",
+      "cutoff": "2024-07-09T06:59:59+00:00",
+      "url": "https://icpr2024.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "first round",
+      "cutoff": "2024-07-16T06:59:59+00:00",
+      "url": "https://wacv2025.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "ICTAI",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-07-22T11:59:59+00:00",
+      "url": "https://ictai.computer.org/2024/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml"
+    },
+    {
+      "conference": "ICONIP",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-07-23T11:59:59+00:00",
+      "url": "http://iconip2024.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml"
+    },
+    {
+      "conference": "ICMLA",
+      "year": 2024,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Main Conference Papers DDL.",
+      "cutoff": "2024-08-01T06:59:59+00:00",
+      "url": "https://www.icmla-conference.org/icmla24/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2025,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-08-08T11:59:59+00:00",
+      "url": "https://aaai.org/conference/aaai/aaai-25/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2025,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-08-16T11:59:59+00:00",
+      "url": "https://aaai.org/conference/aaai/aaai-25/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "COLING",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR August cycle",
+      "cutoff": "2024-08-16T11:59:59+00:00",
+      "url": "https://coling2025.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2024,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers reviewed by ARR",
+      "cutoff": "2024-08-21T11:59:59+00:00",
+      "url": "https://2024.emnlp.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "second round",
+      "cutoff": "2024-09-10T06:59:59+00:00",
+      "url": "https://wacv2025.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "DAI",
+      "year": 2024,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-09-11T11:59:59+00:00",
+      "url": "https://www.adai.ai/dai/2024/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/dai.yml"
+    },
+    {
+      "conference": "ICRA",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-09-17T07:59:59+00:00",
+      "url": "https://2025.ieee-icra.org",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml"
+    },
+    {
+      "conference": "COLING",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Direct submission",
+      "cutoff": "2024-09-17T11:59:59+00:00",
+      "url": "https://coling2025.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2025,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-09-28T11:59:59+00:00",
+      "url": "https://iclr.cc/Conferences/2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Round 1",
+      "cutoff": "2024-10-01T07:59:59+00:00",
+      "url": "https://fg2025.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "ALT",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-10-01T22:00:00+00:00",
+      "url": "https://algorithmiclearningtheory.org/alt2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/alt.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2025,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-10-02T11:59:59+00:00",
+      "url": "https://iclr.cc/Conferences/2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2025,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-10-04T11:59:59+00:00",
+      "url": "https://aistats.org/aistats2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2025,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Main track",
+      "cutoff": "2024-10-10T11:59:59+00:00",
+      "url": "https://aamas2025.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-10-11T11:59:59+00:00",
+      "url": "https://aistats.org/aistats2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "NAACL",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2024-10-16T11:59:59+00:00",
+      "url": "https://2025.naacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Main track",
+      "cutoff": "2024-10-17T11:59:59+00:00",
+      "url": "https://aamas2025.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "COLING",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers reviewed by ARR",
+      "cutoff": "2024-10-21T11:59:59+00:00",
+      "url": "https://coling2025.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2025,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-10-26T11:59:59+00:00",
+      "url": "https://icaps25.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-11-02T11:59:59+00:00",
+      "url": "https://icaps25.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2025,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2024-11-08T07:59:59+00:00",
+      "url": "https://cvpr.thecvf.com/Conferences/2025/CallForPapers",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2025,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-11-15T07:59:59+00:00",
+      "url": "https://cvpr.thecvf.com/Conferences/2025/CallForPapers",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal track",
+      "cutoff": "2024-11-16T11:59:00+00:00",
+      "url": "https://www.icdar2025.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "EuroGP",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2025/eurogp/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eurogp.yml"
+    },
+    {
+      "conference": "EvoApplications",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2025/evoapps/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml"
+    },
+    {
+      "conference": "EvoCOP",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2025/evocop/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evocop.yml"
+    },
+    {
+      "conference": "EvoMUSART",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2025/evomusart/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml"
+    },
+    {
+      "conference": "ESANN",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2024-11-28T11:59:59+00:00",
+      "url": "https://www.esann.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml"
+    },
+    {
+      "conference": "CPAL",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Proceedings Track",
+      "cutoff": "2024-12-03T11:59:59+00:00",
+      "url": "https://2025.cpal.cc/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cpal.yml"
+    },
+    {
+      "conference": "NAACL",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers reviewed by ARR",
+      "cutoff": "2024-12-17T11:59:59+00:00",
+      "url": "https://2025.naacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "AAAI track",
+      "cutoff": "2025-01-09T11:59:59+00:00",
+      "url": "https://aamas2025.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2025,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Separate satellite event: August 29-31, 2025, Guangzhou, China",
+      "cutoff": "2025-01-17T11:59:59+00:00",
+      "url": "https://2025.ijcai.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "RSS",
+      "year": 2025,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Initial semi-complete paper required; title, abstract and authors become final",
+      "cutoff": "2025-01-18T11:59:59+00:00",
+      "url": "https://roboticsconference.org/2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2025,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-01-23T11:59:59+00:00",
+      "url": "https://gecco-2025.sigevo.org/HomePage",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2025,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "Paper Submissions Open on OpenReview Jan 08 2025 11:59 PM UTC",
+      "cutoff": "2025-01-24T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Separate satellite event: August 29-31, 2025, Guangzhou, China",
+      "cutoff": "2025-01-24T11:59:59+00:00",
+      "url": "https://2025.ijcai.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "RSS",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Initial semi-complete paper required; title, abstract and authors become final",
+      "cutoff": "2025-01-25T11:59:59+00:00",
+      "url": "https://roboticsconference.org/2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-01-30T11:59:59+00:00",
+      "url": "https://gecco-2025.sigevo.org/HomePage",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2025,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Paper Submissions Open on OpenReview Jan 08 2025 11:59 PM UTC",
+      "cutoff": "2025-01-31T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Round 2",
+      "cutoff": "2025-02-01T07:59:59+00:00",
+      "url": "https://fg2025.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "IJCNN",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Final extension unverified",
+      "cutoff": "2025-02-06T11:59:59+00:00",
+      "url": "https://2025.ijcnn.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml"
+    },
+    {
+      "conference": "COLT",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-02-06T22:00:00+00:00",
+      "url": "https://learningtheory.org/colt2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml"
+    },
+    {
+      "conference": "UAI",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-02-11T11:59:59+00:00",
+      "url": "https://www.auai.org/uai2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml"
+    },
+    {
+      "conference": "ProbML",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-02-15T11:59:59+00:00",
+      "url": "https://probml.cc/archives/2025/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/probml.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2025,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR submission",
+      "cutoff": "2025-02-16T11:59:59+00:00",
+      "url": "https://2025.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "ICCBR",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Early submission",
+      "cutoff": "2025-02-27T11:59:59+00:00",
+      "url": "https://2025.iccbr.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml"
+    },
+    {
+      "conference": "IROS",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-03-02T07:59:59+00:00",
+      "url": "http://www.iros25.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
+    },
+    {
+      "conference": "ICCV",
+      "year": 2025,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-03-04T09:59:59+00:00",
+      "url": "https://iccv.thecvf.com/Conferences/2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml"
+    },
+    {
+      "conference": "ICCV",
+      "year": 2025,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-03-08T09:59:59+00:00",
+      "url": "https://iccv.thecvf.com/Conferences/2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference track; abstract February 28, 11:59 PST, AM/PM unclear",
+      "cutoff": "2025-03-15T07:59:59+00:00",
+      "url": "https://www.icdar2025.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "CoNLL",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-03-15T11:59:59+00:00",
+      "url": "https://www.conll.org/2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml"
+    },
+    {
+      "conference": "ICCBR",
+      "year": 2025,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Late submission",
+      "cutoff": "2025-03-17T11:59:59+00:00",
+      "url": "https://2025.iccbr.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml"
+    },
+    {
+      "conference": "ICCBR",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Late submission",
+      "cutoff": "2025-03-17T11:59:59+00:00",
+      "url": "https://2025.iccbr.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml"
+    },
+    {
+      "conference": "KSEM",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-03-21T11:59:59+00:00",
+      "url": "https://ksem2025.scimeeting.cn/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml"
+    },
+    {
+      "conference": "COLM",
+      "year": 2025,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-03-23T11:59:59+00:00",
+      "url": "https://colmweb.org/2025/cfp.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colm.yml"
+    },
+    {
+      "conference": "COLM",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-03-29T11:59:59+00:00",
+      "url": "https://colmweb.org/2025/cfp.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colm.yml"
+    },
+    {
+      "conference": "ICANN",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-03-30T11:59:59+00:00",
+      "url": "https://e-nns.org/icann2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml"
+    },
+    {
+      "conference": "NLPCC",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-04-20T15:59:59+00:00",
+      "url": "http://tcci.ccf.org.cn/conference/2025/index.php",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nlpcc.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2025,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR commitment; reviewed papers only",
+      "cutoff": "2025-04-21T11:59:59+00:00",
+      "url": "https://2025.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "CoRL",
+      "year": 2025,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-04-24T11:59:59+00:00",
+      "url": "https://2025.corl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2025,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-04-30T11:59:59+00:00",
+      "url": "https://ecai2025.org/deadlines/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "CoRL",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-05-01T11:59:59+00:00",
+      "url": "https://2025.corl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml"
+    },
+    {
+      "conference": "IJCB",
+      "year": 2025,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-05-06T06:59:59+00:00",
+      "url": "https://iapr.org/archives/ijcb2025/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml"
+    },
+    {
+      "conference": "IJCB",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-05-06T06:59:59+00:00",
+      "url": "https://iapr.org/archives/ijcb2025/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-05-07T11:59:59+00:00",
+      "url": "https://ecai2025.org/deadlines/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2025,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-05-08T11:59:59+00:00",
+      "url": "https://kr.org/KR2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2025,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-05-12T11:59:59+00:00",
+      "url": "https://neurips.cc/Conferences/2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-05-13T11:59:59+00:00",
+      "url": "https://kr.org/KR2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2025,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-05-13T23:59:59+00:00",
+      "url": "https://bmvc2025.bmva.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2025,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-05-16T11:59:59+00:00",
+      "url": "https://neurips.cc/Conferences/2025",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-05-16T23:59:59+00:00",
+      "url": "https://bmvc2025.bmva.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2025-05-20T11:59:59+00:00",
+      "url": "https://2025.emnlp.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "ICONIP",
+      "year": 2025,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Abstract registration verified; conflicting full-paper cutoff",
+      "cutoff": "2025-05-23T12:00:00+00:00",
+      "url": "https://iconip2025.apnns.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal Track",
+      "cutoff": "2025-05-31T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "EUVIP",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-06-16T11:59:59+00:00",
+      "url": "https://www.euvip2025.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/euvip.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2025,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Regular papers",
+      "cutoff": "2025-06-21T11:59:59+00:00",
+      "url": "https://2025.declarativeai.net/events/ruleml-rr/cfp",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Regular papers",
+      "cutoff": "2025-06-21T11:59:59+00:00",
+      "url": "https://2025.declarativeai.net/events/ruleml-rr/cfp",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference Track",
+      "cutoff": "2025-06-27T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "PRICAI",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-06-28T11:59:59+00:00",
+      "url": "https://www.pricai.org/2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2026,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "First round",
+      "cutoff": "2025-07-12T11:59:59+00:00",
+      "url": "https://wacv.thecvf.com/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "ICTAI",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-07-16T11:59:59+00:00",
+      "url": "https://easyconferences.eu/ictai2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "First round",
+      "cutoff": "2025-07-19T11:59:59+00:00",
+      "url": "https://wacv.thecvf.com/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2026,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-07-26T11:59:59+00:00",
+      "url": "https://aaai.org/conference/aaai/aaai-26/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "ICMLA",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Main Conference Papers DDL.",
+      "cutoff": "2025-07-29T06:59:59+00:00",
+      "url": "https://www.icmla-conference.org/icmla25/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "ARR initial submission",
+      "cutoff": "2025-07-29T11:59:59+00:00",
+      "url": "https://www.afnlp.org/conferences/ijcnlp2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2026,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-08-02T11:59:59+00:00",
+      "url": "https://aaai.org/conference/aaai/aaai-26/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2025,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers reviewed by ARR",
+      "cutoff": "2025-08-02T11:59:59+00:00",
+      "url": "https://2025.emnlp.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "DAI",
+      "year": 2025,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-08-22T11:59:59+00:00",
+      "url": "https://www.adai.ai/dai/2025/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/dai.yml"
+    },
+    {
+      "conference": "LOG",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Abstract cutoff unresolved; full precision unverified",
+      "cutoff": "2025-08-30T11:59:59+00:00",
+      "url": "https://log2025.logconference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/log.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2026,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Second round",
+      "cutoff": "2025-09-13T11:59:59+00:00",
+      "url": "https://wacv.thecvf.com/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "ICRA",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-09-16T07:59:59+00:00",
+      "url": "https://2026.ieee-icra.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2026,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-09-20T11:59:59+00:00",
+      "url": "https://iclr.cc/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Second round",
+      "cutoff": "2025-09-20T11:59:59+00:00",
+      "url": "https://wacv.thecvf.com/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2026,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-09-25T11:59:59+00:00",
+      "url": "https://iclr.cc/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2026,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-09-26T11:59:59+00:00",
+      "url": "https://virtual.aistats.org/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2026,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Round 1",
+      "cutoff": "2025-09-26T11:59:59+00:00",
+      "url": "https://fg2026.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2026,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Main track",
+      "cutoff": "2025-10-02T11:59:59+00:00",
+      "url": "https://cyprusconferences.org/aamas2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "CVC",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Round 1",
+      "cutoff": "2025-10-02T11:59:59+00:00",
+      "url": "https://saiconference.com/Conferences/CVC2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvc.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-10-03T11:59:59+00:00",
+      "url": "https://virtual.aistats.org/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "ALT",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-10-03T11:59:59+00:00",
+      "url": "https://algorithmiclearningtheory.org/alt2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/alt.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2026,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR October cycle",
+      "cutoff": "2025-10-07T11:59:59+00:00",
+      "url": "https://2026.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "EACL",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2025-10-07T11:59:59+00:00",
+      "url": "https://2026.eacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Round 1",
+      "cutoff": "2025-10-07T11:59:59+00:00",
+      "url": "https://fg2026.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Main track",
+      "cutoff": "2025-10-09T11:59:59+00:00",
+      "url": "https://cyprusconferences.org/aamas2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2025,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Reviewed-paper commitment",
+      "cutoff": "2025-10-11T11:59:59+00:00",
+      "url": "https://www.afnlp.org/conferences/ijcnlp2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2026,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-11-08T11:59:59+00:00",
+      "url": "https://cvpr.thecvf.com/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2026,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-11-14T11:59:59+00:00",
+      "url": "https://cvpr.thecvf.com/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal track",
+      "cutoff": "2025-11-15T11:59:59+00:00",
+      "url": "https://icdar2026.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "EuroGP",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2026/eurogp/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eurogp.yml"
+    },
+    {
+      "conference": "EvoApplications",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2026/evoapps/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml"
+    },
+    {
+      "conference": "EvoCOP",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2026/evocop/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evocop.yml"
+    },
+    {
+      "conference": "EvoMUSART",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-11-16T11:59:59+00:00",
+      "url": "https://www.evostar.org/2026/evomusart/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "AAAI track",
+      "cutoff": "2025-11-18T11:59:59+00:00",
+      "url": "https://cyprusconferences.org/aamas2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "ESANN",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-11-27T11:59:59+00:00",
+      "url": "https://www.esann.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2026,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2025-12-03T11:59:59+00:00",
+      "url": "https://icaps26.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2025-12-09T11:59:59+00:00",
+      "url": "https://icaps26.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "CPAL",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Proceedings Track",
+      "cutoff": "2025-12-13T11:59:59+00:00",
+      "url": "https://cpal.cc/2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cpal.yml"
+    },
+    {
+      "conference": "EACL",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers reviewed by ARR",
+      "cutoff": "2025-12-15T11:59:59+00:00",
+      "url": "https://2026.eacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2026,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR January cycle",
+      "cutoff": "2026-01-06T11:59:59+00:00",
+      "url": "https://2026.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "ICPR",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-01-11T11:59:59+00:00",
+      "url": "https://icpr2026.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2026,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-01-13T11:59:59+00:00",
+      "url": "https://2026.ijcai.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2026,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-01-13T11:59:59+00:00",
+      "url": "https://2026.ijcai.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-01-20T11:59:59+00:00",
+      "url": "https://2026.ijcai.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2026,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-01-20T11:59:59+00:00",
+      "url": "https://gecco-2026.sigevo.org/HomePage",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-01-20T11:59:59+00:00",
+      "url": "https://2026.ijcai.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2026,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "Paper Submissions Open on OpenReview Jan 08 2026 12:00AM UTC-0",
+      "cutoff": "2026-01-24T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "RSS",
+      "year": 2026,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-01-24T11:59:59+00:00",
+      "url": "https://roboticsconference.org/2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2026,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Round 2",
+      "cutoff": "2026-01-26T11:59:59+00:00",
+      "url": "https://fg2026.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Round 2",
+      "cutoff": "2026-01-26T11:59:59+00:00",
+      "url": "https://fg2026.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-01-27T11:59:59+00:00",
+      "url": "https://gecco-2026.sigevo.org/HomePage",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2026,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "Paper Submissions Open on OpenReview Jan 08 2026 12:00AM UTC-0",
+      "cutoff": "2026-01-29T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "RSS",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-01-31T11:59:59+00:00",
+      "url": "https://roboticsconference.org/2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml"
+    },
+    {
+      "conference": "IEEE CEC",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-02-01T11:59:59+00:00",
+      "url": "https://attend.ieee.org/wcci-2026/ieee-cec-2025/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml"
+    },
+    {
+      "conference": "IJCNN",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-02-01T11:59:59+00:00",
+      "url": "https://attend.ieee.org/wcci-2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml"
+    },
+    {
+      "conference": "CVC",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Round 2",
+      "cutoff": "2026-02-02T11:59:59+00:00",
+      "url": "https://saiconference.com/Conferences/CVC2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvc.yml"
+    },
+    {
+      "conference": "COLT",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-02-05T11:59:59+00:00",
+      "url": "https://learningtheory.org/colt2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2026,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-02-09T11:59:59+00:00",
+      "url": "https://kr.org/KR2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2026,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Conference track",
+      "cutoff": "2026-02-14T11:59:59+00:00",
+      "url": "https://icdar2026.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-02-14T11:59:59+00:00",
+      "url": "https://kr.org/KR2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "CoNLL",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-02-20T11:59:59+00:00",
+      "url": "https://www.conll.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml"
+    },
+    {
+      "conference": "UAI",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-02-26T11:59:59+00:00",
+      "url": "https://www.auai.org/uai2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml"
+    },
+    {
+      "conference": "ECCV",
+      "year": 2026,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-02-26T22:00:00+00:00",
+      "url": "https://eccv.ecva.net/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eccv.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference track",
+      "cutoff": "2026-02-28T11:59:59+00:00",
+      "url": "https://icdar2026.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "KSEM",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-03-01T11:59:59+00:00",
+      "url": "https://ksem2026.rosc.org.cn/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ksem.yml"
+    },
+    {
+      "conference": "CVC",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Late-breaking round",
+      "cutoff": "2026-03-02T11:59:59+00:00",
+      "url": "https://saiconference.com/Conferences/CVC2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvc.yml"
+    },
+    {
+      "conference": "IROS",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-03-03T07:59:59+00:00",
+      "url": "https://2026.ieee-iros.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
+    },
+    {
+      "conference": "ECCV",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-03-05T22:00:00+00:00",
+      "url": "https://eccv.ecva.net/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eccv.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2026,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR commitment; reviewed papers only",
+      "cutoff": "2026-03-15T11:59:59+00:00",
+      "url": "https://2026.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "ICCBR",
+      "year": 2026,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-03-21T11:59:59+00:00",
+      "url": "https://2026.iccbr.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml"
+    },
+    {
+      "conference": "ProbML",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-03-21T11:59:59+00:00",
+      "url": "https://probml.cc",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/probml.yml"
+    },
+    {
+      "conference": "COLM",
+      "year": 2026,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-03-27T11:59:59+00:00",
+      "url": "https://colm.cc/Conferences/2026/CallForPapers",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colm.yml"
+    },
+    {
+      "conference": "ICCBR",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-03-28T11:59:59+00:00",
+      "url": "https://2026.iccbr.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccbr.yml"
+    },
+    {
+      "conference": "PPSN",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-03-29T11:59:59+00:00",
+      "url": "https://ppsn2026.disi.unitn.it/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ppsn.yml"
+    },
+    {
+      "conference": "ICANN",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-03-31T11:59:59+00:00",
+      "url": "https://e-nns.org/icann2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml"
+    },
+    {
+      "conference": "COLM",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-04-01T11:59:59+00:00",
+      "url": "https://colm.cc/Conferences/2026/CallForPapers",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colm.yml"
+    },
+    {
+      "conference": "IJCB",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-05-01T11:59:59+00:00",
+      "url": "https://ijcb2026.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2026,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-05-05T11:59:59+00:00",
+      "url": "https://neurips.cc/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2026,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-05-07T11:59:59+00:00",
+      "url": "https://neurips.cc/Conferences/2026",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nips.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2026,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-05-16T11:59:59+00:00",
+      "url": "https://2026.declarativeai.net/ruleml-rr",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2026,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-05-23T11:59:59+00:00",
+      "url": "https://bmvc2026.bmva.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "RuleML+RR",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-05-23T11:59:59+00:00",
+      "url": "https://2026.declarativeai.net/ruleml-rr",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rulemlrr.yml"
+    },
+    {
+      "conference": "CoRL",
+      "year": 2026,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-05-26T11:59:59+00:00",
+      "url": "https://www.corl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2026-05-26T11:59:59+00:00",
+      "url": "https://2026.emnlp.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "ARR initial submission",
+      "cutoff": "2026-05-26T11:59:59+00:00",
+      "url": "https://2026.aaclnet.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "CoRL",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-05-29T11:59:59+00:00",
+      "url": "https://www.corl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/corl.yml"
+    },
+    {
+      "conference": "BMVC",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-05-30T11:59:59+00:00",
+      "url": "https://bmvc2026.bmva.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/bmvc.yml"
+    },
+    {
+      "conference": "ICMLA",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Main Conference Papers DDL.",
+      "cutoff": "2026-06-01T06:59:59+00:00",
+      "url": "https://www.icmla-conference.org/icmla26/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml"
+    },
+    {
+      "conference": "ICONIP",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-06-01T11:59:59+00:00",
+      "url": "https://www.iconip2026.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iconip.yml"
+    },
+    {
+      "conference": "CICAI",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-06-08T15:59:59+00:00",
+      "url": "https://cicai.caai.cn/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cicai.yml"
+    },
+    {
+      "conference": "EUVIP",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-06-16T11:59:59+00:00",
+      "url": "https://euvip2026.github.io/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/euvip.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2027,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "First round",
+      "cutoff": "2026-06-20T11:59:59+00:00",
+      "url": "https://wacv.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "NLPCC",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Notification expected to be unchanged",
+      "cutoff": "2026-06-20T15:59:59+00:00",
+      "url": "http://tcci.ccf.org.cn/conference/2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/nlpcc.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal Track",
+      "cutoff": "2026-06-21T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "First round",
+      "cutoff": "2026-06-27T11:59:59+00:00",
+      "url": "https://wacv.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "PRICAI",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-06-28T11:59:59+00:00",
+      "url": "https://2026.pricai.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/pricai.yml"
+    },
+    {
+      "conference": "ACCV",
+      "year": 2026,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-07-03T23:59:59+00:00",
+      "url": "https://accv2026.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/accv.yml"
+    },
+    {
+      "conference": "ACCV",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-07-05T23:59:59+00:00",
+      "url": "https://accv2026.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/accv.yml"
+    },
+    {
+      "conference": "ACML",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference Track",
+      "cutoff": "2026-07-06T11:59:59+00:00",
+      "url": "https://www.acml-conf.org/2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acml.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2027,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-07-22T11:59:59+00:00",
+      "url": "https://aaai.org/conference/aaai/aaai-27/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "ICTAI",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-07-22T11:59:59+00:00",
+      "url": "https://ictai.computer.org/2026/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ictai.yml"
+    },
+    {
+      "conference": "AAAI",
+      "year": 2027,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-07-29T11:59:59+00:00",
+      "url": "https://aaai.org/conference/aaai/aaai-27/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aaai.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2026,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Commitment deadline for papers with ARR reviews and meta-reviews",
+      "cutoff": "2026-08-03T11:59:59+00:00",
+      "url": "https://2026.emnlp.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
+    },
+    {
+      "conference": "DAI",
+      "year": 2026,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-08-04T11:59:59+00:00",
+      "url": "https://www.adai.ai/dai/2026/index.html",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/dai.yml"
+    },
+    {
+      "conference": "EACL",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2026-08-04T11:59:59+00:00",
+      "url": "https://2027.eacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml"
+    },
+    {
+      "conference": "LOG",
+      "year": 2026,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-08-06T11:59:59+00:00",
+      "url": "https://logconference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/log.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Reviewed-paper commitment, round 1",
+      "cutoff": "2026-08-08T11:59:59+00:00",
+      "url": "https://2026.aaclnet.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "LOG",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-08-08T11:59:59+00:00",
+      "url": "https://logconference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/log.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2027,
+      "rank": "N",
+      "kind": "abstract",
+      "comment": "Second round",
+      "cutoff": "2026-08-22T11:59:59+00:00",
+      "url": "https://wacv.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "IJCNLP",
+      "year": 2026,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Reviewed-paper commitment, round 2",
+      "cutoff": "2026-08-26T11:59:59+00:00",
+      "url": "https://2026.aaclnet.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnlp.yml"
+    },
+    {
+      "conference": "WACV",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Second round",
+      "cutoff": "2026-08-29T11:59:59+00:00",
+      "url": "https://wacv.thecvf.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/wacv.yml"
+    },
+    {
+      "conference": "CVC",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Round 1",
+      "cutoff": "2026-09-02T11:59:59+00:00",
+      "url": "https://saiconference.com/CVC",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvc.yml"
+    },
+    {
+      "conference": "ICRA",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Extended submission deadline",
+      "cutoff": "2026-09-17T07:59:59+00:00",
+      "url": "https://2027.ieee-icra.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2027,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-09-19T11:59:59+00:00",
+      "url": "https://iclr.cc/Conferences/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "ICLR",
+      "year": 2027,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-09-26T11:59:59+00:00",
+      "url": "https://iclr.cc/Conferences/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iclr.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2027,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-09-30T11:59:59+00:00",
+      "url": "https://virtual.aistats.org/Conferences/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2027,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Main track",
+      "cutoff": "2026-10-02T11:59:59+00:00",
+      "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "AISTATS",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-10-07T11:59:59+00:00",
+      "url": "https://virtual.aistats.org/Conferences/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aistats.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Main track",
+      "cutoff": "2026-10-09T11:59:59+00:00",
+      "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "EACL",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "EACL commitment after ARR meta-reviews; reviewed papers only",
+      "cutoff": "2026-10-12T11:59:59+00:00",
+      "url": "https://2027.eacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eacl.yml"
+    },
+    {
+      "conference": "ALT",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-10-13T11:59:59+00:00",
+      "url": "https://algorithmiclearningtheory.org/alt2027/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/alt.yml"
+    },
+    {
+      "conference": "COLING",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-10-13T11:59:59+00:00",
+      "url": "https://2027.coling-iccl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml"
+    },
+    {
+      "conference": "NAACL",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2026-10-13T11:59:59+00:00",
+      "url": "https://2027.naacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2027,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-10-24T11:59:59+00:00",
+      "url": "https://fg2027.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "FG",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-10-31T11:59:59+00:00",
+      "url": "https://fg2027.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/fg.yml"
+    },
+    {
+      "conference": "IntelliSys",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Round 1",
+      "cutoff": "2026-11-02T11:59:59+00:00",
+      "url": "https://saiconference.com/IntelliSys",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/intellisys.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2027,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-11-11T11:59:59+00:00",
+      "url": "https://cvpr.thecvf.com/Conferences/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Journal track; initial decision Jan 15, revised submission Apr 1",
+      "cutoff": "2026-11-16T11:59:59+00:00",
+      "url": "https://icdar2027.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "CVPR",
+      "year": 2027,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-11-17T11:59:59+00:00",
+      "url": "https://cvpr.thecvf.com/Conferences/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvpr.yml"
+    },
+    {
+      "conference": "EuroGP",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Full papers",
+      "cutoff": "2026-11-17T11:59:59+00:00",
+      "url": "https://www.evostar.org/2027/eurogp/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/eurogp.yml"
+    },
+    {
+      "conference": "EvoApplications",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Full papers",
+      "cutoff": "2026-11-17T11:59:59+00:00",
+      "url": "https://www.evostar.org/2027/evoapps/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evoapps.yml"
+    },
+    {
+      "conference": "EvoCOP",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Full papers",
+      "cutoff": "2026-11-17T11:59:59+00:00",
+      "url": "https://www.evostar.org/2027/evocop/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evocop.yml"
+    },
+    {
+      "conference": "EvoMUSART",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Full papers",
+      "cutoff": "2026-11-17T11:59:59+00:00",
+      "url": "https://www.evostar.org/2027/evomusart/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/evomusart.yml"
+    },
+    {
+      "conference": "ESANN",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-11-26T11:59:59+00:00",
+      "url": "https://www.esann.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml"
+    },
+    {
+      "conference": "RSS",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Stage 1: initial 6-page extended abstract submission",
+      "cutoff": "2026-12-05T11:59:59+00:00",
+      "url": "https://roboticsconference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2027,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2026-12-08T11:59:59+00:00",
+      "url": "https://icaps27.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "AAMAS",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "AAAI fast track; eligible AAAI-27 Main Technical Track resubmissions only",
+      "cutoff": "2026-12-12T11:59:59+00:00",
+      "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/aamas.yml"
+    },
+    {
+      "conference": "CPAL",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-12-13T11:59:59+00:00",
+      "url": "https://cpal.cc/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cpal.yml"
+    },
+    {
+      "conference": "ICAPS",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2026-12-15T11:59:59+00:00",
+      "url": "https://icaps27.icaps-conference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
+    },
+    {
+      "conference": "CVC",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Round 2",
+      "cutoff": "2026-12-16T11:59:59+00:00",
+      "url": "https://saiconference.com/CVC",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvc.yml"
+    },
+    {
+      "conference": "IntelliSys",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Round 2",
+      "cutoff": "2026-12-16T11:59:59+00:00",
+      "url": "https://saiconference.com/IntelliSys",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/intellisys.yml"
+    },
+    {
+      "conference": "COLING",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Commitment deadline for long research papers reviewed by ARR",
+      "cutoff": "2026-12-24T11:59:59+00:00",
+      "url": "https://2027.coling-iccl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/coling.yml"
+    },
+    {
+      "conference": "NAACL",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only",
+      "cutoff": "2026-12-24T11:59:59+00:00",
+      "url": "https://2027.naacl.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/naacl.yml"
+    },
+    {
+      "conference": "ACL",
+      "year": 2027,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2027-01-05T11:59:59+00:00",
+      "url": "https://2027.aclweb.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/acl.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2027,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Separate satellite event: August 15-17, 2027, Hengqin, China",
+      "cutoff": "2027-01-05T11:59:59+00:00",
+      "url": "https://2027.ijcai.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "IJCAI",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Separate satellite event: August 15-17, 2027, Hengqin, China",
+      "cutoff": "2027-01-12T11:59:59+00:00",
+      "url": "https://2027.ijcai.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcai.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2027,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2027-01-15T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2027,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2027-01-19T11:59:59+00:00",
+      "url": "https://gecco-2027.sigevo.org/HomePage",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "ICML",
+      "year": 2027,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2027-01-23T11:59:59+00:00",
+      "url": "https://icml.cc/Conferences/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "GECCO",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2027-01-26T11:59:59+00:00",
+      "url": "https://gecco-2027.sigevo.org/HomePage",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/gecco.yml"
+    },
+    {
+      "conference": "COLT",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Expected rebuttal March 29 - April 2; author notification on or before May 3.",
+      "cutoff": "2027-01-30T11:59:59+00:00",
+      "url": "https://learningtheory.org/colt2027/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/colt.yml"
+    },
+    {
+      "conference": "IJCNN",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2027-02-01T11:59:59+00:00",
+      "url": "https://ijcnn.org/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcnn.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2027,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "Conference track",
+      "cutoff": "2027-02-27T11:59:59+00:00",
+      "url": "https://icdar2027.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "IEEE CEC",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2027-03-01T11:59:59+00:00",
+      "url": "https://ieeecec.org/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cec.yml"
+    },
+    {
+      "conference": "ICPR",
+      "year": 2027,
+      "rank": "C",
+      "kind": "abstract",
+      "comment": "All dates tentative; March 1 is paper registration; author rebuttal May 17 (provisional, cutoff unspecified)",
+      "cutoff": "2027-03-02T11:59:59+00:00",
+      "url": "https://www.icpr2027.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
+    },
+    {
+      "conference": "IROS",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Paper submission deadline: March 1, 2027; exact cutoff time and timezone not specified on the official IEEE RAS event page",
+      "cutoff": "2027-03-02T11:59:59+00:00",
+      "url": "https://2027.ieee-iros.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
+    },
+    {
+      "conference": "ICDAR",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "Conference track",
+      "cutoff": "2027-03-06T11:59:59+00:00",
+      "url": "https://icdar2027.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
+    },
+    {
+      "conference": "ICPR",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "All dates tentative; March 1 is paper registration; author rebuttal May 17 (provisional, cutoff unspecified)",
+      "cutoff": "2027-03-09T11:59:59+00:00",
+      "url": "https://www.icpr2027.com/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
+    },
+    {
+      "conference": "ECAF",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Regular full research papers. The 5 May 2027 notification publishes a date only; its clock time 23:59:59 and timezone AoE are repository defaults.",
+      "cutoff": "2027-03-26T11:59:59+00:00",
+      "url": "https://2027.ecafconference.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecaf.yml"
+    },
+    {
+      "conference": "IJCB",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2027-04-11T11:59:59+00:00",
+      "url": "https://ijcb2027.ieee-biometrics.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ijcb.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2027,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Main track; author response period: June 15-18, 2027",
+      "cutoff": "2027-04-24T11:59:59+00:00",
+      "url": "https://kr.org/KR2027/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2027,
+      "rank": "B",
+      "kind": "abstract",
+      "comment": "Main track; phase 1 notification June 11; author response June 26-30.",
+      "cutoff": "2027-04-27T11:59:59+00:00",
+      "url": "https://ecai2027.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "KR",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Main track; author response period: June 15-18, 2027",
+      "cutoff": "2027-04-29T11:59:59+00:00",
+      "url": "https://kr.org/KR2027/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/kr.yml"
+    },
+    {
+      "conference": "ECAI",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "Main track; phase 1 notification June 11; author response June 26-30.",
+      "cutoff": "2027-05-01T11:59:59+00:00",
+      "url": "https://ecai2027.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecai.yml"
+    },
+    {
+      "conference": "ICMLA",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Main Conference Papers DDL.",
+      "cutoff": "2027-05-16T06:59:59+00:00",
+      "url": "https://www.icmla-conference.org/icmla27/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icmla.yml"
+    }
+  ]
+}

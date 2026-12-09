@@ -32,6 +32,12 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 阅读与订阅使用个人账号登录。线上内容由私有存储提供，公开仓库包含页面和通用功能的源码。左侧最新动态与阅读页使用同一个登录会话。
 
+## 会议投稿
+
+[会议投稿](https://shanweiqiao.github.io/information-board/conference-deadlines/) 收录 CCF Deadlines 的 AI 分类，按会议届次、名称和 CCF 分级筛选。摘要和正文的截止时间按北京时间显示，ARR 阶段保留原始备注。未知时间的记录在上游公布明确时刻后纳入。
+
+[更新工作流](.github/workflows/conference-deadlines.yml) 每天北京时间 07:23 抓取截止时间，保留上一次成功快照供页面使用。可从 GitHub Actions 手动运行，自动部署需要在 Settings → Pages 将 Source 设为 GitHub Actions。奖项资料按年度核对会议官方名单后维护于 [conference-awards.json](data/conference-awards.json)。投稿数据来自 [CCF Deadlines](https://github.com/ccfddl/ccf-deadlines)，适用 [MIT 许可](data/ccf-deadlines.LICENSE)。
+
 ## 学术活动
 
 在顶栏「学术活动」查看讲座、研讨会、会议、线上报名及主办方公布的回放。MLNLP、ELLIS、Stanford HAI 的公开日程按各来源当地日期刷新，复用信息板现有 GitHub Actions。ACL 的已核验会期和其他组织的活动主页也在这一页。具体时刻换算为北京时间，只公布日期的活动使用主办方日期。

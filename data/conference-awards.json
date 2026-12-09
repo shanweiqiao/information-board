@@ -1,0 +1,1369 @@
+[
+  {
+    "year": 2026,
+    "editions": [
+      {
+        "conference": "ACL",
+        "source": "https://2026.aclweb.org/program/best_papers/",
+        "papers": [
+          {
+            "title": "The Imperfective Paradox in Large Language Models",
+            "url": "https://aclanthology.org/2026.acl-long.689/",
+            "kind": "best"
+          },
+          {
+            "title": "Memory Efficiency and Resource-Rational Encoding in Sentence Processing",
+            "url": "https://aclanthology.org/2026.acl-long.1550/",
+            "kind": "best"
+          },
+          {
+            "title": "Characterizing the Expressivity of Local Attention in Transformers",
+            "url": "https://aclanthology.org/2026.acl-long.1739/",
+            "kind": "best"
+          },
+          {
+            "title": "MauBERT: Universal Phonetic Inductive Biases for Few-Shot Acoustic Units Discovery",
+            "url": "https://aclanthology.org/2026.acl-long.24/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Evolutionary Guided Decoding: Iterative Value Refinement for LLMs",
+            "url": "https://aclanthology.org/2026.acl-long.148/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Beyond the Final Actor: Modeling the Dual Roles of Creator and Editor for Fine-Grained LLM-Generated Text Detection",
+            "url": "https://aclanthology.org/2026.acl-long.235/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage",
+            "url": "https://aclanthology.org/2026.acl-long.270/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Hierarchical Acoustic-Semantic Modeling: Modality Separation and Semantic Coherence for Full-Duplex SLMs",
+            "url": "https://aclanthology.org/2026.acl-long.419/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Mind the (DH) Gap! A Contrast in Risky Choices Between Reasoning and Conversational LLMs",
+            "url": "https://aclanthology.org/2026.acl-long.479/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "MediEval: A Unified Medical Benchmark for Patient-Contextual and Knowledge-Grounded Reasoning in LLMs",
+            "url": "https://aclanthology.org/2026.acl-long.734/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Maximizing Local Entropy Where It Matters: Prefix-Aware Localized LLM Unlearning",
+            "url": "https://aclanthology.org/2026.acl-long.893/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "GeoRA: Geometry-Aware Low-Rank Adaptation for RLVR",
+            "url": "https://aclanthology.org/2026.acl-long.1110/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "CURE: Critique-Driven Unified Reinforcement Learning for Test-Time Self-Improvement",
+            "url": "https://aclanthology.org/2026.acl-long.1321/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Systematicity between Forms and Meanings across Languages Supports Efficient Communication",
+            "url": "https://aclanthology.org/2026.acl-long.1340/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Rethinking Entropy Interventions in RLVR: An Entropy Change Perspective",
+            "url": "https://aclanthology.org/2026.acl-long.1436/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "From Local to Global: Revisiting Structured Pruning Paradigms for Large Language Models",
+            "url": "https://aclanthology.org/2026.acl-long.1653/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Massively Multilingual Joint Segmentation and Glossing",
+            "url": "https://aclanthology.org/2026.acl-long.1657/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "CAR-bench: Evaluating the Consistency and Limit-Awareness of LLM Agents under Real-World Uncertainty",
+            "url": "https://aclanthology.org/2026.acl-long.1886/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "ViLL-E: Video LLM Embeddings for Retrieval",
+            "url": "https://aclanthology.org/2026.acl-long.2003/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "CxMP: A Linguistic Minimal-Pair Benchmark for Evaluating Constructional Understanding in Language Models",
+            "url": "https://aclanthology.org/2026.acl-long.2132/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "CIG: Measuring Conversational Information Gain in Deliberative Dialogues with Semantic Memory Dynamics",
+            "url": "https://aclanthology.org/2026.acl-long.2203/",
+            "kind": "outstanding"
+          }
+        ]
+      },
+      {
+        "conference": "EMNLP",
+        "source": "https://2026.emnlp.org/program/awards/",
+        "papers": [
+          {
+            "title": "DiscoTrace: Representing and Comparing Answering Strategies of Humans and LLMs in Information-Seeking Question Answering",
+            "url": "https://aclanthology.org/2026.emnlp-main.140/",
+            "kind": "best"
+          },
+          {
+            "title": "Don’t Read Everything: A Curvature-Conditioned Query for Linear Attention",
+            "url": "https://aclanthology.org/2026.emnlp-main.1153/",
+            "kind": "best"
+          },
+          {
+            "title": "Accelerating Constrained Decoding with Token Space Compression",
+            "url": "https://aclanthology.org/2026.emnlp-main.749/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Rethinking the Evaluation of Efficiency Methods for Multi-Agent Systems",
+            "url": "https://aclanthology.org/2026.emnlp-main.798/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "SkillHarm: Lifecycle-Aware Skill-Based Attacks via Automated Construction",
+            "url": "https://aclanthology.org/2026.emnlp-main.948/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following",
+            "url": "https://aclanthology.org/2026.emnlp-main.1037/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "OptiMer: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training",
+            "url": "https://aclanthology.org/2026.emnlp-main.1090/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Can MLLMs Perceive and Describe Medical Image Quality Beyond Scores?",
+            "url": "https://aclanthology.org/2026.emnlp-main.1129/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Omnilingual MT: Machine Translation for 1,600 Languages",
+            "url": "https://aclanthology.org/2026.emnlp-main.1280/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Do Benchmarks Measure the Same Thing? Evaluation-Free Benchmark Redundancy Analysis with SAE",
+            "url": "https://aclanthology.org/2026.emnlp-main.1284/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "UReason: Benchmarking Reasoning-to-Generation Alignment in Unified Multimodal Models",
+            "url": "https://aclanthology.org/2026.emnlp-main.2519/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "In-Place Feedback: Reliable Refinement for Multi-Turn Expert-LLM Collaboration",
+            "url": "https://aclanthology.org/2026.emnlp-main.1338/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "D3-Gym: Constructing Real-World Verifiable Environments for Data-Driven Discovery",
+            "url": "https://aclanthology.org/2026.emnlp-main.1501/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+            "url": "https://aclanthology.org/2026.emnlp-main.1612/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "From Token Probabilities to Semantic Constraints: Towards Declarative Probabilistic Evaluation of Language Models",
+            "url": "https://aclanthology.org/2026.emnlp-main.1752/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Conformal Certification of Reasoning Trace Prefixes",
+            "url": "https://aclanthology.org/2026.emnlp-main.1776/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "When Must Faithful Chain-of-Thought Fail? An Information-Theoretic Bound and Its Empirical Limits",
+            "url": "https://aclanthology.org/2026.emnlp-main.1823/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Diffusion Large Language Models for Visual Speech Recognition",
+            "url": "https://aclanthology.org/2026.emnlp-main.1826/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Race in the Record: Measuring Racial Signal and Model Inference in Police Arrest Narratives",
+            "url": "https://aclanthology.org/2026.emnlp-main.1850/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Aligned but Not Partner-Specific: How Multimodal LLM Agents Succeed in Reference Games Without Forming Conceptual Pacts",
+            "url": "https://aclanthology.org/2026.emnlp-main.1978/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Format as Nuisance: Intervention-Inspired Cross-Format Distillation for Knowledge Conflicts",
+            "url": "https://aclanthology.org/2026.emnlp-main.2028/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Double Trouble: Bilingual Pretraining Leaves Language-Conditioned Effects in Shared-Language Representations",
+            "url": "https://aclanthology.org/2026.emnlp-main.2062/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Language Identification for Non-Standard Varieties: Language Varieties as Geolects on a Geodesic Grid",
+            "url": "https://aclanthology.org/2026.emnlp-main.2175/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Accountable AI with Grounded, Faithful, Consistent, Actionable Rationales: A Case Study in Clinical Trial Matching with VERDICT",
+            "url": "https://aclanthology.org/2026.emnlp-main.2598/",
+            "kind": "outstanding"
+          }
+        ]
+      },
+      {
+        "conference": "ICLR",
+        "source": "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/",
+        "papers": [
+          {
+            "title": "Transformers are Inherently Succinct",
+            "url": "https://openreview.net/forum?id=Yxz92UuPLQ",
+            "kind": "outstanding"
+          },
+          {
+            "title": "LLMs Get Lost In Multi-Turn Conversation",
+            "url": "https://openreview.net/forum?id=VKGTGGcwl6",
+            "kind": "outstanding"
+          },
+          {
+            "title": "The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm",
+            "url": "https://openreview.net/forum?id=yRtgZ1K8hO",
+            "kind": "honorable"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "editions": [
+      {
+        "conference": "ACL",
+        "source": "https://2025.aclweb.org/program/awards/",
+        "papers": [
+          {
+            "title": "A Theory of Response Sampling in LLMs: Part Descriptive and Part Prescriptive",
+            "url": "https://aclanthology.org/2025.acl-long.1454/",
+            "kind": "best"
+          },
+          {
+            "title": "Fairness through Difference Awareness: Measuring Desired Group Discrimination in LLMs",
+            "url": "https://aclanthology.org/2025.acl-long.341/",
+            "kind": "best"
+          },
+          {
+            "title": "Language Models Resist Alignment: Evidence From Data Compression",
+            "url": "https://aclanthology.org/2025.acl-long.1141/",
+            "kind": "best"
+          },
+          {
+            "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
+            "url": "https://aclanthology.org/2025.acl-long.1126/",
+            "kind": "best"
+          },
+          {
+            "title": "A New Formulation of Zipf’s Meaning-Frequency Law through Contextual Diversity",
+            "url": "https://aclanthology.org/2025.acl-long.744/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "All That Glitters is Not Novel: Plagiarism in AI Generated Research",
+            "url": "https://aclanthology.org/2025.acl-long.1249/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Between Circuits and Chomsky: Pre-pretraining on Formal Languages Imparts Linguistic Biases",
+            "url": "https://aclanthology.org/2025.acl-long.478/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Beyond N-Grams: Rethinking Evaluation Metrics and Strategies for Multilingual Abstractive Summarization",
+            "url": "https://aclanthology.org/2025.acl-long.932/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Bridging the Language Gaps in Large Language Models with Inference-Time Cross-Lingual Intervention",
+            "url": "https://aclanthology.org/2025.acl-long.270/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Byte Latent Transformer: Patches Scale Better Than Tokens",
+            "url": "https://aclanthology.org/2025.acl-long.453/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Capability Salience Vector: Fine-grained Alignment of Loss and Capabilities for Downstream Task Scaling Law",
+            "url": "https://aclanthology.org/2025.acl-long.1157/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "From Real to Synthetic: Synthesizing Millions of Diversified and Complicated User Instructions with Attributed Grounding",
+            "url": "https://aclanthology.org/2025.acl-long.517/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "HALOGEN: Fantastic LLM Hallucinations and Where to Find Them",
+            "url": "https://aclanthology.org/2025.acl-long.71/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "HateDay: Insights from a Global Hate Speech Dataset Representative of a Day on Twitter",
+            "url": "https://aclanthology.org/2025.acl-long.115/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "IOT: Embedding Standardization Method Towards Zero Modality Gap",
+            "url": "",
+            "kind": "outstanding"
+          },
+          {
+            "title": "IndicSynth: A Large-Scale Multilingual Synthetic Speech Dataset for Low-Resource Indian Languages",
+            "url": "https://aclanthology.org/2025.acl-long.1070/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "LaTIM: Measuring Latent Token-to-Token Interactions in Mamba Models",
+            "url": "https://aclanthology.org/2025.acl-long.1194/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Llama See, Llama Do: A Mechanistic Perspective on Contextual Entrainment and Distraction in LLMs",
+            "url": "https://aclanthology.org/2025.acl-long.791/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "LLMs know their vulnerabilities: Uncover Safety Gaps through Natural Distribution Shifts",
+            "url": "https://aclanthology.org/2025.acl-long.1207/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Mapping 1,000+ Language Models via the Log-Likelihood Vector",
+            "url": "https://aclanthology.org/2025.acl-long.1584/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "MiniLongBench: The Low-cost Long Context Understanding Benchmark for Large Language Models",
+            "url": "https://aclanthology.org/2025.acl-long.560/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "PARME: Parallel Corpora for Low-Resourced Middle Eastern Languages",
+            "url": "https://aclanthology.org/2025.acl-long.1451/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Past Meets Present: Creating Historical Analogy with Large Language Models",
+            "url": "https://aclanthology.org/2025.acl-long.200/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Pre³: Enabling Deterministic Pushdown Automata for Faster Structured LLM Generation",
+            "url": "https://aclanthology.org/2025.acl-long.551/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Rethinking the Role of Prompting Strategies in LLM Test-Time Scaling: A Perspective of Probability Theory",
+            "url": "https://aclanthology.org/2025.acl-long.1356/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Revisiting Compositional Generalization Capability of Large Language Models Considering Instruction Following Ability",
+            "url": "https://aclanthology.org/2025.acl-long.1508/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Toward Automatic Discovery of a Canine Phonetic Alphabet",
+            "url": "https://aclanthology.org/2025.acl-long.451/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Towards the Law of Capacity Gap in Distilling Language Models",
+            "url": "https://aclanthology.org/2025.acl-long.1097/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Turning Trash into Treasure: Accelerating Inference of Large Language Models with Token Recycling",
+            "url": "https://aclanthology.org/2025.acl-long.338/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Typology-Guided Adaptation for African NLP",
+            "url": "",
+            "kind": "outstanding"
+          }
+        ]
+      },
+      {
+        "conference": "EMNLP",
+        "source": "https://2025.emnlp.org/program/awards/",
+        "papers": [
+          {
+            "title": "Infini-gram mini: Exact n-gram Search at the Internet Scale with FM-Index",
+            "url": "https://aclanthology.org/2025.emnlp-main.1268/",
+            "kind": "best"
+          },
+          {
+            "title": "LingGym: How Far Are LLMs from Thinking Like Field Linguists?",
+            "url": "https://aclanthology.org/2025.emnlp-main.69/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Mind the Value-Action Gap: Do LLMs Act in Alignment with Their Values?",
+            "url": "https://aclanthology.org/2025.emnlp-main.154/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "DiscoSG: Towards Discourse-Level Text Scene Graph Parsing through Iterative Graph Refinement",
+            "url": "https://aclanthology.org/2025.emnlp-main.398/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Generative or Discriminative? Revisiting Text Classification in the Era of Transformers",
+            "url": "https://aclanthology.org/2025.emnlp-main.486/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Measuring Chain of Thought Faithfulness by Unlearning Reasoning Steps",
+            "url": "https://aclanthology.org/2025.emnlp-main.504/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "MiCRo: Mixture Modeling and Context-aware Routing for Personalized Preference Learning",
+            "url": "https://aclanthology.org/2025.emnlp-main.882/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Causal Interventions Reveal Shared Structure Across English Filler-Gap Constructions",
+            "url": "https://aclanthology.org/2025.emnlp-main.1271/",
+            "kind": "outstanding"
+          }
+        ]
+      },
+      {
+        "conference": "ICLR",
+        "source": "https://blog.iclr.cc/2025/04/22/announcing-the-outstanding-paper-awards-at-iclr-2025/",
+        "papers": [
+          {
+            "title": "Safety Alignment Should be Made More Than Just a Few Tokens Deep",
+            "url": "https://openreview.net/forum?id=6Mxhg9PtDE",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Learning Dynamics of LLM Finetuning",
+            "url": "https://openreview.net/forum?id=tPNHOoZFl9",
+            "kind": "outstanding"
+          },
+          {
+            "title": "AlphaEdit: Null-Space Constrained Model Editing for Language Models",
+            "url": "https://openreview.net/forum?id=HvSytvg3Jh",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Data Shapley in One Training Run",
+            "url": "https://openreview.net/forum?id=HD6bWcj87Y",
+            "kind": "honorable"
+          },
+          {
+            "title": "SAM 2: Segment Anything in Images and Videos",
+            "url": "https://openreview.net/forum?id=Ha6RTeWMd0",
+            "kind": "honorable"
+          },
+          {
+            "title": "Faster Cascades via Speculative Decoding",
+            "url": "https://openreview.net/forum?id=vo9t20wsmd",
+            "kind": "honorable"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": 2024,
+    "editions": [
+      {
+        "conference": "ACL",
+        "source": "https://2024.aclweb.org/program/best_papers/",
+        "papers": [
+          {
+            "title": "Mission: Impossible Language Models",
+            "url": "https://aclanthology.org/2024.acl-long.787/",
+            "kind": "best"
+          },
+          {
+            "title": "Semisupervised Neural Proto-Language Reconstruction",
+            "url": "https://aclanthology.org/2024.acl-long.788/",
+            "kind": "best"
+          },
+          {
+            "title": "Why are Sensitive Functions Hard for Transformers?",
+            "url": "https://aclanthology.org/2024.acl-long.800/",
+            "kind": "best"
+          },
+          {
+            "title": "Natural Language Satisfiability: Exploring the Problem Distribution and Evaluating Transformer-based Language Models",
+            "url": "https://aclanthology.org/2024.acl-long.815/",
+            "kind": "best"
+          },
+          {
+            "title": "Deciphering Oracle Bone Language with Diffusion Models",
+            "url": "https://aclanthology.org/2024.acl-long.831/",
+            "kind": "best"
+          },
+          {
+            "title": "Causal Estimation of Memorisation Profiles",
+            "url": "https://aclanthology.org/2024.acl-long.834/",
+            "kind": "best"
+          },
+          {
+            "title": "Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model",
+            "url": "https://aclanthology.org/2024.acl-long.845/",
+            "kind": "best"
+          },
+          {
+            "title": "Quantized Side Tuning: Fast and Memory-Efficient Tuning of Quantized Large Language Models",
+            "url": "https://aclanthology.org/2024.acl-long.1/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "L-Eval: Instituting Standardized Evaluation for Long Context Language Models",
+            "url": "https://aclanthology.org/2024.acl-long.776/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Causal-Guided Active Learning for Debiasing Large Language Models",
+            "url": "https://aclanthology.org/2024.acl-long.778/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "CausalGym: Benchmarking causal interpretability methods on linguistic tasks",
+            "url": "https://aclanthology.org/2024.acl-long.785/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Don’t Hallucinate, Abstain: Identifying LLM Knowledge Gaps via Multi-LLM Collaboration",
+            "url": "https://aclanthology.org/2024.acl-long.786/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Speech Translation with Speech Foundation Models and Large Language Models: What is There and What is Missing?",
+            "url": "https://aclanthology.org/2024.acl-long.789/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Must NLP be Extractive?",
+            "url": "https://aclanthology.org/2024.acl-long.797/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "IRCoder: Intermediate Representations Make Language Models Robust Multilingual Code Generators",
+            "url": "https://aclanthology.org/2024.acl-long.802/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "MultiLegalPile: A 689GB Multilingual Legal Corpus",
+            "url": "https://aclanthology.org/2024.acl-long.805/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "PsySafe: A Comprehensive Framework for Psychological-based Attack, Defense, and Evaluation of Multi-agent System Safety",
+            "url": "https://aclanthology.org/2024.acl-long.812/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Can Large Language Models be Good Emotional Supporter? Mitigating Preference Bias on Emotional Support Conversation",
+            "url": "https://aclanthology.org/2024.acl-long.813/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Political Compass or Spinning Arrow? Towards More Meaningful Evaluations for Values and Opinions in Large Language Models",
+            "url": "https://aclanthology.org/2024.acl-long.816/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models",
+            "url": "https://aclanthology.org/2024.acl-long.818/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Do Llamas Work in English? On the Latent Language of Multilingual Transformers",
+            "url": "https://aclanthology.org/2024.acl-long.820/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Getting Serious about Humor: Crafting Humor Datasets with Unfunny Large Language Models",
+            "url": "https://aclanthology.org/2024.acl-short.76/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Estimating the Level of Dialectness Predicts Inter-annotator Agreement in Multi-dialect Arabic Datasets",
+            "url": "https://aclanthology.org/2024.acl-short.70/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "G-DIG: Towards Gradient-based DIverse and hiGh-quality Instruction Data Selection for Machine Translation",
+            "url": "https://aclanthology.org/2024.acl-long.821/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Media Framing: A typology and Survey of Computational Approaches Across Disciplines",
+            "url": "https://aclanthology.org/2024.acl-long.822/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "SPZ: A Semantic Perturbation-based Data Augmentation Method with Zonal-Mixing for Alzheimer’s Disease Detection",
+            "url": "https://aclanthology.org/2024.acl-long.823/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Greed is All You Need: An Evaluation of Tokenizer Inference Methods",
+            "url": "https://aclanthology.org/2024.acl-short.73/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Language Complexity and Speech Recognition Accuracy: Orthographic Complexity Hurts, Phonological Complexity Doesn’t",
+            "url": "https://aclanthology.org/2024.acl-long.827/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Steering Llama 2 via Contrastive Activation Addition",
+            "url": "https://aclanthology.org/2024.acl-long.828/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "EconAgent: Large Language Model-Empowered Agents for Simulating Macroeconomic Activities",
+            "url": "https://aclanthology.org/2024.acl-long.829/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "M4LE: A Multi-Ability Multi-Range Multi-Task Multi-Domain Long-Context Evaluation Benchmark for Large Language Models",
+            "url": "https://aclanthology.org/2024.acl-long.832/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "CHECKWHY: Causal Fact Verification via Argument Structure",
+            "url": "https://aclanthology.org/2024.acl-long.835/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "On Efficient and Statistical Quality Estimation for Data Annotation",
+            "url": "https://aclanthology.org/2024.acl-long.837/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Emulated Disalignment: Safety Alignment for Large Language Models May Backfire!",
+            "url": "https://aclanthology.org/2024.acl-long.842/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "IndicLLMSuite: A Blueprint for Creating Pre-training and Fine-Tuning Datasets for Indian Languages",
+            "url": "https://aclanthology.org/2024.acl-long.843/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "MultiPICo: Multilingual Perspectivist Irony Corpus",
+            "url": "https://aclanthology.org/2024.acl-long.849/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "MMToM-QA: Multimodal Theory of Mind Question Answering",
+            "url": "https://aclanthology.org/2024.acl-long.851/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "MAP’s not dead yet: Uncovering true language model modes by conditioning away degeneracy",
+            "url": "https://aclanthology.org/2024.acl-long.855/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "NounAtlas: Filling the Gap in Nominal Semantic Role Labeling",
+            "url": "https://aclanthology.org/2024.acl-long.857/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "The Earth is Flat because…: Investigating LLMs’ Belief towards Misinformation via Persuasive Conversation",
+            "url": "https://aclanthology.org/2024.acl-long.858/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Let’s Go Real Talk: Spoken Dialogue Model for Face-to-Face Conversation",
+            "url": "https://aclanthology.org/2024.acl-long.860/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Word Embeddings Are Steers for Language Models",
+            "url": "https://aclanthology.org/2024.acl-long.864/",
+            "kind": "outstanding"
+          }
+        ]
+      },
+      {
+        "conference": "EMNLP",
+        "source": "https://2024.emnlp.org/program/best_papers/",
+        "papers": [
+          {
+            "title": "An image speaks a thousand words, but can everyone listen? On image transcreation for cultural relevance",
+            "url": "https://aclanthology.org/2024.emnlp-main.573/",
+            "kind": "best"
+          },
+          {
+            "title": "Towards Robust Speech Representation Learning for Thousands of Languages",
+            "url": "https://aclanthology.org/2024.emnlp-main.570/",
+            "kind": "best"
+          },
+          {
+            "title": "Backward Lens: Projecting Language Model Gradients into the Vocabulary Space",
+            "url": "https://aclanthology.org/2024.emnlp-main.142/",
+            "kind": "best"
+          },
+          {
+            "title": "Pretraining Data Detection for Large Language Models: A Divergence-based Calibration Method",
+            "url": "https://aclanthology.org/2024.emnlp-main.300/",
+            "kind": "best"
+          },
+          {
+            "title": "CoGen: Learning from Feedback with Coupled Comprehension and Generation",
+            "url": "https://aclanthology.org/2024.emnlp-main.721/",
+            "kind": "best"
+          },
+          {
+            "title": "Fishing for Magikarp: Automatically Detecting Under-trained Tokens in Large Language Models",
+            "url": "https://aclanthology.org/2024.emnlp-main.649/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Learning to Retrieve Iteratively for In-Context Learning",
+            "url": "https://aclanthology.org/2024.emnlp-main.406/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Measuring Psychological Depth in Language Models",
+            "url": "https://aclanthology.org/2024.emnlp-main.953/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Do LLMs Plan Like Human Writers? Comparing Journalist Coverage of Press Releases with LLMs",
+            "url": "https://aclanthology.org/2024.emnlp-main.1216/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Words Worth a Thousand Pictures: Measuring and Understanding Perceptual Variability in Text-to-Image Generation",
+            "url": "https://aclanthology.org/2024.emnlp-main.311/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Finding Blind Spots in Evaluator LLMs with Interpretable Checklists",
+            "url": "https://aclanthology.org/2024.emnlp-main.911/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "GoldCoin: Grounding Large Language Models in Privacy Laws via Contextual Integrity Theory",
+            "url": "https://aclanthology.org/2024.emnlp-main.195/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Verification and Refinement of Natural Language Explanations through LLM-Symbolic Theorem Proving",
+            "url": "https://aclanthology.org/2024.emnlp-main.172/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "The Zeno’s Paradox of ‘Low-Resource’ Languages",
+            "url": "https://aclanthology.org/2024.emnlp-main.983/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "When Is Multilinguality a Curse? Language Modeling for 250 High- and Low-Resource Languages",
+            "url": "https://aclanthology.org/2024.emnlp-main.236/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Language Models Learn Rare Phenomena from Less Rare Phenomena: The Case of the Missing AANNs",
+            "url": "https://aclanthology.org/2024.emnlp-main.53/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Fool Me Once? Contrasting Textual and Visual Explanations in a Clinical Decision-Support Setting",
+            "url": "https://aclanthology.org/2024.emnlp-main.1051/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Threshold-driven Pruning with Segmented Maximum Term Weights for Approximate Cluster-based Sparse Retrieval",
+            "url": "https://aclanthology.org/2024.emnlp-main.1101/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Learning Planning-based Reasoning by Trajectories Collection and Process Reward Synthesizing",
+            "url": "https://aclanthology.org/2024.emnlp-main.20/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Are Large Language Models Capable of Generating Human-Level Narratives?",
+            "url": "https://aclanthology.org/2024.emnlp-main.978/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Formality is Favored: Unraveling the Learning Preferences of Large Language Models on Data with Conflicting Knowledge",
+            "url": "https://aclanthology.org/2024.emnlp-main.304/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "OATH-Frames: Characterizing Online Attitudes Towards Homelessness with LLM Assistants",
+            "url": "https://aclanthology.org/2024.emnlp-main.724/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "SUPER: Evaluating Agents on Setting Up and Executing Tasks from Research Repositories",
+            "url": "https://aclanthology.org/2024.emnlp-main.702/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Towards Cross-Cultural Machine Translation with Retrieval-Augmented Generation from Multilingual Knowledge Graphs",
+            "url": "https://aclanthology.org/2024.emnlp-main.914/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Which questions should I answer? Salience Prediction of Inquisitive Questions",
+            "url": "https://aclanthology.org/2024.emnlp-main.1114/",
+            "kind": "outstanding"
+          }
+        ]
+      },
+      {
+        "conference": "ICLR",
+        "source": "https://blog.iclr.cc/2024/05/06/iclr-2024-outstanding-paper-awards/",
+        "papers": [
+          {
+            "title": "Generalization in diffusion models arises from geometry-adaptive harmonic representations",
+            "url": "https://openreview.net/forum?id=ANvmVS2Yr0",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Learning Interactive Real-World Simulators",
+            "url": "https://openreview.net/forum?id=sFyTZEqmUY",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Never Train from Scratch: Fair Comparison of Long-Sequence Models Requires Data-Driven Priors",
+            "url": "https://openreview.net/forum?id=PdaPky8MUn",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Protein Discovery with Discrete Walk-Jump Sampling",
+            "url": "https://openreview.net/forum?id=zMPHKOmQNb",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Vision Transformers Need Registers",
+            "url": "https://openreview.net/forum?id=2dnO3LLiJ1",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Amortizing intractable inference in large language models",
+            "url": "https://openreview.net/forum?id=Ouj6p4ca60",
+            "kind": "honorable"
+          },
+          {
+            "title": "Approximating Nash Equilibria in Normal-Form Games via Stochastic Optimization",
+            "url": "https://openreview.net/forum?id=cc8h3I3V4E",
+            "kind": "honorable"
+          },
+          {
+            "title": "Beyond Weisfeiler-Lehman: A Quantitative Framework for GNN Expressiveness",
+            "url": "https://openreview.net/forum?id=HSKaGOi7Ar",
+            "kind": "honorable"
+          },
+          {
+            "title": "Flow Matching on General Geometries",
+            "url": "https://openreview.net/forum?id=g7ohDlTITL",
+            "kind": "honorable"
+          },
+          {
+            "title": "Is ImageNet worth 1 video? Learning strong image encoders from 1 long unlabelled video",
+            "url": "https://openreview.net/forum?id=Yen1lGns2o",
+            "kind": "honorable"
+          },
+          {
+            "title": "Meta Continual Learning Revisited: Implicitly Enhancing Online Hessian Approximation via Variance Reduction",
+            "url": "https://openreview.net/forum?id=TpD2aG1h0D",
+            "kind": "honorable"
+          },
+          {
+            "title": "Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs",
+            "url": "https://openreview.net/forum?id=uNrFpDPMyo",
+            "kind": "honorable"
+          },
+          {
+            "title": "Proving Test Set Contamination in Black-Box Language Models",
+            "url": "https://openreview.net/forum?id=KS8mIvetg2",
+            "kind": "honorable"
+          },
+          {
+            "title": "Robust agents learn causal world models",
+            "url": "https://openreview.net/forum?id=pOoKI3ouv1",
+            "kind": "honorable"
+          },
+          {
+            "title": "The mechanistic basis of data dependence and abrupt learning in an in-context classification task",
+            "url": "https://openreview.net/forum?id=aN4Jf6Cx69",
+            "kind": "honorable"
+          },
+          {
+            "title": "Towards a statistical theory of data selection under weak supervision",
+            "url": "https://openreview.net/forum?id=HhfcNgQn6p",
+            "kind": "honorable"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": 2023,
+    "editions": [
+      {
+        "conference": "ACL",
+        "source": "https://2023.aclweb.org/program/best_papers/",
+        "papers": [
+          {
+            "title": "Do Androids Laugh at Electric Sheep? Humor “Understanding” Benchmarks from The New Yorker Caption Contest",
+            "url": "https://aclanthology.org/2023.acl-long.41/",
+            "kind": "best"
+          },
+          {
+            "title": "What the DAAM: Interpreting Stable Diffusion Using Cross Attention",
+            "url": "https://aclanthology.org/2023.acl-long.310/",
+            "kind": "best"
+          },
+          {
+            "title": "From Pretraining Data to Language Models to Downstream Tasks: Tracking the Trails of Political Biases Leading to Unfair NLP Models",
+            "url": "https://aclanthology.org/2023.acl-long.656/",
+            "kind": "best"
+          },
+          {
+            "title": "Backpack Language Models",
+            "url": "https://aclanthology.org/2023.acl-long.506/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "CAME: Confidence-guided Adaptive Memory Efficient Optimization",
+            "url": "https://aclanthology.org/2023.acl-long.243/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Causes and Cures for Interference in Multilingual Translation",
+            "url": "https://aclanthology.org/2023.acl-long.883/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Cognitive Reframing of Negative Thoughts through Human-Language Model Interaction",
+            "url": "https://aclanthology.org/2023.acl-long.555/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Compositional Generalization without Trees using Multiset Tagging and Latent Permutations",
+            "url": "https://aclanthology.org/2023.acl-long.810/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Considerations for meaningful sign language machine translation based on glosses",
+            "url": "https://aclanthology.org/2023.acl-short.60/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Dense-ATOMIC: Towards Densely-connected ATOMIC with High Knowledge Coverage and Massive Multi-hop Paths",
+            "url": "https://aclanthology.org/2023.acl-long.742/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Dissecting Transformer Length Extrapolation via the Lens of Receptive Field Analysis",
+            "url": "https://aclanthology.org/2023.acl-long.756/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Distilling Script Knowledge from Large Language Models for Constrained Language Planning",
+            "url": "https://aclanthology.org/2023.acl-long.236/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Do PLMs Know and Understand Ontological Knowledge?",
+            "url": "https://aclanthology.org/2023.acl-long.173/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Don’t Generate, Discriminate: A Proposal for Grounding Language Models to Real-World Environments",
+            "url": "https://aclanthology.org/2023.acl-long.270/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Extrinsic Evaluation of Machine Translation Metrics",
+            "url": "https://aclanthology.org/2023.acl-long.730/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Faithful Low-Resource Data-to-Text Generation through Cycle Training",
+            "url": "https://aclanthology.org/2023.acl-long.160/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Generalizing Backpropagation for Gradient-Based Interpretability",
+            "url": "https://aclanthology.org/2023.acl-long.669/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Hexatagging: Projective Dependency Parsing as Tagging",
+            "url": "https://aclanthology.org/2023.acl-short.124/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Hybrid Transducer and Attention based Encoder-Decoder Modeling for Speech-to-Text Tasks",
+            "url": "https://aclanthology.org/2023.acl-long.695/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Improving Pretraining Techniques for Code-Switched NLP",
+            "url": "https://aclanthology.org/2023.acl-long.66/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Knowledge Transfer in Incremental Learning for Multilingual Neural Machine Translation",
+            "url": "https://aclanthology.org/2023.acl-long.852/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Language model acceptability judgements are not always robust to context",
+            "url": "https://aclanthology.org/2023.acl-long.333/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Linear Classifier: An Often-Forgotten Baseline for Text Classification",
+            "url": "https://aclanthology.org/2023.acl-short.160/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Minding Language Models’ (Lack of) Theory of Mind: A Plug-and-Play Multi-Character Belief Tracker",
+            "url": "https://aclanthology.org/2023.acl-long.780/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "MultiInstruct: Improving Multi-Modal Zero-Shot Learning via Instruction Tuning",
+            "url": "https://aclanthology.org/2023.acl-long.641/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Multilingual LLMs are Better Cross-lingual In-context Learners with Alignment",
+            "url": "https://aclanthology.org/2023.acl-long.346/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Neural Machine Translation Methods for Translating Text to Sign Language Glosses",
+            "url": "https://aclanthology.org/2023.acl-long.700/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "NLPositionality: Characterizing Design Biases of Datasets and Models",
+            "url": "https://aclanthology.org/2023.acl-long.505/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "PeaCoK: Persona Commonsense Knowledge for Consistent and Engaging Narratives",
+            "url": "https://aclanthology.org/2023.acl-long.362/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "QUEST: A Retrieval Dataset of Entity-Seeking Queries with Implicit Set Operations",
+            "url": "https://aclanthology.org/2023.acl-long.784/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Question-Answering in a Low-resourced Language: Benchmark Dataset and Models for Tigrinya",
+            "url": "https://aclanthology.org/2023.acl-long.661/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Scaling in Cognitive Modelling: a Multilingual Approach to Human Reading Times",
+            "url": "https://aclanthology.org/2023.acl-short.14/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "SCOTT: Self-Consistent Chain-of-Thought Distillation",
+            "url": "https://aclanthology.org/2023.acl-long.304/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "The Mechanical Bard: An Interpretable Machine Learning Approach to Shakespearean Sonnet Generation",
+            "url": "https://aclanthology.org/2023.acl-short.140/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "The Tail Wagging the Dog: Dataset Construction Biases of Social Bias Benchmarks",
+            "url": "https://aclanthology.org/2023.acl-short.118/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Towards Zero-Shot Multilingual Transfer for Code-Switched Responses",
+            "url": "https://aclanthology.org/2023.acl-long.417/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Transfer and Active Learning for Dissonance Detection: Addressing the Rare-Class Challenge",
+            "url": "https://aclanthology.org/2023.acl-long.665/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "VisText: A Benchmark for Semantically Rich Chart Captioning",
+            "url": "https://aclanthology.org/2023.acl-long.401/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "What’s the Meaning of Superhuman Performance in Today’s NLU?",
+            "url": "https://aclanthology.org/2023.acl-long.697/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "WikiBio: a Semantic Resource for the Intersectional Analysis of Biographical Events",
+            "url": "https://aclanthology.org/2023.acl-long.691/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "World-to-Words: Grounded Open Vocabulary Acquisition through Fast Mapping in Vision-Language Models",
+            "url": "https://aclanthology.org/2023.acl-long.31/",
+            "kind": "outstanding"
+          }
+        ]
+      },
+      {
+        "conference": "EMNLP",
+        "source": "https://2023.emnlp.org/program/best_papers/",
+        "papers": [
+          {
+            "title": "Label Words are Anchors: An Information Flow Perspective for Understanding In-Context Learning",
+            "url": "https://aclanthology.org/2023.emnlp-main.609/",
+            "kind": "best"
+          },
+          {
+            "title": "Faster Minimum Bayes Risk Decoding with Confidence-based Pruning",
+            "url": "https://aclanthology.org/2023.emnlp-main.767/",
+            "kind": "best"
+          },
+          {
+            "title": "Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs Through a Global Prompt Hacking Competition",
+            "url": "https://aclanthology.org/2023.emnlp-main.302/",
+            "kind": "best"
+          },
+          {
+            "title": "PaperMage: A Unified Toolkit for Processing, Representing, and Manipulating Visually-Rich Scientific Documents",
+            "url": "https://aclanthology.org/2023.emnlp-demo.45/",
+            "kind": "best"
+          },
+          {
+            "title": "Personalized Dense Retrieval on Global Index for Voice-enabled Conversational Systems",
+            "url": "",
+            "kind": "best"
+          },
+          {
+            "title": "LINC: A Neurosymbolic Approach for Logical Reasoning by Combining Language Models with First-Order Logic Provers",
+            "url": "https://aclanthology.org/2023.emnlp-main.313/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Toward a Critical Toponymy Framework for Named Entity Recognition: A Case Study of Airbnb in New York City",
+            "url": "https://aclanthology.org/2023.emnlp-main.284/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "SODA: Million-scale Dialogue Distillation with Social Commonsense Contextualization",
+            "url": "https://aclanthology.org/2023.emnlp-main.799/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Incorporating Worker Perspectives into MTurk Annotation Practices for NLP",
+            "url": "https://aclanthology.org/2023.emnlp-main.64/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Physician Detection of Clinical Harm in Machine Translation: Quality Estimation Aids in Reliance and Backtranslation Identifies Critical Errors",
+            "url": "https://aclanthology.org/2023.emnlp-main.712/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Preserving Knowledge Invariance: Rethinking Robustness Evaluation of Open Information Extraction",
+            "url": "https://aclanthology.org/2023.emnlp-main.360/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agents",
+            "url": "https://aclanthology.org/2023.emnlp-main.923/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Unraveling Feature Extraction Mechanisms in Neural Networks",
+            "url": "https://aclanthology.org/2023.emnlp-main.650/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "ViPE: Visualise Pretty-much Everything",
+            "url": "https://aclanthology.org/2023.emnlp-main.333/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Revisiting the Optimality of Word Lengths",
+            "url": "https://aclanthology.org/2023.emnlp-main.137/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Language Model Quality Correlates with Psychometric Predictive Power in Multiple Languages",
+            "url": "https://aclanthology.org/2023.emnlp-main.466/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "FedID: Federated Interactive Distillation for Large-Scale Pretraining Language Models",
+            "url": "https://aclanthology.org/2023.emnlp-main.529/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Ties Matter: Meta-Evaluating Modern Metrics with Pairwise Accuracy and Tie Calibration",
+            "url": "https://aclanthology.org/2023.emnlp-main.798/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Cross-Lingual Consistency of Factual Knowledge in Multilingual Language Models",
+            "url": "https://aclanthology.org/2023.emnlp-main.658/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Look-back Decoding for Open-Ended Text Generation",
+            "url": "https://aclanthology.org/2023.emnlp-main.66/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Text Embeddings Reveal (Almost) As Much As Text",
+            "url": "https://aclanthology.org/2023.emnlp-main.765/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Understanding Compositional Data Augmentation in Typologically Diverse Morphological Inflection",
+            "url": "https://aclanthology.org/2023.emnlp-main.19/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "IfQA: A Dataset for Open-domain Question Answering under Counterfactual Presuppositions",
+            "url": "https://aclanthology.org/2023.emnlp-main.515/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Counter Turing Test (CT2): AI-Generated Text Detection is Not as Easy as You May Think - Introducing AI Detectability Index (ADI)",
+            "url": "",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Bridging Continuous and Discrete Spaces: Interpretable Sentence Representation Learning via Compositional Operations",
+            "url": "https://aclanthology.org/2023.emnlp-main.900/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "The Sentiment Problem: A Critical Survey towards Deconstructing Sentiment Analysis",
+            "url": "https://aclanthology.org/2023.emnlp-main.848/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Homophone Disambiguation Reveals Patterns of Context Mixing in Speech Transformers",
+            "url": "https://aclanthology.org/2023.emnlp-main.513/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Background Summarization of Event Timelines",
+            "url": "https://aclanthology.org/2023.emnlp-main.505/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Linear-Time Modeling of Linguistic Structure: An Order-Theoretic Perspective",
+            "url": "https://aclanthology.org/2023.emnlp-main.52/",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Joint Dialogue Topic Segmentation and Categorization: A Case Study on Clinical Spoken Conversations",
+            "url": "",
+            "kind": "outstanding"
+          }
+        ]
+      },
+      {
+        "conference": "ICLR",
+        "source": "https://blog.iclr.cc/2023/03/21/announcing-the-iclr-2023-outstanding-paper-award-recipients/",
+        "papers": [
+          {
+            "title": "Universal Few-shot Learning of Dense Prediction Tasks with Visual Token Matching",
+            "url": "https://openreview.net/forum?id=88nT0j5jAn",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Rethinking the Expressive Power of GNNs via Graph Biconnectivity",
+            "url": "https://openreview.net/forum?id=r9hNv76KoT3",
+            "kind": "outstanding"
+          },
+          {
+            "title": "DreamFusion: Text-to-3D using 2D Diffusion",
+            "url": "https://openreview.net/forum?id=FjNys5c7VyY",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Emergence of Maps in the Memories of Blind Navigation Agents",
+            "url": "https://openreview.net/forum?id=lTt4KjHSsyl",
+            "kind": "outstanding"
+          },
+          {
+            "title": "Towards Understanding Ensemble, Knowledge Distillation and Self-Distillation in Deep Learning",
+            "url": "https://openreview.net/forum?id=Uuf2q9TfXGA",
+            "kind": "honorable"
+          },
+          {
+            "title": "Mastering the Game of No-Press Diplomacy via Human-Regularized Reinforcement Learning and Planning",
+            "url": "https://openreview.net/forum?id=F61FwJTZhb",
+            "kind": "honorable"
+          },
+          {
+            "title": "On the duality between contrastive and non-contrastive self-supervised learning",
+            "url": "https://openreview.net/forum?id=kDEL91Dufpa",
+            "kind": "honorable"
+          },
+          {
+            "title": "Conditional Antibody Design as 3D Equivariant Graph Translation",
+            "url": "https://openreview.net/forum?id=LFHFQbjxIiP",
+            "kind": "honorable"
+          },
+          {
+            "title": "Disentanglement with Biological Constraints: A Theory of Functional Cell Types",
+            "url": "https://openreview.net/forum?id=9Z_GfhZnGH",
+            "kind": "honorable"
+          }
+        ]
+      }
+    ]
+  }
+]

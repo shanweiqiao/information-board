@@ -1,0 +1,43 @@
+---
+interface Props {
+  entries: {
+    conference: string; year: number; rank: string | null; kind: string;
+    comment: string; cutoff: string; url: string; source: string;
+  }[];
+  locale: string;
+  formatter: Intl.DateTimeFormat;
+}
+
+const { entries, locale, formatter } = Astro.props;
+const english = locale.startsWith('en');
+
+function deadlineLabel(kind: string, comment: string) {
+  if (kind === 'abstract') return english ? 'Abstract' : '摘要';
+  if (/\bcommitment\b/i.test(comment)) return english ? 'Commitment' : '承诺';
+  if (/\bARR\b/i.test(comment)) return english ? 'ARR submission' : 'ARR 投稿';
+  return english ? 'Paper submission' : '正文投稿';
+}
+---
+{entries.map(({ conference, year, rank, kind, comment, cutoff, url, source }) => (
+  <li data-cutoff={cutoff} data-year={year} data-conference={conference} data-rank={rank ?? ''}>
+    <div class="deadline-title">
+      <a href={url}>{conference} {year}</a>
+      {rank && rank !== 'N' && <span>CCF {rank}</span>}
+      <span>{deadlineLabel(kind, comment)}</span>
+    </div>
+    <div class="deadline-meta">
+      <time datetime={cutoff}>{formatter.format(new Date(cutoff))}</time>
+      <span data-clock></span>
+      <a href={source}>{english ? 'Source' : '来源'}</a>
+    </div>
+    {comment && <p>{comment}</p>}
+  </li>
+))}
+<style>
+  li { padding: .65rem 0; border-top: 1px solid var(--border); }
+  .deadline-title, .deadline-meta { display: flex; flex-wrap: wrap; gap: .25rem .65rem; align-items: baseline; }
+  .deadline-title > a { font-weight: 650; }
+  .deadline-title span, .deadline-meta, p { font-size: .85rem; color: var(--muted-foreground); }
+  [data-clock]:not(:empty) { font-weight: 650; color: var(--foreground); font-variant-numeric: tabular-nums; }
+  a:hover { text-decoration: underline; }
+</style>
