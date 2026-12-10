@@ -1,4 +1,4 @@
-name: Refresh AI conference deadlines
+name: Refresh and publish information board
 
 on:
   schedule:
@@ -10,6 +10,10 @@ on:
       - '.github/workflows/conference-deadlines.yml'
       - 'scripts/update_conference_deadlines.py'
       - 'data/conference-*.json'
+      - 'data/reader*.json'
+      - 'scripts/*reader*.py'
+      - 'scripts/paper_authorship.py'
+      - 'scripts/update_paper_index.mjs'
       - 'site/**'
 
 concurrency:
@@ -33,26 +37,33 @@ jobs:
         with:
           python-version: '3.12'
       - name: Sync CCF Deadlines
-        env:
-          EVENT_NAME: ${{ github.event_name }}
         run: |
-          if python -m pip install --disable-pip-version-check PyYAML==6.0.3 &&
-             python scripts/update_conference_deadlines.py; then
-            if ! git diff --quiet -- data/conference-deadlines.json; then
-              git add -- data/conference-deadlines.json
-              git -c user.name='github-actions[bot]' \
-                  -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-                  commit -m 'Refresh AI conference deadlines'
-              git push origin HEAD:main
-            fi
-          elif [[ "$EVENT_NAME" == schedule ]]; then
-            exit 1
-          else
-            echo '::warning::Upstream unavailable. Building with the committed deadline snapshot.'
+          if ! (python -m pip install --disable-pip-version-check PyYAML==6.0.3 &&
+                python scripts/update_conference_deadlines.py); then
+            echo '::warning::CCF Deadlines unavailable. Keeping the committed snapshot.'
           fi
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
+      - name: Collect public reading sources
+        if: github.event_name != 'push'
+        run: |
+          if ! (python -m pip install --disable-pip-version-check beautifulsoup4==4.13.5 &&
+                timeout 240s python scripts/update_reader.py); then
+            echo '::warning::Reading refresh did not complete. Keeping the last snapshot.'
+          fi
+          if ! timeout 125s node scripts/update_paper_index.mjs; then
+            echo '::warning::Citation refresh did not complete. Keeping the last index.'
+          fi
+      - name: Save refreshed snapshots
+        run: |
+          git add -- data/conference-deadlines.json data/reader.json data/reader-paper-index.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m 'Refresh public reading and conference deadlines'
+            git push origin HEAD:main
+          fi
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: '1.3.4'

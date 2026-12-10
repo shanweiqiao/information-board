@@ -16,6 +16,11 @@ const products = [
   { id: 'codex' as const, name: 'Codex', publisher: 'OpenAI', help: 'https://help.openai.com/en/articles/20001498-how-resets-work-in-codex' },
   { id: 'claude' as const, name: 'Claude Code', publisher: 'Anthropic', help: 'https://support.claude.com/en/articles/17007452-what-is-a-limit-reset' },
 ];
+const antigravity = [
+  { plan: t('免费版', 'Free'), refresh: t('基础额度每周刷新。', 'Baseline quota refreshes weekly.') },
+  { plan: 'Google AI Pro', refresh: t('每 5 小时刷新，另有每周上限。', 'Refreshes every 5 hours, subject to a weekly cap.') },
+  { plan: 'Google AI Ultra', refresh: t('每 5 小时刷新，每周上限更高。', 'Refreshes every 5 hours, with a higher weekly cap.') },
+];
 const providers = [
   { id: 'openai', name: 'OpenAI', research: 'https://openai.com/news/research/', models: 'https://openai.com/news/rss.xml' },
   { id: 'anthropic', name: 'Anthropic', research: 'https://www.anthropic.com/research', models: 'https://www.anthropic.com/news/models' },
@@ -45,7 +50,7 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
       <h1 class="archive-title">{t('额度刷新', 'Usage resets')}</h1>
     </div>
     <div class="archive-copy">
-      <p class="archive-subtitle">{t('Codex 与 Claude Code 的官方额度消息', 'Official usage notices for Codex and Claude Code')}</p>
+      <p class="archive-subtitle">{t('Codex、Claude Code 和 Google Antigravity 的额度信息', 'Usage updates for Codex, Claude Code, and Google Antigravity')}</p>
       <p class="archive-note">{t('时间统一采用北京时间。', 'Times are shown in China Standard Time.')}</p>
     </div>
   </header>
@@ -75,8 +80,16 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
         </article>
       );
     })}
+    <article class="quota-card" data-antigravity-quota>
+      <div class="quota-title"><h2>Antigravity</h2><span class="issuer">Google · Gemini</span></div>
+      <ul class="quota-plans">
+        {antigravity.map(({ plan, refresh }) => <li><strong>{plan}</strong><span>{refresh}</span></li>)}
+      </ul>
+      <p class="quiet">{t('免费及 Google One 用户的 Gemini CLI 已迁移到 Antigravity CLI。实际剩余额度以账户为准。', 'Antigravity CLI replaces Gemini CLI for free-tier and Google One users. Check your account for remaining usage.')}</p>
+      <a class="help-link" href="https://antigravity.google/docs/plans/">{t('官方额度规则', 'Official quota rules')}</a>
+    </article>
   </section>
-  <p class="quiet quota-note">{t('页面打开时约每分钟检查一次官方额度消息。公开公告的适用计划与个人使用窗口以原帖和账户为准。', 'Usage notices are checked about once a minute while this page is open. See the official post and your account for plans and reset windows.')}</p>
+  <p class="quiet quota-note">{t('打开页面后，Codex 和 Claude Code 的公开公告约每分钟检查一次。适用计划与个人刷新时间以官方说明及账户为准。', 'Codex and Claude Code public notices are checked about once a minute while this page is open. See official sources and your account for plan eligibility and reset times.')}</p>
 
   <AiBriefing />
 
@@ -141,6 +154,10 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(.95rem, 2.2vw, 1.65rem);
   }
+  .quota-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+  .quota-plans { list-style: none; padding: 0; margin: .55rem 0 0; }
+  .quota-plans li { display: grid; gap: .13rem; padding: .32rem 0; border-bottom: 1px solid var(--paper-line); }
+  .quota-plans li span { color: var(--paper-ink-soft); font-size: .86rem; }
   .quota-card {
     display: flex;
     flex-direction: column;

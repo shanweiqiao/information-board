@@ -1,0 +1,733 @@
+{
+  "library": [
+    {
+      "id": "spaces",
+      "name": "科学空间 · 苏剑林",
+      "category": "learning",
+      "description": "深度学习、模型架构与数学推导",
+      "url": "https://spaces.ac.cn/",
+      "feed": "https://spaces.ac.cn/feed/",
+      "zone": "Asia/Shanghai"
+    },
+    {
+      "id": "lil-log",
+      "name": "Lil’Log · Lilian Weng",
+      "category": "learning",
+      "description": "大语言模型、强化学习与 AI 安全综述",
+      "url": "https://lilianweng.github.io/",
+      "feed": "https://lilianweng.github.io/index.xml",
+      "zone": "America/Los_Angeles"
+    },
+    {
+      "id": "ahead-of-ai",
+      "name": "Ahead of AI · Sebastian Raschka",
+      "category": "learning",
+      "description": "大模型架构、开源实现与论文解读",
+      "url": "https://magazine.sebastianraschka.com/",
+      "feed": "https://magazine.sebastianraschka.com/feed",
+      "zone": "America/Chicago"
+    },
+    {
+      "id": "jay-alammar",
+      "name": "Language Models & Co. · Jay Alammar",
+      "category": "learning",
+      "description": "用图解释 Transformer、语言模型与嵌入",
+      "url": "https://newsletter.languagemodels.co/",
+      "feed": "https://newsletter.languagemodels.co/feed",
+      "zone": "America/Toronto"
+    },
+    {
+      "id": "cameron-wolfe",
+      "name": "Deep (Learning) Focus · Cameron R. Wolfe",
+      "category": "learning",
+      "description": "从 PyTorch 实现拆解 MoE 路由、负载均衡、预训练与强化学习",
+      "url": "https://cameronrwolfe.substack.com/",
+      "feed": "https://cameronrwolfe.substack.com/feed",
+      "zone": "UTC",
+      "links": [
+        {
+          "title": "nanoMoE: Mixture-of-Experts LLMs from Scratch in PyTorch",
+          "url": "https://cameronrwolfe.substack.com/p/nano-moe"
+        }
+      ]
+    },
+    {
+      "id": "jay-mody",
+      "name": "Jay Mody",
+      "category": "learning",
+      "description": "投机采样、解码复杂度与从零实现 GPT，附算法推导和代码",
+      "url": "https://jaykmody.com/",
+      "feed": "https://jaykmody.com/feed.xml",
+      "zone": "UTC",
+      "links": [
+        {
+          "title": "Speculative Sampling",
+          "url": "https://jaykmody.com/blog/speculative-sampling/"
+        }
+      ]
+    },
+    {
+      "id": "desh-raj",
+      "name": "Desh Raj",
+      "category": "learning",
+      "description": "流式语音识别、实时语音大模型与多人语音，推导 CTC、Transducer 和 Decoder-only 的差异",
+      "url": "https://desh2608.github.io/blog/",
+      "feed": "https://desh2608.github.io/feed.xml",
+      "zone": "UTC",
+      "links": [
+        {
+          "title": "Are Decoder-only Models the Future of Streaming ASR?",
+          "url": "https://desh2608.github.io/2025-10-27-decoder-only-asr/"
+        }
+      ]
+    },
+    {
+      "id": "tim-dettmers",
+      "name": "Tim Dettmers",
+      "category": "learning",
+      "description": "从数值误差与激活异常值分析低比特量化、混合精度和 GPU 显存",
+      "url": "https://timdettmers.com/",
+      "feed": "https://timdettmers.com/feed/",
+      "zone": "America/Los_Angeles",
+      "links": [
+        {
+          "title": "LLM.int8() and Emergent Features",
+          "url": "https://timdettmers.com/2022/08/17/llm-int8-and-emergent-features/"
+        }
+      ]
+    },
+    {
+      "id": "horace-he",
+      "name": "Horace He",
+      "category": "learning",
+      "description": "PyTorch 编译与 GPU 性能分析，拆解算力、显存带宽和算子启动开销",
+      "url": "https://horace.io/",
+      "links": [
+        {
+          "title": "Making Deep Learning Go Brrrr From First Principles",
+          "url": "https://horace.io/brrr_intro.html"
+        },
+        {
+          "title": "Research on PyTorch and GPU Kernel Optimization",
+          "url": "https://horace.io/research.html"
+        }
+      ]
+    },
+    {
+      "id": "nathan-lambert",
+      "name": "Interconnects · Nathan Lambert",
+      "category": "learning",
+      "description": "开源大模型后训练、偏好优化与 RLVR，结合 Tülu、Olmo 等公开实验",
+      "url": "https://www.interconnects.ai/",
+      "feed": "https://www.interconnects.ai/feed",
+      "zone": "America/Los_Angeles",
+      "links": [
+        {
+          "title": "5 Useful Things You'll Learn in My Post-training Textbook",
+          "url": "https://www.interconnects.ai/p/5-useful-things-youll-learn-in-my"
+        }
+      ]
+    },
+    {
+      "id": "eugene-yan",
+      "name": "Eugene Yan",
+      "category": "learning",
+      "description": "大模型评测、检索与推荐系统，拆解数据质量、缓存和生产环境的取舍",
+      "url": "https://eugeneyan.com/writing",
+      "feed": "https://eugeneyan.com/feed.xml",
+      "zone": "UTC",
+      "links": [
+        {
+          "title": "Patterns for Building LLM-based Systems & Products",
+          "url": "https://eugeneyan.com/writing/llm-patterns"
+        }
+      ]
+    },
+    {
+      "id": "chip-huyen",
+      "name": "Chip Huyen",
+      "category": "learning",
+      "description": "大模型采样、测试时计算、约束解码与生产推理系统",
+      "url": "https://huyenchip.com/blog/",
+      "feed": "https://huyenchip.com/feed.xml",
+      "zone": "UTC",
+      "links": [
+        {
+          "title": "Generation Configurations: Temperature, Top-k, Top-p, and Test Time Compute",
+          "url": "https://huyenchip.com/2024/01/16/sampling.html"
+        }
+      ]
+    },
+    {
+      "id": "quanta",
+      "name": "Quanta Magazine · 物理栏目",
+      "category": "universe",
+      "description": "基础物理、宇宙学与数学的长篇报道",
+      "url": "https://www.quantamagazine.org/physics/",
+      "feed": "https://www.quantamagazine.org/physics/feed/",
+      "zone": "America/New_York"
+    },
+    {
+      "id": "one-universe",
+      "name": "One Universe at a Time · Brian Koberlein",
+      "category": "universe",
+      "description": "天文学、恒星、星系与宇宙学",
+      "url": "https://briankoberlein.com/",
+      "feed": "https://briankoberlein.com/index.xml",
+      "zone": "America/New_York"
+    },
+    {
+      "id": "healthy-dancer-canada",
+      "name": "Healthy Dancer Canada",
+      "category": "street-dance",
+      "description": "舞蹈动作学习、练习反馈与休息恢复的公开资料",
+      "url": "https://www.healthydancercanada.org/open-access-dance-resources.html",
+      "links": [
+        {
+          "title": "舞者的动作学习与练习策略",
+          "titleEn": "Motor Learning for Dance Teachers and Performers",
+          "url": "https://www.healthydancercanada.org/uploads/4/7/1/3/47130231/hdc_motorlearningfordanceteachersandperfomers_rp_2024.pdf"
+        },
+        {
+          "title": "舞者的休息与恢复",
+          "titleEn": "The Art of Rest",
+          "url": "https://www.healthydancercanada.org/uploads/4/7/1/3/47130231/hdc_artrest_rp_2015.pdf"
+        }
+      ]
+    },
+    {
+      "id": "steezy",
+      "name": "STEEZY Blog",
+      "category": "street-dance",
+      "description": "街舞基本功、音乐性、拆段练习与录影回看",
+      "url": "https://www.steezy.co/blog",
+      "links": [
+        {
+          "title": "Hip Hop 基础 · 节拍、律动和身体控制",
+          "titleEn": "Hip-Hop foundations, musicality, and body awareness",
+          "url": "https://www.steezy.co/posts/how-to-dance-hip-hop-for-beginners"
+        },
+        {
+          "title": "怎么练基本功",
+          "titleEn": "How to train your dance foundations",
+          "url": "https://www.steezy.co/posts/how-to-train-your-foundation-fundamentals-2"
+        },
+        {
+          "title": "记编舞 · 拆段、音乐提示和录像复盘",
+          "titleEn": "Choreography retention through sections, musical cues, and video review",
+          "url": "https://www.steezy.co/posts/10-tips-to-improve-choreo-retention"
+        },
+        {
+          "title": "从音乐到动作段落 · 编舞入门",
+          "titleEn": "How to choreograph a dance routine",
+          "url": "https://www.steezy.co/posts/how-to-choreograph-a-dance"
+        }
+      ]
+    },
+    {
+      "id": "nsw-dance-composition",
+      "name": "NSW Department of Education",
+      "category": "street-dance",
+      "description": "编舞练习，从一个动作母题发展动作句，再练段落和衔接",
+      "url": "https://education.nsw.gov.au/teaching-and-learning/curriculum/creative-arts/creative-arts-curriculum-resources-k-12/7-10-curriculum-resources/constructing-a-composition-work",
+      "links": [
+        {
+          "title": "舞蹈元素 · 空间、时间和力度",
+          "titleEn": "Elements of dance: space, time, and dynamics",
+          "url": "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/creative-arts/media/documents/creative-arts-s4-s5-dance-elements-of-dance.pdf"
+        },
+        {
+          "title": "用重复、变化和对比发展动作母题",
+          "titleEn": "Develop a movement motif through repetition, variation, and contrast",
+          "url": "https://education.nsw.gov.au/teaching-and-learning/curriculum/creative-arts/creative-arts-curriculum-resources-k-12/7-10-curriculum-resources/dance-s5-what-moves-you"
+        }
+      ]
+    },
+    {
+      "id": "choreography-learning-research",
+      "name": "Choreography Learning Research",
+      "category": "street-dance",
+      "description": "排练中用小幅度过动作，以及学习编舞时的动作想象与注意力研究",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23863756/",
+      "links": [
+        {
+          "title": "学编舞时的动作想象与注意力 · 现代舞实验",
+          "titleEn": "Motor imagery and attention when learning modern dance choreography",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6405914/"
+        }
+      ]
+    },
+    {
+      "id": "nyu-harkness",
+      "name": "NYU Harkness Center",
+      "category": "street-dance",
+      "description": "舞蹈医学中心的运动损伤预防项目，涵盖热身、交叉训练和场地安全",
+      "url": "https://nyulangone.org/care-services/harkness-center-for-dance-injuries",
+      "links": [
+        {
+          "title": "舞蹈损伤预防与舞者评估",
+          "titleEn": "Dance injury prevention and dancer assessment",
+          "url": "https://nyulangone.org/care-services/harkness-center-for-dance-injuries/dance-injury-prevention-programs"
+        }
+      ]
+    },
+    {
+      "id": "hip-hop-injury-research",
+      "name": "Hip-Hop Dance Injury Research",
+      "category": "street-dance",
+      "description": "竞技街舞舞者伤病的前瞻研究，以及不同街舞风格的受伤情况调查",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6747187/",
+      "links": [
+        {
+          "title": "舞者伤病调查 · Hip Hop、Popping、Locking、House 和 Breaking",
+          "titleEn": "Injury survey across hip-hop, popping, locking, house, and breaking",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32456761/"
+        }
+      ]
+    },
+    {
+      "id": "ace-exercises",
+      "name": "ACE 动作库",
+      "category": "fitness",
+      "description": "按身体部位、器械和难度查动作与示范",
+      "url": "https://www.acefitness.org/resources/everyone/exercise-library/",
+      "links": [
+        {
+          "title": "初学者动作库",
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/experience/beginner/"
+        },
+        {
+          "title": "徒手动作库",
+          "url": "https://www.acefitness.org/resources/everyone/exercise-library/equipment/no-equipment/"
+        }
+      ]
+    },
+    {
+      "id": "stronglifts",
+      "name": "Stronglifts · 5×5",
+      "category": "fitness",
+      "description": "入门杠铃力量训练计划、每周安排和进阶方式",
+      "url": "https://stronglifts.com/stronglifts-5x5/",
+      "links": [
+        {
+          "title": "快速开始 · 训练 A / B",
+          "url": "https://stronglifts.com/stronglifts-5x5/workout-program/"
+        },
+        {
+          "title": "训练记录表",
+          "url": "https://stronglifts.com/spreadsheet/stronglifts-5x5/"
+        }
+      ]
+    },
+    {
+      "id": "stronger-by-science",
+      "name": "Stronger by Science",
+      "category": "fitness",
+      "description": "力量训练、增肌与训练量研究解读",
+      "url": "https://www.strongerbyscience.com/",
+      "feed": "https://www.strongerbyscience.com/feed/",
+      "zone": "America/New_York",
+      "links": [
+        {
+          "title": "系统力量训练指南",
+          "url": "https://www.strongerbyscience.com/complete-strength-training-guide/"
+        }
+      ]
+    },
+    {
+      "id": "acsm-strength",
+      "name": "ACSM · 力量训练指南",
+      "category": "fitness",
+      "description": "美国运动医学会的成人抗阻训练立场文件",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/",
+      "links": [
+        {
+          "title": "五个训练计划要点 · 图解 PDF",
+          "url": "https://acsm.org/wp-content/uploads/2026/03/Resistance-Training-Position-Stand-infographic.pdf"
+        }
+      ]
+    },
+    {
+      "id": "meal-prep-manual",
+      "name": "The Meal Prep Manual",
+      "category": "fitness",
+      "description": "可批量备餐的食谱，标注份量与营养信息",
+      "url": "https://mealprepmanual.com/",
+      "feed": "https://mealprepmanual.com/feed/",
+      "zone": "America/Chicago",
+      "links": [
+        {
+          "title": "按食材和菜式找健身餐",
+          "url": "https://mealprepmanual.com/recipes/"
+        },
+        {
+          "title": "示例 · 青柠鸡肉饭碗",
+          "url": "https://mealprepmanual.com/sriracha-lime-chicken-bowls/"
+        }
+      ]
+    },
+    {
+      "id": "mofan",
+      "name": "莫烦 Python",
+      "category": "courses",
+      "description": "Python、机器学习与 PyTorch 中文实操",
+      "url": "https://mofanpy.com/",
+      "links": [
+        {
+          "title": "交互式学 Python",
+          "url": "https://mofanpy.com/tutorials/python-basic/interactive-python/"
+        },
+        {
+          "title": "PyTorch 教程",
+          "url": "https://mofanpy.com/tutorials/machine-learning/torch/"
+        },
+        {
+          "title": "自然语言处理教程",
+          "url": "https://mofanpy.com/tutorials/machine-learning/nlp/"
+        }
+      ]
+    },
+    {
+      "id": "hylee",
+      "name": "李宏毅 · 台大课程",
+      "category": "courses",
+      "description": "机器学习、生成式 AI 与深度学习公开课",
+      "url": "https://speech.ee.ntu.edu.tw/~hylee/index.php",
+      "type": "courses",
+      "zone": "Asia/Taipei"
+    }
+  ],
+  "stream": [
+    {
+      "id": "arxiv-cl",
+      "name": "计算语言学",
+      "subject": "cs.CL",
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "feed": "https://rss.arxiv.org/rss/cs.CL",
+      "archive": "https://arxiv.org/list/cs.CL/pastweek?show=1000",
+      "zone": "America/New_York"
+    },
+    {
+      "id": "arxiv-lg",
+      "name": "机器学习",
+      "subject": "cs.LG",
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "feed": "https://rss.arxiv.org/rss/cs.LG",
+      "archive": "https://arxiv.org/list/cs.LG/pastweek?show=1000",
+      "zone": "America/New_York"
+    },
+    {
+      "id": "arxiv-sd",
+      "name": "声音计算",
+      "subject": "cs.SD",
+      "url": "https://arxiv.org/list/cs.SD/recent",
+      "feed": "https://rss.arxiv.org/rss/cs.SD",
+      "archive": "https://arxiv.org/list/cs.SD/pastweek?show=1000",
+      "zone": "America/New_York"
+    },
+    {
+      "id": "arxiv-as",
+      "name": "音频与语音处理",
+      "subject": "eess.AS",
+      "url": "https://arxiv.org/list/eess.AS/recent",
+      "feed": "https://rss.arxiv.org/rss/eess.AS",
+      "archive": "https://arxiv.org/list/eess.AS/pastweek?show=1000",
+      "zone": "America/New_York"
+    }
+  ],
+  "social": [
+    {
+      "id": "wechat-frontier",
+      "name": "人工智能前沿讲习",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIzNjc0MTMwMA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_ee3cbd1da497.xml"
+    },
+    {
+      "id": "wechat-sota",
+      "name": "机器之心SOTA",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzkyMzcwMDIyMQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_b81ad58dc224.xml"
+    },
+    {
+      "id": "wechat-ainlp",
+      "name": "AINLP",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MjM5ODkzMzMwMQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_5034e4edc067.xml"
+    },
+    {
+      "id": "wechat-zhixingxing",
+      "name": "智猩猩AI",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MjM5ODExNDA2MA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_5ff53ac4b66c.xml"
+    },
+    {
+      "id": "wechat-liucongnlp",
+      "name": "刘聪NLP",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "Mzg5MTU1NTE1OQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_a40a957ae2a2.xml"
+    },
+    {
+      "id": "wechat-ai-tech-review",
+      "name": "AI科技评论",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzA5ODEzMjIyMA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_6ca2fbc2df6e.xml"
+    },
+    {
+      "id": "wechat-paperagent",
+      "name": "PaperAgent",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "Mzk0MTYzMzMxMA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_cf5abf0f39fb.xml"
+    },
+    {
+      "id": "wechat-deep-learning-nlp",
+      "name": "深度学习与NLP",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIxNDgzNDg3NQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_5808b02d6de4.xml"
+    },
+    {
+      "id": "wechat-scir",
+      "name": "哈工大赛尔实验室",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIxMjAzNDY5Mg==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_310660a555a6.xml"
+    },
+    {
+      "id": "wechat-caai",
+      "name": "中国人工智能学会",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MjM5ODIwNjEzNQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_4c61a9d0b449.xml"
+    },
+    {
+      "id": "wechat-jiqizhixin",
+      "name": "机器之心",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzA3MzI4MjgzMw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_dbc0a5474692.xml"
+    },
+    {
+      "id": "wechat-ai-frontline",
+      "name": "AI前线",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzU1NDA4NjU2MA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_b7682654f4a3.xml"
+    },
+    {
+      "id": "wechat-paperweekly",
+      "name": "PaperWeekly",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIwMTc4ODE0Mw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_5138cebd4585.xml"
+    },
+    {
+      "id": "wechat-giantpandallm",
+      "name": "GiantPandaLLM",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzA4MjY4NTk0NQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_f24964232d76.xml"
+    },
+    {
+      "id": "wechat-qingke-ai",
+      "name": "青稞AI",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzI1MzEwMzIwOQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_a6b95715466b.xml"
+    },
+    {
+      "id": "wechat-ml-nlp",
+      "name": "机器学习算法与自然语言处理",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzI4MDYzNzg4Mw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_0e70efc7cfde.xml"
+    },
+    {
+      "id": "wechat-msra",
+      "name": "微软亚洲研究院",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzAwMTA3MzM4Nw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_96f9f52be5e3.xml"
+    },
+    {
+      "id": "wechat-zhuanzhi",
+      "name": "专知",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzU2OTA0NzE2NA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_a2e4af93e6cf.xml"
+    },
+    {
+      "id": "wechat-xixiaoyao",
+      "name": "夕小瑶科技说",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIwNzc2NTk0NQ==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_9bd170629475.xml"
+    },
+    {
+      "id": "wechat-extrememart",
+      "name": "极市平台",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzI5MDUyMDIxNA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_3bb902f05720.xml"
+    },
+    {
+      "id": "xiaohongshu-public",
+      "name": "小红书",
+      "platform": "xiaohongshu",
+      "zone": "Asia/Shanghai",
+      "posts": []
+    },
+    {
+      "id": "qwen-audio-jev",
+      "name": "QwenAudio",
+      "platform": "publisher",
+      "zone": "Asia/Shanghai",
+      "url": "https://qwenaudio.github.io/qwen-audio-jev/",
+      "topics": [
+        "audio",
+        "open-model"
+      ],
+      "posts": [
+        {
+          "url": "https://qwenaudio.github.io/qwen-audio-jev/",
+          "title": "Qwen-Audio-Jev 公开模型权重与代码，技术报告更新至 v3",
+          "publishedAt": "2026-11-30",
+          "excerpt": "<p>技术报告于 10 月 15 日首发，12 月 1 日更新至 v3。11 月 30 日公开的基础版和 Tiny 权重采用 CC BY-NC-SA 4.0，推理代码采用 MIT 许可。</p><p>模型一次前向即可输出选择、概率或评分。Tiny 支持流式判断，可用于语音活动检测等环节。</p><p><a href='https://arxiv.org/abs/2610.21614v3'>技术报告 v3</a> · <a href='https://github.com/QwenAudio/Qwen-Audio-Jev'>代码</a> · <a href='https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev'>基础版权重</a> · <a href='https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny'>Tiny 权重</a></p>"
+        }
+      ]
+    },
+    {
+      "id": "qwen-audio-agent-releases",
+      "name": "Qwen Audio Agent",
+      "platform": "publisher",
+      "zone": "Asia/Shanghai",
+      "url": "https://github.com/QwenAudio/qwen-audio-agent/releases",
+      "feed": "https://github.com/QwenAudio/qwen-audio-agent/releases.atom",
+      "topics": [
+        "voice-agent"
+      ]
+    },
+    {
+      "id": "livekit-agents-releases",
+      "name": "LiveKit Agents",
+      "platform": "publisher",
+      "zone": "America/Los_Angeles",
+      "url": "https://github.com/livekit/agents/releases",
+      "feed": "https://github.com/livekit/agents/releases.atom",
+      "topics": [
+        "voice-agent"
+      ]
+    },
+    {
+      "id": "pipecat-releases",
+      "name": "Pipecat",
+      "platform": "publisher",
+      "zone": "America/Los_Angeles",
+      "url": "https://github.com/pipecat-ai/pipecat/releases",
+      "feed": "https://github.com/pipecat-ai/pipecat/releases.atom",
+      "topics": [
+        "voice-agent"
+      ]
+    },
+    {
+      "id": "wechat-qbitai",
+      "name": "量子位",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzIzNjc1NzUzMw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_114e76fd6e5d.xml"
+    },
+    {
+      "id": "wechat-aiera",
+      "name": "新智元",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "MzI3MTA0MTk1MA==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_108f2a2a27f4.xml"
+    },
+    {
+      "id": "wechat-aigc-community",
+      "name": "AIGC开放社区",
+      "platform": "wechat",
+      "zone": "Asia/Shanghai",
+      "account": "Mzg3Mzg5MjY3Nw==",
+      "feed": "https://raw.githubusercontent.com/osnsyc/Wechat-Scholar/main/channels/gh_92a47dd34b3c.xml"
+    },
+    {
+      "id": "qwen-models",
+      "name": "Qwen",
+      "platform": "publisher",
+      "zone": "Asia/Shanghai",
+      "url": "https://huggingface.co/Qwen",
+      "modelAuthor": "Qwen",
+      "topics": [
+        "open-model"
+      ]
+    },
+    {
+      "id": "qwen-audio-models",
+      "name": "QwenAudio",
+      "platform": "publisher",
+      "zone": "Asia/Shanghai",
+      "url": "https://huggingface.co/FunAudioLLM",
+      "modelAuthor": "FunAudioLLM",
+      "topics": [
+        "open-model"
+      ]
+    },
+    {
+      "id": "deepseek-models",
+      "name": "DeepSeek",
+      "platform": "publisher",
+      "zone": "Asia/Shanghai",
+      "url": "https://huggingface.co/deepseek-ai",
+      "modelAuthor": "deepseek-ai",
+      "topics": [
+        "open-model"
+      ]
+    },
+    {
+      "id": "glm-models",
+      "name": "Z.ai · GLM",
+      "platform": "publisher",
+      "zone": "Asia/Shanghai",
+      "url": "https://huggingface.co/zai-org",
+      "modelAuthor": "zai-org",
+      "topics": [
+        "open-model"
+      ]
+    }
+  ],
+  "wechatReferences": [
+    {
+      "name": "圆LLM",
+      "url": "https://mp.weixin.qq.com/s/gHA8Hi6zt7X3Sv95qHUShg"
+    }
+  ]
+}

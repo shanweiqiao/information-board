@@ -1,0 +1,42 @@
+{
+  "coding-agent": {
+    "zh": "编程智能体",
+    "en": "Coding agents",
+    "pattern": "\\b(?:coding agents?|agentic coding|code agents?|AI coding|Claude Code|Codex|Cursor IDE|GitHub Copilot|OpenCode)\\b|编程智能体"
+  },
+  "inference": {
+    "zh": "推理与部署",
+    "en": "Inference & deployment",
+    "pattern": "\\b(?:inference|serving|quantization|KV cache|speculative decoding|vLLM|llama\\.cpp|model deployment|serving stack)\\b|模型部署|推理加速"
+  },
+  "reasoning": {
+    "zh": "模型推理与评测",
+    "en": "Reasoning & evaluation",
+    "pattern": "\\b(?:reasoning|benchmarks?|evaluations?|evals|chain of thought|verifiable rewards?)\\b|模型评测|推理能力"
+  },
+  "training": {
+    "zh": "训练与对齐",
+    "en": "Training & alignment",
+    "pattern": "\\b(?:pre.?training|post.?training|fine.?tun\\w*|distill\\w*|alignment|interpretability|RLHF|reinforcement learning|model collapse)\\b|模型训练|模型对齐|模型蒸馏"
+  },
+  "open-model": {
+    "zh": "开源模型",
+    "en": "Open models",
+    "pattern": "\\b(?:open[- ](?:source (?:LLM|models?|weights?)|weight\\w*)|(?:release[sd]?|publishes) (?:the )?(?:(?:model|open) )?weights)\\b|开源模型|开放权重"
+  },
+  "multimodal": {
+    "zh": "多模态与世界模型",
+    "en": "Multimodal & world models",
+    "pattern": "\\b(?:multimodal|vision.language|world models?|spatial intelligence|diffusion models?|text.to.video|image generation)\\b|多模态|世界模型"
+  },
+  "voice-agent": {
+    "zh": "Voice Agent",
+    "en": "Voice Agent",
+    "pattern": "\\bvoice(?: AI)? assistants?\\b|语音智能体"
+  },
+  "agents": {
+    "zh": "智能体",
+    "en": "Agents",
+    "pattern": "\\b(?:agents?|agentic|MCP|tool.calling|tool.use|function.calling)\\b|智能体"
+  }
+}

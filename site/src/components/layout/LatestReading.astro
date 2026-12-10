@@ -1,26 +1,139 @@
 ---
+import { overseasBrief, overseasSources, paperSourceById, recentReaderEntries, socialSources } from '../../data/reader';
 import { isEnglish, languageText, siteLink } from '../../utils/site-language';
-import syncConfig from '../../config/memo-sync.json';
 
-const t = languageText(Astro.url.pathname);
 const english = isEnglish(Astro.url.pathname);
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const t = languageText(Astro.url.pathname);
+const entries = recentReaderEntries();
+const readingHref = siteLink('/reading/', english);
+
+type LatestEntry = {
+  url: string;
+  title: string;
+  displayTitle?: string;
+  publishedAt: string;
+  publishedDay?: string;
+  sourceLabel: string;
+  zone: string;
+  group: 'social' | 'overseas' | 'paper';
+};
+
+const candidates: LatestEntry[] = [
+  ...entries.social.map((item) => {
+    const source = socialSources.get(item.source)!;
+    return { ...item, displayTitle: english ? undefined : overseasBrief(item)?.titleZh,
+      sourceLabel: source.name, zone: source.zone, group: 'social' as const };
+  }),
+  ...entries.overseas.map((item) => {
+    const source = overseasSources.get(item.source)!;
+    return { ...item, displayTitle: english ? undefined : overseasBrief(item)?.titleZh,
+      sourceLabel: source.name, zone: source.zone, group: 'overseas' as const };
+  }),
+  ...entries.papers.map((item) => {
+    const source = paperSourceById.get(item.source)!;
+    return { ...item, sourceLabel: `arXiv · ${source.subject}`, zone: source.zone, group: 'paper' as const };
+  }),
+];
+const latest: LatestEntry[] = [];
+const seenUrls = new Set<string>();
+const seenTitles = new Set<string>();
+const counts = { social: 0, overseas: 0, paper: 0 };
+for (const item of candidates.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))) {
+  const title = item.title.toLowerCase().trim();
+  if (counts[item.group] >= 4 || !/^https:\/\//i.test(item.url)
+      || !Number.isFinite(Date.parse(item.publishedAt)) || seenUrls.has(item.url) || seenTitles.has(title)) continue;
+  latest.push(item);
+  seenUrls.add(item.url);
+  seenTitles.add(title);
+  counts[item.group] += 1;
+}
+function displayDate(item: LatestEntry) {
+  return new Intl.DateTimeFormat(t('zh-CN', 'en'), {
+    timeZone: item.publishedDay ? 'UTC' : item.zone, month: 'short', day: 'numeric',
+  }).format(new Date(item.publishedDay ?? item.publishedAt));
+}
 ---
 
-<div data-private-latest data-language={english ? 'en' : 'zh'} data-url={syncConfig.url}
-  data-key={syncConfig.publishableKey} data-base={base}>
-  <a data-reading-link href={siteLink('/reading/', english)}>{t('阅读与订阅', 'Reading')}</a>
-</div>
+<details class="workspace-panel latest-reading" data-latest-panel>
+  <summary>{t('最新动态', 'Latest updates')}</summary>
+  <div class="panel-body">
+    <div class="latest-reading-actions">
+      <a href={readingHref}>{t('阅读与订阅', 'Reading')}</a>
+      <button type="button" data-latest-toggle hidden
+        data-pause-label={t('暂停滚动', 'Pause scrolling')}
+        data-resume-label={t('继续滚动', 'Resume scrolling')}>{t('暂停滚动', 'Pause scrolling')}</button>
+    </div>
+    {latest.length > 0 ? (
+      <div class="latest-reading-scroll" data-latest-scroll tabindex="0" role="region"
+        aria-label={t('最新条目', 'Latest entries')}>
+        <ul>
+          {latest.map((item) => <li data-latest-entry data-reading-group={item.group}>
+            <div class="latest-reading-meta">
+              <span>{item.sourceLabel}</span>
+              <time datetime={item.publishedDay ?? item.publishedAt}>{displayDate(item)}</time>
+            </div>
+            <a href={item.url} target="_blank" rel="noopener noreferrer">{item.displayTitle ?? item.title}</a>
+          </li>)}
+        </ul>
+      </div>
+    ) : <p class="panel-status">{t('近一周暂无新内容。', 'No new entries this week.')}</p>}
+  </div>
+</details>
 
 <style>
-  [data-reading-link] {
-    display: inline-block;
-    margin: .55rem 0 0;
-    font-size: .8rem;
+  .latest-reading { margin-block-start: .55rem; }
+  .latest-reading-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .25rem;
+    margin-block: 0 .35rem;
+    font-size: .72rem;
+  }
+  .latest-reading-actions a { color: var(--paper-accent); text-underline-offset: .15em; }
+  .latest-reading-scroll {
+    position: relative;
+    max-block-size: 13rem;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    padding-inline-end: .2rem;
+  }
+  .latest-reading-scroll:focus-visible {
+    outline: 2px solid var(--paper-accent);
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+  .latest-reading-scroll ul { margin: 0; padding: 0; list-style: none; }
+  .latest-reading-scroll li { border-block-start: 1px solid var(--paper-line); padding-block: .4rem; }
+  .latest-reading-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .3rem;
+    color: var(--paper-ink-soft);
+    font-size: .71rem;
+  }
+  .latest-reading-meta span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .latest-reading-meta time { flex-shrink: 0; font-variant-numeric: tabular-nums; }
+  .latest-reading-scroll li a {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    margin-block-start: .12rem;
+    overflow: hidden;
+    overflow-wrap: anywhere;
     color: var(--paper-ink);
+    font-size: .81rem;
+    line-height: 1.45;
+    text-decoration: none;
+  }
+  .latest-reading-scroll li a:hover, .latest-reading-scroll li a:focus-visible {
+    color: var(--paper-accent);
+    text-decoration: underline;
+    text-underline-offset: .14em;
+  }
+  @media (max-width: 36rem) {
+    .latest-reading-scroll { max-block-size: 10.5rem; }
   }
 </style>
-
-<script>
-  import '../../utils/private-reading.mjs';
-</script>

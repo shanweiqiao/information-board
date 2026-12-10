@@ -8,7 +8,7 @@
 - [大模型接入](https://shanweiqiao.github.io/information-board/model-access/)
 - [爱好](https://shanweiqiao.github.io/information-board/bookshelf/)
 
-额度区只发布经过 X 官方嵌入接口核验的机构账号和团队负责人原帖。公开索引用于发现新帖，页面会标明自动重置、预告和可兑换的重置次数。网页首屏使用已核验快照，打开后异步检查。
+Codex 和 Claude Code 的额度卡片使用经 X 官方嵌入接口核验的原帖，网页首屏使用已核验快照，打开后异步检查。Google Antigravity 卡片列出官方计划的刷新周期。 [Antigravity 额度规则](https://antigravity.google/docs/plans/)
 
 [Actions 工作流](.github/workflows/publish-ai-watch.yml) 每五分钟检查一次额度公告。OpenAI 和 Anthropic 的科研与模型消息在美国太平洋时间每天 00:00 采集。GitHub 可能延迟调度。账号私有额度在服务商的账户页面查看。
 
@@ -30,7 +30,7 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 ## 阅读与订阅
 
-阅读与订阅使用个人账号登录。线上内容由私有存储提供，公开仓库包含页面和通用功能的源码。左侧最新动态与阅读页使用同一个登录会话。
+阅读页与侧栏最新动态由公开来源快照静态生成，访问无需登录。每日北京时间 07:23 刷新，由 [GitHub Actions](.github/workflows/conference-deadlines.yml) 采集和部署。备忘录跨设备同步仍使用 Supabase 登录。
 
 ## 会议投稿
 

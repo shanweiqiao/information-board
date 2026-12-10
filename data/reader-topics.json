@@ -1,0 +1,11 @@
+{
+  "conditional": "condition(?:al|ally) (?:comput|execut|rout)|adaptive (?:comput|depth|inference|routing|halting)|dynamic (?:depth|token pruning|layer skipping)|input.dependent (?:comput|depth)|per.token (?:comput|depth)|动态计算|条件计算|动态路由",
+  "moe": "\\bmoe\\b|mixture[\\s-]of[\\s-]experts?|expert rout|稀疏专家|混合专家|专家混合|专家路由",
+  "early-exit": "early[\\s-]+exit|early[\\s-]+terminat|multi[\\s-]+exit|layer skipping|selective[\\s-]+layer execution|提前退出|早退|动态跳层",
+  "audio": "audio[-\\s](?:language|model|llm|generation|reasoning|understanding|encoder)|(?:speech|spoken)[-\\s](?:language|model|llm|recognition|synthesis|generation|reasoning|understanding)|text-to-speech|speech-to-speech|\\basr\\b|\\btts\\b|语音识别|语音合成|语音模型|音频模型|音频大模型|语音大模型|大语音模型",
+  "loop": "recurrent[\\s-]depth|\\b(?:loopmoe|looptitan)\\b|\\blooped\\b|(?<![a-z0-9])loop(?:ing)?[\\s-]*(?:transformers?(?![a-z0-9])|架构|模型)|loop(?:ing)?\\s+(?:language|model|layers?)|shared[-\\s]depth|layer recurrence|recursive (?:language|transformer)|test.time recurrence|循环深度|循环模型|循环计算",
+  "llm": "\\bllms?\\b|language model|foundation model|large multimodal|vision.language|deep research agent|\\bqwen\\b|\\bdeepseek\\b|\\b(?:cell)?gemma\\b|大模型|语言模型|千问",
+  "learning": "deep learning|neural (?:networks?|architecture)|representation learning|reinforcement learning|scaling[\\s-]+laws?|\\bfinetun|fine.tun|\\bdiffusion\\b|\\btransformers?\\b|深度学习|神经网络|强化学习|基础模型|大模型|语言模型",
+  "voice-agent": "(?<![a-z0-9])(?:voice|speech|spoken dialogue)[\\s-]+(?:ai[\\s-]+)?agents?(?![a-z0-9])|qwen[\\s-]+audio[\\s-]+agents?(?![a-z0-9])|语音(?:对话|交互)?[\\s-]*智能体|语音代理|语音[\\s-]*agents?(?![a-z0-9])|实时语音(?:助手|交互|对话)|\\bfull[\\s-]+duplex[\\s-]+(?:voice|speech|spoken)\\b|语音(?:对话|通话)助手|全双工(?:自然)?语音",
+  "speculative-decoding": "\\bspeculative[\\s-]+(?:decod|sampl)|投机(?:式|性)?解码|推测(?:式|性)?解码|投机采样|推测采样"
+}

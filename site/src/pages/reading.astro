@@ -1,34 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Reader from '../components/Reader.astro';
 import { languageText } from '../utils/site-language';
 const t = languageText(Astro.url.pathname);
 ---
 
-<BaseLayout title={t('阅读与订阅', 'Reading')} description={t('个人阅读与订阅。', 'Private reading and subscriptions.')}>
-  <section data-private-reading>
-    <main class="reading-access" data-reading-access>
-      <header class="archive-header-shared">
-        <div class="archive-header-main"><h1 class="archive-title">{t('阅读与订阅', 'Reading')}</h1></div>
-        <div class="archive-copy"><p class="archive-subtitle">{t('使用你的个人账号查看订阅。', 'Sign in with your personal account to view your subscriptions.')}</p></div>
-      </header>
-      <form class="memo-form" data-reading-login data-astro-reload>
-        <label for="reading-email">{t('邮箱', 'Email')}</label>
-        <input id="reading-email" type="email" autocomplete="off" required />
-        <button type="submit" disabled>{t('发送登录链接', 'Send sign-in link')}</button>
-      </form>
-    </main>
-    <button type="button" class="reading-status" data-reading-logout hidden>{t('退出登录', 'Sign out')}</button>
-    <p class="reading-status" data-reading-status role="status" hidden></p>
-    <div data-reading-content></div>
-  </section>
+<BaseLayout
+  title={t('阅读与订阅', 'Reading')}
+  description={t('阅读公众号、小红书与官方发布，关注 Voice Agent 动态和最新 arXiv 论文。', 'Browse WeChat, Xiaohongshu, official Voice Agent releases, and recent arXiv papers.')}
+>
+  <Reader />
 </BaseLayout>
-
-<style>
-  .reading-access {
-    padding: var(--layout-page-top) var(--layout-page-gutter) var(--layout-page-bottom);
-  }
-
-  .reading-access form { max-width: 24rem; }
-  .reading-access [hidden] { display: none; }
-  .reading-status { margin-inline: var(--layout-page-gutter); }
-</style>

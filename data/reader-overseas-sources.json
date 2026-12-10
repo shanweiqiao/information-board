@@ -1,0 +1,241 @@
+[
+  {
+    "id": "openai-blog",
+    "name": "OpenAI",
+    "zone": "America/Los_Angeles",
+    "group": "company",
+    "url": "https://openai.com/news/",
+    "feed": "https://openai.com/news/rss.xml",
+    "categories": [
+      "Company",
+      "Research",
+      "Science",
+      "Engineering",
+      "Safety",
+      "Global Affairs",
+      "Product"
+    ]
+  },
+  {
+    "id": "anthropic-blog",
+    "name": "Anthropic",
+    "zone": "America/Los_Angeles",
+    "group": "company",
+    "url": "https://www.anthropic.com/news",
+    "index": "anthropic"
+  },
+  {
+    "id": "deepmind-blog",
+    "name": "Google DeepMind",
+    "zone": "Europe/London",
+    "group": "company",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/",
+    "feed": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/rss/"
+  },
+  {
+    "id": "mistral-blog",
+    "name": "Mistral AI",
+    "zone": "Europe/Paris",
+    "group": "company",
+    "url": "https://mistral.ai/news/",
+    "feed": "https://mistral.ai/news/rss"
+  },
+  {
+    "id": "worldlabs-blog",
+    "name": "World Labs",
+    "zone": "America/Los_Angeles",
+    "group": "research",
+    "url": "https://worldlabs.ai/blog",
+    "index": "world-labs"
+  },
+  {
+    "id": "fei-fei-blog",
+    "name": "Fei-Fei Li",
+    "zone": "America/Los_Angeles",
+    "group": "research",
+    "url": "https://drfeifei.substack.com/",
+    "feed": "https://drfeifei.substack.com/feed"
+  },
+  {
+    "id": "bengio-blog",
+    "name": "Yoshua Bengio",
+    "zone": "America/Toronto",
+    "group": "research",
+    "url": "https://yoshuabengio.org/en/",
+    "feed": "https://yoshuabengio.org/en/feed"
+  },
+  {
+    "id": "epoch-blog",
+    "name": "Epoch AI",
+    "zone": "America/Los_Angeles",
+    "group": "research",
+    "url": "https://epoch.ai/latest",
+    "feed": "https://epoch.ai/atom.xml"
+  },
+  {
+    "id": "hf-blog",
+    "name": "Hugging Face Blog",
+    "zone": "Europe/Paris",
+    "group": "blog",
+    "url": "https://huggingface.co/blog",
+    "feed": "https://huggingface.co/blog/feed.xml",
+    "relevant": true
+  },
+  {
+    "id": "simon-blog",
+    "name": "Simon Willison",
+    "zone": "America/Los_Angeles",
+    "group": "blog",
+    "url": "https://simonwillison.net/",
+    "feed": "https://simonwillison.net/atom/everything/",
+    "relevant": true
+  },
+  {
+    "id": "karpathy-blog",
+    "name": "Andrej Karpathy",
+    "zone": "America/Los_Angeles",
+    "group": "blog",
+    "url": "https://karpathy.github.io/",
+    "feed": "https://karpathy.github.io/feed.xml"
+  },
+  {
+    "id": "lilian-blog",
+    "name": "Lil’Log",
+    "zone": "America/Los_Angeles",
+    "group": "blog",
+    "url": "https://lilianweng.github.io/",
+    "feed": "https://lilianweng.github.io/index.xml"
+  },
+  {
+    "id": "raschka-blog",
+    "name": "Sebastian Raschka",
+    "zone": "America/Chicago",
+    "group": "blog",
+    "url": "https://sebastianraschka.com/blog/",
+    "feed": "https://sebastianraschka.com/rss_feed.xml",
+    "relevant": true
+  },
+  {
+    "id": "clark-blog",
+    "name": "Import AI · Jack Clark",
+    "zone": "America/Los_Angeles",
+    "group": "blog",
+    "url": "https://importai.substack.com/",
+    "feed": "https://importai.substack.com/feed"
+  },
+  {
+    "id": "x-openai",
+    "name": "OpenAI",
+    "zone": "America/Los_Angeles",
+    "group": "company",
+    "url": "https://x.com/OpenAI",
+    "account": "OpenAI",
+    "relevant": true
+  },
+  {
+    "id": "x-anthropic",
+    "name": "Anthropic",
+    "zone": "America/Los_Angeles",
+    "group": "company",
+    "url": "https://x.com/AnthropicAI",
+    "account": "AnthropicAI",
+    "relevant": true
+  },
+  {
+    "id": "x-deepmind",
+    "name": "Google DeepMind",
+    "zone": "Europe/London",
+    "group": "company",
+    "url": "https://x.com/GoogleDeepMind",
+    "account": "GoogleDeepMind",
+    "relevant": true
+  },
+  {
+    "id": "x-mistral",
+    "name": "Mistral AI",
+    "zone": "Europe/Paris",
+    "group": "company",
+    "url": "https://x.com/MistralAI",
+    "account": "MistralAI",
+    "relevant": true
+  },
+  {
+    "id": "x-bengio",
+    "name": "Yoshua Bengio",
+    "zone": "America/Toronto",
+    "group": "research",
+    "url": "https://x.com/Yoshua_Bengio",
+    "account": "Yoshua_Bengio",
+    "relevant": true
+  },
+  {
+    "id": "x-lawzero",
+    "name": "LawZero",
+    "zone": "America/Toronto",
+    "group": "research",
+    "url": "https://x.com/LawZero_",
+    "account": "LawZero_",
+    "relevant": true
+  },
+  {
+    "id": "x-fei-fei",
+    "name": "Fei-Fei Li",
+    "zone": "America/Los_Angeles",
+    "group": "research",
+    "url": "https://x.com/drfeifei",
+    "account": "drfeifei",
+    "relevant": true
+  },
+  {
+    "id": "x-worldlabs",
+    "name": "World Labs",
+    "zone": "America/Los_Angeles",
+    "group": "research",
+    "url": "https://x.com/theworldlabs",
+    "account": "theworldlabs",
+    "relevant": true
+  },
+  {
+    "id": "x-karpathy",
+    "name": "Andrej Karpathy",
+    "zone": "America/Los_Angeles",
+    "group": "research",
+    "url": "https://x.com/karpathy",
+    "account": "karpathy",
+    "relevant": true
+  },
+  {
+    "id": "x-lecun",
+    "name": "Yann LeCun",
+    "zone": "America/New_York",
+    "group": "research",
+    "url": "https://x.com/ylecun",
+    "account": "ylecun",
+    "relevant": true
+  },
+  {
+    "id": "x-raschka",
+    "name": "Sebastian Raschka",
+    "zone": "America/Chicago",
+    "group": "research",
+    "url": "https://x.com/rasbt",
+    "account": "rasbt",
+    "relevant": true
+  },
+  {
+    "id": "x-clark",
+    "name": "Jack Clark",
+    "zone": "America/Los_Angeles",
+    "group": "research",
+    "url": "https://x.com/jackclarkSF",
+    "account": "jackclarkSF",
+    "relevant": true
+  },
+  {
+    "id": "hn-discovery",
+    "name": "Hacker News",
+    "zone": "America/Los_Angeles",
+    "group": "discovery",
+    "url": "https://news.ycombinator.com/"
+  }
+]

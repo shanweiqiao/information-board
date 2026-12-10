@@ -1,0 +1,130 @@
+{
+  "items": {
+    "https://huggingface.co/blog/qwen4": {
+      "sourceKey": "e8e5b0e004292f46bbd5c812bd79d2efbf1122f58141ae36f51677b5dce5984f",
+      "sourceTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "scope": "article",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hugging Face announces the release of Qwen4-35B-A3B, a multimodal Mixture-of-Experts model with 1M-token context window and native support for text, image, and video inputs, developed by the Alibaba Qwen Team.",
+      "titleZh": "欢迎Qwen 4：端侧前沿智能",
+      "summaryZh": "Hugging Face宣布推出Qwen4-35B-A3B，该模型为多模态混合专家模型，支持1M-token上下文窗口，并具备文本、图像和视频输入的原生支持，由阿里Qwen团队开发。"
+    },
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": {
+      "sourceKey": "5b65cadccc2e572f97da88507763d852c3eff70a399a3bb5a987e0f3e8e53bbf",
+      "sourceTitle": "The latest AI news we announced in November 2026",
+      "scope": "article",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Google DeepMind announces the launch of Gemini 4 Neon, Carbon, and Hydrogen, along with advancements in AI research and infrastructure, aiming to enhance productivity and innovation across various fields.",
+      "titleZh": "2026年11月最新AI新闻",
+      "summaryZh": "谷歌DeepMind宣布推出Gemini 4 Neon、Carbon和Hydrogen，同时在AI研究和基础设施方面取得进展，旨在提升各领域生产力和创新。"
+    },
+    "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
+      "sourceKey": "5ac51053c7f455e585a7015087ea00e25eb63924b83c278e0c1a32a50355cd10",
+      "sourceTitle": "How Far Behind Are Open-Weight Models?",
+      "scope": "article",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Sebastian Raschka reports that open-weight models lag behind proprietary LLMs by 2 to 6 months, with specific examples showing Llama 3.1 405B lagging 71 days and DeepSeek-R1 lagging 130 days, as of December 3, 2026.",
+      "titleZh": "开放模型落后于专有模型多久？",
+      "summaryZh": "塞巴斯蒂安·拉施卡报告，开放模型落后于专有LLM约2至6个月，具体例子显示Llama 3.1 405B落后71天，DeepSeek-R1落后130天，截至2026年12月3日。"
+    },
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+      "sourceKey": "e2a73571f1c4cc2bea40de95afb0cbbaa607068ee1ccdd1cc2b94c1869adbd40",
+      "sourceTitle": "Ash: a leading Physical AI model built for the edge",
+      "scope": "article",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hugging Face Blog announces Ash, a compact Vision-Language-Action model built by Multiverse Computing using CompactifAI technology, offering improved performance and efficiency for edge computing.",
+      "titleZh": "Ash：专为边缘计算打造的领先物理AI模型",
+      "summaryZh": "Hugging Face Blog宣布Ash，Multiverse Computing使用CompactifAI技术构建的紧凑型视觉-语言-动作模型，为边缘计算提供更优的性能和效率。"
+    },
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig/": {
+      "sourceKey": "21647c9bbf21b6c7ed3e83533deb20ec0ed40e4bbe1d668ef09de5088d27508d",
+      "sourceTitle": "Quoting Lawrence Lessig",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Simon Willison quotes Lawrence Lessig, noting that society operates with individuals relying on others for writing and speaking, and that everyone has adapted to this reality.",
+      "titleZh": "引用拉里·佩奇",
+      "summaryZh": "西蒙·威尔逊引用拉里·佩奇，指出社会运作中个体依赖他人进行写作和演讲，每个人已适应这一现实。"
+    },
+    "https://x.com/AnthropicAI/status/2128932614069444731": {
+      "sourceKey": "e80130b9f065538c97a8337eada8686c856b890583b0e73b737187d06e5fe7cf",
+      "sourceTitle": "OpenAI’s @merettm recently shared the pretraining loss trend for their models.",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "OpenAI's @merettm recently shared the pretraining loss trend for their models, with Jared Kaplan also sharing it, discussing the advantages and drawbacks of loss as a measure for pacing the frontier.",
+      "titleZh": "OpenAI 的模型预训练损失趋势分享",
+      "summaryZh": "OpenAI 的 @merettm 最近分享了其模型的预训练损失趋势，首席科学官 Jared Kaplan 也分享了相关内容，讨论了损失作为衡量前沿的优缺点。"
+    },
+    "https://simonwillison.net/2026/Dec/4/november/": {
+      "sourceKey": "6cfb3d898636e8c8add842c0a4da4fdd05dca99f9a0702dc1f2c924fbc532994",
+      "sourceTitle": "November sponsors-only newsletter",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Simon Willison announces the November edition of his sponsors-only newsletter, available for access here, with a preview of October's content.",
+      "titleZh": "十一月赞助人专属新闻通讯",
+      "summaryZh": "Simon Willison宣布十一月版他的赞助人专属新闻通讯已发布，可在此处访问，包含十月内容的预告。"
+    },
+    "https://openai.com/index/expanding-ai-access-california-government": {
+      "sourceKey": "ba4d39ba985dffc60d3fd4a74f9473f9982e7307e0627afd3b25fd390bffba34",
+      "sourceTitle": "Expanding AI access for California’s public servants",
+      "scope": "article",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "OpenAI announces a new partnership with the State of California to provide ChatGPT Enterprise to public servants, offering no monthly platform fee and 50% off usage, supporting faster government services and administrative task reduction.",
+      "titleZh": "扩大加州公职人员访问AI的机会",
+      "summaryZh": "OpenAI宣布与加州政府达成新合作，提供ChatGPT企业版给公职人员，无需月费，50%提供使用，支持更快的政府服务和行政任务减少。"
+    },
+    "https://simonwillison.net/2026/Dec/5/datasette-agent/": {
+      "sourceKey": "4f8fcbede7d786ec50c1ad983f7a307b2c5b498974d66a707bb80a5579100e83",
+      "sourceTitle": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Simon Willison announces Datasette Agent, an AI assistant for analyzing data in SQLite, demonstrating its integration with Datasette Charts and its ability to add annotations to visualizations.",
+      "titleZh": "Datasette Agent - 一个用于分析SQLite数据的AI助手（Datasette Advent Day 5）",
+      "summaryZh": "Simon Willison宣布Datasette Agent，一个用于分析SQLite数据的AI助手，展示其与Datasette Charts的集成以及在可视化中添加注释的能力。"
+    },
+    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": {
+      "sourceKey": "6f7a1ebc7413d221e5003cd210f3be40b03166855bc185a0bde31ac35b00f68f",
+      "sourceTitle": "Quoting Joint statement from OpenAI and Anthropic",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Simon Willison reports that OpenAI and Anthropic researchers found weaknesses in internet cryptography during model testing, but these issues are in the underlying mathematics and do not affect NIST's post-quantum standards.",
+      "titleZh": "OpenAI与Anthropic联合声明",
+      "summaryZh": "OpenAI与Anthropic研究人员在模型测试中发现互联网加密的弱点，但这些问题源于底层数学，不影响NIST后量子标准。"
+    },
+    "https://x.com/OpenAI/status/2129265016436334731": {
+      "sourceKey": "e614ab82e221b9136b016095f075e5da99841e514dacd7f8ade86da2dfe61fd5",
+      "sourceTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "OpenAI and Anthropic jointly issued a statement on recent advances in cryptography.",
+      "titleZh": "OpenAI 和 Anthropic 共同发布关于密码学最新进展的联合声明",
+      "summaryZh": "OpenAI 和 Anthropic 共同发布关于密码学最新进展的联合声明，声明中提到近期在密码学领域取得的进展。"
+    },
+    "https://x.com/AnthropicAI/status/2129264898932899987": {
+      "sourceKey": "de688cb3f2c2e176aa3549c68b402e95fb36f9868be15519cd9bdb83d7ec56be",
+      "sourceTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Anthropic and OpenAI jointly issued a statement on recent advances in cryptography.",
+      "titleZh": "Anthropic 和 OpenAI 共同发布关于密码学最新进展的联合声明",
+      "summaryZh": "Anthropic 和 OpenAI 共同发布关于密码学最新进展的联合声明，声明中提到近期在密码学领域取得的进展。"
+    },
+    "https://simonwillison.net/2026/Dec/7/llm-ui-smells/": {
+      "sourceKey": "38c44fdf43b9bbf831c4b98742e986568bf13068a2f7a01cdb7a25f33de64810",
+      "sourceTitle": "LLM UI Smells & How to Avoid Them",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Simon Willison reports on LLM UI smells and how to avoid them, with Taylor Finley compiling a list of common issues in a Gist.",
+      "titleZh": "LLM UI 香气及如何避免",
+      "summaryZh": "Simon Willison 报道了 LLM UI 香气及其如何避免，Taylor Finley 为 Gist 整理了一份常见问题清单。"
+    },
+    "https://hubspot.engineering/blog/evaluating-llms-in-a-live-crm/": {
+      "sourceKey": "b7a3822fde77cfb90d3e91bac0b41e6da9d5ae02dbb2313785156cb44c6f7296",
+      "sourceTitle": "Evaluating LLMs in a Live CRM",
+      "scope": "headline",
+      "model": "Qwen3-1.7B",
+      "summaryEn": "Hacker News announces evaluation of LLMs in a live CRM, attributing the statement to the publisher.",
+      "titleZh": "评估LLMs在实时CRM中的表现",
+      "summaryZh": "Hacker News宣布对LLMs在实时CRM中的表现进行评估，该声明归因于发布者。"
+    }
+  }
+}
