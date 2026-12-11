@@ -1,4 +1,4 @@
-import { getPublic, ordered, quotaCountdown, quotaTiming, quotaTimingLabel, refreshQuota } from './quota-sources.mjs?v=2';
+import { getPublic, isQuotaNotice, ordered, quotaCountdown, quotaTiming, quotaTimingLabel, refreshQuota } from './quota-sources.mjs?v=3';
 import { favoriteButton } from './favorites.mjs?v=1';
 import { t } from './language.mjs';
 
@@ -7,7 +7,7 @@ const authorities = { openai: 'openai.com', anthropic: 'www.anthropic.com' };
 
 function watch(root) {
   const filters = root.querySelector('[data-filter-group]');
-  const { quota, tags, summaries, kindLabel } = JSON.parse(document.querySelector('#quota-seed').textContent);
+  const { quota, tags, summaries, kindLabel, english } = JSON.parse(document.querySelector('#quota-seed').textContent);
   const timeFormat = new Intl.DateTimeFormat(t('zh-CN', 'en'), {
     timeZone: 'Asia/Shanghai', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
   });
@@ -59,10 +59,34 @@ function watch(root) {
   });
   applyFilter();
 
-  function renderQuota(provider, notice) {
-    if (!notice || !officialLink(notice.url, 'x.com') || !Array.isArray(notice.tags) || !notice.tags.length || !Number.isFinite(Date.parse(notice.at))) return;
+  const summaryOf = (notice) => (english ? summaries[notice.id] ?? notice.summaryEnglish : undefined) ?? notice.summary;
+  const productNames = { codex: ['Codex', 'OpenAI'], claude: ['Claude Code', 'Anthropic'], antigravity: ['Antigravity', 'Google'] };
+
+  function renderHistory(provider, notices) {
+    const details = root.querySelector(`[data-quota="${provider}"] [data-quota-history]`);
+    if (!details) return;
+    const recent = notices.slice(1);
+    const key = recent.map((notice) => notice.id).join(',');
+    if (details.dataset.noticeIds === key) return;
+    details.dataset.noticeIds = key;
+    details.hidden = !recent.length;
+    details.querySelector('[data-quota-history-list]').replaceChildren(...recent.map((notice) => {
+      const row = node('li', '');
+      const time = node('time', formatTime(notice.at));
+      time.dateTime = notice.at;
+      const link = node('a', tags[notice.tags[0]] ?? notice.tags[0]);
+      link.href = notice.url;
+      row.append(time, link, node('p', summaryOf(notice)));
+      return row;
+    }));
+  }
+
+  function renderQuota(provider, notices) {
+    renderHistory(provider, notices);
+    const notice = notices[0];
+    if (!isQuotaNotice(provider, notice)) return;
     const body = root.querySelector(`[data-quota="${provider}"] [data-quota-content]`);
-    const expired = notice.expiresAt && Date.parse(notice.expiresAt) <= Date.now();
+    const expired = notice.tags[0] === '赠送重置次数' && notice.expiresAt && Date.parse(notice.expiresAt) <= Date.now();
     const label = expired ? '赠送重置已过期' : notice.tags[0];
     const status = tags[label] ?? label;
     const target = quotaTiming(notice);
@@ -77,9 +101,8 @@ function watch(root) {
     const source = node('a', t('查看官方 X 原帖', 'Official post on X'));
     source.href = notice.url;
     meta.append(time);
-    const summary = summaries[notice.id] ?? notice.summary;
-    const name = provider === 'codex' ? 'Codex' : 'Claude Code';
-    const publisher = provider === 'codex' ? 'OpenAI' : 'Anthropic';
+    const summary = summaryOf(notice);
+    const [name, publisher] = productNames[provider];
     wrapper.append(meta);
     if (target) {
       const timing = node('div', '', 'quota-timing');
@@ -106,14 +129,17 @@ function watch(root) {
     try {
       const cached = getPublic(`${remote}/ai-quota.json`).catch(() => ({}));
       await Promise.allSettled(Object.keys(quota).map(async (provider) => {
-        const latest = refreshQuota(provider, quota[provider]);
+        // Antigravity's discovery indexes do not provide cross-origin browser
+        // access. Its next verified snapshot is fetched from the same public
+        // repository as the other tools and is refreshed by GitHub Actions.
+        const latest = provider === 'antigravity' ? Promise.resolve([]) : refreshQuota(provider, quota[provider]);
         const saved = await cached;
         if (Array.isArray(saved[provider])) {
-          quota[provider] = ordered([...quota[provider], ...saved[provider]]);
-          renderQuota(provider, quota[provider][0]);
+          quota[provider] = ordered([...quota[provider], ...saved[provider].filter((notice) => isQuotaNotice(provider, notice))]);
+          renderQuota(provider, quota[provider]);
         }
         quota[provider] = ordered([...quota[provider], ...await latest]);
-        renderQuota(provider, quota[provider][0]);
+        renderQuota(provider, quota[provider]);
       }));
     } finally {
       updatingQuota = false;

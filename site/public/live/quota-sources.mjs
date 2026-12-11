@@ -1,9 +1,27 @@
 const PROFILES = {
   codex: new Set(['thsottiaux', 'openaidevs', 'openai']),
   claude: new Set(['claudedevs', 'claudeai', 'anthropicai']),
+  antigravity: new Set(['antigravity', '_mohansolo', 'googleaidevs']),
 };
 
+export const quotaProviders = Object.keys(PROFILES);
+
 const KNOWN = {
+  '2129336314948681895': {
+    tags: ['官方刷新公告'],
+    summary: 'Antigravity 团队负责人 Varun Mohan 宣布，产品达到 500 万周活用户之际，向所有用户重置 Gemini 额度。原帖未承诺 Claude 等第三方模型的额度重置，也未公布下一次统一重置时间。',
+    summaryEnglish: 'Varun Mohan announced a Gemini quota reset for all users as Antigravity reached five million weekly active users. The post did not announce a third-party-model reset or schedule another global reset.',
+  },
+  '2127648858826223888': {
+    tags: ['官方刷新公告'],
+    summary: 'Varun Mohan 宣布为所有 Antigravity 用户重置 Gemini 额度，并介绍模型选择器调整：Gemini 3.8 Flash 和 Argon 将退出，以集中资源支持 Neon 等模型。',
+    summaryEnglish: 'Varun Mohan announced a Gemini reset for all Antigravity users alongside removal of Gemini 3.8 Flash and Argon from the model selector to concentrate capacity on models such as Neon.',
+  },
+  '2125851902009311306': {
+    tags: ['官方刷新公告'],
+    summary: 'Varun Mohan 宣布感恩节期间为所有 Antigravity 用户重置 Gemini 额度；没有宣布第三方模型额度重置。',
+    summaryEnglish: 'Varun Mohan announced a Thanksgiving Gemini quota reset for all Antigravity users, without announcing a third-party-model reset.',
+  },
   '2127987172976529572': {
     tags: ['已确认刷新', '下一轮预告'],
     nextResetBy: '2026-12-03T08:00:00Z',
@@ -24,6 +42,11 @@ const KNOWN = {
 const fallback = {
   codex: ['https://x.com/thsottiaux/status/2127987172976529572', 'https://x.com/thsottiaux/status/2127647342405054646'],
   claude: ['https://x.com/ClaudeDevs/status/2120275296637321476'],
+  antigravity: [
+    'https://x.com/_mohansolo/status/2129336314948681895',
+    'https://x.com/_mohansolo/status/2127648858826223888',
+    'https://x.com/_mohansolo/status/2125851902009311306',
+  ],
 };
 
 function officialStatus(value, provider) {
@@ -73,6 +96,38 @@ function describe(text) {
   return { tags, summary: words.slice(0, 24).join(' ') + (words.length > 24 ? '…' : '') };
 }
 
+// Discovery indexes are not authoritative. Classify only the text returned by
+// X's official embed and distinguish a public announcement from a personal reset.
+function describeAntigravity(text, account) {
+  const usage = /\b(?:quota|quotas|usage|rate[ -]limits?|usage limits?|AI credits?)\b/i;
+  if (!usage.test(text) || (account !== 'antigravity' && !/\b(?:antigravity|agy)\b/i.test(text))) return null;
+  const tags = [];
+  const reset = /\b(?:reset(?:s|ting)?|refreshed|refreshing)\b/i;
+  const future = /\b(?:will|we['’]ll|plan(?:ning)? to|going to|about to|expect to)\s+(?:\w+\s+){0,3}reset\b|\b(?:reset|resetting)\b.{0,70}\b(?:tomorrow|later today|tonight|next week|by end of day|by eod)\b|\b(?:tomorrow|later today|tonight)\b.{0,50}\breset\b/i;
+  const completed = /\b(?:we(?:['’]ve| have)|just|already)\s+(?:\w+\s+){0,3}(?:reset|refreshed)\b|\b(?:quota|usage|limits?)\b.{0,55}\b(?:has been reset|have been reset|reset is complete|reset is done)\b|^reset\s+(?:everyone|all|the|gemini|claude|quota)/i;
+  const announced = /\b(?:we(?:['’]re| are)\s+)?resetting\b.{0,65}\b(?:quota|quotas|usage|limits?)\b/i;
+  const bonus = /\b(?:bonus|promotional|complimentary|extra)\b.{0,40}\b(?:AI credits?|reset(?:s)?|quota)|\bfree\s+(?:AI credits?|reset(?:s)?)\b|\b(?:grant(?:ed|ing)?|offer(?:ed|ing)?)\b.{0,50}\b(?:credits?|reset|quota)\b/i;
+  const adjustment = /\b(?:increas(?:e|ed|ing)|rais(?:e|ed|ing)|doubl(?:e|ed|ing)|tripl(?:e|ed|ing)|chang(?:e|ed|ing)|adjust(?:ed|ing)?|lower(?:ed|ing)?|reduc(?:e|ed|ing)|\d+x(?:['’]d)?)\b.{0,55}\b(?:quota|quotas|rate[ -]limits?|usage limits?|caps?)\b|\b(?:quota|quotas|rate[ -]limits?|usage limits?|caps?)\b.{0,45}\b(?:increas(?:e|ed|ing)|raised|doubled|tripled|chang(?:e|ed|ing)|adjust(?:ed|ing)?|lower(?:ed|ing)?|reduc(?:e|ed|ing))\b/i;
+  if (reset.test(text)) {
+    if (completed.test(text)) tags.push('已确认刷新');
+    if (future.test(text)) tags.push(tags.length ? '下一轮预告' : '官方预告');
+    if (!tags.length && announced.test(text)) tags.push('官方刷新公告');
+  }
+  if (bonus.test(text)) tags.push('赠送额度');
+  if (adjustment.test(text)) tags.push('额度调整');
+  if (!tags.length) return null;
+  // Keep the excerpt short. A timestamp is the post time, not an inferred reset or expiry time.
+  const words = text.split(/\s+/);
+  return { tags, summary: words.slice(0, 22).join(' ') + (words.length > 22 ? '…' : '') };
+}
+
+export function isQuotaNotice(provider, notice) {
+  const source = officialStatus(notice?.url, provider);
+  return Boolean(source && source.id === notice.id && source.account === notice.account &&
+    Array.isArray(notice.tags) && notice.tags.length && notice.tags.every((tag) => typeof tag === 'string') &&
+    typeof notice.summary === 'string' && Number.isFinite(Date.parse(notice.at)));
+}
+
 export async function verify(provider, link, fetcher = fetch) {
   const candidate = officialStatus(link, provider);
   if (!candidate) return null;
@@ -85,7 +140,7 @@ export async function verify(provider, link, fetcher = fetch) {
   if (!verified || verified.id !== candidate.id || verified.account !== candidate.account || author.hostname !== 'x.com' || author.pathname.toLowerCase().replace(/\/$/, '') !== `/${candidate.account}`) return null;
   const text = textOfEmbed(embed.html);
   if (!text) return null;
-  const details = KNOWN[verified.id] || describe(text);
+  const details = KNOWN[verified.id] || (provider === 'antigravity' ? describeAntigravity(text, candidate.account) : describe(text));
   if (!details) return null;
   return { ...details, id: verified.id, url: verified.url, account: verified.account, at: statusDate(verified.id) };
 }
@@ -133,8 +188,22 @@ async function candidates(provider, fetcher) {
     const feed = await getPublic('https://codex-reset.com/api/feed', 'json', fetcher);
     return (feed.tweets || []).filter((item) => /\breset(?:s|ting)?\b/i.test(item.text || '')).map((post) => post.url);
   }
+  if (provider === 'antigravity') {
+    // Two independent public discovery indexes; neither supplies the published text.
+    const results = await Promise.allSettled([
+      'https://antigravityreset.org/quota-reset-history',
+      'https://agyhub.dev/en/resets/',
+    ].map((url) => getPublic(url, 'text', fetcher)));
+    const pages = results.flatMap((result) => result.status === 'fulfilled' ? [result.value] : []);
+    if (!pages.length) throw new Error('Antigravity discovery sources unavailable');
+    return pages.flatMap(statusLinks);
+  }
   const html = await getPublic('https://limitdigest.com/resets/claude/log/', 'text', fetcher);
-  return [...html.matchAll(/https:\/\/x\.com\/[a-z\d_]+\/status\/\d{16,23}/gi)].map((match) => match[0]);
+  return statusLinks(html);
+}
+
+function statusLinks(html) {
+  return [...html.matchAll(/https:\/\/(?:x|twitter)\.com\/[a-z\d_]+\/status\/\d{16,23}/gi)].map((match) => match[0]);
 }
 
 export async function refreshQuota(provider, cached = [], fetcher = fetch) {

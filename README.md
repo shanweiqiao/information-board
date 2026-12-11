@@ -8,9 +8,9 @@
 - [大模型接入](https://shanweiqiao.github.io/information-board/model-access/)
 - [爱好](https://shanweiqiao.github.io/information-board/bookshelf/)
 
-Codex 和 Claude Code 的额度卡片使用经 X 官方嵌入接口核验的原帖，网页首屏使用已核验快照，打开后异步检查。Google Antigravity 卡片列出官方计划的刷新周期。 [Antigravity 额度规则](https://antigravity.google/docs/plans/)
+Codex、Claude Code 和 Google Antigravity 的额度卡片收录经 X 官方嵌入接口核验的公告（公开重置、预告、赠送额度和额度调整），页面首屏使用已核验快照，打开后约每分钟检查更新。Antigravity 的候选原帖由 Antigravity Reset 与 AGY Hub 公开索引发现，只接受官方账号和团队负责人原帖；公告时间不是个人账户刷新时间。常规计划规则与公开重置公告分开显示。 [Antigravity 额度规则](https://antigravity.google/docs/plans/)
 
-[Actions 工作流](.github/workflows/publish-ai-watch.yml) 每五分钟检查一次额度公告。OpenAI 和 Anthropic 的科研与模型消息在美国太平洋时间每天 00:00 采集。GitHub 可能延迟调度。账号私有额度在服务商的账户页面查看。
+[额度 Actions 工作流](.github/workflows/refresh-ai-quota.yml) 每五分钟检查一次三个工具的额度公告，只有快照变化时提交。网页可读取最新公开快照，日常 Pages 构建也会纳入该快照。GitHub 可能延迟调度。账号私有额度在服务商的账户页面查看。
 
 GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署，无需个人访问令牌。失败的来源保留上次收录记录。页面上的研究列表链接到两家公司的官网。
 

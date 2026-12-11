@@ -15,6 +15,7 @@ const mark = new Intl.DateTimeFormat(t('zh-CN', 'en'), {
 const products = [
   { id: 'codex' as const, name: 'Codex', publisher: 'OpenAI', help: 'https://help.openai.com/en/articles/20001498-how-resets-work-in-codex' },
   { id: 'claude' as const, name: 'Claude Code', publisher: 'Anthropic', help: 'https://support.claude.com/en/articles/17007452-what-is-a-limit-reset' },
+  { id: 'antigravity' as const, name: 'Antigravity', publisher: 'Google', help: 'https://antigravity.google/docs/plans/' },
 ];
 const antigravity = [
   { plan: t('免费版', 'Free'), refresh: t('基础额度每周刷新。', 'Baseline quota refreshes weekly.') },
@@ -29,6 +30,7 @@ const kindLabel = { research: t('科研', 'Research'), model: t('模型', 'Model
 const tags: Record<string, string> = english ? {
   '已确认刷新': 'Reset confirmed', '下一轮预告': 'Next reset announced', '官方预告': 'Official announcement',
   '赠送重置次数': 'Bonus reset', '赠送重置已过期': 'Bonus reset expired',
+  '官方刷新公告': 'Official reset notice', '额度调整': 'Quota adjustment', '赠送额度': 'Bonus quota',
 } : {};
 const summaries: Record<string, string> = english ? {
   '2127987172976529572': 'Tibo confirmed the global reset and announced another before the end of December 2 Pacific time. See the official post for timing.',
@@ -40,7 +42,10 @@ const allSources = Object.values(news.sources);
 const allItems = (provider: string) => allSources.filter((feed) => feed.provider === provider)
   .flatMap((feed) => feed.items).sort((a,b) => b.date.localeCompare(a.date));
 const checkedAt = allSources.map((source) => source.checkedAt).filter(Boolean).sort().at(-1);
-const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送重置次数' && ('expiresAt' in item) && Date.parse(String(item.expiresAt)) <= Date.now() ? '赠送重置已过期' : item.tags[0];
+type QuotaNotice = { id: string; tags: string[]; summary: string; summaryEnglish?: string; url: string; account: string; at: string; expiresAt?: string; nextResetBy?: string; estimatedResetAt?: string };
+const snapshots: Partial<Record<typeof products[number]['id'], QuotaNotice[]>> = quota;
+const summaryOf = (item: QuotaNotice) => (english ? summaries[item.id] ?? item.summaryEnglish : undefined) ?? item.summary;
+const title = (item: QuotaNotice) => item.tags[0] === '赠送重置次数' && ('expiresAt' in item) && Date.parse(String(item.expiresAt)) <= Date.now() ? '赠送重置已过期' : item.tags[0];
 ---
 
 <main class="watch" data-ai-watch>
@@ -57,11 +62,12 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
 
   <section class="quota-grid" aria-label={t('官方额度消息', 'Official usage notices')}>
     {products.map((product) => {
-      const item = quota[product.id][0];
-      const summary = item && (summaries[item.id] ?? item.summary);
+      const items = snapshots[product.id] ?? [];
+      const item = items[0];
+      const summary = item && summaryOf(item);
       const target = item && quotaTiming(item);
       return (
-        <article class="quota-card" data-quota={product.id}>
+        <article class="quota-card" data-quota={product.id} data-antigravity-quota={product.id === 'antigravity' ? '' : undefined}>
           <div class="quota-title"><h2>{product.name}</h2><span class="issuer">{product.publisher}</span></div>
           <div data-quota-content>
             {item ? <div class="notice" data-id={item.id}>
@@ -76,20 +82,31 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
               <FavoriteButton url={item.url} title={`${product.name} · ${tag(title(item))}`} source={product.publisher} date={item.at} summary={summary} />
             </div> : <p>{t('暂未收录已核验的公开公告。', 'No verified public notices collected yet.')}</p>}
           </div>
+          {product.id === 'antigravity' && <>
+            <details class="quota-details" data-quota-history hidden={items.length < 2}>
+              <summary>{t('近期公告', 'Recent notices')}</summary>
+              <ul class="quota-history" data-quota-history-list>
+                {items.slice(1).map((notice) => <li>
+                  <time datetime={notice.at}>{mark.format(new Date(notice.at))}</time>
+                  <a href={notice.url}>{tag(title(notice))}</a>
+                  <p>{summaryOf(notice)}</p>
+                </li>)}
+              </ul>
+            </details>
+            <details class="quota-details">
+              <summary>{t('常规额度刷新规则', 'Regular quota refresh rules')}</summary>
+              <ul class="quota-plans">
+                {antigravity.map(({ plan, refresh }) => <li><strong>{plan}</strong><span>{refresh}</span></li>)}
+              </ul>
+              <p class="quiet">{t('公开重置公告与个人刷新周期不同，具体模型、剩余额度及刷新时间以账户为准。', 'Public reset notices differ from personal refresh windows. Check your account for model scope, remaining quota and timing.')}</p>
+            </details>
+          </>}
           <a class="help-link" href={product.help}>{t('官方重置规则', 'Official reset rules')}</a>
         </article>
       );
     })}
-    <article class="quota-card" data-antigravity-quota>
-      <div class="quota-title"><h2>Antigravity</h2><span class="issuer">Google · Gemini</span></div>
-      <ul class="quota-plans">
-        {antigravity.map(({ plan, refresh }) => <li><strong>{plan}</strong><span>{refresh}</span></li>)}
-      </ul>
-      <p class="quiet">{t('免费及 Google One 用户的 Gemini CLI 已迁移到 Antigravity CLI。实际剩余额度以账户为准。', 'Antigravity CLI replaces Gemini CLI for free-tier and Google One users. Check your account for remaining usage.')}</p>
-      <a class="help-link" href="https://antigravity.google/docs/plans/">{t('官方额度规则', 'Official quota rules')}</a>
-    </article>
   </section>
-  <p class="quiet quota-note">{t('打开页面后，Codex 和 Claude Code 的公开公告约每分钟检查一次。适用计划与个人刷新时间以官方说明及账户为准。', 'Codex and Claude Code public notices are checked about once a minute while this page is open. See official sources and your account for plan eligibility and reset times.')}</p>
+  <p class="quiet quota-note">{t('后台约每五分钟检查三个工具的公开额度公告，打开页面后约每分钟检查已核验的更新。公告时间并非个人账户的刷新时间；适用计划、模型和额度以官方说明及账户为准。', 'Public notices for all three tools are checked about every five minutes; verified updates are checked once a minute while the page is open. Announcement times are not personal reset times. See official sources and your account for model and plan eligibility.')}</p>
 
   <AiBriefing />
 
@@ -123,8 +140,8 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
     </div>
   </section>
 </main>
-<script is:inline id="quota-seed" type="application/json" set:html={JSON.stringify({ quota, tags, summaries, kindLabel }).replace(/</g, '\\u003c')} />
-<script is:inline type="module" src={`${base}/live/ai-watch.mjs?v=3`}></script>
+<script is:inline id="quota-seed" type="application/json" set:html={JSON.stringify({ quota: Object.fromEntries(products.map(({ id }) => [id, snapshots[id] ?? []])), tags, summaries, kindLabel, english }).replace(/</g, '\\u003c')} />
+<script is:inline type="module" src={`${base}/live/ai-watch.mjs?v=4`}></script>
 
 <style is:global>
   .watch {
@@ -155,6 +172,12 @@ const title = (item: (typeof quota.codex)[number]) => item.tags[0] === '赠送�
     gap: clamp(.95rem, 2.2vw, 1.65rem);
   }
   .quota-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+  .quota-details { border-top: 1px solid var(--paper-line); padding-top: .55rem; font-size: .875rem; }
+  .quota-details > summary { cursor: pointer; color: var(--paper-accent); }
+  .quota-history { list-style: none; padding: 0; margin: .4rem 0 0; }
+  .quota-history li { padding-top: .35rem; }
+  .quota-history time { color: var(--quota-time-ink); margin-right: .5rem; }
+  .quota-history p { font-size: .85rem; margin: .25rem 0; }
   .quota-plans { list-style: none; padding: 0; margin: .55rem 0 0; }
   .quota-plans li { display: grid; gap: .13rem; padding: .32rem 0; border-bottom: 1px solid var(--paper-line); }
   .quota-plans li span { color: var(--paper-ink-soft); font-size: .86rem; }

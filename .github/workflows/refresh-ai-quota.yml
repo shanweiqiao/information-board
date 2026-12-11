@@ -1,0 +1,51 @@
+name: Refresh AI usage notices
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-ai-quota.yml'
+      - 'scripts/update_ai_quota.mjs'
+      - 'scripts/tests/ai-quota.test.mjs'
+      - 'site/public/live/quota-sources.mjs'
+
+# Do not cancel or queue behind a Pages build; only this snapshot is written.
+concurrency:
+  group: information-board-ai-quota
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  quota:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Test quota collection
+        run: node --test scripts/tests/ai-quota.test.mjs
+      - name: Refresh verified public notices
+        run: node scripts/update_ai_quota.mjs --quota-only
+      - name: Save changed snapshot
+        run: |
+          git add -- data/ai-quota.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh verified AI quota notices'
+            # A concurrent snapshot refresh may have advanced main.
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then break; fi
+              if [ "$attempt" = 3 ]; then exit 1; fi
+              git pull --rebase --autostash origin main
+            done
+          fi
