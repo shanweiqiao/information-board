@@ -2,6 +2,11 @@
   "catalog": {
     "spaces": [
       {
+        "title": "Any-Gram：迈向任意阶的统计语言模型",
+        "url": "https://spaces.ac.cn/archives/12048",
+        "date": "2026-12-12"
+      },
+      {
         "title": "如何让GDN2更稳定一些？（三）",
         "url": "https://spaces.ac.cn/archives/12045",
         "date": "2026-12-10"
@@ -10,11 +15,6 @@
         "title": "最优截断阈值的Scaling Law",
         "url": "https://spaces.ac.cn/archives/12042",
         "date": "2026-12-07"
-      },
-      {
-        "title": "从子串到词：无监督分词的边界校准",
-        "url": "https://spaces.ac.cn/archives/12036",
-        "date": "2026-12-04"
       }
     ],
     "lil-log": [
@@ -138,6 +138,11 @@
     ],
     "nathan-lambert": [
       {
+        "title": "Advice for new people in ML",
+        "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+        "date": "2026-12-11"
+      },
+      {
         "title": "RSI's human factors",
         "url": "https://www.interconnects.ai/p/rsis-human-factors",
         "date": "2026-12-07"
@@ -146,11 +151,6 @@
         "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
         "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
         "date": "2026-12-02"
-      },
-      {
-        "title": "My recent talks on the state of post-training & open models",
-        "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-        "date": "2026-11-30"
       }
     ],
     "eugene-yan": [
@@ -240,6 +240,11 @@
     ],
     "meal-prep-manual": [
       {
+        "title": "Creamy Sausage and White Bean Pasta",
+        "url": "https://mealprepmanual.com/creamy-sausage-white-bean-pasta/",
+        "date": "2026-12-12"
+      },
+      {
         "title": "Big Boy Korean BBQ Beef Bowls",
         "url": "https://mealprepmanual.com/big-boy-korean-bbq-beef-bowls/",
         "date": "2026-11-14"
@@ -248,11 +253,6 @@
         "title": "Mediterranean Spiced Beef",
         "url": "https://mealprepmanual.com/mediterranean-spiced-beef/",
         "date": "2026-10-17"
-      },
-      {
-        "title": "Broccoli Cheddar Rice",
-        "url": "https://mealprepmanual.com/broccoli-cheddar-rice/",
-        "date": "2026-07-31"
       }
     ],
     "hylee": [
@@ -272,260 +272,260 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "lil-log": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "ahead-of-ai": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "jay-alammar": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "cameron-wolfe": {
       "localDay": "2026-12-10",
       "checkedAt": "2026-12-10T09:43:51Z"
     },
     "jay-mody": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "desh-raj": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "tim-dettmers": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "nathan-lambert": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "eugene-yan": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "chip-huyen": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "quanta": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "one-universe": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "stronger-by-science": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "meal-prep-manual": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "hylee": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "arxiv-cl": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "arxiv-lg": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "arxiv-sd": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "arxiv-as": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-zhixingxing": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-liucongnlp": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-ai-tech-review": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-paperagent": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-deep-learning-nlp": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-paperweekly": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-giantpandallm": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-qingke-ai": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-ml-nlp": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-msra": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-zhuanzhi": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-xixiaoyao": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-extrememart": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "livekit-agents-releases": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "pipecat-releases": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-qbitai": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-aiera": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "qwen-models": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "qwen-audio-models": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "deepseek-models": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "glm-models": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "openai-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "anthropic-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "deepmind-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "mistral-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "worldlabs-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-10",
       "checkedAt": "2026-12-10T09:43:51Z"
     },
     "bengio-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "epoch-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "hf-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T03:40:52Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "simon-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "karpathy-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "lilian-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "raschka-blog": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     },
     "clark-blog": {
       "localDay": "2026-12-10",
@@ -580,8 +580,8 @@
       "checkedAt": "2026-12-10T09:43:51Z"
     },
     "hn-discovery": {
-      "localDay": "2026-12-11",
-      "checkedAt": "2026-12-11T12:05:12Z"
+      "localDay": "2026-12-12",
+      "checkedAt": "2026-12-12T12:21:26Z"
     }
   },
   "stream": [
@@ -1194,11 +1194,40 @@
           "However, not all flow structures are observable from limited measurements, so this inverse problem can be ill-posed and may admit non-unique solutions.",
           "The results demonstrate the potential of learned turbulent priors to design novel measurement strategies informed by flow structure observability, improve reconstruction accuracy and enable uncertainty quantif…"
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.17101v1/Figures/fig0.png",
+            "caption": "Figure 1: A schematic of the landscape of the DA cost function 𝒥 \\mathcal{J} and its intersection with t…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17101v1/Figures/fig1.png",
+            "caption": "Figure 2: A schematic of the DG-Diffusion approach. (Orange box) The forward and backwards processes of…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.17101",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17101",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.17101v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.17101v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2105.05233",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2207.00556",
+            "label": "Link"
           }
         ]
       },
@@ -1234,14 +1263,43 @@
         "kind": "论文摘要摘编",
         "points": [
           "Primal-dual methods are widely used for safe reinforcement learning (RL), but their reactive multiplier updates respond to constraint violations only after they occur, producing oscillatory dynamics and poor s…",
-          "In this paper, we revisit primal-dual safe RL through the lens of Variational Inequalities (VI) and trace this behavior to a structural degeneracy, where the symmetric part of the primal-dual operator's Jacobi…",
+          "In this paper, we revisit primal-dual safe RL through the lens of Variational Inequalities (VI) and trace this behavior to a structural degeneracy, where the symmetric part of the primal-dual operator’s Jacobi…",
           "To address this, we propose Predictive Dual Ascent (PDA), a lower-triangular preconditioning that injects curvature into the multiplier direction while provably preserving the solution set of the constrained p…"
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.17100v1/prediction_grid_raw_cost.png",
+            "caption": "Figure 2: Predicted vs. actual post-update constraint costs across 8 Safe RL benchmarks. Each point repr…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17100v1/nav_training_curves_2x4.png",
+            "caption": "Figure 7: Training curves on the four Safety Gymnasium navigation tasks. For each task, the top panel sh…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.17100",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17100",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.17100v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.17100v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17100v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
           }
         ]
       },
@@ -1380,13 +1438,42 @@
         "points": [
           "Target-speaker automatic speech recognition (TS-ASR) requires a model to identify a designated speaker and recognize their speech within an acoustic mixture.",
           "Adapting speech foundation models (SFMs) for TS-ASR has largely focused on designing intricate conditioning modules, while overlooking a fundamental question: what makes a pretrained SFM inherently suitable fo…",
-          "To investigate this, we propose FAME (Foundation model Adaptation for Enrollment-Mixture Encoding), a straightforward and effective framework for adapting an SFM to produce target-speaker-conditioned represent…"
+          "To investigate this, we propose FAME (Foundation model Adaptation for Enrollment–Mixture Encoding), a straightforward and effective framework for adapting an SFM to produce target-speaker-conditioned represent…"
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.17066v1/sid_pr_ss.png",
+            "caption": "Fig. 4: Static representation probing of frozen SFMs on (a) overlapped speaker identification, (b) overl…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17066v1/attention_map.png",
+            "caption": "Fig. 5: Attention weights of FAME-WavLM (PEMA), averaged across all heads in layers 4 and 20, for the sa…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.17066",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17066",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.17066v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.17066v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://aclanthology.org/2026.acl-long.861/",
+            "label": "Link"
+          },
+          {
+            "url": "https://aclanthology.org/2024.tacl-1.21/",
+            "label": "Link"
           }
         ]
       },
@@ -1424,15 +1511,44 @@
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
-          "Small Language Models (SLMs) with large word vocabularies spend 50%-94% of parameters on learned embedding and unembedding matrices (V x d), inflating footprints and starving rare tail words.",
-          "We introduce IsoLM (Isotropic Language Model), replacing free lexical lookup tables with a frozen semantic manifold extracted from a contrastive encoder (google/embeddinggemma-2).",
-          "Because raw contrastive vectors collapse into a narrow anisotropic cone, naive cosine prediction lags; float32 ZCA whitening with L2 hypersphere normalization, learned logit temperature, a lightweight residual…"
+          "Small Language Models (SLMs) with large word-level vocabularies spend 50%–94% of their parameters on randomly initialized token embedding and unembedding matrices ( V × d V\\times d ).",
+          "This vocabulary tax balloons memory footprints on compact models and starves tail words of gradient signal, causing rare-word perplexity to explode.",
+          "We introduce IsoLM ( Isotropic Language Model ), which replaces free lexical lookup parameters with a frozen semantic manifold extracted once from a pretrained contrastive encoder ( google/embeddinggemma-2 )."
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.17062v1/figures/fig1_vocab_tax.png",
+            "caption": "Figure 1: Vocabulary-tax scaling on WikiText-103 ( 40 ​ M 40\\text{M} tokens): trainable parameters (left…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17062v1/figures/fig2_tinystories_scaling.png",
+            "caption": "Figure 2: TinyStories validation perplexity (left) and tail rare-word perplexity (right, log scale) from…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.17062",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17062",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.17062v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.17062v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17062v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
           }
         ]
       },
@@ -1470,11 +1586,40 @@
           "Identifying the correct formulation therefore requires both matching product details and recognizing when the available evidence is insufficient.",
           "This study compares XGBoost, a hybrid Set Transformer with 881,513 trainable parameters, an untuned Gemma 4 31B model, and a deterministic FDA and RxNorm resolver."
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.17051v1/source_eligibility.png",
+            "caption": "Figure 1. Source data coverage for eligible OTC records. The smaller formulation set reflects stronger e…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17051v1/research_workflow.png",
+            "caption": "Figure 2. The research workflow. The two compact model pipelines use a deterministic verification stage…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.17051",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17051",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.17051v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.17051v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/jibin10/otc-medication-llm-reliability",
+            "label": "https://github.com/jibin10/otc-medication-llm-reliability"
+          },
+          {
+            "url": "https://arxiv.org/abs/2607.02770",
+            "label": "Link"
           }
         ]
       },
@@ -1563,11 +1708,40 @@
           "In this work, we propose a general gate-selection framework that replaces the greedy heuristics with a reinforcement-learned policy and allows to select from more than two gates.",
           "Furthermore, we introduce a preprocessing technique that eliminates locally equivalent circuit regions in simple cases prior to invoking our more expensive global approach."
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.16973v1/Figures/cr_qaoa_2to30.png",
+            "caption": "Figure 3: QAOA peak DD nodes (2–30 qubits) ( Peaq : mean over five seeds). The dashed line is the 20-qub…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16973v1/Figures/cr_random_peak_dd.png",
+            "caption": "Figure 4: Mean peak DD nodes (4–30 qubits) on 969 random equivalent pairs."
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.16973",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16973",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.16973v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.16973v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://doi.org/10.1145/3712711",
+            "label": "Link"
+          },
+          {
+            "url": "https://doi.org/10.1007/978-3-031-57249-4\\_17",
+            "label": "Link"
           }
         ]
       },
@@ -1577,7 +1751,20 @@
         "Max Tschaikowski",
         "Kim Guldstrand Larsen"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Suhaib Al-Rousan",
+          "institutions": []
+        },
+        "last": {
+          "name": "Kim Guldstrand Larsen",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.16973",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16959",
@@ -1591,15 +1778,40 @@
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
-          "Early warning of harvest failure is central to famine prevention, but the official subnational yield estimates that anchor food-security monitoring in Sub-Saharan Africa are short, irregular, and noisy, and th…",
-          "Time-series foundation models (TSFMs) promise forecasting without model fitting: a frozen pretrained checkpoint, run on a CPU.",
-          "We present, to our knowledge, the first zero-shot evaluation of TSFMs on such data: 1,104 maize, sorghum, and millet yield series from 15 countries (HarvestStat-Africa), under a leakage-free rolling-origin pro…"
+          "Early warning of harvest failure is central to famine prevention, but the",
+          "official subnational yield estimates that anchor food-security monitoring in",
+          "We present, to our knowledge, the first"
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.16959v1/fig_one_to_one.png",
+            "caption": "Figure 5: Forecast vs. observed yield (one-step, 2019–2024) per crop for the best zero-shot model, the f…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.16959",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16959",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.16959v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.16959v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2410.10393",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2510.15821",
+            "label": "Link"
           }
         ]
       },
@@ -1609,7 +1821,20 @@
         "Jacques Klein",
         "Tegawend\\'e F. Bissyand\\'e"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Abdoul Aziz Bonkoungou",
+          "institutions": []
+        },
+        "last": {
+          "name": "Tegawendé F. Bissyandé",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.16959",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16947",
@@ -1645,7 +1870,31 @@
         "Fen Yang",
         "Qingcai Chen"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Mengchen Zhao",
+          "institutions": [
+            "School of Computer Science and Technology, Harbin Institute of Technology, Liuxian Boulevard, Shenzhen, Guangdong 518000, China"
+          ]
+        },
+        "last": {
+          "name": "Qingcai Chen",
+          "institutions": [
+            "School of Computer Science and Technology, Harbin Institute of Technology, Liuxian Boulevard, Shenzhen, Guangdong 518000, China"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.16947",
+        "corresponding": [
+          {
+            "name": "Qingcai Chen",
+            "institutions": [
+              "School of Computer Science and Technology, Harbin Institute of Technology, Liuxian Boulevard, Shenzhen, Guangdong 518000, China"
+            ]
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16924",
@@ -1676,7 +1925,22 @@
         "Stavros Bouras",
         "Konstantinos Tserpes"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Stelio Bompai",
+          "institutions": []
+        },
+        "last": {
+          "name": "Konstantinos Tserpes",
+          "institutions": [
+            "School of Electrical and Computer Engineering, National Technical University of Athens, Greece"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.16924",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16916",
@@ -1706,7 +1970,20 @@
         "Ujjwal Nepal",
         "Samir Khanal"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Ujjwal Nepal",
+          "institutions": []
+        },
+        "last": {
+          "name": "Samir Khanal",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.16916",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16914",
@@ -1740,7 +2017,25 @@
         "Jingang Wang",
         "Wenqiao Zhang"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Haoyu Zheng",
+          "institutions": [
+            "Meituan LongCat Team",
+            "Zhejiang University"
+          ]
+        },
+        "last": {
+          "name": "Wenqiao Zhang",
+          "institutions": [
+            "Zhejiang University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.16914",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16910",
@@ -1770,7 +2065,24 @@
         "Jeet Bandhu Lahiri",
         "Siddharth Panwar"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Jeet Bandhu Lahiri",
+          "institutions": [
+            "School of Computing and Electrical Engineering, Indian Institute of Technology Mandi, India"
+          ]
+        },
+        "last": {
+          "name": "Siddharth Panwar",
+          "institutions": [
+            "School of Computing and Electrical Engineering, Indian Institute of Technology Mandi, India"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.16910",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16859",
@@ -1802,7 +2114,20 @@
         "Sicheng Zhao",
         "Zhaoqiang Liu"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Yujia Wu",
+          "institutions": []
+        },
+        "last": {
+          "name": "Zhaoqiang Liu",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.16859",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16829",
@@ -1836,7 +2161,26 @@
         "Ahmet \\\"Ust\\\"un",
         "Sophia Althammer"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Daniel Scalena",
+          "institutions": [
+            "Cohere",
+            "University of Groningen",
+            "University of Milan-Bicocca"
+          ]
+        },
+        "last": {
+          "name": "Sophia Althammer",
+          "institutions": [
+            "Cohere"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.16829",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16478",
@@ -1868,7 +2212,20 @@
         "Zuchao Li",
         "Baoyuan Qi"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Ziyang Ma",
+          "institutions": []
+        },
+        "last": {
+          "name": "Baoyuan Qi",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.16478",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16395",
@@ -1898,7 +2255,24 @@
       "authorNames": [
         "Jiaheng Chen"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Jiaheng Chen",
+          "institutions": [
+            "Harbin Institute of Technology, Shenzhen, China"
+          ]
+        },
+        "last": {
+          "name": "Jiaheng Chen",
+          "institutions": [
+            "Harbin Institute of Technology, Shenzhen, China"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.16395",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16389",
@@ -1927,7 +2301,20 @@
       "authorNames": [
         "Qifei Wu"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Qifei Wu",
+          "institutions": []
+        },
+        "last": {
+          "name": "Qifei Wu",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.16389",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16354",
@@ -1957,7 +2344,20 @@
       "authorNames": [
         "Qifei Wu"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Qifei Wu",
+          "institutions": []
+        },
+        "last": {
+          "name": "Qifei Wu",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.16354",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16318",
@@ -1986,7 +2386,20 @@
       "authorNames": [
         "LingSante Team"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "LingSante Team",
+          "institutions": []
+        },
+        "last": {
+          "name": "LingSante Team",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.16318",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16217",
@@ -2015,7 +2428,26 @@
       "authorNames": [
         "Enzo Tartaglione"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Enzo Tartaglione",
+          "institutions": [
+            "LTCI, Télécom Paris, Institut Polytechnique de Paris, France",
+            "CNR-ISASI, Italy"
+          ]
+        },
+        "last": {
+          "name": "Enzo Tartaglione",
+          "institutions": [
+            "LTCI, Télécom Paris, Institut Polytechnique de Paris, France",
+            "CNR-ISASI, Italy"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.16217",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16137",
@@ -2045,7 +2477,20 @@
         "Haosen Wu",
         "Chenghao Huang"
       ],
-      "firstSeenAt": "2026-12-11T12:05:12Z"
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Haosen Wu",
+          "institutions": []
+        },
+        "last": {
+          "name": "Chenghao Huang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.16137",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-12"
     },
     {
       "url": "https://arxiv.org/abs/2612.16084",
@@ -3803,6 +4248,207 @@
   ],
   "social": [
     {
+      "source": "wechat-zhixingxing",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODExNDA2MA%3D%3D&mid=2450026419&idx=1&sn=f0b942e3cd6b506425079565656b8af2",
+      "title": "千问新作Qwen-SVG太炸了，连声音都能Coding！",
+      "publishedAt": "2026-12-12T06:00:00Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "智猩猩AI整理编辑：林夕让AI用代码画图，已经不新鲜了。但如果这份代码还能让人物动起来、开口说话，连字幕和配乐也一起包办呢？千问团队最近展示了一段哆啦A梦喝茶的…",
+      "reading": {},
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-ai-frontline",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247670214&idx=1&sn=d5cc4432f4814aa56cc1fbc25ea2129b",
+      "title": "全球大模型年度账本：Token均价暴跌84%，Agent吞下79%用量，编程榜单14次易主",
+      "publishedAt": "2026-12-12T04:49:30Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "作者 ｜ 飞野 编辑 ｜ 四月 一年时间里，OpenRouter 编程榜第一名的模型占收入的份额，从年初的 73.6% 跌到了年末的 17.1%。冠军模型也从…",
+      "reading": {},
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651080178&idx=1&sn=682b28793807fbe176c0e90a603856aa",
+      "title": "速度、成功率双超GPT-6 Astra！北大DAGroup提出具身新范式",
+      "publishedAt": "2026-12-12T04:15:42Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "机器之心发布在受控环境里，对精心设计的任务进行长训练达到过拟合的效果的精细流畅实验，并不一定是通往真正的通用的具身智能的正确的道路。让 GPT、Claude 这…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "机器之心发布在受控环境里，对精心设计的任务进行长训练达到过拟合的效果的精细流畅实验，并不一定是通往真正的通用的具身智能的正确的道路。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-giantpandallm",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ%3D%3D&mid=2247533055&idx=1&sn=f74926915ec63e2b408f14f6900e36d2",
+      "title": "NVIDIA μSmith论文解读：让Agent针对单个模型和GPU从零写推理引擎",
+      "publishedAt": "2026-12-12T04:00:00Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "由agent帮忙总结和解读，原文：μSmith: An Agentic Factory for the Fastest Specialized LLM Serv…",
+      "reading": {},
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247969655&idx=3&sn=5848e4ccb771c143730f350b6df19ce3",
+      "title": "多轮计算反而拉低准确率？复旦×北大32个循环模型验证：模型的读出时机，正在影响最终答案",
+      "publishedAt": "2026-12-12T02:30:00Z",
+      "topics": [
+        "loop",
+        "llm",
+        "learning"
+      ],
+      "excerpt": "复旦大学 张通 投稿量子位 | 公众号QbitAI过去一年，大模型推理领域最受关注的方向之一，是测试时计算——与其一味扩大参数规模，不如让模型在面对难题时多花几…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "复旦大学 张通 投稿量子位 | 公众号QbitAI过去一年，大模型推理领域最受关注的方向之一，是测试时计算——与其一味扩大参数规模，不如让模型在面对难题时多花几步思考。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-qingke-ai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ%3D%3D&mid=2247521895&idx=1&sn=efc7521c0fc84d6c3174837928c07277",
+      "title": "NeurIPS 2026 | 以智能眼镜为载体，视觉语言模型能当好情境化推荐助手吗？",
+      "publishedAt": "2026-12-11T16:00:00Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "主页：http://qingkeai.online/ 想象一下，当你戴着智能眼镜走进一家陌生的商超或大型家居卖场，AI 助手不再只是手机屏幕里的聊天框，而是通过…",
+      "reading": {},
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-paperweekly",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw%3D%3D&mid=2247724516&idx=2&sn=e3e8c056be3d716fafd436904eb2e4ce",
+      "title": "机器人也能熟能生巧了！南洋理工、微软联合团队提出SEEK",
+      "publishedAt": "2026-12-11T14:10:25Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "人可以熟能生巧，为什么机器人不行？人做一件事，头一回总要摸索，多做几遍就又快又稳，这叫熟能生巧。机器人却不是这样。通用大模型直接控制机器人，不用示范，不用训练，…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "通用大模型直接控制机器人，不用示范，不用训练，第一次就能上手不少任务。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-extrememart",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5MDUyMDIxNA%3D%3D&mid=2247720815&idx=2&sn=f1503e57d171f43412f8b8350764e0a7",
+      "title": "罗福莉带队，小米首个循环大模型MiMiMo出炉",
+      "publishedAt": "2026-12-11T14:00:00Z",
+      "topics": [
+        "loop",
+        "llm",
+        "learning"
+      ],
+      "excerpt": "↑ 点击蓝字 关注极市平台来源丨量子位编辑丨极市平台小米自研Loop模型，依然罗福莉带队。首次将循环语言模型 （Looped Language Models）推…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "首次将循环语言模型 （Looped Language Models）推向7000亿参数规模。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-zhixingxing",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODExNDA2MA%3D%3D&mid=2450026411&idx=1&sn=b959750c3cbdc9c8c504635e68e421b8",
+      "title": "不是DeepSeek V5，匿名新模型的指纹指向字节Seed！",
+      "publishedAt": "2026-12-11T11:30:11Z",
+      "topics": [
+        "open-model"
+      ],
+      "excerpt": "智猩猩AI整理编辑：林夕最近，大厂发模型，越来越流行先蒙着脸打一架。这回，Command Code上线匿名模型Crux-Alpha，百万Token上下文、支持多…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "这回，Command Code上线匿名模型Crux-Alpha，百万Token上下文、支持多模态，主打长程编程和商业任务，偏偏不说是"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-sota",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMzcwMDIyMQ%3D%3D&mid=2247504278&idx=1&sn=4025648524564b9cd9e3f956d9af449c",
+      "title": "SOTA 日报｜Claude Duet 取消等候名单，千问用代码生成画面与声音",
+      "publishedAt": "2026-12-11T10:30:00Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "Claude Duet 向四档订阅用户开放，可在云电脑上持续工作，也能启动 Claude Code 编程会话。阿里展示了 Qwen-SVG，浏览器运行一份源码就…",
+      "reading": {},
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247969454&idx=1&sn=5b0efe3a8ff16cbc160c899bc5ecb885",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "publishedAt": "2026-12-11T06:33:18Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "闻乐 发自 凹非寺量子位 | 公众号 QbitAI这帮搞AI的，是真能整活儿啊！！！来，先把音量调大，看段视频。猜猜，这里面哪些东西是AI写代码生成的？答案是，…",
+      "reading": {},
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-aigc-community",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Mzg5MjY3Nw%3D%3D&mid=2247527519&idx=1&sn=115cc484d276b83c1f39db332520b519",
+      "title": "re:Invent 2026精彩回顾及新品解读来了！全栈Agent构建与Agentic AI安全新范式",
+      "publishedAt": "2026-12-11T04:15:28Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！2026年12月15日—16日（周二…",
+      "reading": {},
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651079922&idx=1&sn=22b202010e718c4dc5f167ff2659ba05",
+      "title": "aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型",
+      "publishedAt": "2026-12-11T04:03:02Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "机器之心发布在复杂研发场景中跑过 Agent 的开发者，几乎都有过类似的体验：Agent 调用大模型并不只是为了 “写代码”，大量 Token 和等待时间，其实…",
+      "reading": {},
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
       "source": "livekit-agents-releases",
       "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.2",
       "title": "livekit-agents@1.9.2",
@@ -5230,6 +5876,172 @@
   ],
   "overseas": [
     {
+      "source": "simon-blog",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "publishedAt": "2026-12-11T23:52:35Z",
+      "topics": [
+        "agents"
+      ],
+      "excerpt": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries.",
+          "This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://www.youtube.com/watch?v=3t8vW4eu6eM",
+            "label": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
+          },
+          {
+            "url": "https://github.com/simonw/datasette-graphql",
+            "label": "datasette-graphql"
+          },
+          {
+            "url": "https://github.com/simonw/datasette-graphql/releases/tag/3.2a0",
+            "label": "latest release"
+          },
+          {
+            "url": "https://agent.datasette.io/",
+            "label": "Datasette Agent"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "simon-blog",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "title": "GPT-6.3 Astra",
+      "publishedAt": "2026-12-11T22:30:41Z",
+      "topics": [
+        "llm",
+        "reasoning"
+      ],
+      "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it'…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "OpenAI's self-reported benchmarks are strong:",
+          "On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.",
+          "Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "label": "GPT-6.3 Astra"
+          },
+          {
+            "url": "https://x.com/ArtificialAnlys/status/2131467789378683090",
+            "label": "rate Fable 5.2 Max a point ahead of GPT 6. Astra Max"
+          },
+          {
+            "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+            "label": "the new model page"
+          },
+          {
+            "url": "https://developers.openai.com/api/docs/guides/audio-understanding",
+            "label": "audio"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "simon-blog",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "title": "datasette-graphql 3.2a0",
+      "publishedAt": "2026-12-11T21:16:05Z",
+      "topics": [
+        "agents"
+      ],
+      "excerpt": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Release: datasette-graphql 3.2a0",
+          "Demonstrated in my latest advent video ."
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://github.com/simonw/datasette-graphql/releases/tag/3.2a0",
+            "label": "datasette-graphql 3.2a0"
+          },
+          {
+            "url": "https://agent.datasette.io/",
+            "label": "Datasette Agent"
+          },
+          {
+            "url": "https://github.com/simonw/datasette-graphql/pull/110",
+            "label": "#110"
+          },
+          {
+            "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+            "label": "my latest advent video"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://blog.aperiodic.io/p/quant-reads-weekly-3-llm-forecasts-extrapolate",
+      "title": "LLMs asked to forecast the Nasdaq-100 mostly repeat yesterday's move",
+      "publishedAt": "2026-12-11T20:24:35Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50858713",
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "openai-blog",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "publishedAt": "2026-12-11T19:00:00Z",
+      "topics": [],
+      "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "raschka-blog",
+      "url": "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html",
+      "title": "Anthropic’s Model 7 in context: Reasoning without a chain of thought, GPT-6 Astra, and the looped transformer hypothesis",
+      "publishedAt": "2026-12-11T15:15:05Z",
+      "topics": [
+        "loop",
+        "learning",
+        "reasoning"
+      ],
+      "excerpt": "Anthropic’s Model 7 and OpenAI’s first GPT-6 Astra both made gains without chain…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Anthropic’s Model 7 and OpenAI’s first GPT-6 Astra both made gains without chain-of-thought.",
+          "What could looped transformers explain, and where does generating reasoning tokens still help?"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
       "source": "hn-discovery",
       "url": "https://github.com/rabira-hierpa/nightshift",
       "title": "Nightshift – overnight coding agents that stay inside your subscriptions",
@@ -5243,6 +6055,38 @@
       "reading": {},
       "discussionId": "50851645",
       "firstSeenAt": "2026-12-11T12:05:12Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://le.qun.ch/en/blog/2026/12/10/lotus-2611-agentsys/",
+      "title": "Engineering a Minimalist LLM Trainer with Coding Agents",
+      "publishedAt": "2026-12-11T08:38:25Z",
+      "topics": [
+        "llm",
+        "coding-agent",
+        "agents"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50850241",
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
+      "source": "epoch-blog",
+      "url": "https://epoch.ai/data-insights/anthropic-life-sciences-hiring",
+      "title": "Anthropic’s life sciences job postings have grown 6× since March",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "topics": [],
+      "excerpt": "Anthropic’s open roles in life sciences, healthcare, and biosecurity more than t…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Anthropic’s open roles in life sciences, healthcare, and biosecurity more than tripled from March to December 2026, led by life sciences, passing OpenAI’s."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-12T12:21:26Z"
     },
     {
       "source": "hn-discovery",
@@ -5314,6 +6158,20 @@
       },
       "discussionId": "50837918",
       "firstSeenAt": "2026-12-11T12:05:12Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "title": "Ideogram – First open-weight image model for precise edits",
+      "publishedAt": "2026-12-10T11:12:37Z",
+      "topics": [
+        "open-model",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50836589",
+      "firstSeenAt": "2026-12-12T12:21:26Z"
     },
     {
       "source": "x-mistral",
@@ -5875,6 +6733,20 @@
       "firstSeenAt": "2026-12-10T09:43:51Z"
     },
     {
+      "source": "hn-discovery",
+      "url": "https://www.mikeayles.com/geforce2llm/",
+      "title": "Show HN: Live view of VRAM on GeForce 2 during language model inference",
+      "publishedAt": "2026-12-09T11:47:15Z",
+      "topics": [
+        "llm",
+        "inference"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50821472",
+      "firstSeenAt": "2026-12-12T12:21:26Z"
+    },
+    {
       "source": "openai-blog",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "title": "How much water and electricity does AI use?",
@@ -6018,6 +6890,20 @@
         ]
       },
       "firstSeenAt": "2026-12-10T09:43:51Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/dooly-project/dooly",
+      "title": "Show HN: Dooly – LLM Inference Profiling and Simulation with Reusable Profiles",
+      "publishedAt": "2026-12-08T19:24:17Z",
+      "topics": [
+        "llm",
+        "inference"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50813185",
+      "firstSeenAt": "2026-12-12T12:21:26Z"
     },
     {
       "source": "x-bengio",
@@ -6398,6 +7284,31 @@
         "links": []
       },
       "firstSeenAt": "2026-12-10T09:43:51Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/speakrail/speakrail",
+      "title": "Show HN: I turned Qwen into an interactive voice agent",
+      "publishedAt": "2026-12-07T16:24:40Z",
+      "topics": [
+        "audio",
+        "llm",
+        "voice-agent",
+        "agents"
+      ],
+      "excerpt": "Hello HN! I wanted to create a local voice agent that can be both interactive an…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "I wanted to create a local voice agent that can be both interactive and useful, and this is what I got.",
+          "In the demo video in the README you can see Qwen4-35B-A3B UD-Q4_K_XL running on Strata ( https://github.com/niko1221/strata ) with speech-to-text and text-to-speech models on a single RTX 4090.",
+          "The model is not tuned in any way, so its coding performance is exactly the same as with the stock Q4_K_XL model with the same prompts and settings."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50797080",
+      "firstSeenAt": "2026-12-12T12:21:26Z"
     },
     {
       "source": "x-mistral",
