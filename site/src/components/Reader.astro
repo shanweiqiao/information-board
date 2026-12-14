@@ -218,7 +218,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
         const title = english ? item.title : chineseTitle(item.title) ?? translated?.titleZh ?? item.title;
         const reading: Reading | undefined = translated ? {
           kind: translated.model === '人工核对'
-            ? t('官方资料核对 · 中文摘要', 'Summary checked against the official announcement')
+            ? t('原文核对 · 中文摘要', 'Summary checked against the original article')
             : translated.scope === 'headline'
             ? t('模型摘要（仅据标题）', 'Model summary (headline only)')
             : translated.scope === 'excerpt'

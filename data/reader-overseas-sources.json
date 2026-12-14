@@ -116,6 +116,14 @@
     "relevant": true
   },
   {
+    "id": "cameron-wolfe-blog",
+    "name": "Deep (Learning) Focus · Cameron R. Wolfe",
+    "zone": "UTC",
+    "group": "blog",
+    "url": "https://cameronrwolfe.substack.com/",
+    "feed": "https://cameronrwolfe.substack.com/feed"
+  },
+  {
     "id": "clark-blog",
     "name": "Import AI · Jack Clark",
     "zone": "America/Los_Angeles",

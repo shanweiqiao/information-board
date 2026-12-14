@@ -582,6 +582,10 @@
     "hn-discovery": {
       "localDay": "2026-12-14",
       "checkedAt": "2026-12-14T10:49:48Z"
+    },
+    "cameron-wolfe-blog": {
+      "localDay": "2026-12-14",
+      "checkedAt": "2026-12-14T11:56:50Z"
     }
   },
   "stream": [
@@ -6210,6 +6214,23 @@
       "reading": {},
       "discussionId": "50888124",
       "firstSeenAt": "2026-12-14T10:49:48Z"
+    },
+    {
+      "source": "cameron-wolfe-blog",
+      "url": "https://cameronrwolfe.substack.com/p/decision-models",
+      "title": "Decision Models: Jev, Kev, Mammoth, Nimble, and More",
+      "publishedAt": "2026-12-14T10:33:26Z",
+      "topics": [],
+      "excerpt": "How decision models like Jev actually work (and how to train your own)...",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "How decision models like Jev actually work (and how to train your own)..."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-14T11:56:50Z"
     },
     {
       "source": "simon-blog",

@@ -1,5 +1,13 @@
 {
   "items": {
+    "https://cameronrwolfe.substack.com/p/decision-models": {
+      "sourceTitle": "Decision Models: Jev, Kev, Mammoth, Nimble, and More",
+      "scope": "article",
+      "model": "人工核对",
+      "titleZh": "决策模型：Jev、Kev、Mammoth、Nimble 等",
+      "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
+      "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
+    },
     "https://huggingface.co/blog/qwen4": {
       "sourceKey": "e8e5b0e004292f46bbd5c812bd79d2efbf1122f58141ae36f51677b5dce5984f",
       "sourceTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",

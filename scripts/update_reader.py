@@ -482,6 +482,35 @@ def overseas_topics(title, description, previous=()):
     ]))
 
 
+def refresh_overseas_feed(source, previous, now):
+    """Refresh one public RSS feed without recollecting the other sections."""
+    from reader_details import merge_reading, with_related_images
+
+    entries = {overseas_key(item["url"]): item for item in previous.get("overseas", [])}
+    fresh = overseas_items(source, now)
+    for item in fresh:
+        key = overseas_key(item["url"])
+        saved = entries.get(key)
+        item["firstSeenAt"] = saved["firstSeenAt"] if saved else stamp(now)
+        if saved:
+            if not saved.get("discussionId"):
+                item["source"] = saved["source"]
+            item["topics"] = list(dict.fromkeys(saved["topics"] + item["topics"]))
+            item["reading"] = merge_reading(saved.get("reading"), item.get("reading"))
+        entries[key] = with_related_images(item)
+
+    checks = {**previous.get("checks", {}), source["id"]: {
+        "localDay": now.astimezone(ZoneInfo(source["zone"])).date().isoformat(),
+        "checkedAt": stamp(now),
+    }}
+    print(f'{source["id"]}: {len(fresh)} items', flush=True)
+    return {
+        **previous,
+        "checks": checks,
+        "overseas": sorted(entries.values(), key=lambda item: item["publishedAt"], reverse=True),
+    }
+
+
 def due(source, checks, now, force):
     local_day = now.astimezone(ZoneInfo(source["zone"])).date().isoformat()
     return force or checks.get(source["id"], {}).get("localDay") != local_day
@@ -654,13 +683,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--force", action="store_true", help="check all public sources now")
     parser.add_argument("--ci", action="store_true", help="stage the snapshot for the Pages workflow")
+    feeds = {source["id"]: source for source in OVERSEAS if source.get("feed")}
+    parser.add_argument("--overseas-feed", choices=feeds, help="refresh one overseas RSS feed now")
     args = parser.parse_args()
     path = DATA / "reader.json"
     config = json.loads((DATA / "reader-sources.json").read_text())
     previous = json.loads(path.read_text()) if path.exists() else {}
     now = datetime.now(timezone.utc)
     checks = previous.get("checks", {})
-    collect = any(due(source, checks, now, args.force) for source, _ in configured_sources(config))
+    collect = args.overseas_feed or any(due(source, checks, now, args.force) for source, _ in configured_sources(config))
     papers = [item for item in previous.get("stream", []) if within_week(date(item["publishedAt"]), now)
               and within_week(date(item["firstSeenAt"]), now)]
     with ExitStack() as resources:
@@ -672,7 +703,8 @@ def main():
                 check=True, timeout=50,
             )
             sys.path.insert(0, packages)
-        updated = update(config, previous, now, args.force)
+        updated = (refresh_overseas_feed(feeds[args.overseas_feed], previous, now)
+                   if args.overseas_feed else update(config, previous, now, args.force))
     if updated != previous:
         temporary = path.with_suffix(".json.tmp")
         temporary.write_text(json.dumps(updated, ensure_ascii=False, indent=2) + "\n")
