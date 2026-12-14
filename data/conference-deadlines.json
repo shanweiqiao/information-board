@@ -5997,6 +5997,16 @@
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
     },
     {
+      "conference": "ICANN",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2027-03-17T11:59:59+00:00",
+      "url": "https://e-nns.org/icann2027/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml"
+    },
+    {
       "conference": "ECAF",
       "year": 2027,
       "rank": "N",
