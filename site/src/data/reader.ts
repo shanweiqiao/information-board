@@ -49,6 +49,8 @@ export function recentReaderEntries(now = Date.now()) {
       paperSourceById.has(item.source) && Date.parse(item.publishedAt) > cutoff && Date.parse(item.firstSeenAt) > cutoff),
     social: (snapshot.social ?? []).filter((item) =>
       socialSources.has(item.source) && Date.parse(item.firstSeenAt) > cutoff),
+    overseasPending: (snapshot as { overseasPending?: typeof snapshot.overseas }).overseasPending?.filter((item) =>
+      overseasSources.has(item.source) && Date.parse(item.firstSeenAt) > cutoff) ?? [],
     overseas: (snapshot.overseas ?? []).filter((item) =>
       overseasSources.has(item.source) && Date.parse(item.firstSeenAt) > cutoff),
   };

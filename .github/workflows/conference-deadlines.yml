@@ -13,6 +13,8 @@ on:
       - 'data/conference-*.json'
       - 'data/reader*.json'
       - 'scripts/*reader*.py'
+      - 'scripts/update_overseas_briefs.py'
+      - 'scripts/tests/test_overseas_briefs.py'
       - 'scripts/paper_authorship.py'
       - 'scripts/update_paper_index.mjs'
       - 'site/**'
@@ -27,7 +29,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:
@@ -47,6 +49,8 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
+      - name: Install reading parser
+        run: python -m pip install --disable-pip-version-check beautifulsoup4==4.13.5
       - name: Collect public reading sources
         if: github.event_name != 'push'
         run: |
@@ -54,9 +58,24 @@ jobs:
           if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
             reader_args+=(--force)
           fi
-          if ! (python -m pip install --disable-pip-version-check beautifulsoup4==4.13.5 &&
-                timeout 240s python scripts/update_reader.py "${reader_args[@]}"); then
+          if ! timeout 240s python scripts/update_reader.py "${reader_args[@]}"; then
             echo '::warning::Reading refresh did not complete. Keeping the last snapshot.'
+          fi
+      - name: Check overseas translation queue
+        id: briefs
+        run: |
+          python -m unittest discover -s scripts/tests -p 'test_overseas_briefs.py'
+          echo "pending=$(python scripts/update_overseas_briefs.py --plan)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        if: steps.briefs.outputs.pending != '0'
+        with:
+          path: ${{ runner.temp }}/overseas-model
+          key: overseas-${{ runner.os }}-${{ runner.arch }}-llama-b12774-qwen3-1.7b-q8-v1
+      - name: Translate and summarize new overseas entries
+        run: |
+          # Save successful work even when a new item still needs a retry.
+          if ! timeout 420s python scripts/update_overseas_briefs.py --cache "$RUNNER_TEMP/overseas-model"; then
+            echo '::warning::Overseas generation incomplete. Saving progress for the next refresh.'
           fi
       - name: Refresh paper citation index
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 23 * * *'
@@ -66,7 +85,7 @@ jobs:
           fi
       - name: Save refreshed snapshots
         run: |
-          git add -- data/conference-deadlines.json data/reader.json data/reader-paper-index.json
+          git add -- data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -78,6 +97,10 @@ jobs:
               git pull --rebase --autostash origin main
             done
           fi
+      - name: Require Chinese headlines and summaries before publishing
+        run: |
+          python scripts/update_overseas_briefs.py --stage-site
+          python scripts/update_overseas_briefs.py --check
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: '1.3.4'
@@ -90,6 +113,8 @@ jobs:
         run: |
           bun install --frozen-lockfile --ignore-scripts
           node node_modules/.bin/astro build
+      - name: Verify both rendered overseas feeds
+        run: python scripts/check_reader_overseas.py
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site/dist
