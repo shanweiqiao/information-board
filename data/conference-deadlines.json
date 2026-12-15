@@ -5944,6 +5944,16 @@
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icdar.yml"
     },
     {
+      "conference": "UAI",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2027-02-27T11:59:59+00:00",
+      "url": "https://www.auai.org/uai2027/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/uai.yml"
+    },
+    {
       "conference": "IEEE CEC",
       "year": 2027,
       "rank": "C",
