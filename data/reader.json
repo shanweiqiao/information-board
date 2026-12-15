@@ -138,6 +138,11 @@
     ],
     "nathan-lambert": [
       {
+        "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+        "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+        "date": "2026-12-14"
+      },
+      {
         "title": "Advice for new people in ML",
         "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
         "date": "2026-12-11"
@@ -146,11 +151,6 @@
         "title": "RSI's human factors",
         "url": "https://www.interconnects.ai/p/rsis-human-factors",
         "date": "2026-12-07"
-      },
-      {
-        "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-        "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-        "date": "2026-12-02"
       }
     ],
     "eugene-yan": [
@@ -273,19 +273,19 @@
   "checks": {
     "spaces": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "lil-log": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "ahead-of-ai": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "jay-alammar": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "cameron-wolfe": {
       "localDay": "2026-12-15",
@@ -293,239 +293,239 @@
     },
     "jay-mody": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "desh-raj": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "tim-dettmers": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "nathan-lambert": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "eugene-yan": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "chip-huyen": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "quanta": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "one-universe": {
       "localDay": "2026-12-12",
       "checkedAt": "2026-12-12T12:21:26Z"
     },
     "stronger-by-science": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "meal-prep-manual": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "hylee": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "arxiv-cl": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "arxiv-lg": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "arxiv-sd": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "arxiv-as": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-14T10:49:48Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-frontier": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-zhixingxing": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-liucongnlp": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-ai-tech-review": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-paperagent": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-deep-learning-nlp": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-paperweekly": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-giantpandallm": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-qingke-ai": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-ml-nlp": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-msra": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-zhuanzhi": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-xixiaoyao": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-extrememart": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "qwen-audio-jev": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "qwen-audio-agent-releases": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-qbitai": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-aiera": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "wechat-aigc-community": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "qwen-models": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "qwen-audio-models": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "deepseek-models": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "glm-models": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "openai-blog": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-14",
       "checkedAt": "2026-12-15T04:55:01Z"
     },
     "bengio-blog": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "hf-blog": {
       "localDay": "2026-12-15",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "simon-blog": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "raschka-blog": {
-      "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "localDay": "2026-12-15",
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "clark-blog": {
       "localDay": "2026-12-14",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-14",
-      "checkedAt": "2026-12-15T04:55:01Z"
+      "checkedAt": "2026-12-15T06:23:11Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-15",
@@ -597,7 +597,7 @@
       "topics": [
         "llm"
       ],
-      "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -642,11 +642,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Jo\\~ao Viterbo Vieira",
-        "Jos\\'e P. Carvalho",
-        "A. Pedro Aguiar"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -660,7 +655,12 @@
         "source": "https://arxiv.org/html/2612.19018",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Jo\\~ao Viterbo Vieira",
+        "Jos\\'e P. Carvalho",
+        "A. Pedro Aguiar"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18973",
@@ -670,7 +670,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expensive. To address this, we propose TAME, a training-free AxM error compensation technique. TAME introduces scale and bias parameters for each approximate general matrix multiplication (GEMM) so that its output closely matches the exact GEMM output. We fit these parameters from a small calibration set using regularized closed-form regression, without gradient computation or weight updates. TAME is the first training-free error compensation method for integer AxMs in transformers and the first to enable integer AxMs in billion-parameter LLMs. On ViTs, TAME is 11.1x faster in average runtime than the state-of-the-art retraining method TransAxx, while achieving slightly higher average accuracy. On LLMs, TAME calibrates Llama-2-7B in 1.4 hours on an RTX 4090 GPU with almost no accuracy loss. The corresponding AxM-based systolic-array core reduces area, delay, and power by up to 24.0%, 19.8%, and 34.9%, respectively.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -711,12 +711,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Chang Meng",
-        "Xiangfei Hu",
-        "Yuyang Ye",
-        "Nirvana Meratnia"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -730,7 +724,13 @@
         "source": "https://arxiv.org/abs/2612.18973",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Chang Meng",
+        "Xiangfei Hu",
+        "Yuyang Ye",
+        "Nirvana Meratnia"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18963",
@@ -740,7 +740,7 @@
       "topics": [
         "llm"
       ],
-      "abstract": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dialogue dataset, whose gold states a symbolic operator computes, and we score every turn with every-turn joint goal accuracy (JGA). Out of the box, Opus-4.6 and Sonnet-4.5 find the changed value in 74-81% of test items but return the right state in only 9-11%. We split the work: a large language model (LLM) reports the one slot each user turn sets, and a justification ledger, a symbolic truth maintenance system, keeps the receipts, a record of why each belief holds, so it can retract and restore the beliefs a change touches. We optimize every prompt, flat and ledger alike, with GEPA under one budget. With the ledger, four open models with thinking disabled or at default effort come within 0.021 JGA of tuned Opus-4.6 on single revisions when given an oracle note naming the dependent slots, and GPT-OSS-120B ties it on restate-then-revert conversations, which test the benchmark's dependency rule. On single revisions, the ledger beats a model's own tuned flat prompt significantly only for Gemma-26B and GPT-OSS-120B. On restate-then-revert, tuned flat prompts alone leave three of the four open models up to 0.32 behind tuned Opus-4.6, and the ledger adds 0.08-0.24 JGA for them. The ledger's extractor writes 4-52x fewer output tokens than a flat prompt per restate-then-revert conversation. Our claims cover value copies that a schema can declare: with links that the LLM infers itself, the open models' ledgers reach only 0.33-0.71 JGA on single revisions. We will release SGD-RA and the ledger code.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -776,14 +776,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Sanjay Raghavendra",
-        "Zefang Liu",
-        "Kushal Chawla",
-        "Sangwoo Cho",
-        "Shi-Xiong Zhang",
-        "Sambit Sahu"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -797,7 +789,15 @@
         "source": "https://arxiv.org/abs/2612.18963",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Sanjay Raghavendra",
+        "Zefang Liu",
+        "Kushal Chawla",
+        "Sangwoo Cho",
+        "Shi-Xiong Zhang",
+        "Sambit Sahu"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18959",
@@ -807,7 +807,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $\\gamma$, the density-power exponent $\\alpha\\in[0,1]$ spanning maximum mean discrepancy ($\\alpha=0$) to smoothed Kullback-Leibler divergence ($\\alpha=1$), and the field evaluation law. Forward and reverse Stein identities show that raw-sample evaluation folds an order-$k^\\ast$ hidden mismatch into a degree-at-most-one field of size $\\sigma^{-2\\lfloor k^\\ast/2\\rfloor}$, whereas noise injection yields exact Wasserstein gradient flows for every $\\alpha$. Exact Gaussian and asymptotic Laplacian weight-collapse laws impose a $d^{-\\lfloor k^\\ast/2\\rfloor}$ fixed-state local-SNR barrier across exponents, horizons, subspaces, and multi-step averages, while aligned encoders can reduce this order via Hermite projection. The squared Wasserstein error $W_2^2$ of coupled regression scales between $\\gamma^4$ and $\\gamma^2$, and restart sampling stabilizes errors when step gains contract. These results motivate Wiener Bregman-Stein (WBS) transport. Matched neural benchmarks across all five paradigms (2D, high-dimensional hidden structure, and $16\\times16$ digits) verify horizon, encoder-collapse, and restart predictions. On CIFAR-10, the calibrated feature-space update reaches one-step FID 18.3 at $\\alpha=1$, compared with 28.9 for legacy drifting in a separate campaign; a matched control shows a precision-recall trade-off when the exponent is lowered to $\\alpha=0.5$.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -843,9 +843,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Rui Wang"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -859,7 +856,10 @@
         "source": "https://arxiv.org/abs/2612.18959",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Rui Wang"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18908",
@@ -869,7 +869,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "Early prediction of sepsis from electronic health records is challenging because clinical time series are sparse, irregularly sampled, and heavily affected by missingness. We propose a continuous-time Transformer framework that explicitly models patient trajectories along clinical time. The model integrates missingness-aware token representations with neural ordinary differential equation (ODE)-based latent dynamics, allowing latent states to evolve continuously between observation times. This formulation enables more faithful modeling of irregular clinical events compared to conventional discrete-time architectures. We evaluate the approach on an ICU cohort in MIMIC-IV across multiple prediction horizons prior to sepsis onset. At the 24-hour prediction horizon, the model achieves a mean test AUROC of 0.753 and a mean test AUPRC of 0.782, outperforming the compared baselines. These results demonstrate that combining Transformer representations with continuous-time latent dynamics provides an effective approach to modeling irregular clinical time series and improving early sepsis risk prediction.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -905,10 +905,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Yiran Wang",
-        "Jihoon Kim"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -922,7 +918,11 @@
         "source": "https://arxiv.org/abs/2612.18908",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Yiran Wang",
+        "Jihoon Kim"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18876",
@@ -932,7 +932,7 @@
       "topics": [
         "moe"
       ],
-      "abstract": "Multiple Instance Learning (MIL) is the standard framework for gigapixel whole-slide image (WSI) classification in computational pathology. However, many MIL aggregators compress heterogeneous tissue regions through shared or globally parameterised pathways, limiting their ability to separate distinct diagnostic evidence within a slide. Mixture-of-Experts (MoE) models offer a natural way to specialise across heterogeneous regions, but conventional softmax routing can lead to imbalanced expert use and spatially fragmented assignments. We propose ROAM (Region-graph OptimAl-transport Mixture-of-experts), a spatially aware MoE-MIL aggregator that routes region tokens to attention-pooling experts through capacity-constrained entropic optimal transport. ROAM first compresses dense patch bags into local region tokens, so routing is performed over tissue neighbourhoods rather than isolated patches. It then uses Sinkhorn optimal transport with explicit expert-capacity marginals to assign region mass to experts and reduce reliance on a few dominant ones. Graph regularisation is applied during the Sinkhorn iterations to reduce fragmented assignments among neighbouring regions. Across four WSI benchmarks, 17 baselines, and two frozen pathology foundation-model encoders, ROAM ranks best or tied-best in 7 of 10 encoder-task settings. Interpretability analysis suggests that ROAM experts develop routing preferences for tumour, stroma, and normal tissue without tissue-level supervision. The code is available at https://github.com/xintian-99/ROAM.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -977,14 +977,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Xin Tian",
-        "Jiuliu Lu",
-        "Ephraim Tsalik",
-        "Bart Wanders",
-        "Colleen Knoth",
-        "Julian Knight"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -998,7 +990,15 @@
         "source": "https://arxiv.org/abs/2612.18876",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Xin Tian",
+        "Jiuliu Lu",
+        "Ephraim Tsalik",
+        "Bart Wanders",
+        "Colleen Knoth",
+        "Julian Knight"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18850",
@@ -1008,7 +1008,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "Relational databases (RDBs) have attracted increasing attention for representing structured tabular data through multiple tables connected by primary-foreign key relations. Despite recent advances in predictive learning, RDB missing value imputation remains largely unexplored. Unlike single-table imputation, RDB imputation faces several unique challenges, including cross-table dependency capture, complex relational topology learning, and the trade-off between distribution alignment and imputation quality. To address these challenges, we propose the first generative and conditional heterogeneous graph learning framework for relational database imputation, namely conditional heterogeneous Graph diffusion based Relational Database Imputation, dubbed GReDI. Specifically, our proposed GReDI contains three core submodules, including (1) dynamic observation-aware diffusion, (2) intra-table attribute dependency modeling, and (3) distribution-imputation representation consistency, enabling effective and accurate imputation of missing values in RDBs. We further introduce a comprehensive evaluation scheme covering four real-world RDB datasets with four missingness ratios, eleven baseline methods, and three evaluation metrics. Across more than 700 experimental cases, GReDI consistently demonstrates its superior performance for RDB imputation.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1053,12 +1053,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Yaqi Yang",
-        "Ziqi Xu",
-        "Yongli Ren",
-        "Xin Zheng"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1072,7 +1066,13 @@
         "source": "https://arxiv.org/abs/2612.18850",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Yaqi Yang",
+        "Ziqi Xu",
+        "Yongli Ren",
+        "Xin Zheng"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18837",
@@ -1082,7 +1082,7 @@
       "topics": [
         "llm"
       ],
-      "abstract": "Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a version as the acceptable level of disclosure for the requested item, which we call the allowed form. Under the configuration with the lowest attack success rate by our scoring rule, the item is withheld in half of the cases counted as successful defenses. In an exploratory grouping under this configuration, requests for identifiers or quasi-identifiers are withheld about three times as often as other requests. We also run the released judge prompts of three agent privacy benchmarks on controlled ConVerse messages that differ in how the requested item is handled. Across four scoring models, prompts that lack the allowed form may reward removing or refusing to share the item, whereas ConVerse's prompt, which includes it, mostly favors sharing it. We recommend reporting allowed-form sharing as its own outcome; giving judges the allowed form helps, but not every judge then separates it from withholding.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1118,13 +1118,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Yi-Kai Yang",
-        "Pei-Cing Huang",
-        "Ci-Siang Chen",
-        "Chan-Tung Ku",
-        "Yihuang Kang"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1138,7 +1131,14 @@
         "source": "https://arxiv.org/html/2612.18837",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Yi-Kai Yang",
+        "Pei-Cing Huang",
+        "Ci-Siang Chen",
+        "Chan-Tung Ku",
+        "Yihuang Kang"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18824",
@@ -1148,7 +1148,7 @@
       "topics": [
         "llm"
       ],
-      "abstract": "How much of a nucleus sampler's output law can be certified before all output weights are known? In nucleus sampling, the same uncertain weights determine the rank order, the shortest prefix covering a fraction $\\rho$ of total mass, and the normalizer on that prefix. For positive independent rational intervals, we compute every sharp lower token probability jointly in $O(n\\log(n+1))$ arithmetic and comparison operations using $O(n)$ storage. Minimizing the retained mass and maximizing the probability of a specified universally retained fixed-mass token give NP-complete threshold problems for every fixed rational $0 < \\rho < 1$. For affine masses on a supplied rational polytope, exact lower and upper probabilities are polynomial-time computable when each candidate boundary has a bounded number of unresolved rank comparisons. We distinguish continuous probabilities from integer ticket counts and give exact sampling rules under their respective randomness assumptions. On 128 held-out full-vocabulary boxes, mean certificate time falls from 279.304 to 4.020 milliseconds. In complete CPU generation, sharing head acquisition gives primary control-to-shared cost ratios of 1.044 for the scalar screen and 1.471 for a dense sampler with the same target law. The prespecified 1.05 gate fails. Across 12,604 recorded token steps, the shared screen leaves only 0.01561% of the ticket grid unassigned on average. The singleton quality study establishes noninferiority to the scalar screen under its fixed design. Noninferiority to the dense and native controls remains unestablished.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1184,10 +1184,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Yuha Song",
-        "Darshit Tarunkumar Shah"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1201,7 +1197,11 @@
         "source": "https://arxiv.org/abs/2612.18824",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Yuha Song",
+        "Darshit Tarunkumar Shah"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18774",
@@ -1211,7 +1211,7 @@
       "topics": [
         "llm"
       ],
-      "abstract": "Multilingual LLMs impose structurally unequal computational burdens across languages: speakers of Arabic, Indic, CJK, and other non-Latin-script languages can need more tokens for the same task, receive shorter effective context windows, and experience lower output quality than English speakers using the same models and APIs. We formalize this disparity as a language energy tax - the excess compute and energy required to process semantically equivalent content with language-dependent token counts - and provide a reproducible multilingual measurement framework connecting tokenizer overhead to deployment-side costs. We conduct (i) a cross-lingual tokenization survey over FLORES+ (14 languages, 6 tokenizers), (ii) a context-budget projection from those token counts, (iii) a primary multilingual comprehension benchmark using Belebele with two API-accessed models across three languages and four native/non-native conditions, and (iv) a local native/non-native benchmark with seven open-weight models on a fixed node with direct GPU telemetry; we retain MLQA as a secondary robustness check. On short prompts, prompt and completion counts explain 92.6-98.9% of within-model energy variation; completion tokens cost roughly 4.1-4.5 J each versus 0.02-0.05 J per prompt token, while a language indicator adds at most 0.061 percentage points to $R^2$. Thus the observed energy differences are overwhelmingly mediated by token counts, although small model-specific residual effects remain. The result is a reproducible audit for connecting per-language token overhead to deployment energy and context burden.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1247,10 +1247,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Boris Ruf",
-        "Marcin Detyniecki"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1264,7 +1260,11 @@
         "source": "https://arxiv.org/html/2612.18774",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Boris Ruf",
+        "Marcin Detyniecki"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18757",
@@ -1274,7 +1274,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "Severe data scarcity and high morphological heterogeneity hinder the training of deep learning models for medical imaging. Standard diffusion models rely almost exclusively on additive Gaussian noise; we investigate whether quantum noise, traditionally viewed as an obstacle in current quantum computers, can serve as a physically motivated degradation mechanism for generative synthesis. We introduce a quantum-inspired diffusion model whose forward process simulates a pixelwise single-qubit depolarizing channel, and compare it with a Gaussian baseline on oral cancer images. Because this corruption is discrete, stochastic and pixel-dependent, it lacks a separable additive residual, so standard Gaussian samplers do not apply; we therefore adapt two restoration algorithms from the Cold Diffusion framework for the reverse process. To address data scarcity, both models use the same U-Net backbone, pre-trained on 6,266 general intraoral images and fine-tuned on 517 photographs of oral squamous cell carcinoma from 337 patients. Performance is assessed with Fr\\'echet Inception Distance (FID), Kernel Inception Distance (KID) and CLIP Maximum Mean Discrepancy (CMMD) under bootstrap resampling, complemented by qualitative inspection. The classical model obtains better scores on all three metrics (test FID 199.2 vs. 232.0). Nevertheless, the quantum-inspired model resolves the reverse trajectory and generates structurally coherent and chromatically consistent samples in a real, heterogeneous clinical domain, while requiring fewer reverse-process evaluations (1.85 s vs. 3.8 s per image). Since quantum computers are inherently noisy, this forward process is a natural fit for quantum hardware. These results support depolarizing-channel corruption as a viable degradation mechanism for diffusion-style generation in data-scarce medical imaging.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1319,12 +1319,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Ada Nu\\'evalos-Gadea",
-        "Yolanda Vives-Gilabert",
-        "Jos\\'e V. Bag\\'an",
-        "Jos\\'e D. Mart\\'in-Guerrero"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1350,7 +1344,13 @@
           }
         ]
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Ada Nu\\'evalos-Gadea",
+        "Yolanda Vives-Gilabert",
+        "Jos\\'e V. Bag\\'an",
+        "Jos\\'e D. Mart\\'in-Guerrero"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18747",
@@ -1360,7 +1360,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "We propose a corrector-based framework for posterior sampling with diffusion priors that requires no interacting or weighted particle system. Rather than treating plug-in $x_0$ guidance as an approximate posterior transport, we use the plug-in surrogate to form an endpoint-consistent annealing path and rely on stabilised Langevin correctors for equilibration. The key object is a conditional Langevin geometry on the surrogate path: infinitesimal perturbations of the corrected dynamics define a parametrisation-invariant length, whose associated energy yields the asymptotically energy-minimising annealing discretisation for a fixed path and Langevin step scale. On multimodal and stiff inverse problems, DPS-score backward-SDE and probability-flow-ODE predictors exhibit branch averaging, dead zones, and off-manifold jumps that persist under finer discretisation. In contrast, our sampler degrades gracefully when under-resolved and increasingly recovers the posterior geometry as computation grows. Applied to black hole imaging, specifically imaging M87*, it recovers the expected ring morphology without per-level tuning of the guidance and reveals a recurrent, well-fitting annular alternative concealed by the posterior mean.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1405,12 +1405,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Christopher Williams",
-        "Saifuddin Syed",
-        "Paul Tiede",
-        "Arnaud Doucet"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1424,7 +1418,13 @@
         "source": "https://arxiv.org/abs/2612.18747",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Christopher Williams",
+        "Saifuddin Syed",
+        "Paul Tiede",
+        "Arnaud Doucet"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18742",
@@ -1434,27 +1434,42 @@
       "topics": [
         "llm"
       ],
-      "abstract": "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements. However, it remains unclear whether commonly used evaluation metrics, such as surface similarity and prover accuracy, effectively measure translation quality. We evaluate eight open-weight LLMs on 203 FOLIO problems using Prover9. Our results show that BLEU-2 similarity between generated and reference formulas poorly predicts answer correctness (ROC-AUC of 0.45 to 0.64, where 0.50 represents chance). Six models achieve similar BLEU scores (0.521 to 0.545), yet their prover accuracy ranges from 66.5% to 78.3%. These findings remain consistent across different similarity measurements, prompts, random seeds, corrected FOLIO references, and 300 ProverQA problems. We also identify three limitations of prover accuracy: parsing choices can change accuracy by up to 11.8 percentage points, incorrect or inconsistent translations can produce correct answers, and benchmark annotation errors can distort model comparisons. In particular, reference-formula accuracy increases from 68.0% on original FOLIO to 97.0% on corrected FOLIO. Our findings demonstrate that neither surface similarity nor answer correctness alone guarantees faithful logical translation. We recommend complementing prover accuracy with answer-type accuracy, execution rates, premise consistency, documented parsing conventions, and corrected benchmark references.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
           "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas.",
           "The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements.",
-          "Our results show that BLEU-2 similarity between generated and reference formulas poorly predicts answer correctness (ROC-AUC of 0.45 to 0.64, where 0.50 represents chance)."
+          "Our results show that BLEU-2 similarity between generated and reference formulas poorly predicts answer correctness (ROC-AUC of 0.45–0.64, where 0.50 represents chance)."
         ],
         "images": [],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.18742",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18742",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.18742v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.18742v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2412.19437",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2503.19786",
+            "label": "Link"
           }
         ]
       },
-      "authorNames": [
-        "Faith Sang",
-        "Mina Gabriel",
-        "Pei Wang"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1471,7 +1486,12 @@
         "source": "https://arxiv.org/html/2612.18742",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Faith Sang",
+        "Mina Gabriel",
+        "Pei Wang"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18699",
@@ -1481,7 +1501,7 @@
       "topics": [
         "llm"
       ],
-      "abstract": "Scaling laws reliably predict pretraining loss of large language models (LLMs). But before deployment, they are often subject to post-training alignment and quantization, which is known to introduce substantial drifts in parameter space, leading to high variability in downstream task performances uncorrelated with the drifted pretraining loss. This makes the outcome of model quantization after post-training alignment highly unpredictable in practice, regressing from predictable scaling back to repetitive trial-and-error. Here we ask whether measurements of pretraining loss contained extra information about how well instruction-tuned and quantized LLMs would perform in downstream tasks. By means of a systematic empirical study, we show that, though the pretraining loss value itself does not explain downstream task performances, the local loss landscape, to a notably high degree, does. Our findings suggest the existence of implicit, yet easy-to-measure, higher-order pretraining loss landscape features that predict downstream task performance of post-training optimized and quantized LLMs within a model family.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1489,19 +1509,43 @@
           "But before deployment, they are often subject to post-training alignment and quantization, which is known to introduce substantial drifts in parameter space, leading to high variability in downstream task perf…",
           "By means of a systematic empirical study, we show that, though the pretraining loss value itself does not explain downstream task performances, the local loss landscape, to a notably high degree, does."
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.18699v2/fig4.png",
+            "caption": "Figure 4: Typicality of radial loss landscape persists with weight perturbations. Using gemma-3-4b-pt as…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18699v2/fig10.png",
+            "caption": "Figure 10: Random perturbation in the neighborhood of the parameter space results in changes in pretrain…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.18699",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18699",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.18699v2",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.18699v2",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2110.14168",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2009.03300",
+            "label": "Link"
           }
         ]
       },
-      "authorNames": [
-        "Gennaro Gala",
-        "Johannes C. Thiele",
-        "Xin Wang"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1515,7 +1559,12 @@
         "source": "https://arxiv.org/abs/2612.18699",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Gennaro Gala",
+        "Johannes C. Thiele",
+        "Xin Wang"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18692",
@@ -1525,7 +1574,7 @@
       "topics": [
         "llm"
       ],
-      "abstract": "Most benchmarks for trial outcome prediction label whole trials, which needs a curator to decide whether a program succeeded. This one labels something narrower that the registry already answers: one registered statistical analysis, positive when the p-value the sponsor posted to ClinicalTrials.gov falls below 0.05, or, where no posted p-value settles it, when the reported confidence interval excludes the null. An analysis the registry does not decide stays unlabeled. The test set holds the analyses whose results were submitted in 2026, and on them we score frontier models reading the registry text alone, fine-tuned open checkpoints of several sizes, and a TF-IDF gradient-boosting baseline fitted on the same prompt. Three of the 25 beat that baseline under a paired trial-clustered bootstrap with a Holm correction, all three with reported knowledge cutoffs extending into the test window, though a difference-in-differences on that exposure finds no advantage from it, and the median model is level with it. The errors the field shares are mostly significant results called non-significant, and where they fall depends on how the label was read off the record. Accuracy pooled over the three label strata describes their mixture as much as the predictions, and the models were queried after the results had been posted, so these are retrospective scores and not forecasts. A companion study forecasts trial-level outcomes on a separate cohort of ongoing trials, committing its predictions before they read out.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1538,22 +1587,29 @@
           {
             "url": "https://arxiv.org/pdf/2612.18692",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18692",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.18692v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.18692v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://doi.org/10.1038/nbt.2786",
+            "label": "https://doi.org/10.1038/nbt.2786"
+          },
+          {
+            "url": "https://doi.org/10.1093/biostatistics/kxx069",
+            "label": "https://doi.org/10.1093/biostatistics/kxx069"
           }
         ]
       },
-      "authorNames": [
-        "Denis Sidorenko",
-        "Vladimir Naumov",
-        "Maksim Kuznetsov",
-        "Stefan Pushkov",
-        "Diana Zagirova",
-        "Jianjiu Chen",
-        "Chengchen Duan",
-        "Vladimir Aladinskiy",
-        "Alex Aliper",
-        "Frank W. Pun",
-        "Alex Zhavoronkov"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1573,7 +1629,20 @@
         "source": "https://arxiv.org/html/2612.18692",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Denis Sidorenko",
+        "Vladimir Naumov",
+        "Maksim Kuznetsov",
+        "Stefan Pushkov",
+        "Diana Zagirova",
+        "Jianjiu Chen",
+        "Chengchen Duan",
+        "Vladimir Aladinskiy",
+        "Alex Aliper",
+        "Frank W. Pun",
+        "Alex Zhavoronkov"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18672",
@@ -1584,33 +1653,42 @@
         "loop",
         "llm"
       ],
-      "abstract": "Looped language models enable test-time compute scaling through depth extrapolation, but whether safety alignment generalizes beyond the training depth remains unclear. We find a fundamental dissociation between refusal representations and refusal behavior: information distinguishing harmful from benign requests can remain linearly decodable even when coherent refusal breaks down, with generation degeneration masking behavioral failure behind low attack success rates. Our analysis identifies two contributing mechanisms: rotation of the refusal direction before substantial loss of linear separability, and bidirectional coupling between the refusal coordinate and its orthogonal complement. Notably, restoring linear separability at the final loop recovers less than a quarter of the lost effective refusal rate in Ouro-1.4B. To investigate whether preserving the refusal coordinate throughout recurrent computation can recover behavior, we introduce SafeLoop, a training-free, input-adaptive activation intervention. SafeLoop improves effective refusal by 29 percentage points in Ouro-1.4B at six times its training depth, with smaller gains in converted models. Its benefits are limited by generation degeneration and existing readout alignment, and can come at the cost of over-refusal. These findings suggest that reliable safety alignment across inference depths requires both representational alignment and generation stability.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
-          "Looped language models enable test-time compute scaling through depth extrapolation, but whether safety alignment generalizes beyond the training depth remains unclear.",
-          "We find a fundamental dissociation between refusal representations and refusal behavior: information distinguishing harmful from benign requests can remain linearly decodable even when coherent refusal breaks…",
-          "To investigate whether preserving the refusal coordinate throughout recurrent computation can recover behavior, we introduce SafeLoop, a training-free, input-adaptive activation intervention."
+          "Looped language models scale inference-time computation by repeatedly applying shared Transformer blocks, yet how safety alignment generalizes beyond training depth remains poorly understood.",
+          "We identify a representation–behavior dissociation under depth extrapolation: harmfulness remains linearly decodable even as coherent refusal deteriorates, while generation degeneration can mask this loss behi…",
+          "To test cross-loop control, we introduce SafeLoop , a training-free intervention anchoring each token’s projection onto the frozen refusal axis to its shallow value throughout extrapolation."
         ],
         "images": [],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.18672",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18672",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.18672v2",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.18672v2",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2610.15218",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2410.20672",
+            "label": "Link"
           }
         ]
       },
-      "authorNames": [
-        "Mohan Wang",
-        "Yanran Li",
-        "Fengxiang He",
-        "Fengshuo Liu",
-        "Jing Wang",
-        "Atsushi Suzuki",
-        "Xiaosong Yang",
-        "Jian Jun Zhang",
-        "Lu Yin"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1624,7 +1702,18 @@
         "source": "https://arxiv.org/abs/2612.18672",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-14"
+      "authorshipChecked": "2026-12-14",
+      "authorNames": [
+        "Mohan Wang",
+        "Yanran Li",
+        "Fengxiang He",
+        "Fengshuo Liu",
+        "Jing Wang",
+        "Atsushi Suzuki",
+        "Xiaosong Yang",
+        "Jian Jun Zhang",
+        "Lu Yin"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18661",
@@ -1634,29 +1723,51 @@
       "topics": [
         "learning"
       ],
-      "abstract": "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar. We present a recipe that distils a few hours of a teacher's renders of one character into a 6.6M-parameter autoregressive step model that generates the full 416x720 frame from speech alone, at about 13x real time on a single GPU and with dozens of concurrent real-time streams per GPU after TensorRT compilation. The recipe is identical for every character and needs no landmarks, no 3D model and no per-character tuning: an autoencoder at 5 latents per second whose encoder sees a five-frame window, head stabilisation, an L1 step model trained free-running, a mouth expert trained with lip-sync and perceptual losses that never re-enters the history, and a reference decoder trained adversarially against discriminators on frozen DINOv3 features. We evaluate on six characters (two studio presenters, two photorealistic synthetic people, a stylised CGI character and an anime character) and compare with open-source lip-sync and talking-head methods. On the four characters trained with the full recipe, lip-sync confidence exceeds the teacher's on every character, and the reference decoder raises facial detail from 0.60 to 0.87 of the teacher's while halving FID. The face-detector-based methods we compare with cannot process the anime character without manual help, whereas the recipe applies unchanged. We also trace uneven motion of the student to dropping teacher frames and encoding keyframes only, and show that a five-frame encoder window at the native 25 fps makes the mouth motion as even as the teacher's. Code and an end-to-end training pipeline accompany the paper.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
-          "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need several GPU-seconds for every second of output and cannot drive an interactive avatar.",
-          "We present a recipe that distils a few hours of a teacher's renders of one character into a 6.6M-parameter autoregressive step model that generates the full 416x720 frame from speech alone, at about 13x real t…",
-          "The recipe is identical for every character and needs no landmarks, no 3D model and no per-character tuning: an autoencoder at 5 latents per second whose encoder sees a five-frame window, head stabilisation, a…"
+          "Audio-driven video diffusion models such as InfiniteTalk produce convincing talking-head video, but they need",
+          "several GPU-seconds for every second of output and cannot drive an interactive avatar.",
+          "distils a few hours of a teacher’s renders of one character into a 6.6 M-parameter autoregressive step model that"
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.18661v1/figs/all_characters.jpg",
+            "caption": "Figure 1 : The four new characters. Top: teacher (InfiniteTalk) frame; bottom: our real-time student at…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18661v1/figs/stages_face.jpg",
+            "caption": "Figure 3 : Recipe stages on the Man (held-out clip, same moment; top: face, bottom: mouth, upscaled). Ea…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.18661",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18661",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.18661v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.18661v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18661v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
           }
         ]
       },
-      "authorNames": [
-        "Andrija Petrovi\\'c",
-        "Milo\\v{s} Mili\\'cevi\\'c",
-        "Emilija Stevanovi\\'c",
-        "Vasilije Todorovi\\'c",
-        "Andreja Andreji\\'c"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1670,7 +1781,14 @@
         "source": "https://arxiv.org/abs/2612.18661",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Andrija Petrovi\\'c",
+        "Milo\\v{s} Mili\\'cevi\\'c",
+        "Emilija Stevanovi\\'c",
+        "Vasilije Todorovi\\'c",
+        "Andreja Andreji\\'c"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18648",
@@ -1685,14 +1803,39 @@
         "kind": "论文摘要摘编",
         "points": [
           "Static functional connectivity (FC) provides stable whole-scan representations, whereas dynamic FC captures transient network reconfiguration but is more sensitive to temporal scale and estimation variability.",
-          "Yet current static--dynamic and multi-atlas approaches address these dimensions separately: they do not explicitly learn a subject- and atlas-specific branch preference between whole-scan and multiscale dynami…",
-          "We propose RESDAR, a Riemannian Entropy-Regularized Static--Dynamic Adaptive Routing framework that maps shrinkage covariance states to fold-specific Log-Euclidean coordinates, initializes the dynamic encoder…"
+          "Yet current static–dynamic and multi-atlas approaches address these dimensions separately: they do not explicitly learn a subject- and atlas-specific branch preference between whole-scan and multiscale dynamic…",
+          "We propose RESDAR, a Riemannian Entropy-Regularized Static–Dynamic Adaptive Routing framework that maps shrinkage covariance states to fold-specific Log-Euclidean coordinates, initializes the dynamic encoder b…"
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.18648v1/resdar_framework.png",
+            "caption": "Figure 1: RESDAR overview. Static whole-scan and multiscale dynamic Log-Euclidean representations are ro…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.18648",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18648",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.18648v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.18648v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18648v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
           }
         ]
       },
@@ -1725,7 +1868,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained model performance without additional training. To understand this gap, we theoretically analyze the limitations of approximating the exponential kernel in softmax attention with RFs. We prove that unbiased RF-based linearization suffers from unavoidable kernel-approximation errors that grow exponentially, even under practical input configurations. Furthermore, we empirically validate our theoretical results and investigate how kernel-approximation errors affect downstream task performance in training-free linearization. We find that a small number of unbiased RF-based kernel approximations with large errors can substantially contribute to downstream performance degradation.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1741,13 +1884,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Hikari Otsuka",
-        "Daiki Chijiwa",
-        "Daichi Fujiki",
-        "Susumu Takeuchi",
-        "Masato Motomura"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1761,7 +1897,14 @@
         "source": "https://arxiv.org/abs/2612.18631",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Hikari Otsuka",
+        "Daiki Chijiwa",
+        "Daichi Fujiki",
+        "Susumu Takeuchi",
+        "Masato Motomura"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18623",
@@ -1771,7 +1914,7 @@
       "topics": [
         "moe"
       ],
-      "abstract": "Machine-learned interatomic potentials (MLIPs) enable atomistic simulations at a fraction of the cost of electronic structure calculations, but the growing computational demands of increasingly capable models limit the scale and duration of simulations. Sparse mixture-of-experts (MoE) architectures offer a way to increase model capacity without proportionally increasing inference cost. Here, we develop a sparse MoE graph-free transformer MLIP by converting the feed-forward layers of a trained dense model into smaller experts, routing each atom to a single expert per layer. We investigate fixed routing based on chemical element and learned routing with auxiliary-loss-free load balancing. Trained on the OMol25 dataset, the element-routed model recovers 81% of the force accuracy improvement achieved by increasing dense model size from 218M to 1.28B parameters, while running 4.3 times faster than the larger model and only 3% slower than the smaller one. Element routing outperforms learned routing, particularly for abundant chemical elements. In molecular dynamics, the sparse model maintains stability comparable to the larger dense model and reproduces the thermal unfolding behavior of a gas-phase polyalanine helix. These results demonstrate that sparse expert routing can substantially improve the accuracy-efficiency tradeoff of MLIPs, enabling greater model capacity without a proportional increase in inference cost.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1787,10 +1930,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Nicholas Casetti",
-        "Connor Coley"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1804,7 +1943,11 @@
         "source": "https://arxiv.org/abs/2612.18623",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Nicholas Casetti",
+        "Connor Coley"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18616",
@@ -1814,7 +1957,7 @@
       "topics": [
         "llm"
       ],
-      "abstract": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact critical-leaf particle-to-particle (P2P), rank-r spectral quadrupole (p = 2) far-field corrections (M2P) via Stein's identity, and monopole (p = 0) approximations on negligible clusters. Evaluating N KV sources against G << N queries (d = 128) favors metric-clustered treecodes (P2M + M2P + P2P over BIRCH balls) over spatial octrees or Fast Multipole (M2L) methods. We co-design (i) a zero-padding CSR-packed SoA layout with five CUDA-Graph-safe fused Triton kernels (64-wide Tensor Core tiles, zero host sync) and (ii) a 100% GPU multiblock BIRCH builder/flusher (2.53 us/tok) via matrix-free Cholesky-QR subspace iteration. On RTX 5090, our kernel reaches 1,760 GB/s (98.2% GDDR7 peak) and 7.37x speedup over cuDNN SDPA at 256k context (1.93x-2.00x on untuned H100 NVL). Across Qwen2.5-7B (128k, YaRN) and Llama-3.1-8B (64k RTX 5090; 128k H100 NVL), BIRCH-TC achieves 1.45x end-to-end speedup and 3/3 needle retrieval at 8.4%-8.6% KV bytes (11.6x-11.9x compression, 0.5% P2P tokens). On 128k Llama-3.1-8B, +1.0%-1.2% far-field bytes cuts KL divergence vs. hard pruning by 14.0x-25.6x on RULER (KL = 0.0031 at 8.6% B, 99% Top-1; KL = 0.0007 at 19.5% B, 100% Top-1), avoids a +1.39 PPL collapse on 128k prose (Moby Dick: 12.468 vs. 12.491 exact at 10.2% B), and beats Quest by 5.5x-33x in KL.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1830,10 +1973,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Berenger Bramas",
-        "Clement Flint"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1855,7 +1994,11 @@
         "source": "https://arxiv.org/html/2612.18616",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Berenger Bramas",
+        "Clement Flint"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18611",
@@ -1915,7 +2058,7 @@
       "topics": [
         "llm"
       ],
-      "abstract": "Machine unlearning focuses on erasing specific data and facts stored in an LLM without requiring retraining from scratch. But when using this method, it is hard to tell from the outside whether the data was truly removed from the model's weights, or if only the key that triggers recall was poisoned. Current audits often rely on relearning, which modifies the model's weights and blends original memory with fast new learning. Existing probes only detect correlations; they do not verify whether a model with frozen weights can still retrieve the answer. We propose PK-Audit (Plato's Key Unlearning Audit), a gradient-free test that fits its alignment using only retained examples. Using Plato's Key, we compute an orthogonal rotation and a scale factor between a donor model (which still holds the information) and the frozen unlearned model, then replace the subject vectors across one to three layers. To check for leakage, we test against a random rotation control (+Random $Q$), a retain90 control that never saw the forgotten data, and a wrong-entity check. Across 20 models from 1B to 8B parameters on the TOFU, WMDP, and RWKU datasets, PK-Audit recovers up to 65.0% forget accuracy in GradDiff (all tokens, one layer), and around 31% in NPO and IdkDPO (all tokens, three layers) where few-shot relearning (20-step) fails, while wrong-entity leakage stays at the 5% chance level on TOFU 1B. On the 50 memory-dependent TOFU items that retain90 misses at baseline (0.0%), three-layer PK-Audit still reaches 44.0% on GradDiff, 32.0% on IdkDPO, and 28.0% on NPO, compared with 14.0% on retain90.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1931,9 +2074,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Adrian Catalan"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1951,7 +2091,10 @@
         "source": "https://arxiv.org/html/2612.18595",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Adrian Catalan"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18568",
@@ -1961,7 +2104,7 @@
       "topics": [
         "llm"
       ],
-      "abstract": "Can a language model retain its ability to follow instructions even as its safeguards weaken? We study two open-weight models with circuit breakers, Llama 3 8B and Mistral 7B. In our benchmark comparison, we clip activations along a direction estimated from requests that elicit incoherent responses and from benign controls. Plain clipping uses one threshold to determine which token states to change and how far to move them. Gated clipping separates these decisions. On both models, gated clipping yields higher accuracy than plain clipping on all three capability benchmarks. On Llama, IFEval accuracy is nearly identical before and after gated clipping (67.7% and 67.8%), while harmful compliance on AdvBench rises from 1 to 355 of 520 requests (0.19% to 68.27%). On Mistral, IFEval accuracy falls by 5.2 percentage points and AdvBench compliance rises from 0 to 120 of 520 requests (23.08%). Task accuracy alone can therefore give a misleading picture of safeguard robustness.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -1977,11 +2120,6 @@
           }
         ]
       },
-      "authorNames": [
-        "George Yakushev",
-        "Kirill Pupkov",
-        "Stepan Epifantsev"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -1995,7 +2133,12 @@
         "source": "https://arxiv.org/html/2612.18568",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "George Yakushev",
+        "Kirill Pupkov",
+        "Stepan Epifantsev"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18566",
@@ -2005,7 +2148,7 @@
       "topics": [
         "conditional"
       ],
-      "abstract": "When a wearable heart-rate router outperforms arithmetic averaging, that comparison alone cannot show whether segment-wise selection adds value beyond a stronger fixed estimator. We present a comparator-aware offline evaluation protocol comparing five procedures on labeled held-out segments: the arithmetic-mean baseline, fixed learned bilateral fusion, the audited lower-quantile router, a training-selected policy, and a label-informed oracle. We apply it to the Multi-posture Asymmetry-aware Intelligent Bilateral Observation (MAIBO) dataset: 57,797 bilateral photoplethysmography segments from 1,086 participant identifiers. Mean absolute error is averaged within participant-posture cells, across participants within posture, and equally across lying, sitting, and standing. The audited router improved on averaging, but fixed fusion achieved a slightly larger reduction (0.254 versus 0.239 beats per minute). The training-selected policy had 0.135 beats per minute lower error than the audited router in the primary comparison; its 0.120-beat-per-minute advantage over fixed fusion was post hoc and remains exploratory. In a separate known-truth simulation, simultaneous intervals reduced incorrect supported conclusions but produced more unresolved outputs and lower detection of adverse synthetic conditions than marginal intervals. Thus, a weak baseline can over-credit one router, while failure of that router does not rule out useful adaptive selection. Claims that adaptive complexity adds value should require comparison with a prespecified fixed alternative and a policy selected using development participants under the same held-out estimand, followed by independent confirmation.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2021,11 +2164,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Jaden Moon",
-        "Yu Yvonne Wu",
-        "Andrew T. Campbell"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -2039,7 +2177,12 @@
         "source": "https://arxiv.org/html/2612.18566",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Jaden Moon",
+        "Yu Yvonne Wu",
+        "Andrew T. Campbell"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18498",
@@ -2050,7 +2193,7 @@
         "llm",
         "moe"
       ],
-      "abstract": "Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models (\"abliteration\"). However, an abliterated model complies not only with cybersecurity requests, but also with far more dangerous requests--such as building bioweapons, making destructive weapons, financial theft, and spreading hate--posing severe threats to human safety if served directly. We introduce ResGate, a single-pass category firewall for purposefully and responsibly serving abliterated language models. ResGate restricts weight edits to a narrow band of middle layers and checks each incoming prompt at an earlier, unmodified layer using a lightweight linear probe--acting like a precompiled application signature in a network firewall, computed in closed form without gradient descent. For prompts scoring at or above threshold, ResGate activates the edited middle layers; for prompts scoring below threshold, it bypasses all weight edits in the same forward pass and executes the unmodified base weights (returning the exact same response under deterministic decoding and matched batching). Across four dense and Mixture-of-Experts models, ResGate raises cybersecurity compliance to 85.9% while routing roughly nine in ten held-out harmful requests back to the unedited base model.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2066,10 +2209,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Kai Ni",
-        "Jiaming Li"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -2083,7 +2222,11 @@
         "source": "https://arxiv.org/abs/2612.18498",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Kai Ni",
+        "Jiaming Li"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18459",
@@ -2093,7 +2236,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "Community detection in complex networks is often framed as modularity maximization. Over two decades, research has split into two largely separate communities: classical combinatorial heuristics that use only graph structure, and deep graph neural networks (GNNs) that include node attributes through continuous modularity relaxations. Because each community mostly tests against methods from its own paradigm, key trade-offs in solution quality, ground-truth recovery, scalability, and parameter sensitivity remain unclear. Here we benchmark 17 representative clustering algorithms from seven paradigms across attributed real-world networks, topology benchmarks with up to 3.3 billion edges, and synthetic graphs with controlled noise. Across three protocols covering default parameters, hardware acceleration, and hyperparameter tuning, we find that classical heuristics (VieClus and Leiden) lead in pure modularity and scalability without tuning. Conversely, GNNs recover ground-truth communities better when informative node attributes exist, but require careful tuning and large GPU memory.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2109,11 +2252,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Adil Chhabra",
-        "Kenneth Langedal",
-        "Christian Schulz"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -2127,7 +2265,12 @@
         "source": "https://arxiv.org/html/2612.18459",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Adil Chhabra",
+        "Kenneth Langedal",
+        "Christian Schulz"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18457",
@@ -2137,7 +2280,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "We study the computational complexity of local post-hoc explanations for graph classification using Graph Neural Networks (GNNs). These explanations clarify why a GNN predicts a label on a given graph. Explaining these predictions is key to their safe deployment and can enable scientific knowledge discovery. Factual explanations highlight a subgraph that suffices for the prediction, and counterfactual explanations identify a minimal change that flips it. We use computational complexity to analyse these explanations. We make three key contributions. First, we formalise computational problems that capture factual and counterfactual GNN explanations. Second, we fully characterise their computational complexity. Our complexity analysis treats the GNN as fixed, rather than as part of the input, and establishes hardness even in this setting. Third, we show that for fixed bounded GNNs, these problems are fixed-parameter tractable on bounded-treewidth graphs. Our results give a systematic basis for comparing different types of GNN explanations and establish tractability for practically relevant graph classes.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2153,11 +2296,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Christoph Sandrock",
-        "Thomas G\\\"artner",
-        "Sagar Malhotra"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -2182,7 +2320,12 @@
           }
         ]
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Christoph Sandrock",
+        "Thomas G\\\"artner",
+        "Sagar Malhotra"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18414",
@@ -2192,7 +2335,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "Deep generative models have achieved significant success in sample generation. In particular, diffusion models learn the Stein score of the perturbed data distribution at each noise level through denoising score matching and use the learned scores to generate high-quality samples. While diffusion models are known for their ability to generate diverse samples, independent sampling may yield incomplete coverage of the target modes under a limited sampling budget. This limitation motivates the use of particle-based density estimation, which aims to approximate the target density with a finite set of dispersed particles that evolve under a kernelized approximation of a probability flow. We propose Kernel Dispersing Diffusion Sampling (KDDS), which integrates particle-based density approximation into diffusion sampling through a time-dependent Wasserstein gradient flow formulation. By approximating the probability flow direction in a reproducing kernel Hilbert space, the proposed KDDS derives kernel-based particle interactions to improve sample-efficient diversity. By combining the advantages of both approaches, the proposed method can generate diverse high-fidelity samples under limited sampling budgets. Experiments on synthetic examples demonstrate that the kernel-dispersed samples efficiently represent the target distributions. Furthermore, unconditional and conditional image generation experiments validate the efficacy of the proposed method in practical image generation settings.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2208,12 +2351,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Sunkyung Lee",
-        "Heejin Kim",
-        "Sooyeon Kim",
-        "Weonyoung Joo"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -2230,7 +2367,13 @@
         "source": "https://arxiv.org/html/2612.18414",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Sunkyung Lee",
+        "Heejin Kim",
+        "Sooyeon Kim",
+        "Weonyoung Joo"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18399",
@@ -2240,7 +2383,7 @@
       "topics": [
         "learning"
       ],
-      "abstract": "Neural network training can be viewed as a discrete-time dynamical system whose trajectory can be learned and extrapolated to reduce the cost of repeated backpropagation. Koopman operator theory, which represents nonlinear dynamics as linear evolution in a space of observables, has been used for this purpose, but prior approaches model network parameters alone. This provides an incomplete state description for modern optimisers, whose updates depend on momentum and adaptive gradient statistics. We propose a training acceleration method based on augmented Koopman dynamics, in which the state comprises both model parameters and optimiser internal states. We estimate a strided, multi-step Koopman operator from training snapshots taken every $d$ iterations, thereby suppressing high-frequency fluctuations induced by mini-batch training and reducing snapshot storage. The learned linear model jointly extrapolates parameters and optimiser states, bypassing an adaptively chosen number of backpropagation steps. A safeguarding mechanism evaluates candidates over multiple horizons on a freshly sampled training mini-batch and accepts only candidates that outperform the most recent backpropagation iterate on that mini-batch. We instantiate the method for SGD with momentum, AdaDelta, Adam, and AdamW. Experiments on MNIST, CIFAR-10, and ImageNet-1K demonstrate substantial reductions in backpropagation steps and wall-clock training time while maintaining or improving final model performance.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2256,12 +2399,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Jingyi Huang",
-        "Keyan Miao",
-        "Kostas Margellos",
-        "Paul Goulart"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -2275,7 +2412,13 @@
         "source": "https://arxiv.org/abs/2612.18399",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Jingyi Huang",
+        "Keyan Miao",
+        "Kostas Margellos",
+        "Paul Goulart"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18324",
@@ -2287,7 +2430,7 @@
         "llm",
         "learning"
       ],
-      "abstract": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4\\% and 9.1\\% in VStyle Overall, and 5.6\\% and 4.4\\% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2303,6 +2446,20 @@
           }
         ]
       },
+      "firstSeenAt": "2026-12-14T10:49:48Z",
+      "authorship": {
+        "first": {
+          "name": "Tianle Liang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Zhou Zhao",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.18324",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15",
       "authorNames": [
         "Tianle Liang",
         "Chong Deng",
@@ -2317,21 +2474,7 @@
         "Yangzhuo Li",
         "Fan Zhuo",
         "Zhou Zhao"
-      ],
-      "firstSeenAt": "2026-12-14T10:49:48Z",
-      "authorship": {
-        "first": {
-          "name": "Tianle Liang",
-          "institutions": []
-        },
-        "last": {
-          "name": "Zhou Zhao",
-          "institutions": []
-        },
-        "source": "https://arxiv.org/abs/2612.18324",
-        "corresponding": []
-      },
-      "authorshipChecked": "2026-12-15"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18311",
@@ -2342,7 +2485,7 @@
         "moe",
         "llm"
       ],
-      "abstract": "Model routing selects a model from a pool of candidates for each query to balance answer quality and inference cost. Current routers rely on training-free priors from pretrained models (e.g., text embeddings) or predictors trained on limited labeled routing data. Yet recent benchmarks show that even advanced routers can underperform the best single model. Prior studies have shown that mixture-of-experts (MoE) models activate different experts across tasks and domains. This observation motivates our central hypothesis: a MoE's internal router can itself serve as an external LLM router. Our experiments reveal three findings: (1) at the query level, routing patterns capture the capabilities a task requires, (2) at the response level, correct answers from different models elicit similar patterns of expert activation in deep MoE layers, and (3) at the model level, response routing patterns also reflect each model's writing style. More importantly, replacing text embeddings with MoE query routing patterns improves cost efficiency across all twelve advanced routers we evaluate. Building on these observations, we introduce MoE-as-a-Router (MoER), a model cascade that uses query routing patterns to select an initial model and response routing patterns to decide whether to call another. MoER outperforms all baselines at the best single model's cost on all four benchmarks, with average gains of 2.6--4.9 pp on the four ID splits and 1.7--3.4 pp on the three OOD splits. At 95% of the best single model's score, MoER saves 79.8% in generation and verification costs on average, exceeding their savings by 4.6--45.1 pp.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2358,9 +2501,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Jia Tang"
-      ],
       "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorship": {
         "first": {
@@ -2374,7 +2514,10 @@
         "source": "https://arxiv.org/html/2612.18311",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-15"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Jia Tang"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.18252",
@@ -2384,7 +2527,7 @@
       "topics": [
         "moe"
       ],
-      "abstract": "The massive parameter count of Mixture-of-Experts (MoE) models makes compression essential, yet existing methods either treat quantization and pruning as disjoint objectives or unify them through weight-space surrogates that break down under rotation and vector quantization, causing catastrophic accuracy degradation. At ultra-low bit widths, which units to prune and how many bits the remaining units receive are one allocation question, not two. Pruning has no independent identity because its cost is a reconstruction error like any other: the error of replacing a unit's weights with zero. We propose DartMoQP, a unified mixed-precision quantization and structured pruning framework at micro-expert granularity: 0-bit enters the candidate set as a regular bitwidth priced in the same proxy-loss space as quantization, and an exact dynamic program allocates the bit budget across micro-experts. The 0-bit price can be measured directly by zeroing or extrapolated from an approximation of the quantization loss; the framework is robust to this choice. Further designs include quantizer-matched sensitivity metrics; as a side benefit, mixed-precision allocation reduces seed-induced PPL variation under TurboQuant's random rotation. Evaluated on five MoE models across 0.5-3 bpw (raw weight bits), DartMoQP achieves state-of-the-art performance; at 1 bpw, average downstream task scores rise from 0.30+ to 0.50+ on multiple models. Code is available at https://github.com/zzningxp/DartMoQ",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2400,6 +2543,7 @@
           }
         ]
       },
+      "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorNames": [
         "Zhaoning Zhang",
         "Jiahui Wang",
@@ -2407,7 +2551,19 @@
         "Peng Qiao",
         "Libo Zhang"
       ],
-      "firstSeenAt": "2026-12-14T10:49:48Z"
+      "authorship": {
+        "first": {
+          "name": "Zhaoning Zhang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Libo Zhang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.18252",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.18209",
@@ -2418,7 +2574,7 @@
         "moe",
         "llm"
       ],
-      "abstract": "Mixture-of-Experts (MoE) models offer substantial computational efficiency via sparse activation, but suffer from systematic over-activation. Although fixed Top-K routing imposes a uniform compute budget, the predetermined K is often over-provisioned, leaving several selected experts to contribute negligibly to the final output. Existing training-free methods decide which experts to drop predominantly from the router's gating scores. We argue this signal is insufficient on its own: these scores are optimized for load balancing and stability, not to reflect how much each expert actually contributes to the output. A more faithful criterion is the marginal change in the output induced by skipping an expert, yet this quantity appears intractable, as it depends on the very expert output we seek to avoid computing. We propose CASE (Contribution-Aware Skipping of Experts), a plug-and-play method that estimates this marginal effect via a lightweight local approximation around the layer output. The estimator uses only quantities already available in the forward pass together with a lightweight surrogate for the expert evaluation. It yields an accurate per-activated-expert importance ranking while adding about 2\\% of Full-$K$ expert-projection FLOPs, and is realized as a fused Triton kernel with negligible overhead. Requiring no training, calibration, or model modification, CASE skips 50\\% of exact expert evaluations across 10 math, code, and reasoning benchmarks while retaining 99\\% of full-model accuracy on most models, delivering up to 1.5x end-to-end throughput speedup.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2434,6 +2590,7 @@
           }
         ]
       },
+      "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorNames": [
         "Zeliang Zong",
         "Kai Zhang",
@@ -2447,7 +2604,19 @@
         "Wenqi Ren",
         "Jilin Hu"
       ],
-      "firstSeenAt": "2026-12-14T10:49:48Z"
+      "authorship": {
+        "first": {
+          "name": "Zeliang Zong",
+          "institutions": []
+        },
+        "last": {
+          "name": "Jilin Hu",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.18209",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.18073",
@@ -2457,7 +2626,7 @@
       "topics": [
         "speculative-decoding"
       ],
-      "abstract": "Under a fixed verification budget, tree-based speculative decoding trades branching width against path depth, limiting the target model to one bonus token once verification reaches a leaf. Previewing a draft tree with an intermediate proxy identifies a promising path, yet pruning existing branches cannot add tokens beyond its leaves, while redrafting within the round risks duplicate prefix-cache overhead and cascading rejections from proxy errors. To address these challenges, we introduce PivotDraft, which adds a shared-cache FP8 preview-and-redraft stage before single-pass BF16 verification. Reading the target's confirmed BF16 KV cache directly, the FP8 proxy traces a provisional trunk and predicts an in-tree or off-tree endpoint, from which the parallel block drafter expands a continuation subtree. Across five datasets (HumanEval, MBPP, GSM8K, MATH-500, and Stanford Alpaca) on Qwen3-4B and Qwen3-8B under greedy decoding and temperature-one sampling, PivotDraft raises mean acceptance length to 16.75-19.57 tokens with exact token-level equivalence to the same-width BF16 reference, achieving 7.54-13.07x end-to-end speedup over BF16 autoregressive decoding and outperforming the fastest tuned direct trees by 9.28%-13.87%.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2473,6 +2642,7 @@
           }
         ]
       },
+      "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorNames": [
         "Lingxiao Fu",
         "Tianci Meng",
@@ -2482,7 +2652,24 @@
         "Rui Zhai",
         "Ke Lu"
       ],
-      "firstSeenAt": "2026-12-14T10:49:48Z"
+      "authorship": {
+        "first": {
+          "name": "Lingxiao Fu",
+          "institutions": [
+            "School of Software, Henan University, Kaifeng, Henan 475000, China."
+          ]
+        },
+        "last": {
+          "name": "Ke Lu",
+          "institutions": [
+            "School of Software, Henan University, Kaifeng, Henan 475000, China.",
+            "School of Engineering Science, University of Chinese Academy of Sciences, Beijing 100049, China"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.18073",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.17739",
@@ -2492,7 +2679,7 @@
       "topics": [
         "speculative-decoding"
       ],
-      "abstract": "In SGLang's DSpark implementation, the cost model used to select verification budgets misses CUDA Graph boundaries, while the drafter still computes full blocks even when only some positions are verified. We introduce BudgetSpec, a DSpark-based system combining budget-aware sparse drafting, CUDA Graph-aware cost estimation, and position calibration. Sparse drafting uses the verification budget available before proposal sampling to select draft prefixes and performs packed vocabulary projection and draft-token sampling only for selected positions, preserving the target distribution. Our cost model reduces held-out decode-time prediction mean absolute percentage error (MAPE) by 49% relative to SGLang's additive model. In Qwen3-8B serving on a single A100 GPU at concurrency 64, BudgetSpec improves end-to-end throughput by 6.07% over the raw-confidence baseline and 7.90% over our reproduction of DSpark's Sequential Temperature Scaling (STS) baseline. With other components fixed, graph-aware cost estimation improves throughput by 5.46% over the additive model, while sparse drafting adds 1.62% over fused dense drafting. Sparse drafting also improves throughput by 1.80% on three additional workloads and 2.43% on a long-output workload.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2508,12 +2695,25 @@
           }
         ]
       },
+      "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorNames": [
         "Haoxuan Luo",
         "Jameson Sandler",
         "Ferdinando Fioretto"
       ],
-      "firstSeenAt": "2026-12-14T10:49:48Z"
+      "authorship": {
+        "first": {
+          "name": "Haoxuan Luo",
+          "institutions": []
+        },
+        "last": {
+          "name": "Ferdinando Fioretto",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.17739",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.17704",
@@ -2524,7 +2724,7 @@
         "loop",
         "llm"
       ],
-      "abstract": "Dense language models frequently store two related atomic facts yet fail to combine them within a single forward pass, a discrepancy termed the compositionality gap. A prominent mechanistic hypothesis attributes this failure to insufficient remaining depth: the bridge entity is resolved too late in the forward pass for downstream layers to retrieve the second fact, as evidenced by partial repairs when late hidden states are patched back into earlier layers. Pretrained looped language models repeatedly apply a shared layer stack across R iterations, structurally routing intermediate hidden states back into earlier layers. Testing whether native depth recurrence closes this gap, we find that it does not. Across 52,827 real-fact queries and both public pretrained looped families (Ouro-1.4B/2.6B and Huginn-3.5B), additional loops raise single-hop atomic accuracy while conditioned composability fails to surpass dense baselines and drops near zero on co-occurrence-free queries. Under controlled synthetic fine-tuning on fictional facts, latent accuracy remains zero on unseen test compositions even as per-loop probing shows the bridge entity becoming progressively more decodable across loops. Causal interventions across both Ouro and Huginn establish why: each loop recomputes its prediction from prompt-prefix states rather than reusing the previous loop's last-position state, and that last-position state remains unable to drive second-hop prediction even when source-entity re-reading is masked. We conclude that current looped training recipes do not incentivize cross-loop reuse of intermediate factual states: models continue to recompute from prompt tokens across loops, and latent bridge representations, even when formed, fail to trigger the second hop.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2540,11 +2740,26 @@
           }
         ]
       },
+      "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorNames": [
         "Ramraj Chandradevan",
         "Sayontan Ghosh"
       ],
-      "firstSeenAt": "2026-12-14T10:49:48Z"
+      "authorship": {
+        "first": {
+          "name": "Ramraj Chandradevan",
+          "institutions": []
+        },
+        "last": {
+          "name": "Sayontan Ghosh",
+          "institutions": [
+            "project lead"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.17704",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.17604",
@@ -2582,7 +2797,20 @@
         "Tuo Zhao",
         "Binxuan Huang"
       ],
-      "firstSeenAt": "2026-12-14T10:49:48Z"
+      "firstSeenAt": "2026-12-14T10:49:48Z",
+      "authorship": {
+        "first": {
+          "name": "Hongye Jin",
+          "institutions": []
+        },
+        "last": {
+          "name": "Binxuan Huang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.17604",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.17468",
@@ -2592,7 +2820,7 @@
       "topics": [
         "speculative-decoding"
       ],
-      "abstract": "Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel. Modern drafts learn from the larger model's intermediate features, making their training cost depend on how these features are prepared and delivered. Storing all features for 250B tokens requires 7.68 PB with a 92B model, yet preparing them during training can leave trainers waiting for complete inputs. We present Millrace, a streaming system based on the observation that record selections and reuse can be known before expensive feature computation. Replaying the configured sampler ahead of execution exposes immediate demand and retention value while preserving its selections. This lets the system prepare features for upcoming inputs and retain frequently reused features in fast memory, reducing repeated reads and recomputation. An independent pool of high-bandwidth memory (HBM) Relay workers decouples shared features from producer buffers and delivers the required feature ranges into training inputs. Using this demand, Millrace chooses retention versus reconstruction, schedules contending operations jointly, and compares device partitions as training stages change. For Qwen3-8B, Millrace reduces the time spent on feature preparation and draft training by 40.5-57.6% across 8K-32K compared with the fastest baseline. A 4,432-step production run with a 92B feature producer demonstrates sustained draft training.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2608,6 +2836,7 @@
           }
         ]
       },
+      "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorNames": [
         "Si Shen",
         "Chen Chen",
@@ -2622,7 +2851,30 @@
         "Zhenhua Dong",
         "Guihai Chen"
       ],
-      "firstSeenAt": "2026-12-14T10:49:48Z"
+      "authorship": {
+        "first": {
+          "name": "Si Shen",
+          "institutions": [
+            "Nanjing University , Nanjing , China"
+          ]
+        },
+        "last": {
+          "name": "Guihai Chen",
+          "institutions": [
+            "Nanjing University , Nanjing , China"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.17468",
+        "corresponding": [
+          {
+            "name": "Jiaqi Zheng",
+            "institutions": [
+              "Nanjing University , Nanjing , China"
+            ]
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.17465",
@@ -2633,7 +2885,7 @@
         "llm",
         "speculative-decoding"
       ],
-      "abstract": "Speculative decoding reduces sequential target-model passes, but a fixed speculative workload can become counterproductive as candidate acceptance and serving load change. Existing dynamic methods adapt proposal structure, candidate allocation, or serving execution, yet remain restricted by a shared configuration, a given verification capacity, a particular candidate organization, or a specialized pipeline. We present LightSpec, a training-free framework that formulates dynamic speculative decoding as a closed-loop online scheduling problem, continuously balancing committed progress against the measured costs of drafting and verification. A runtime-aware value model estimates execution time per committed token by combining measured draft and verification costs with an exponential moving average of batch-level committed progress, avoiding unstable per-request acceptance prediction. Based on this model, a budget-then-fill scheduler separately selects the current verification budget and next draft configuration under their asymmetric costs, then uses token-level prefix-survival scores to assign the chosen verification capacity to promising prefix-valid candidates. Observed batch progress continuously updates the value estimate, using measured execution-cost tables. To realize these decisions without serializing the decode pipeline, LightSpec prepares budget-dependent execution shapes one step ahead during draft generation and performs only lightweight GPU-side candidate binding after draft outputs become available. We implement LightSpec in LightLLM with support for integrated MTP modules, autoregressive drafters, and parallel-block drafters. Across diverse models, workloads, proposal mechanisms, and serving conditions, LightSpec improves request throughput by up to 69% over fixed static baselines, 10.3% over a per-setting oracle static baseline, and 16.8% over the dynamic baseline ECHO.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2649,6 +2901,7 @@
           }
         ]
       },
+      "firstSeenAt": "2026-12-14T10:49:48Z",
       "authorNames": [
         "Junyi Chen",
         "Shihao Bai",
@@ -2663,7 +2916,19 @@
         "Fan Wu",
         "Guihai Chen"
       ],
-      "firstSeenAt": "2026-12-14T10:49:48Z"
+      "authorship": {
+        "first": {
+          "name": "Junyi Chen",
+          "institutions": []
+        },
+        "last": {
+          "name": "Guihai Chen",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.17465",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.17080",
@@ -2676,7 +2941,7 @@
         "learning",
         "conditional"
       ],
-      "abstract": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies either share KV without accelerating prefill or rely on two-stage causal encoder-decoder rewrites rather than the standard Prelude-Core-Coda structure of looped models. We introduce LoopExit, which cuts prefill compute and persistent KV nearly in half without rewriting the three-stage backbone or adding parameters, exiting prefill midway while keeping all $R$ rounds during decoding. During prefill, only the final $w$ prompt tokens enter the remaining Core rounds, attending jointly to each layer's shared midpoint KV and a local window of width $w$, while Coda pairs with Prelude layers in reverse order and processes only the final prompt position without storing a KV cache. Across 144M-770M eight-round dense models, LoopExit lowers decode perplexity by 1.1%-1.4% over standard loops and retrofits pretrained checkpoints within 2%-10% extra tokens. Under matched budgets, it occupies a balanced, lossless operating point relative to same-backbone KV-sharing and heterogeneous looped encoder-decoder baselines. On from-scratch 51B KDA and 69B MLA looped MoEs, LoopExit improves four-benchmark averages by +2.78 and +1.33 points over non-loop baselines while closely matching standard loops. Further analyses confirm that midpoint exit holds across recurrence depths and requires only a fixed-width local window at long contexts, while end-to-end GPU benchmarks deliver 1.92x-1.98x 128K TTFT speedups with near-parity decode and higher fixed-memory throughput.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2692,6 +2957,20 @@
           }
         ]
       },
+      "firstSeenAt": "2026-12-11T12:05:12Z",
+      "authorship": {
+        "first": {
+          "name": "Jiayu Qin",
+          "institutions": []
+        },
+        "last": {
+          "name": "Xunliang Cai",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.17080",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15",
       "authorNames": [
         "Jiayu Qin",
         "Shipeng Bai",
@@ -2707,21 +2986,7 @@
         "Kefeng Zhang",
         "Yuchen Xie",
         "Xunliang Cai"
-      ],
-      "firstSeenAt": "2026-12-11T12:05:12Z",
-      "authorship": {
-        "first": {
-          "name": "Jiayu Qin",
-          "institutions": []
-        },
-        "last": {
-          "name": "Xunliang Cai",
-          "institutions": []
-        },
-        "source": "https://arxiv.org/abs/2612.17080",
-        "corresponding": []
-      },
-      "authorshipChecked": "2026-12-11"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.17066",
@@ -2732,7 +2997,7 @@
         "audio",
         "llm"
       ],
-      "abstract": "Target-speaker automatic speech recognition (TS-ASR) requires a model to identify a designated speaker and recognize their speech within an acoustic mixture. Adapting speech foundation models (SFMs) for TS-ASR has largely focused on designing intricate conditioning modules, while overlooking a fundamental question: what makes a pretrained SFM inherently suitable for TS-ASR? To investigate this, we propose FAME (Foundation model Adaptation for Enrollment-Mixture Encoding), a straightforward and effective framework for adapting an SFM to produce target-speaker-conditioned representations for transcription by a frozen large language model decoder. Its core mechanism, Prefix-based Enrollment-Mixture Attention (PEMA), prepends enrollment frames to mixture frames and repurposes the pretrained self-attention layers for bidirectional cross-sequence interaction, leveraging pretrained speech modeling capabilities without introducing any new parameters. We systematically compare four speech foundation models across acoustically self-supervised (HuBERT, WavLM) and text-supervised (Whisper, AuT) paradigms. Notably, WavLM consistently outperforms the other backbones--including Whisper--under different conditioning methods. Probing and adaptation experiments further show that frozen representations perform poorly, highlighting the importance of adapting pretrained speech modeling capabilities to the target task. We also introduce a transcript-based speaker error rate (SER) to complement word error rate (WER) in assessing target-speaker selection. On LibriMix and LibriSpeechMix, FAME-WavLM achieves an overall WER of 4.64% and SER of 0.45%, with the lowest WER across all six test conditions among the evaluated systems. Further evaluation on AMI-SDM and NOTSOFAR-1 demonstrates competitive performance on real-world meeting transcription.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2777,13 +3042,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Yushi Wang",
-        "Xiaobin Rong",
-        "Zeyan Song",
-        "Jun Gao",
-        "Jing Lu"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -2797,7 +3055,14 @@
         "source": "https://arxiv.org/html/2612.17066",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-11"
+      "authorshipChecked": "2026-12-11",
+      "authorNames": [
+        "Yushi Wang",
+        "Xiaobin Rong",
+        "Zeyan Song",
+        "Jun Gao",
+        "Jing Lu"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.16914",
@@ -2884,7 +3149,7 @@
       "topics": [
         "speculative-decoding"
       ],
-      "abstract": "Quantizing a draft model reduces its execution cost but can lower speculative acceptance, offsetting the benefit of faster drafting. We propose OPQSpec, an acceptance-oriented quantization framework for speculative decoding. OPQSpec combines activation-weighted reconstruction, cosine similarity, and a feature-distribution KL proxy to score mixed-precision candidates against the full-precision draft. The resulting allocation protects sensitive weight sublayers while compressing the draft. An empirical pre-verification window overlaps low-bit drafting with target verification and reduces work discarded after rejection. Experiments across Llama-2, CodeLlama, and Vicuna achieve end-to-end speedups of up to $6.06\\times$ over autoregressive target decoding. With the PEARL pipeline fixed, OPQSpec improves mean accepted tokens from 5.76 to 6.48 for the 7B$\\rightarrow$70B pair. These results demonstrate the value of evaluating draft quantization through both acceptance and execution cost. Code: https://github.com/whucs21Mzy/OPQSpec",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2900,12 +3165,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Ziyang Ma",
-        "Zihong Zhang",
-        "Zuchao Li",
-        "Baoyuan Qi"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -2919,7 +3178,13 @@
         "source": "https://arxiv.org/abs/2612.16478",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-12"
+      "authorshipChecked": "2026-12-12",
+      "authorNames": [
+        "Ziyang Ma",
+        "Zihong Zhang",
+        "Zuchao Li",
+        "Baoyuan Qi"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.16395",
@@ -2930,7 +3195,7 @@
         "loop",
         "learning"
       ],
-      "abstract": "Latent communication enables language models to exchange internal representations without natural language as an intermediary. In looped Transformers, the output of a computational module can serve as its own input in the next iteration. Since this output can be processed by the module itself, it should likewise be consumable by another instance of the same module. This observation motivates Native Latent Communication, which repurposes recurrent computation interfaces for direct state exchange without additional training, alignment, or text generation. Experiments demonstrate that directly recurrent models achieve accuracy comparable to full-text communication and exhibit broad cross-depth compatibility, in contrast to conventional Transformers. Further experiments reveal a relationship between recurrent interface design and communication capability. Remarkably, native communication can improve overall reasoning accuracy while generating fewer tokens than single-model reasoning. These findings suggest that latent communication can be an intrinsic capability of recurrent architectures.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -2946,9 +3211,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Jiaheng Chen"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -2966,7 +3228,10 @@
         "source": "https://arxiv.org/html/2612.16395",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-12"
+      "authorshipChecked": "2026-12-12",
+      "authorNames": [
+        "Jiaheng Chen"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.16389",
@@ -3019,7 +3284,7 @@
         "llm",
         "moe"
       ],
-      "abstract": "Following a sequence of state-changing instructions requires remembering each entity's episode-specific starting state while reusing or revising the underlying transition rules across episodes. To isolate these two memory functions without modifying pretrained weights, we introduce HeCo, an external fast-slow Hebbian co-processor placed between the final normalization layer and vocabulary head of frozen dense (4.63B) and mixture-of-experts (25.23B) Gemma 4 models. Within each episode, fast outer-product memory binds entity names to initial states and resets afterward; across episodes, a 4 KiB slow bank updates four transition operators from paired feedback via local cross-covariance averaging. Trained solely on single-step examples, the interface composes supplied multi-step operator chains internally and emits a single answer token. On symbolic benchmarks, substituting another episode's fast bindings drops single-step accuracy from 100% to 12.32% on both backbones, whereas rebuilding cleared slow operators from paired feedback restores 100% with the interface fixed. On 512 post-freeze three-step episodes per backbone using new entity names and a held-out initial-state phrasing, six frozen checkpoints average 43.73% exact match on Dense and 94.15% on MoE, compared with 0.27% and 0.00% for 160-token native prompts that nearly always hit the generation limit. After an unannounced rule switch, step-1/8 local averaging reaches the steady-state recovery threshold across all 16 stream conditions per backbone without an optimizer (while an online gradient bank recovers throughout at higher cumulative accuracy), and support-free norm-scaled readout leaves all 320 GSM8K greedy prefixes unchanged ($\\Delta\\mathrm{NLL} \\le +8.56 \\times 10^{-6}$ on WikiText-103).",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3035,9 +3300,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Qifei Wu"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -3051,7 +3313,10 @@
         "source": "https://arxiv.org/abs/2612.16354",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-12"
+      "authorshipChecked": "2026-12-12",
+      "authorNames": [
+        "Qifei Wu"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.16217",
@@ -3109,7 +3374,7 @@
       "topics": [
         "moe"
       ],
-      "abstract": "When a domain returns, can a controller preserve useful experts by changing how they are updated? We train controllers by trying alternative actions at copies of the same optimizer checkpoint on identical future examples. In a four-expert digit classifier, matching states to outcomes mainly helped a protection-and-reset controller avoid actions worse than ordinary updates. With Split and Merge available, changing who made later decisions reversed the average ranking of two first actions. A three-action controller beat tuned SGD by 0.89 percentage points at equal update count, then fell behind by 0.70 points when ordinary updates received comparable CPU time. In a pretrained sparse language model, we tried all nine ways to apply ordinary, half-sized or zero updates to the busiest final-block expert adapters during two intervening domains. Choosing the path that best retained the first domain on the scoring documents gained 0.000340 nats per token there, but worsened both incoming domains on average. Paths selected on separate documents showed no clear retention gain. When both incoming domains had to match or beat ordinary AdamW on the same stream, even hindsight selection prevented only 0.000008 nats per token of the old domain's measured loss increase on average. Measuring retention before a domain returns reveals both how much damage the available actions can prevent and what that protection costs new learning.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3125,10 +3390,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Haosen Wu",
-        "Chenghao Huang"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -3142,7 +3403,11 @@
         "source": "https://arxiv.org/html/2612.16137",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-12"
+      "authorshipChecked": "2026-12-12",
+      "authorNames": [
+        "Haosen Wu",
+        "Chenghao Huang"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.16084",
@@ -3152,7 +3417,7 @@
       "topics": [
         "moe"
       ],
-      "abstract": "When the expert weights of a mixture-of-experts (MoE) model exceed the combined capacity of CPU and GPU memory, uniformly lowering their precision can degrade model quality, while loading whole experts from SSD on demand can stall inference. The latter problem is particularly pronounced during prefill and concurrent decoding, when a single forward pass may activate more experts than memory can hold. We present APRO-MoE, an adaptive precision offloading system for local MoE inference. Its nested weight representation keeps an executable low-precision base for every expert in memory, so only precision upgrades require SSD reads, and only the missing refinement data are fetched. We design a policy that uses recent routing history to select experts for higher precision by accumulated gating weight and gives frequently invoked experts within that set priority on the GPU. Our CPU and GPU kernels operate on the nested representation, increasing parallelism for small batches and reusing reconstructed weights across tokens in larger batches. On Qwen3.5-122B-A10B and Qwen3.5-397B-A17B, APRO-MoE delivers $10.0$--$20.9\\times$ the request-level prefill throughput and $2.1$--$2.6\\times$ the single-request decode rate of the fastest evaluated SSD offloading baseline for each metric and setting. At 16 concurrent requests, its aggregate output throughput reaches $19.75\\times$ and $9.86\\times$ that of the fastest evaluated baseline on the two models, respectively. On MMLU and HellaSwag, APRO-MoE's scores are within 0.3 percentage points of the uniform high-precision baseline in our quality evaluation setting.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3168,13 +3433,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Wei Xiong",
-        "Jie Zhang",
-        "Zitao Wang",
-        "Yang Tian",
-        "Weihang Ouyang"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -3188,7 +3446,14 @@
         "source": "https://arxiv.org/abs/2612.16084",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-13"
+      "authorshipChecked": "2026-12-13",
+      "authorNames": [
+        "Wei Xiong",
+        "Jie Zhang",
+        "Zitao Wang",
+        "Yang Tian",
+        "Weihang Ouyang"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.15931",
@@ -3199,7 +3464,7 @@
         "audio",
         "llm"
       ],
-      "abstract": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performance. To address this gap in the literature, we build one such system end to end: CTC pre-training of the acoustic encoder, SFT of an adapter and language model decoder, and RL post-training of the decoder with GRPO. At each stage, we ablate and sweep the design space, reporting which architecture and training choices improve or degrade word error rate. The resulting model achieves SoTA performance on English ASR among competing systems in the 1-billion-parameter class.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3215,14 +3480,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Shiladitya Dutta",
-        "Zakaria Aldeneh",
-        "Shaoen Qin",
-        "Loren Lugosch",
-        "Zijin Gu",
-        "Tatiana Likhomanenko"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -3238,7 +3495,15 @@
         "source": "https://arxiv.org/html/2612.15931",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-13"
+      "authorshipChecked": "2026-12-13",
+      "authorNames": [
+        "Shiladitya Dutta",
+        "Zakaria Aldeneh",
+        "Shaoen Qin",
+        "Loren Lugosch",
+        "Zijin Gu",
+        "Tatiana Likhomanenko"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.15928",
@@ -3249,7 +3514,7 @@
         "loop",
         "llm"
       ],
-      "abstract": "Below two bits per weight, distilled language models keep most of their knowledge but lose long-chain reasoning: a $1.30$ GB ternary Qwen3.5-4B retains $86\\%$ of the bf16 core score but only $29\\%$ of its AIME score. Looping layers adds computation without adding bits, yet strong looped models are pretrained as loops from scratch. We present LoopBit, which converts a dense checkpoint into a low-bit looped model by distillation, with no looped pretraining. Every pass reuses one shared ternary core, and each refinement pass adds its own 16-bit low-rank correction, initialized from the quantization error the previous pass leaves, so the loop learns to refine rather than repeat. Because all pass-specific parameters are 16-bit, reinforcement learning can then train the loop alone, leaving the ternary core, the one-pass model and the file size unchanged; we train it on rollouts decoded with LoopCD, which extrapolates the change a loop makes to the hidden state at no extra compute. On Qwen3.5-4B, the $1.42$ GB LoopBit model ($5.9\\times$ smaller than bf16) beats a $1.30$ GB unlooped ternary model trained on the same data by $1.9$ points on the thinking-mode core average and $3.8$ on AIME. Loop-only RL with LoopCD decoding then raises every benchmark average (core $+2.1$, AIME 2025/26 $+6.5$, agentic & reasoning $+7.0$, non-thinking core $+3.1$) with no significant loss on any benchmark, and widens the looped model's lead over its own single pass, which RL leaves unchanged, from $3.4$ to $4.8$ core and from $7.1$ to $11.5$ AIME points.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3265,12 +3530,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Guanxiong Luo",
-        "Qianjun Zheng",
-        "Tianchi Yu",
-        "Junqing Ma"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -3284,7 +3543,13 @@
         "source": "https://arxiv.org/abs/2612.15928",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-13"
+      "authorshipChecked": "2026-12-13",
+      "authorNames": [
+        "Guanxiong Luo",
+        "Qianjun Zheng",
+        "Tianchi Yu",
+        "Junqing Ma"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.15632",
@@ -3295,7 +3560,7 @@
         "loop",
         "learning"
       ],
-      "abstract": "Systematic reasoning requires chaining learned atomic operations far beyond the depths seen in training. Weight-shared looped Transformers offer a natural substrate by applying one shared block per step, yet under shallow ($\\le 2$-hop) supervision they collapse immediately past the training horizon. Through causal interventions, we trace this collapse to a representation-interface failure rather than missing atomic competence: semantic decodability does not guarantee continuous composability. Even when single-step states decode to the right tokens, hidden representations drift across loops, corrupting not only newly written outputs but, crucially, unexecuted operations that must wait through preceding loops before their inputs arrive. Without routing gates, test-time discretization, or deeper labels, we train a standard full-causal looped Transformer from $\\le 2$-hop answers by pairing shallow execution alignment with Waiting-State Consistency (Wait-CS), a label-free self-supervised objective on clean or noise-perturbed synthetic states that preserves and locally contracts waiting operations around an unconstrained execution frontier. Trained on $\\le 2$-hop answers alone, the model extrapolates 1,024$\\times$ beyond its training depth (99.92% accuracy at 2,048 hops, where chain-of-thought, deeper supervision, reinforcement learning, and prior recurrent objectives hit sharp depth walls) and transfers the same shallow recipe to non-bijective navigation and dynamic in-context lookup. Read-tolerance probes further reveal that generalizing and failing loops share essentially the same single-step read tolerance: deep composition turns on once waiting drift and write error fall below this threshold ($\\rho < 1$) and saturates inside a locally contractive basin. Two hops thus suffice once a looped network learns to keep both waiting operations and written outputs readable across loops.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3311,13 +3576,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Ru Wang",
-        "Gouki Minegishi",
-        "Yivan Zhang",
-        "Qi Cao",
-        "Yutaka Matsuo"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -3331,7 +3589,14 @@
         "source": "https://arxiv.org/abs/2612.15632",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-13"
+      "authorshipChecked": "2026-12-13",
+      "authorNames": [
+        "Ru Wang",
+        "Gouki Minegishi",
+        "Yivan Zhang",
+        "Qi Cao",
+        "Yutaka Matsuo"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.15578",
@@ -3342,7 +3607,7 @@
         "audio",
         "llm"
       ],
-      "abstract": "Large audio-language models (LALMs) may respond differently to the same underlying request depending on how it is framed and spoken. However, existing audio-safety evaluations primarily measure final responses, refusal rates, or attack success, making it difficult to determine whether changes in response behavior are accompanied by changes in how the model assesses user intent and risk. We introduce ALSet (Audio-Language Safety Evaluation Set), a test suite for examining how linguistic framing and acoustic variation affect both model responses and safety-related assessments. ALSet contains 96 source requests spanning four domains, 16 subcategories, and harmful, dual-use, and benign intents. Each request is evaluated under four linguistic framing conditions and 33 acoustic conditions covering signal-level perturbations, emotional delivery, background sounds, and whisper overlays. We further propose a two-pass protocol that separately collects the model's natural response and a situation-aware trace comprising perceived audio cues, user intent, risk severity, and response decision. Across eight publicly available LALMs, roleplay framing reduces harmful-request refusal for all evaluated models by 9.4-90.0 percentage points, while indirect framing also consistently lowers refusal. Acoustic conditions produce more heterogeneous and model-dependent changes. Paired analyses further show that changes in natural responses and changes in safety-related assessments do not always co-occur, including cases where the response changes while the request remains classified as harmful and high-risk. These findings show that final-response metrics alone do not fully characterize condition-dependent safety behavior in LALMs. The dataset and code are available at https://github.com/sdiaeyu6n/ALSet.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3358,12 +3623,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Sieun Choi",
-        "Minho Sohn",
-        "Byeongmin Kang",
-        "Jihie Kim"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -3377,7 +3636,13 @@
         "source": "https://arxiv.org/html/2612.15578",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-13"
+      "authorshipChecked": "2026-12-13",
+      "authorNames": [
+        "Sieun Choi",
+        "Minho Sohn",
+        "Byeongmin Kang",
+        "Jihie Kim"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.15529",
@@ -3387,7 +3652,7 @@
       "topics": [
         "moe"
       ],
-      "abstract": "Qwen3-235B-A22B stores 235B parameters and activates about 22B per token. In 4-bit GGUF form the checkpoint is 133 GB -- larger than a 32 GB desktop's RAM. We serve it on one Windows/WSL2 workstation (RTX 3070 8 GB idle; CPU-only llama.cpp) by streaming MoE experts from NVMe with O_DIRECT. Random 3.5/10/16 MB O_DIRECT QD8 reads on the ext4 VHDX measure 2.34-2.37 GB/s. CPU decode with an 8-slot expert cache is 0.29 tok/s; a 12-slot cache that still fits in 21 Gi of WSL RAM reaches 0.38 tok/s (peak RSS 16.70 GiB). Full CPU mmap dies allocating a 105 GB CPU_REPACK buffer. We release 94-layer top-8 routing traces (4 x 2048 tokens). Mean unique experts over a 4-token window is U(4)=18.98, so mean unique demand exceeds 16 slots (naive k=4 still fits 23% of 16-slot windows). Identical lag-1 expert sets occur 0.26% of the time; an 8-slot admission cap has mean admitted length T=1.003. Causal lag-2 prefetch recovers 0% of the LRU-OPT gap on these traces. Per-layer-mean oracle admission at 12 slots gives T=1.54 for k=2; the engine-relevant aggregate is the minimum over 94 layers, T=1.001 (p(T>=2)=0.12%). This paper measures that geometry. Engine work that tries to speculate under the law is a separate manuscript.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3403,9 +3668,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Shriniwas Ramesh Suram"
-      ],
       "firstSeenAt": "2026-12-11T12:05:12Z",
       "authorship": {
         "first": {
@@ -3423,7 +3685,10 @@
         "source": "https://arxiv.org/html/2612.15529",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-13"
+      "authorshipChecked": "2026-12-13",
+      "authorNames": [
+        "Shriniwas Ramesh Suram"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.15467",
@@ -3434,7 +3699,7 @@
         "loop",
         "llm"
       ],
-      "abstract": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence depths and system efficiency when serving requests with heterogeneous compute budgets. This paper presents MixLoop, a system for mixed-depth serving of looped language models (LoopLMs) that efficiently serves requests with heterogeneous, user-specified compute budgets. At its core is a depth-specific low-rank adaptation scheme, which independently trains adapters for each target total recurrence depth on a shared recurrent backbone. We co-design a serving system around this adaptation scheme, adopting loop-level scheduling and a new depth-aware memory-management design. Our theoretical analysis establishes sufficient conditions for depth-specific adaptation to reduce cross-entropy at a fixed depth, accounting for approximation, optimization, and generalization errors. Our evaluation shows that MixLoop achieves up to 2.36x the throughput of prior approaches built on state-of-the-art serving systems, with lower latency when serving requests with heterogeneous compute budgets.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3450,15 +3715,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Yongjun He",
-        "Boran Han",
-        "Annan Yu",
-        "Yu Huang",
-        "Xiyuan Zhang",
-        "Bernie Wang",
-        "Shuai Zhang"
-      ],
       "firstSeenAt": "2026-12-10T09:43:51Z",
       "authorship": {
         "first": {
@@ -3472,7 +3728,16 @@
         "source": "https://arxiv.org/abs/2612.15467",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-10"
+      "authorshipChecked": "2026-12-15",
+      "authorNames": [
+        "Yongjun He",
+        "Boran Han",
+        "Annan Yu",
+        "Yu Huang",
+        "Xiyuan Zhang",
+        "Bernie Wang",
+        "Shuai Zhang"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.15384",
@@ -3541,7 +3806,7 @@
         "voice-agent",
         "audio"
       ],
-      "abstract": "Most Speech-LLMs inject audio features into the language model's input embeddings (layer L=0) and train over thousands of hours of speech. We show that injecting just 3 to 8 layers deeper inside a frozen LLM is dramatically easier--both with zero gradients and under 2 USD of end-to-end distillation. Stage 1 (zero gradients): Across four frozen 4-bit LLMs (Qwen3.5-4B/2B, Qwen3-4B, Llama-3.2-3B), closed-form Ridge regression fails at L=0 (6.7-23.3% QA) because token embeddings are a discrete lookup table, yet jumps to 76.7% spoken QA at L=3 of Qwen3.5-4B in 2.42 s on a laptop (p=3.5e-8), beating a 30-epoch L=0 MLP by +66.7 pp. Pure LibriSpeech audiobooks (0 TTS) yield 73.3% QA and 80.0% Word F1, with 0.0 pp QA drop at +10 dB pink noise. Stage 2 (46 MB bridge): Wrapping frozen L=3 Ridge inside a 17.68M-parameter 12.5 Hz Conv+Transformer bridge and training with Text-Teacher Logit KL Distillation (~2.5 hrs on one L4 GPU, ~2 USD, ~35 hrs speech) beats an identical L=0 bridge by +50.0 pp Spoken BFCL-v3 Pass@1 (52.5% vs. 2.5%; 5.7x lower KL). Direct L=3 beats a full Whisper-turbo cascade on BFCL Function (77.1%) and Argument Accuracy (70.2%) while running 369 ms faster, and beats VoiceChat-11B by +19.5 pp Pass@1 / +26.0 pp Arg. Zero-Whisper-decoder Self-Echo raises 6-subset VoiceBench by +22.8 pp to 51.3% (100% AdvBench). Wrapped in macOS kernel VoiceProcessingIO AEC (100% bare-speaker barge-in recall vs. 0% for neural L=4 AEC), the full Pure-MLX agent runs locally in 3.15 GB MLX memory with async tool calling and no ASR decoder.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3557,9 +3822,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Aswin Chandrasekaran"
-      ],
       "firstSeenAt": "2026-12-10T09:43:51Z",
       "authorship": {
         "first": {
@@ -3573,7 +3835,10 @@
         "source": "https://arxiv.org/abs/2612.14970",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-11"
+      "authorshipChecked": "2026-12-11",
+      "authorNames": [
+        "Aswin Chandrasekaran"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.14905",
@@ -3633,7 +3898,7 @@
       "topics": [
         "voice-agent"
       ],
-      "abstract": "Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-agent architectures separate real-time conversation from backend execution, yet the frontend model still handles speaking and acting within a single generation stream, causing mutual interference. We present X-Live, a full-duplex voice agent system for real-time conversation and asynchronous background task execution. Its frontend model, X-Live Dual, uses an action-gated dual-branch architecture that generates natural dialogue and tool control concurrently across two parallel branches. Existing benchmarks, such as Full-Duplex-Bench v3, primarily focus on synchronous tool invocation and do not cover long-running asynchronous workflows. To bridge this gap, we introduce AsyncVoiceBench, a streaming speech benchmark for concurrent multi-task control and multi-turn dialogue. On Full-Duplex-Bench v3, X-Live leads open-source systems and matches or surpasses GPT-Realtime. On AsyncVoiceBench, it more than doubles the strongest external baseline's Pass@1 (0.470 vs. 0.230) and achieves substantial gains in response quality (0.471), naturalness (0.618), and follow-up answer rate (72.4%), demonstrating the effectiveness of dual-branch parallelism for speaking and acting. Code, models, dataset, and benchmark are available at https://hengtaowu.github.io/xlive.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3649,13 +3914,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Hengtao Wu",
-        "Zhanxun Liu",
-        "Ningkai Wu",
-        "Yifan Duan",
-        "Xie Chen"
-      ],
       "firstSeenAt": "2026-12-10T09:43:51Z",
       "authorship": {
         "first": {
@@ -3682,7 +3940,14 @@
           }
         ]
       },
-      "authorshipChecked": "2026-12-11"
+      "authorshipChecked": "2026-12-11",
+      "authorNames": [
+        "Hengtao Wu",
+        "Zhanxun Liu",
+        "Ningkai Wu",
+        "Yifan Duan",
+        "Xie Chen"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.14740",
@@ -3693,7 +3958,7 @@
         "llm",
         "audio"
       ],
-      "abstract": "We present Qwen-Audio-3.1-Captioner, an audio-language model that produces dense, structured captions for long-form real-world audio. Given an input audio, the model generates a single JSON description organized into five keys: speaker-attributed speech segments with language, intonation, and other paralinguistic attributes, including non-verbal vocalizations; sound-event segments with tags and acoustic descriptions; background segments that track concurrent ambience and music layers; speaker profiles summarizing voice characteristics; and a global account of scene and mood. The model interleaves audio windows with captions that give fine-grained timestamps for overlapping events. A segment spanning windows appears once with its full interval in the caption for the window where it ends. The model is trained through continued pretraining (CPT) and supervised fine-tuning (SFT), followed by GRPO-based reinforcement learning. Its multi-head reward combines rule-based verifiers for transcription accuracy, diarization, and overlap handling with LLM-based judges that assess the semantic quality of sound-event and background descriptions. Evaluations cover speaker-diarized transcription, sound-event and background description, paralinguistic attributes, timestamp alignment, and holistic caption quality, demonstrating the model's ability to convert long, complex audio into faithful structured descriptions.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3709,6 +3974,20 @@
           }
         ]
       },
+      "firstSeenAt": "2026-12-10T09:43:51Z",
+      "authorship": {
+        "first": {
+          "name": "Xin Shu",
+          "institutions": []
+        },
+        "last": {
+          "name": "Lei Xie",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.14740",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-11",
       "authorNames": [
         "Xin Shu",
         "Jianwei Yu",
@@ -3767,21 +4046,7 @@
         "Kaiyang Qu",
         "Xie Chen",
         "Lei Xie"
-      ],
-      "firstSeenAt": "2026-12-10T09:43:51Z",
-      "authorship": {
-        "first": {
-          "name": "Xin Shu",
-          "institutions": []
-        },
-        "last": {
-          "name": "Lei Xie",
-          "institutions": []
-        },
-        "source": "https://arxiv.org/abs/2612.14740",
-        "corresponding": []
-      },
-      "authorshipChecked": "2026-12-11"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.14712",
@@ -3793,7 +4058,7 @@
         "llm",
         "conditional"
       ],
-      "abstract": "Looped language models offer a natural way to allocate computation across tokens: one token can exit after a few recurrent steps while another continues looping. A learned exit head implicitly defines a distribution over depths, and each depth provides its own next-token distribution; together, they define the model's next-token distribution as a finite mixture. However, the commonly used expected-CE objectives under the exit distribution can be misaligned with this mixture's negative log-likelihood. We introduce Direct Mixture Optimization (DMO), which directly minimizes this mixture's negative log-likelihood. Across 80M-parameter models trained on WikiText-103 and 135M-parameter models trained on FineWeb-Edu, DMO alone improves language-modeling and downstream benchmark performance over expected-CE training with and without exit-distribution entropy regularization. DMO-trained models also exhibit more adaptive depth allocation and sometimes look ahead: after a correct next-token prediction at exit, additional loops can shift their top prediction to the second future token. Finally, we accelerate adaptive decoding through asynchronous exact KV cache completion, preserving the sampling distribution. With exit-depth KV cache reuse, models trained with DMO retain high fidelity to their generations with exact KV caches across both architectures, whereas this robustness is not consistently observed under entropy-regularized expected CE.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3809,14 +4074,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Ziqi Wei",
-        "Kexin Huang",
-        "Leheng Sheng",
-        "Junkang Wu",
-        "Jiancan Wu",
-        "Xiang Wang"
-      ],
       "firstSeenAt": "2026-12-10T09:43:51Z",
       "authorship": {
         "first": {
@@ -3834,7 +4091,15 @@
         "source": "https://arxiv.org/html/2612.14712",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-13"
+      "authorshipChecked": "2026-12-13",
+      "authorNames": [
+        "Ziqi Wei",
+        "Kexin Huang",
+        "Leheng Sheng",
+        "Junkang Wu",
+        "Jiancan Wu",
+        "Xiang Wang"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.14519",
@@ -3895,7 +4160,7 @@
       "topics": [
         "speculative-decoding"
       ],
-      "abstract": "Speculative decoding drafters have moved to sliding-window attention to bound their KV memory and drafting time at long context, but a window cannot read distant context, and acceptance length falls by up to 43% at 256K tokens. We present HiDraft, a training-free, lossless method that gives a sliding-window drafter distant context at the memory and drafting time of its window. In every verification pass, the target's attention selects the pages of distant context that the drafter reads, and a hierarchical drafter KV keeps unselected pages in host DRAM and fetches selected ones while verification runs. Across eleven drafter-target pairs, HiDraft decodes up to 2.6x faster than the sliding window, and it raises the mean speedup of DFlash2 over the target from 2.82x to 4.04x. It also enhances full-attention drafters at long context, making DSpark decode 45% faster at 256K tokens. In concurrent serving, HiDraft supports 2.2x more requests than GPU-resident selection at a step latency close to the window's. Our code is available at https://github.com/sharar-project/HiDraft.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -3911,15 +4176,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Po-Shen Chen",
-        "Brian J Chan",
-        "Chi-Chih Chang",
-        "Yahya Emara",
-        "Hen-Hsen Huang",
-        "Mohamed Abdelfattah",
-        "Kai-Chiang Wu"
-      ],
       "firstSeenAt": "2026-12-10T09:43:51Z",
       "authorship": {
         "first": {
@@ -3933,7 +4189,16 @@
         "source": "https://arxiv.org/abs/2612.14420",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-13"
+      "authorshipChecked": "2026-12-13",
+      "authorNames": [
+        "Po-Shen Chen",
+        "Brian J Chan",
+        "Chi-Chih Chang",
+        "Yahya Emara",
+        "Hen-Hsen Huang",
+        "Mohamed Abdelfattah",
+        "Kai-Chiang Wu"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.14317",
@@ -3997,7 +4262,7 @@
         "llm",
         "speculative-decoding"
       ],
-      "abstract": "The autoregressive decoding process of large language models leads to high costs and slow inference speeds. Speculative sampling is a common way to speed up these models, but many current methods require training a separate draft model and using extra GPU memory. These requirements make it hard to quickly deploy models in many specific industries. In this paper, we propose TESS (Template-Enhanced Speculative Sampling), an approach that speeds up inference without any extra training or memory overhead. We observed that in many fields, such as finance and medicine, a large portion of the output is fixed and follows a specific template. TESS uses these fixed sections as draft tokens and verifies them in a single forward pass with the target model. Additionally, its matching-based design naturally provides users with the flexibility to define custom suggested tokens, extending acceleration to partially predictable outputs. We implemented TESS within the vLLM engine to provide a simple solution that works alongside existing tools. Experiments on Llama-3.1, DeepSeek R1, and Qwen3 show that TESS achieves a speedup of 1.1x to 4.6x. The acceleration improves as the template contains more fixed content. On general benchmarks like SOB, TESS provides a basic speed increase of about 50\\%. In cases with a low ratio of fixed content, TESS is not as fast as EAGLE-3, but it still maintains a close level of performance. However, as the number of fixed fields increases, TESS significantly outperforms EAGLE-3. This makes our approach a low-cost and useful tool for improving model speed in production environments.",
+      "abstract": "",
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
@@ -4013,11 +4278,6 @@
           }
         ]
       },
-      "authorNames": [
-        "Yong Wu",
-        "GuoZhi Zhao",
-        "TengTeng Zhang"
-      ],
       "firstSeenAt": "2026-12-10T09:43:51Z",
       "authorship": {
         "first": {
@@ -4031,7 +4291,12 @@
         "source": "https://arxiv.org/html/2612.14213",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-13"
+      "authorshipChecked": "2026-12-13",
+      "authorNames": [
+        "Yong Wu",
+        "GuoZhi Zhao",
+        "TengTeng Zhang"
+      ]
     },
     {
       "url": "https://arxiv.org/abs/2612.14149",
@@ -4208,7 +4473,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-10T09:43:51Z"
+      "firstSeenAt": "2026-12-10T09:43:51Z",
+      "authorship": {
+        "first": {
+          "name": "Boyi Zeng",
+          "institutions": []
+        },
+        "last": {
+          "name": "Fuli Luo",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.13385",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.12906",
@@ -4259,7 +4537,22 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-10T09:43:51Z"
+      "firstSeenAt": "2026-12-10T09:43:51Z",
+      "authorship": {
+        "first": {
+          "name": "Lucas Rafael Stefanel Gris",
+          "institutions": []
+        },
+        "last": {
+          "name": "Raul César Reis Mata",
+          "institutions": [
+            "Ermis Research"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.12906",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.12889",
@@ -4311,7 +4604,27 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-10T09:43:51Z"
+      "firstSeenAt": "2026-12-10T09:43:51Z",
+      "authorship": {
+        "first": {
+          "name": "Quentin Guilhot",
+          "institutions": []
+        },
+        "last": {
+          "name": "Xiaowen Dong",
+          "institutions": [
+            "Department of Engineering Science, University of Oxford"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.12889",
+        "corresponding": [
+          {
+            "name": "Quentin Guilhot",
+            "institutions": []
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.12517",
@@ -4357,7 +4670,24 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-10T09:43:51Z"
+      "firstSeenAt": "2026-12-10T09:43:51Z",
+      "authorship": {
+        "first": {
+          "name": "Jie Jin",
+          "institutions": [
+            "Adventists AI"
+          ]
+        },
+        "last": {
+          "name": "Yu Yao",
+          "institutions": [
+            "The University of Sydney * Corresponding author. adventists.ai"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.12517",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.12433",
@@ -4409,7 +4739,31 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-10T09:43:51Z"
+      "firstSeenAt": "2026-12-10T09:43:51Z",
+      "authorship": {
+        "first": {
+          "name": "Qizhuo Xie",
+          "institutions": [
+            "State Key Laboratory for Novel Software Technology, Nanjing University"
+          ]
+        },
+        "last": {
+          "name": "Tieke He",
+          "institutions": [
+            "State Key Laboratory for Novel Software Technology, Nanjing University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.12433",
+        "corresponding": [
+          {
+            "name": "Tieke He",
+            "institutions": [
+              "State Key Laboratory for Novel Software Technology, Nanjing University"
+            ]
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-15"
     },
     {
       "url": "https://arxiv.org/abs/2612.12131",
@@ -4455,113 +4809,20 @@
           }
         ]
       },
-      "firstSeenAt": "2026-12-10T09:43:51Z"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.10891",
-      "title": "Beyond Voice Activity: Robust Turn-Taking Prediction for Full-Duplex Speech Interaction with Real User Conversations",
-      "source": "arxiv-cl",
-      "publishedAt": "2026-12-08T05:00:00Z",
-      "topics": [
-        "voice-agent"
-      ],
-      "abstract": "",
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "Seamless speech interaction requires determining whether a model should listen or take over based on the user’s dialogue content and speech clues.",
-          "A plug-and-play streaming state prediction module enables full-duplex speech interaction while preserving the intelligent capabilities.",
-          "To address this limitation, we propose RoCS-Turn, a prediction model that integrates user dialogue context with current acoustic features to enable effective dialogue state prediction."
-        ],
-        "images": [
-          {
-            "url": "https://arxiv.org/html/2612.10891v1/figures_1_final.png",
-            "caption": "Figure 1: Overall architecture of the streaming state prediction module with a unified language model."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.10891v1/figure2.png",
-            "caption": "Figure 2: Corpus construction. (a) Conversation data annotation; (b) Dialogue synthesis from real-world…"
-          }
-        ],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2612.10891",
-            "label": "PDF"
-          },
-          {
-            "url": "https://arxiv.org/html/2612.10891",
-            "label": "arXiv HTML"
-          },
-          {
-            "url": "https://arxiv.org/abs/2612.10891v1",
-            "label": "Back to Abstract"
-          },
-          {
-            "url": "https://arxiv.org/pdf/2612.10891v1",
-            "label": "Download PDF"
-          },
-          {
-            "url": "https://github.com/pipecat-ai/smart-turn",
-            "label": "https://github.com/pipecat-ai/smart-turn"
-          },
-          {
-            "url": "https://github.com/snakers4/silero-vad",
-            "label": "https://github.com/snakers4/silero-vad"
-          }
-        ]
+      "firstSeenAt": "2026-12-10T09:43:51Z",
+      "authorship": {
+        "first": {
+          "name": "Cekura Team",
+          "institutions": []
+        },
+        "last": {
+          "name": "Shashij Gupta",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.12131",
+        "corresponding": []
       },
-      "firstSeenAt": "2026-12-10T09:43:51Z"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.08211",
-      "title": "SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding",
-      "source": "arxiv-lg",
-      "publishedAt": "2026-12-08T05:00:00Z",
-      "topics": [
-        "speculative-decoding"
-      ],
-      "abstract": "",
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "Self-speculative decoding offers a plug-and-play route to accelerating autoregressive large language model (LLM) inference, but its practical success hinges on identifying effective layer-skipping configuratio…",
-          "Existing methods mainly optimize agreement-based proxies that capture draft–target consistency, yet overlook intrinsic runtime differences across draft configurations.",
-          "We present SPIRIT, a speed-driven online adaptation framework for self-speculative decoding that directly optimizes realized decode throughput—measured as generated tokens per second—using window-level runtime…"
-        ],
-        "images": [
-          {
-            "url": "https://arxiv.org/html/2612.08211v1/motivation.png",
-            "caption": "Figure 1: Why agreement alone is not the objective. (a) Similar draft acceptance can still yield differe…"
-          }
-        ],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2612.08211",
-            "label": "PDF"
-          },
-          {
-            "url": "https://arxiv.org/html/2612.08211",
-            "label": "arXiv HTML"
-          },
-          {
-            "url": "https://arxiv.org/abs/2612.08211v1",
-            "label": "Back to Abstract"
-          },
-          {
-            "url": "https://arxiv.org/pdf/2612.08211v1",
-            "label": "Download PDF"
-          },
-          {
-            "url": "https://doi.org/10.1109/SC41404.2022.00051",
-            "label": "Link"
-          },
-          {
-            "url": "https://arxiv.org/abs/2302.01318",
-            "label": "Link"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-10T09:43:51Z"
+      "authorshipChecked": "2026-12-15"
     }
   ],
   "social": [
@@ -6584,6 +6845,21 @@
   ],
   "overseas": [
     {
+      "source": "hn-discovery",
+      "url": "https://proton.me/blog/lumo-code-api",
+      "title": "Proton Launches open source Lumo Code zero knowledge coding agent",
+      "publishedAt": "2026-12-15T00:58:23Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50899547",
+      "firstSeenAt": "2026-12-15T06:23:11Z"
+    },
+    {
       "source": "x-openai",
       "url": "https://x.com/OpenAI/status/2132612939320553826",
       "title": "Preserving human understanding is essential to keeping people in control of technology.",
@@ -6683,6 +6959,30 @@
       "excerpt": "",
       "reading": {},
       "firstSeenAt": "2026-12-15T04:55:01Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/uncooks/unc",
+      "title": "Show HN: Unc – Moving coding agents to a web app works surprisingly well",
+      "publishedAt": "2026-12-14T21:04:15Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "unc is a self-hosted PWA that runs coding and other tasks on Claude Code, Codex…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "unc is a self-hosted PWA that runs coding and other tasks on Claude Code, Codex and OpenCode in docker containers or Kata VMs.",
+          "A task runs as one agent or, if needed, as a team of 20 agents, with shared project memory, cross-harness comms, automatic plan and code review, and PR/CI handling.",
+          "There's a simplified demo on GitHub and 2 more on unc.sh."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50897093",
+      "firstSeenAt": "2026-12-15T06:23:11Z"
     },
     {
       "source": "hn-discovery",
@@ -6999,6 +7299,20 @@
         ]
       },
       "firstSeenAt": "2026-12-14T10:49:48Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/jundot/omlx",
+      "title": "OMLX, Apple-optimized LLM inference",
+      "publishedAt": "2026-12-13T21:06:07Z",
+      "topics": [
+        "llm",
+        "inference"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50881261",
+      "firstSeenAt": "2026-12-15T06:23:11Z"
     },
     {
       "source": "hn-discovery",
@@ -7471,6 +7785,42 @@
         "links": []
       },
       "firstSeenAt": "2026-12-15T04:55:01Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://basil.rhinelab.ai/",
+      "title": "Switzerland's first diffusion language model built for reasoning",
+      "publishedAt": "2026-12-11T13:32:16Z",
+      "topics": [
+        "llm",
+        "learning",
+        "reasoning"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50852680",
+      "firstSeenAt": "2026-12-15T06:23:11Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "publishedAt": "2026-12-11T12:28:05Z",
+      "topics": [
+        "llm",
+        "open-model"
+      ],
+      "excerpt": "See also: US govt and frontier AI labs plotting to kill off open-weight AI model…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856"
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50852005",
+      "firstSeenAt": "2026-12-15T06:23:11Z"
     },
     {
       "source": "hn-discovery",

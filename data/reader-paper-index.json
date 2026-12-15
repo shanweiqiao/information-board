@@ -1,7 +1,7 @@
 {
   "topics": {
     "learning": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "papers": [
         {
           "id": "W2970971581",
@@ -22,7 +22,7 @@
               ]
             }
           ],
-          "recentCitations": 1023
+          "recentCitations": 1007
         },
         {
           "id": "W2899283552",
@@ -43,7 +43,7 @@
               ]
             }
           ],
-          "recentCitations": 1161
+          "recentCitations": 1132
         },
         {
           "id": "W2531409750",
@@ -64,7 +64,7 @@
               ]
             }
           ],
-          "recentCitations": 162
+          "recentCitations": 161
         },
         {
           "id": "W2257979135",
@@ -85,7 +85,7 @@
               ]
             }
           ],
-          "recentCitations": 110
+          "recentCitations": 109
         },
         {
           "id": "W2581082771",
@@ -106,7 +106,7 @@
               ]
             }
           ],
-          "recentCitations": 199
+          "recentCitations": 194
         },
         {
           "id": "W4407684077",
@@ -216,12 +216,12 @@
               ]
             }
           ],
-          "recentCitations": 2
+          "recentCitations": 1
         }
       ]
     },
     "llm": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "papers": [
         {
           "id": "W3168867926",
@@ -247,7 +247,7 @@
               ]
             }
           ],
-          "recentCitations": 2057
+          "recentCitations": 2030
         },
         {
           "id": "W7133224126",
@@ -262,7 +262,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 825
+          "recentCitations": 811
         },
         {
           "id": "W4323655724",
@@ -283,7 +283,7 @@
               ]
             }
           ],
-          "recentCitations": 1040
+          "recentCitations": 1023
         },
         {
           "id": "W7133239970",
@@ -298,7 +298,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 773
+          "recentCitations": 750
         },
         {
           "id": "W3177813494",
@@ -319,7 +319,7 @@
               ]
             }
           ],
-          "recentCitations": 427
+          "recentCitations": 420
         },
         {
           "id": "W7125861034",
@@ -334,7 +334,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 86
+          "recentCitations": 84
         },
         {
           "id": "W4364320763",
@@ -355,7 +355,7 @@
               ]
             }
           ],
-          "recentCitations": 37
+          "recentCitations": 36
         },
         {
           "id": "W4407570917",
@@ -428,7 +428,7 @@
       ]
     },
     "conditional": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "papers": [
         {
           "id": "W2242818861",
@@ -449,7 +449,7 @@
               ]
             }
           ],
-          "recentCitations": 148
+          "recentCitations": 144
         },
         {
           "id": "W3040573126",
@@ -479,7 +479,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 61
+          "recentCitations": 59
         },
         {
           "id": "W3122317902",
@@ -571,6 +571,25 @@
           "recentCitations": 0
         },
         {
+          "id": "W7167842311",
+          "title": "What the Lens Deletes: Mapping, Pricing, and Partially Reading the Context-Conditional Computation of Language Models",
+          "url": "https://doi.org/10.5281/zenodo.21274591",
+          "date": "2026-07-09",
+          "citations": 3,
+          "authors": [
+            {
+              "name": "Nathan Ryan Young",
+              "id": "A5138543773",
+              "institutions": [
+                {
+                  "name": "Independent Researcher"
+                }
+              ]
+            }
+          ],
+          "recentCitations": 0
+        },
+        {
           "id": "W7134065943",
           "title": "Reasoning Theater: Disentangling Model Beliefs from Chain-of-Thought",
           "url": "https://arxiv.org/abs/2603.05488",
@@ -609,32 +628,11 @@
             }
           ],
           "recentCitations": 6
-        },
-        {
-          "id": "W4391417956",
-          "title": "A Comprehensive Survey of Compression Algorithms for Language Models",
-          "url": "https://arxiv.org/abs/2401.15347",
-          "date": "2026-07-27",
-          "citations": 36,
-          "authors": [
-            {
-              "name": "Seungcheol Park",
-              "id": "A5068062886",
-              "institutions": [
-                {
-                  "name": "Seoul National University",
-                  "url": "https://openalex.org/I139264467",
-                  "country": "KR"
-                }
-              ]
-            }
-          ],
-          "recentCitations": 1
         }
       ]
     },
     "moe": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "papers": [
         {
           "id": "W2581624817",
@@ -655,7 +653,7 @@
               ]
             }
           ],
-          "recentCitations": 291
+          "recentCitations": 282
         },
         {
           "id": "W3119866685",
@@ -676,7 +674,7 @@
               ]
             }
           ],
-          "recentCitations": 213
+          "recentCitations": 205
         },
         {
           "id": "W4390723197",
@@ -691,7 +689,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 84
+          "recentCitations": 82
         },
         {
           "id": "W4396815229",
@@ -706,7 +704,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 93
+          "recentCitations": 92
         },
         {
           "id": "W2809290718",
@@ -763,7 +761,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 13
+          "recentCitations": 12
         },
         {
           "id": "W7224751515",
@@ -793,7 +791,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 8
+          "recentCitations": 7
         },
         {
           "id": "W7118409140",
@@ -819,7 +817,7 @@
       ]
     },
     "early-exit": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "papers": [
         {
           "id": "W2962677625",
@@ -861,7 +859,7 @@
               ]
             }
           ],
-          "recentCitations": 29
+          "recentCitations": 28
         },
         {
           "id": "W4402671987",
@@ -876,7 +874,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 45
+          "recentCitations": 44
         },
         {
           "id": "W3033737024",
@@ -1029,7 +1027,7 @@
       ]
     },
     "audio": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "papers": [
         {
           "id": "W4388718054",
@@ -1237,7 +1235,7 @@
       ]
     },
     "loop": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "papers": [
         {
           "id": "W4407310640",
@@ -1263,7 +1261,7 @@
               ]
             }
           ],
-          "recentCitations": 104
+          "recentCitations": 100
         },
         {
           "id": "W4318719568",
@@ -1449,12 +1447,12 @@
               ]
             }
           ],
-          "recentCitations": 16
+          "recentCitations": 15
         }
       ]
     },
     "voice-agent": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "papers": [
         {
           "id": "W4404390495",
@@ -1605,25 +1603,6 @@
           "recentCitations": 12
         },
         {
-          "id": "W7165373555",
-          "title": "IHBench: Evaluating Post-Interruption Recovery in Voice Agents with Structured Workflows",
-          "url": "https://arxiv.org/abs/2606.19595",
-          "date": "2026-06-17",
-          "citations": 11,
-          "authors": [
-            {
-              "name": "Ahmad Salimi",
-              "id": "A5135925491",
-              "institutions": [
-                {
-                  "name": "Boson AI Toronto , ON , Canada"
-                }
-              ]
-            }
-          ],
-          "recentCitations": 1
-        },
-        {
           "id": "W7161276830",
           "title": "From Text to Voice: A Reproducible and Verifiable Framework for Evaluating Tool Calling LLM Agents",
           "url": "https://arxiv.org/abs/2605.15104",
@@ -1662,11 +1641,32 @@
             }
           ],
           "recentCitations": 2
+        },
+        {
+          "id": "W7164516351",
+          "title": "Adaptive Turn-Taking for Real-time Multi-Party Voice Agents",
+          "url": "https://arxiv.org/abs/2606.13544",
+          "date": "2026-09-27",
+          "citations": 5,
+          "authors": [
+            {
+              "name": "Soumyajit Mitra",
+              "id": "A5078650374",
+              "institutions": [
+                {
+                  "name": "Amazon (United States)",
+                  "url": "https://openalex.org/I1311688040",
+                  "country": "US"
+                }
+              ]
+            }
+          ],
+          "recentCitations": 1
         }
       ]
     },
     "speculative-decoding": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "papers": [
         {
           "id": "W4310561894",
@@ -1687,7 +1687,7 @@
               ]
             }
           ],
-          "recentCitations": 195
+          "recentCitations": 190
         },
         {
           "id": "W4319166707",
@@ -1702,7 +1702,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 102
+          "recentCitations": 100
         },
         {
           "id": "W4391335474",
@@ -1723,7 +1723,7 @@
               ]
             }
           ],
-          "recentCitations": 67
+          "recentCitations": 65
         },
         {
           "id": "W4402671987",
@@ -1738,7 +1738,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 45
+          "recentCitations": 44
         },
         {
           "id": "W4402683901",
@@ -1759,7 +1759,7 @@
               ]
             }
           ],
-          "recentCitations": 25
+          "recentCitations": 24
         },
         {
           "id": "W7128006584",
@@ -3264,29 +3264,6 @@
         }
       ]
     },
-    "A5135925491": {
-      "checkedAt": "2026-12-11",
-      "works": [
-        {
-          "id": "W7165373555",
-          "title": "IHBench: Evaluating Post-Interruption Recovery in Voice Agents with Structured Workflows",
-          "url": "https://arxiv.org/abs/2606.19595",
-          "date": "2026-06-17"
-        },
-        {
-          "id": "W7164884022",
-          "title": "INSTRUCT-FD: Can Your Full-Duplex Speech System Follow Turn-Taking Instructions?",
-          "url": "https://arxiv.org/abs/2607.20460",
-          "date": "2026-05-15"
-        },
-        {
-          "id": "W7160931152",
-          "title": "ProactBench: Beyond What The User Asked For",
-          "url": "https://arxiv.org/abs/2605.09228",
-          "date": "2026-05-09"
-        }
-      ]
-    },
     "A5128913995": {
       "checkedAt": "2026-12-11",
       "works": [
@@ -3497,29 +3474,6 @@
         }
       ]
     },
-    "A5068062886": {
-      "checkedAt": "2026-12-11",
-      "works": [
-        {
-          "id": "W7220459297",
-          "title": "PointWAM: 3D World Action Modeling for Dexterous Robotic Manipulation",
-          "url": "https://arxiv.org/abs/2610.02840",
-          "date": "2026-10-02"
-        },
-        {
-          "id": "W4391417956",
-          "title": "A Comprehensive Survey of Compression Algorithms for Language Models",
-          "url": "https://arxiv.org/abs/2401.15347",
-          "date": "2026-07-27"
-        },
-        {
-          "id": "W7160425969",
-          "title": "RLDX-1 Technical Report",
-          "url": "https://arxiv.org/abs/2605.03269",
-          "date": "2026-05-05"
-        }
-      ]
-    },
     "A5083493614": {
       "checkedAt": "2026-12-11",
       "works": [
@@ -3577,6 +3531,46 @@
           "title": "SpecForge: A Flexible and Efficient Open-Source Training Framework for Speculative Decoding",
           "url": "https://arxiv.org/abs/2603.18567",
           "date": "2026-09-29"
+        }
+      ]
+    },
+    "A5078650374": {
+      "checkedAt": "2026-12-15",
+      "works": [
+        {
+          "id": "W7164516351",
+          "title": "Adaptive Turn-Taking for Real-time Multi-Party Voice Agents",
+          "url": "https://arxiv.org/abs/2606.13544",
+          "date": "2026-09-27"
+        }
+      ]
+    },
+    "A5138543773": {
+      "checkedAt": "2026-12-15",
+      "works": [
+        {
+          "id": "W7203864523",
+          "title": "Casualty-Directed Repair: Closing the Damage Loop on Sequential Weight Edits",
+          "url": "https://doi.org/10.5281/zenodo.22020835",
+          "date": "2026-08-20"
+        },
+        {
+          "id": "W7203907354",
+          "title": "Weight Endpoint Continuity: Lineage-Consistent Correlation and Aligned Update Geometry in Public Tensors",
+          "url": "https://doi.org/10.5281/zenodo.22020967",
+          "date": "2026-08-20"
+        },
+        {
+          "id": "W7203939408",
+          "title": "The Three Levers of QAT: A Mechanism Taxonomy for Quantization-Aware Robustness, and What a Passive Lattice Does Not Buy",
+          "url": "https://doi.org/10.5281/zenodo.22020908",
+          "date": "2026-08-20"
+        },
+        {
+          "id": "W7202160473",
+          "title": "A Causal Map of a Decision: Evidence, Goal, and the Compilation Zone in a Language-Model Agent",
+          "url": "https://doi.org/10.5281/zenodo.21881954",
+          "date": "2026-08-11"
         }
       ]
     }
