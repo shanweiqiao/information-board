@@ -273,7 +273,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
     <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
-      <p>{t('公开资讯计划每三小时检查，实际运行时间取决于 GitHub 调度。X 区收录指定账号的公开原帖，索引中的候选帖会经 X 官方接口核验。每条自首次收录起保留 7 天。', 'Public news checks are scheduled every three hours and may be delayed by GitHub. The X feed follows selected public accounts and verifies posts discovered through an index with X. Items stay for seven days after collection.')}</p>
+      <p>{t('公开资讯计划每小时检查，实际运行时间取决于 GitHub 调度。X 区收录指定账号的公开原帖，索引中的候选帖会经 X 官方接口核验。每条自首次收录起保留 7 天。', 'Public news checks are scheduled hourly and may be delayed by GitHub. The X feed follows selected public accounts and verifies posts discovered through an index with X. Items stay for seven days after collection.')}</p>
       <p>{t('探索从 Hacker News 抽取固定订阅之外的 LLM 文章，展示原文和讨论。', 'Discovery samples LLM stories outside the regular feeds from Hacker News, with links to the original and the discussion.')}</p>
       <p>{t('标题与摘要由模型翻译为简体中文，可展开摘要并对照原文。', 'A local language model summarizes the public source. The Chinese view also shows translated headlines and summaries.')}</p>
       <ul>

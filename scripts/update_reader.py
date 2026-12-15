@@ -23,7 +23,8 @@ from zoneinfo import ZoneInfo
 
 DATA = Path(__file__).resolve().parents[1] / "data"
 WEEK = timedelta(days=7)
-NEWS_MIN_INTERVAL = timedelta(hours=2)
+# Delayed hourly runs can arrive close together.
+NEWS_MIN_INTERVAL = timedelta(minutes=45)
 ATOM = "{http://www.w3.org/2005/Atom}"
 TOPICS = json.loads((DATA / "reader-topics.json").read_text())
 OVERSEAS = json.loads((DATA / "reader-overseas-sources.json").read_text())
