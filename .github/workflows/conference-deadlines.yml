@@ -29,7 +29,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     permissions:
       contents: write
     steps:
@@ -66,15 +66,25 @@ jobs:
         run: |
           python -m unittest discover -s scripts/tests -p 'test_overseas_briefs.py'
           echo "pending=$(python scripts/update_overseas_briefs.py --plan)" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache@v4
+      # Separate archives keep peak disk use down while restoring/saving the 7B model.
+      - name: Cache llama.cpp and Qwen English summarizer
+        uses: actions/cache@v4
         if: steps.briefs.outputs.pending != '0'
         with:
-          path: ${{ runner.temp }}/overseas-model
-          key: overseas-${{ runner.os }}-${{ runner.arch }}-llama-b12774-qwen3-1.7b-q8-v1
-      - name: Translate and summarize new overseas entries
+          path: |
+            ${{ runner.temp }}/overseas-model/llama.tar.gz
+            ${{ runner.temp }}/overseas-model/qwen.gguf
+          key: overseas-${{ runner.os }}-${{ runner.arch }}-llama-b12774-qwen3-1.7b-q8-v2
+      - name: Cache Hy-MT3 Chinese translator
+        uses: actions/cache@v4
+        if: steps.briefs.outputs.pending != '0'
+        with:
+          path: ${{ runner.temp }}/overseas-model/hy-mt3-7b-q4_k_m.gguf
+          key: overseas-hy-mt3-7b-q4-k-m-e08a5098918c
+      - name: Summarize in English with Qwen and translate with Hy-MT3
         run: |
           # Save successful work even when a new item still needs a retry.
-          if ! timeout 420s python scripts/update_overseas_briefs.py --cache "$RUNNER_TEMP/overseas-model"; then
+          if ! timeout 690s python scripts/update_overseas_briefs.py --cache "$RUNNER_TEMP/overseas-model"; then
             echo '::warning::Overseas generation incomplete. Saving progress for the next refresh.'
           fi
       - name: Refresh paper citation index

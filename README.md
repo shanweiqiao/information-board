@@ -34,6 +34,10 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 「海外研究动态」通过公开 RSS 收录独立技术通讯，包括 [Deep (Learning) Focus](https://cameronrwolfe.substack.com/)。如果 GitHub Actions 无法访问某个来源，可在能访问该 RSS 的本机运行 `python scripts/update_reader.py --overseas-feed cameron-wolfe-blog`，只刷新该来源的快照，再提交 `data/reader.json` 发布。
 
+[海外动态处理脚本](scripts/update_overseas_briefs.py) 先用 Qwen3-1.7B 根据公开摘录生成英文摘要，再用 [Hy-MT3-7B](https://huggingface.co/tencent/Hy-MT3-7B-GGUF) 翻译标题和摘要。脚本按原文匹配 AI 术语表。只有标题时会标明“仅据标题”。已核对的译文会保留，翻译失败的条目保留原文链接，下次刷新重试。
+
+两个模型通过 llama.cpp 在 Linux x64 的 CPU 上依次运行。Actions 分开缓存权重并校验 SHA-256，无需翻译 API 密钥。运行 `python scripts/update_overseas_briefs.py --plan` 可查看待处理数量，运行 `python scripts/update_overseas_briefs.py --check` 可检查覆盖情况。这两个命令均不下载模型。
+
 ## 会议投稿
 
 [会议投稿](https://shanweiqiao.github.io/information-board/conference-deadlines/) 收录 CCF Deadlines 的 AI 分类，按会议届次、名称和 CCF 分级筛选。摘要和正文的截止时间按北京时间显示，ARR 阶段保留原始备注。未知时间的记录在上游公布明确时刻后纳入。

@@ -283,7 +283,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
       <p>{t('公开资讯计划每小时检查，实际运行时间取决于 GitHub 调度。X 区收录指定账号的公开原帖，索引中的候选帖会经 X 官方接口核验。每条自首次收录起保留 7 天。', 'Public news checks are scheduled hourly and may be delayed by GitHub. The X feed follows selected public accounts and verifies posts discovered through an index with X. Items stay for seven days after collection.')}</p>
       <p>{t('探索从 Hacker News 抽取固定订阅之外的 LLM 文章，展示原文和讨论。', 'Discovery samples LLM stories outside the regular feeds from Hacker News, with links to the original and the discussion.')}</p>
-      <p>{t('模型根据公开资料生成中文标题和摘要。展开可查看摘要依据和相关资料。无法取得正文或摘录时会标明“仅据标题”。', 'A model summarizes public content and translates headlines into Chinese. Expand for source details. Items without public text are marked “Headline only”.')}</p>
+      <p>{t('新增动态由 Qwen3-1.7B 根据公开资料生成英文摘要，再由 Hy-MT3-7B 将标题和摘要译为中文。无法取得正文或摘录时会标明“仅据标题”。', 'For new items, Qwen3-1.7B summarizes public material in English and Hy-MT3-7B translates headlines and summaries into Chinese. Items without public text are marked “Headline only”.')}</p>
       <ul>
         {overseasConfig.map((source) => <li><a href={source.url}>{'account' in source ? source.name + ' · X' : source.name}</a></li>)}
       </ul>
