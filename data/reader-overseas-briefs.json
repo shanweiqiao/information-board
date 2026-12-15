@@ -1175,6 +1175,38 @@
       "titleZh": "Mistral 发布车辆碰撞模拟模型 Crash Dynamics",
       "summaryEn": "Mistral says Crashtral predicts full-vehicle crash trajectories in seconds with millimeter-scale precision.",
       "summaryZh": "Mistral 称，别名 Crashtral 的模型能在几秒内预测整车碰撞过程中的运动轨迹，精度达到毫米级。"
+    },
+    "https://github.com/gettsw/kv-cartridge": {
+      "sourceTitle": "KV-Cartridge – Plug-and-play KV-cache modules for LLMs (up to 8.85x TTFT)",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "titleZh": "KV-Cartridge – 开放权重的KV缓存模块用于大模型",
+      "summaryZh": "KV-Cartridge 是一种插件式KV缓存模块，可将AGENTS.md和SKILL.md编译为二进制张量文件，实现零提示令牌、15微秒挂载和动态技能热替换。",
+      "summaryEn": "KV-Cartridge is a plug-and-play KV-cache module for LLMs, compiling AGENTS.md and SKILL.md into binary tensor files for zero prompt tokens, 15-microsecond mounting, and dynamic skill hot-swapping."
+    },
+    "https://medium.com/ekino-france/vibe-training-a-small-open-weight-model-to-write-regular-expressions-c7224472d685": {
+      "sourceTitle": "Vibe-training a small open-weight model to write regular expressions",
+      "scope": "headline",
+      "model": "Qwen3-1.7B",
+      "titleZh": "给小型开放权重模型训练韵律",
+      "summaryZh": "这条动态的主题是“给小型开放权重模型训练韵律”。",
+      "summaryEn": "Vibe-training a small open-weight model to write regular expressions"
+    },
+    "https://humanrights.berkeley.edu/publications/an-international-analysis-of-the-human-rights-impacts-of-large-language-models/": {
+      "sourceTitle": "An International Analysis of the Human Rights Impacts of Large Language Models",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "titleZh": "国际大型语言模型的人权影响分析",
+      "summaryZh": "报告分析大型语言模型在法律、新闻和教育领域使用对人权的影响，包括客户、受众和学生的人权。",
+      "summaryEn": "Analysis of the Human Rights Impacts of Large Language Models by International Experts"
+    },
+    "https://tinker-docs.thinkingmachines.ai/tinker/serving/overview/": {
+      "sourceTitle": "Tinker Serving: Thinky's hosted inference API for custom fine-tuned LLMs",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "titleZh": "Tinker Serving：Thinky 自托管推理 API 用于定制微调 LLMs",
+      "summaryZh": "Tinker Serving 是 Thinky 提供的托管推理 API，用于运行自定义微调的大型语言模型。",
+      "summaryEn": "Tinker Serving is Thinky's hosted inference API for custom fine-tuned LLMs."
     }
   }
 }
