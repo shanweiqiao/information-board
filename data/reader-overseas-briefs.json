@@ -1215,6 +1215,51 @@
       "titleZh": "DevBeacon 在 Mac 屏幕顶部提醒你哪些编程智能体需要回应",
       "summaryZh": "用户可以从 Mac 菜单栏或刘海区查看 Claude Code、Codex、Antigravity 等智能体的任务状态，检查 Git 改动和用量限制，也可用 iPhone 小组件跟踪会话。",
       "summaryEn": "DevBeacon shows coding agent activity and requests for attention on Mac, with Git changes, usage limits and iPhone widgets for following sessions."
+    },
+    "https://chordcast.app/": {
+      "sourceTitle": "Show HN: Synced chord charts for bands (that LLMs can write)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "乐队同步和弦谱（可由大语言模型生成）",
+      "summaryEn": "Synced chord charts for bands (that LLMs can write), featuring rhythms and rests in a Google Docs-like collaborative editor.",
+      "summaryZh": "乐队同步和弦谱（可由大语言模型编写），在类似 Google Docs 的协作编辑器中呈现节奏与休止符。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://rex.mindmeld360.com/blog/organizing-parallel-coding-agents": {
+      "sourceTitle": "Organizing Parallel Coding Agents Without Drowning in Reviews",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "统筹并行编程智能体，避免陷入代码审查洪流",
+      "summaryEn": "Organizing parallel coding agents without drowning in reviews requires structured worktrees, disciplined merge processes, and investment in robust testing and automation.",
+      "summaryZh": "在不被代码审查淹没的情况下组织并行编程智能体，需要结构化的工作树、规范的合并流程，以及对稳健测试和自动化的投入。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/rithvik-708/turbo.cpp": {
+      "sourceTitle": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Turbo.cpp——基于C++20的大语言模型推理，采用手写AVX2内核",
+      "summaryEn": "Turbo.cpp is a C++20 project that implements LLM inference with hand-written AVX2 kernels for quantized Q4_K and Q6_K dot-product operations, including a GGUF loader and tokenizer.",
+      "summaryZh": "Turbo.cpp 是一个 C++20 项目，它使用手写的 AVX2 内核实现大语言模型的推理，用于量化后的 Q4_K 和 Q6_K 点积运算，并包含一个 GGUF 加载器和分词器。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://peter.laceybordeaux.com/blog/posts/pooldpp-layer-sweep/": {
+      "sourceTitle": "Extending \"A Model of Diverse Sampling from Language Models\"",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "扩展“语言模型多样化采样模型”",
+      "summaryEn": "A model extends PoolDPP by evaluating the best hidden layer for diversity measurement, using semantic embedders and internal layer information to enhance output diversity.",
+      "summaryZh": "该模型通过评估用于多样性测量的最佳隐藏层来扩展PoolDPP，利用语义嵌入器和内部层信息来增强输出多样性。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/": {
+      "sourceTitle": "Bipartisan bill would require KYC checks for users of open-weight AI models",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "两党法案拟要求开放权重AI模型用户进行身份核验（KYC）",
+      "summaryEn": "Bipartisan bill would require KYC checks for open-weight AI models, with fines up to $50,000 for non-compliant platforms.",
+      "summaryZh": "两党法案将要求对开放权重AI模型进行身份核验（KYC），对不合规平台处以最高5万美元的罚款。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
