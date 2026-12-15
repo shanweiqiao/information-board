@@ -3,6 +3,7 @@ name: Refresh and publish information board
 on:
   schedule:
     - cron: '23 23 * * *'
+    - cron: '23 2,5,8,11,14,17,20 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -37,6 +38,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Sync CCF Deadlines
+        if: github.event_name != 'schedule' || github.event.schedule == '23 23 * * *'
         run: |
           if ! (python -m pip install --disable-pip-version-check PyYAML==6.0.3 &&
                 python scripts/update_conference_deadlines.py); then
@@ -48,10 +50,17 @@ jobs:
       - name: Collect public reading sources
         if: github.event_name != 'push'
         run: |
+          reader_args=()
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            reader_args+=(--force)
+          fi
           if ! (python -m pip install --disable-pip-version-check beautifulsoup4==4.13.5 &&
-                timeout 240s python scripts/update_reader.py); then
+                timeout 240s python scripts/update_reader.py "${reader_args[@]}"); then
             echo '::warning::Reading refresh did not complete. Keeping the last snapshot.'
           fi
+      - name: Refresh paper citation index
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 23 * * *'
+        run: |
           if ! timeout 125s node scripts/update_paper_index.mjs; then
             echo '::warning::Citation refresh did not complete. Keeping the last index.'
           fi

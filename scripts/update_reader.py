@@ -1,4 +1,4 @@
-"""Update the reading page from public sources at each source's local midnight."""
+"""Refresh public news throughout the day and daily sources by local date."""
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 
 DATA = Path(__file__).resolve().parents[1] / "data"
 WEEK = timedelta(days=7)
+NEWS_MIN_INTERVAL = timedelta(hours=2)
 ATOM = "{http://www.w3.org/2005/Atom}"
 TOPICS = json.loads((DATA / "reader-topics.json").read_text())
 OVERSEAS = json.loads((DATA / "reader-overseas-sources.json").read_text())
@@ -511,9 +512,15 @@ def refresh_overseas_feed(source, previous, now):
     }
 
 
-def due(source, checks, now, force):
+def due(source, section, checks, now, force):
+    if force:
+        return True
+    check = checks.get(source["id"], {})
+    if section in {"social", "overseas"}:
+        checked_at = date(check.get("checkedAt"))
+        return checked_at is None or now - checked_at >= NEWS_MIN_INTERVAL
     local_day = now.astimezone(ZoneInfo(source["zone"])).date().isoformat()
-    return force or checks.get(source["id"], {}).get("localDay") != local_day
+    return check.get("localDay") != local_day
 
 
 def configured_sources(config):
@@ -614,7 +621,7 @@ def update(config, previous, now, force=False):
             print(f'{source["id"]}: {exc}', flush=True)
             return source, section, None
 
-    tasks = [task for task in sources if due(task[0], checks, now, force)]
+    tasks = [(source, section) for source, section in sources if due(source, section, checks, now, force)]
     checked_sources = set()
     tables = {"stream": stream, "social": social, "overseas": overseas}
     with ThreadPoolExecutor(max_workers=10) as pool:
@@ -691,7 +698,9 @@ def main():
     previous = json.loads(path.read_text()) if path.exists() else {}
     now = datetime.now(timezone.utc)
     checks = previous.get("checks", {})
-    collect = args.overseas_feed or any(due(source, checks, now, args.force) for source, _ in configured_sources(config))
+    collect = args.overseas_feed or any(
+        due(source, section, checks, now, args.force) for source, section in configured_sources(config)
+    )
     papers = [item for item in previous.get("stream", []) if within_week(date(item["publishedAt"]), now)
               and within_week(date(item["firstSeenAt"]), now)]
     with ExitStack() as resources:

@@ -45,8 +45,11 @@ function publicationDate(date: string, zone: string, showClock = false) {
 const calendarDay = (date: string, zone: string) => new Intl.DateTimeFormat('sv-SE', {
   timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit',
 }).format(new Date(date));
-const lastCheck = Object.entries(readerChecks).filter(([id]) => sourceById.has(id))
-  .map(([, status]) => status.checkedAt).sort().at(-1);
+const lastSourceCheck = (sources: { has(id: string): boolean }) => Object.entries(readerChecks)
+  .filter(([id]) => sources.has(id)).map(([, status]) => status.checkedAt).sort().at(-1);
+const lastCheck = lastSourceCheck(sourceById);
+const lastSocialCheck = lastSourceCheck(socialSources);
+const lastOverseasCheck = lastSourceCheck(overseasSources);
 const entries = recentReaderEntries();
 const papers = entries.papers as Paper[];
 const social = entries.social as SocialEntry[];
@@ -114,6 +117,9 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
       <div>
         <h2 id="reader-social-heading">{t('公众号、小红书与官方发布', 'WeChat, Xiaohongshu, and official releases')}</h2>
         <p>{t('按关注的研究主题收录。展开条目可看要点、配图和相关链接，每条自首次收录起保留 7 天。', 'Browse research-related posts. Expand a post for highlights, images, and links. Posts stay in the feed for seven days after collection.')}</p>
+        {lastSocialCheck && <p class="muted">
+          {t('最近一次成功采集', 'Last successful collection')} <time datetime={lastSocialCheck}>{publicationDate(lastSocialCheck, 'Asia/Shanghai', true)}</time>
+        </p>}
       </div>
     </div>
     <p class="muted wechat-references">
@@ -177,6 +183,9 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
       <div>
         <h2 id="reader-overseas-heading">{t('海外研究动态', 'Overseas research')}</h2>
         <p>{t('追踪研究者、技术博客和头部厂商的模型研发、研究方向、合作与投入。', 'Follow researchers, technical blogs, and leading companies for model development, research priorities, partnerships, and investment.')}</p>
+        {lastOverseasCheck && <p class="muted">
+          {t('最近一次成功采集', 'Last successful collection')} <time datetime={lastOverseasCheck}>{publicationDate(lastOverseasCheck, 'Asia/Shanghai', true)}</time>
+        </p>}
       </div>
     </div>
     <ul class="research-follows" aria-label={t('重点关注', 'Researchers to follow')}>
@@ -264,8 +273,8 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
     <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
-      <p>{t('公开博客与发布页按来源当地时间每日更新。X 区收录指定账号的公开原帖，索引中的候选帖会经 X 官方接口核验。每条自首次收录起保留 7 天。', 'Public blogs and newsrooms refresh daily in each source’s time zone. The X feed follows selected public accounts and verifies posts discovered through an index with X. Items stay for seven days after collection.')}</p>
-      <p>{t('探索从 Hacker News 每日抽取固定订阅之外的 LLM 文章，展示原文和讨论。', 'Discovery samples LLM stories outside the regular feeds from Hacker News each day, with links to the original and the discussion.')}</p>
+      <p>{t('公开资讯计划每三小时检查，实际运行时间取决于 GitHub 调度。X 区收录指定账号的公开原帖，索引中的候选帖会经 X 官方接口核验。每条自首次收录起保留 7 天。', 'Public news checks are scheduled every three hours and may be delayed by GitHub. The X feed follows selected public accounts and verifies posts discovered through an index with X. Items stay for seven days after collection.')}</p>
+      <p>{t('探索从 Hacker News 抽取固定订阅之外的 LLM 文章，展示原文和讨论。', 'Discovery samples LLM stories outside the regular feeds from Hacker News, with links to the original and the discussion.')}</p>
       <p>{t('标题与摘要由模型翻译为简体中文，可展开摘要并对照原文。', 'A local language model summarizes the public source. The Chinese view also shows translated headlines and summaries.')}</p>
       <ul>
         {overseasConfig.map((source) => <li><a href={source.url}>{'account' in source ? source.name + ' · X' : source.name}</a></li>)}
