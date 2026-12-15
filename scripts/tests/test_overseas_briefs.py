@@ -72,6 +72,13 @@ class OverseasTest(unittest.TestCase):
         fetch.side_effect = TimeoutError
         self.assertEqual(articles.material(empty), ("", "headline"))
 
+    def test_watch_page_uses_public_video_description(self):
+        description = 'A talk on voice agents.\nLatency and "streaming".'
+        page = json.dumps({"attributedDescription": {"content": description}})
+        self.assertEqual(articles.video_description(page), description.replace("\n", " "))
+        self.assertEqual(articles.video_description(page[:50]), "")
+        self.assertEqual(articles.video_description("<title>YouTube</title>"), "")
+
     def test_article_reader_rejects_non_public_addresses(self):
         for host in ["127.0.0.1", "10.1.2.3", "169.254.169.254", "::1"]:
             with self.assertRaises(ValueError):

@@ -2,6 +2,7 @@
 
 from http.client import HTTPSConnection, HTTPException
 from ipaddress import ip_address
+import json
 import re
 import zlib
 import socket
@@ -22,6 +23,19 @@ class ArticleConnection(HTTPSConnection):
     def connect(self):
         self.sock = socket.create_connection((public_address(self.host), 443), self.timeout)
         self.sock = self._context.wrap_socket(self.sock, server_hostname=self.host)
+
+
+def video_description(document):
+    # The generic YouTube meta description describes the platform. The actual
+    # public description is a JSON string embedded in the watch page.
+    match = re.search(r'"attributedDescription"\s*:\s*\{\s*"content"\s*:\s*(?=")', document)
+    if not match:
+        return ""
+    try:
+        description, _ = json.JSONDecoder().raw_decode(document, match.end())
+    except ValueError:
+        return ""
+    return " ".join(description.split())[:1600]
 
 
 def article_text(url):
@@ -46,6 +60,8 @@ def article_text(url):
         document = data.decode("utf-8", errors="replace")
     finally:
         connection.close()
+    if parts.hostname in {"youtube.com", "www.youtube.com", "m.youtube.com"} and parts.path == "/watch":
+        return video_description(document)
     soup = BeautifulSoup(document, "html.parser")
     description = soup.select_one('meta[property="og:description"][content], meta[name="description"][content]')
     segments = [description["content"]] if description else []

@@ -322,11 +322,11 @@
     },
     "https://www.youtube.com/watch?v=vuX5gpiRUpU": {
       "sourceTitle": "Voice agents with speech-to-speech speed and the cascade flexibility [video]",
-      "scope": "headline",
+      "scope": "excerpt",
       "model": "Codex",
-      "titleZh": "语音智能体如何兼顾端到端速度和级联架构的灵活性",
-      "summaryEn": "The video considers how voice agents might combine speech-to-speech responsiveness with modular pipeline flexibility.",
-      "summaryZh": "这段视频讨论如何在语音智能体中同时获得语音直连的响应速度和分阶段处理的灵活性。"
+      "titleZh": "Vapi 如何让级联语音智能体的延迟从 500 毫秒降到 50 毫秒",
+      "summaryEn": "Andre Natal explains how Vapi cut latency from 500 to 50 milliseconds with Rust and GPU inference while keeping each stage of its voice pipeline configurable.",
+      "summaryZh": "在 VapiCon 2026 的演讲中，Andre Natal 介绍团队如何用 Rust 和 GPU 推理降低延迟，同时保留自由选择语音识别、大模型和合成语音的能力。"
     },
     "https://agora.newoether.com": {
       "sourceTitle": "Agora BYOK LLM Client for Android",
@@ -1210,11 +1210,11 @@
     },
     "https://www.mjanssen.nl/devbeacon/": {
       "sourceTitle": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
-      "scope": "excerpt",
-      "model": "Qwen3-1.7B",
-      "titleZh": "DevBeacon – 看哪些AI编码智能体需要你，从Mac刘海区",
-      "summaryZh": "追踪Grok Build、Claude Code、Codex、Antigravity、Pi和Mistral Vibe等AI编码工具，查看活动工具、Git更改和使用限制，或通过iPhone小部件跟随会话。",
-      "summaryEn": "Track AI coding agents like Grok Build, Claude Code, Codex, Antigravity, Pi, and Mistral Vibe on Mac. Check active tools, Git changes, and usage limits, or follow sessions with iPhone widgets. View who's working, finished, or needs help from the Mac notch or menu bar. Open a session to check the active tool, review Git changes, or return to your editor. In Settings → Integrations → Open in, choose where Claude Code, Pi, and Antigravity projects open, including Xcode."
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "DevBeacon 在 Mac 屏幕顶部提醒你哪些编程智能体需要回应",
+      "summaryZh": "用户可以从 Mac 菜单栏或刘海区查看 Claude Code、Codex、Antigravity 等智能体的任务状态，检查 Git 改动和用量限制，也可用 iPhone 小组件跟踪会话。",
+      "summaryEn": "DevBeacon shows coding agent activity and requests for attention on Mac, with Git changes, usage limits and iPhone widgets for following sessions."
     }
   }
 }
