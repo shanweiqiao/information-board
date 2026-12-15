@@ -1207,6 +1207,14 @@
       "titleZh": "Tinker Serving 为微调后的大模型提供托管推理接口",
       "summaryZh": "用户可以通过兼容 OpenAI 或 Anthropic 的接口直接调用训练检查点，按词元付费，无需自行合并权重或部署模型。",
       "summaryEn": "Tinker serves fine-tuned checkpoints through compatible APIs with per-token billing and no need to merge weights or deploy the model."
+    },
+    "https://www.mjanssen.nl/devbeacon/": {
+      "sourceTitle": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+      "scope": "excerpt",
+      "model": "Qwen3-1.7B",
+      "titleZh": "DevBeacon – 看哪些AI编码智能体需要你，从Mac刘海区",
+      "summaryZh": "追踪Grok Build、Claude Code、Codex、Antigravity、Pi和Mistral Vibe等AI编码工具，查看活动工具、Git更改和使用限制，或通过iPhone小部件跟随会话。",
+      "summaryEn": "Track AI coding agents like Grok Build, Claude Code, Codex, Antigravity, Pi, and Mistral Vibe on Mac. Check active tools, Git changes, and usage limits, or follow sessions with iPhone widgets. View who's working, finished, or needs help from the Mac notch or menu bar. Open a session to check the active tool, review Git changes, or return to your editor. In Settings → Integrations → Open in, choose where Claude Code, Pi, and Antigravity projects open, including Xcode."
     }
   }
 }
