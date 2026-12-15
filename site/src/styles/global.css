@@ -1,5 +1,3 @@
-@import './fonts.css';
-
 body { isolation: isolate; }
 
 body::after {

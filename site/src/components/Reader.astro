@@ -48,7 +48,9 @@ const calendarDay = (date: string, zone: string) => new Intl.DateTimeFormat('sv-
 const lastSourceCheck = (sources: { has(id: string): boolean }) => Object.entries(readerChecks)
   .filter(([id]) => sources.has(id)).map(([, status]) => status.checkedAt).sort().at(-1);
 const lastCheck = lastSourceCheck(sourceById);
-const lastSocialCheck = lastSourceCheck(socialSources);
+const wechatFeeds = config.social.filter((source) => source.platform === 'wechat' && source.feed);
+const lastWechatCheck = lastSourceCheck(new Set(wechatFeeds.map((source) => source.id)));
+const checkedWechat = wechatFeeds.filter(({ id }) => readerChecks[id]?.checkedAt === lastWechatCheck).length;
 const lastOverseasCheck = lastSourceCheck(overseasSources);
 const entries = recentReaderEntries();
 const papers = entries.papers as Paper[];
@@ -116,9 +118,10 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
     <div class="section-heading">
       <div>
         <h2 id="reader-social-heading">{t('公众号、小红书与官方发布', 'WeChat, Xiaohongshu, and official releases')}</h2>
-        <p>{t('按关注的研究主题收录。展开条目可看要点、配图和相关链接，每条自首次收录起保留 7 天。', 'Browse research-related posts. Expand a post for highlights, images, and links. Posts stay in the feed for seven days after collection.')}</p>
-        {lastSocialCheck && <p class="muted">
-          {t('最近一次成功采集', 'Last successful collection')} <time datetime={lastSocialCheck}>{publicationDate(lastSocialCheck, 'Asia/Shanghai', true)}</time>
+        {lastWechatCheck && <p class="muted">
+          {t('公众号索引检查于', 'WeChat feeds checked')} <time datetime={lastWechatCheck}>{publicationDate(lastWechatCheck, 'Asia/Shanghai', true)}</time>
+          {checkedWechat < wechatFeeds.length && <span> · {checkedWechat}/{wechatFeeds.length} {t('个来源成功', 'feeds checked')}</span>}
+          {t(' · 公开索引可能晚于原文发布', ' · The public index can lag publication')}
         </p>}
       </div>
     </div>
@@ -143,6 +146,9 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
         const reading = translated ? {
           kind: '官方发布 · 中文要点', points: translated.pointsZh ?? [translated.summaryZh],
           images: item.reading?.images ?? [], links: item.reading?.links ?? [],
+        } : source.platform === 'wechat' && item.excerpt && !item.reading?.points?.length ? {
+          kind: '公开索引摘编', points: [item.excerpt],
+          images: item.reading?.images ?? [], links: item.reading?.links ?? [],
         } : item.reading?.kind ? item.reading : undefined;
         return <li data-social-item data-platform={source.platform} data-topics={item.topics.join(' ')} data-first-seen={item.firstSeenAt} hidden={index >= 20}>
           <div class="update-meta">
@@ -156,11 +162,11 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
             originalTitle={title !== item.title ? item.title : undefined} technical={technical}
             reading={technical ? technicalReading(technical, reading) : reading} />
           <a class="original-link" href={item.url}>{t('查看原文', 'Original post')}</a>
-          <button class="article-chat" type="button" data-article-chat data-chat-url={item.url} data-chat-title={item.title} data-chat-paper={technical?.paperUrl}>{t('聊这篇', 'Discuss')}</button>
+          <button class="article-chat" type="button" data-article-chat data-chat-paper={technical?.paperUrl}>{t('聊这篇', 'Discuss')}</button>
           <FavoriteButton url={item.url} title={title} source={source.name} date={item.publishedDay ?? item.publishedAt}
             summary={reading?.points.join(' ')} />
           <div class="update-tags" aria-label={t('主题', 'Topics')}>
-            {item.topics.map((id) => <span>{topicLabel.get(id)}</span>)}
+            {item.topics.map((id) => <span>{id === 'ai-news' ? t('AI 动态', 'AI news') : topicLabel.get(id)}</span>)}
           </div>
         </li>;
       })}
@@ -169,7 +175,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
     <button class="more" type="button" data-more hidden>{t('加载更多', 'Load more')}</button>
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
-      <p>{t('公众号按公开索引中的标题和短摘筛选，小红书收录登记的公开原帖，两者的采集规则均包含 Voice Agent。开源模型优先收录，也直接检查千问、DeepSeek、GLM 等官方模型目录。', 'WeChat uses public indexes, and Xiaohongshu uses registered public posts. Both are screened for Voice Agent topics. Open-model coverage also includes the official Qwen, DeepSeek, and GLM model directories.')}</p>
+      <p>{t('每小时安排一次检查，每条自收录起保留 7 天。公众号按标题和短摘筛选 AI 研究、智能体和多模态等内容，小红书收录登记的公开原帖。开源模型优先收录，也直接检查千问、DeepSeek、GLM 等官方模型目录。', 'Checks are scheduled hourly. Posts stay for seven days. WeChat coverage includes AI research, agents and multimodal work. Xiaohongshu uses registered public posts. Open-model coverage also includes the official Qwen, DeepSeek, and GLM model directories.')}</p>
       <ul>
         {config.social.flatMap((source) => {
           const link = source.feed ?? ('url' in source && source.url);
@@ -259,7 +265,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
             {english ? translated.summaryEn : translated.summaryZh}
           </p>}
           <a class="original-link" href={item.url}>{isX ? t('查看 X 原帖', 'Original X post') : t('查看原文', 'Original post')}</a>
-          <button class="article-chat" type="button" data-article-chat data-chat-url={item.url} data-chat-title={item.title} data-chat-paper={technical?.paperUrl}>{t('聊这篇', 'Discuss')}</button>
+          <button class="article-chat" type="button" data-article-chat data-chat-paper={technical?.paperUrl}>{t('聊这篇', 'Discuss')}</button>
           {discovery && item.discussionId && <a class="original-link" href={`https://news.ycombinator.com/item?id=${item.discussionId}`}>{t('HN 讨论', 'HN discussion')}</a>}
           <FavoriteButton url={item.url} title={title} source={publisher} date={item.publishedDay ?? item.publishedAt}
             summary={reading?.points.join(' ') || item.excerpt} />
@@ -354,7 +360,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
             })}
           </div>
           <a class="update-title" href={item.url}>{titleZh ?? item.title}{titleZh && <span class="title-original" data-original-title>{item.title}</span>}</a>
-          <button class="article-chat" type="button" data-article-chat data-chat-url={item.url} data-chat-title={item.title}>{t('聊这篇', 'Discuss')}</button>
+          <button class="article-chat" type="button" data-article-chat>{t('聊这篇', 'Discuss')}</button>
           <FavoriteButton url={item.url} title={titleZh ?? item.title} source="arXiv" date={calendarDay(item.publishedAt, source.zone)}
             summary={reading.points.join(' ')} />
           <ReadingDetails title={item.title} url={item.url} reading={reading} paragraph
@@ -382,6 +388,14 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
       </ul>
     </details>
   </section>
+  <template data-article-actions>
+    <div class="article-actions">
+      <button type="button" data-codex-export disabled>{t('导出给 Codex', 'Export to Codex')}</button>
+      <label>{t('导入 Codex 摘要', 'Import Codex summary')}<input type="file" accept=".json,application/json" data-codex-import /></label>
+    </div>
+    <p class="article-origin" data-codex-status role="status" hidden></p>
+    <p class="article-codex" data-codex-result hidden></p>
+  </template>
   <dialog class="topic-dialog article-chat-dialog" data-chat-dialog aria-labelledby="reader-chat-heading">
     <form class="topic-dialog-header" method="dialog">
       <h2 id="reader-chat-heading">{t('聊这篇', 'Discuss this article')}</h2>
@@ -399,7 +413,9 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
   </dialog>
 </main>
 
-<script is:inline type="module" src={`${base}/live/reader.mjs?v=20`}></script>
+<script>
+  import '../live/reader.mjs';
+</script>
 
 <style>
   .reader {

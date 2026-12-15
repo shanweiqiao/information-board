@@ -1261,6 +1261,38 @@
       "summaryZh": "该法案拟要求平台核验上传或下载特定 AI 模型和工具的用户身份。未遵守规定的平台可能面临最高 5 万美元的罚款。",
       "summaryModel": "Qwen3-1.7B",
       "summaryReviewed": true
+    },
+    "https://gremlins.dev/0.9/usage/agents/": {
+      "sourceTitle": "Show HN: Gremlins – Go mutation testing that a coding agent can run end to end",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "Gremlins 让编程智能体独立完成 Go 变异测试",
+      "summaryEn": "Gremlins reports small code changes that pass the existing Go tests. A coding agent can add a test for each surviving change and rerun just that case to check the result.",
+      "summaryZh": "Gremlins 会对 Go 代码做微小改动，找出现有测试未能识别的变化。编程智能体可以根据报告补写测试，再按编号单独重跑，验证新测试是否发现了问题。"
+    },
+    "https://emacsconf.org/2026/talks/llms/": {
+      "sourceTitle": "Panel: Emacs, LLMs, and Free Software",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "EmacsConf 圆桌讨论：Emacs、大语言模型与自由软件",
+      "summaryEn": "Emacs developers and free software advocates discuss what they would want from AI tools inside the editor, which uses concern them, and how those choices affect users’ control over their software.",
+      "summaryZh": "Emacs 开发者和自由软件倡导者讨论了编辑器里的 AI 工具应该怎样设计，哪些用途值得尝试，哪些令人担忧，以及用户如何保留对软件的控制权。"
+    },
+    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md": {
+      "sourceTitle": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "如何让同一份开放权重模型生成相同的 BitTorrent 信息哈希",
+      "summaryEn": "The PirateFace specification fixes file order, piece size, padding and directory naming so independent tools can pack the same model into torrents with matching identifiers, keeping peers in a single swarm.",
+      "summaryZh": "不同工具打包同一份模型时，文件顺序和分块方式的差异会让下载者分散到不同的共享网络。PirateFace 统一了排序、分块、填充和目录命名规则，让相同模型得到一致的种子标识。"
+    },
+    "https://github.com/SergiioB/xe-serve": {
+      "sourceTitle": "Standalone C++20 / Intel Level Zero LLM inference engine and server",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "xe-serve：基于 C++20 和 Intel Level Zero 的独立大模型推理引擎与服务端",
+      "summaryEn": "xe-serve runs language models on Intel Arc Battlemage GPUs under Linux. Its C++20 engine uses Level Zero directly and moves mixture-of-experts weights between GPU memory, system RAM and NVMe storage.",
+      "summaryZh": "xe-serve 面向 Linux 上的英特尔 Arc Battlemage 独立显卡，使用 C++20 直接调用 Level Zero。推理时，它可在显存、系统内存和 NVMe 存储之间调度混合专家模型的权重。"
     }
   }
 }

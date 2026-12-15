@@ -1,4 +1,4 @@
-import { favoriteButton } from './favorites.mjs?v=1';
+import { favoriteButton } from './favorites.mjs';
 import { t } from './language.mjs';
 import { findCitationPapers, getRecentAuthorWorks } from './paper-index.mjs';
 import { articleChatButton } from './article-chat.mjs';

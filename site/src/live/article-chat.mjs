@@ -32,8 +32,12 @@ export function initArticleChat(root) {
   root.addEventListener('click', (event) => {
     const button = event.target.closest('[data-article-chat]');
     if (!button) return;
-    title.textContent = button.dataset.chatTitle;
-    prompt.value = readingPrompt(button.dataset);
+    const article = button.closest('li')?.querySelector('[data-article-details]')?.dataset;
+    const chatTitle = button.dataset.chatTitle ?? article?.articleTitle;
+    const chatUrl = button.dataset.chatUrl ?? article?.articleUrl;
+    if (!chatTitle || !chatUrl) return;
+    title.textContent = chatTitle;
+    prompt.value = readingPrompt({ chatTitle, chatUrl, chatPaper: button.dataset.chatPaper });
     status.textContent = '';
     if (!dialog.open) dialog.show();
   });

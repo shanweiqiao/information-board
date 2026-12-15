@@ -10,7 +10,7 @@ on:
       - '.github/workflows/refresh-ai-quota.yml'
       - 'scripts/update_ai_quota.mjs'
       - 'scripts/tests/ai-quota.test.mjs'
-      - 'site/public/live/quota-sources.mjs'
+      - 'site/src/live/quota-sources.mjs'
 
 # Do not cancel or queue behind a Pages build; only this snapshot is written.
 concurrency:

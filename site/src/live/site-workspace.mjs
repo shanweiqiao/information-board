@@ -1,5 +1,5 @@
 import { isEnglish, t } from './language.mjs';
-import { sharedWeatherPlaces, weatherPlacesLink } from './weather-places.mjs?v=1';
+import { sharedWeatherPlaces, weatherPlacesLink } from './weather-places.mjs';
 
 const WEATHER_KEY = 'information-board:weather-places:v1';
 const weatherLifetime = 15 * 60 * 1000;

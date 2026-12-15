@@ -1,5 +1,5 @@
-import { getPublic, isQuotaNotice, ordered, quotaCountdown, quotaTiming, quotaTimingLabel, refreshQuota } from './quota-sources.mjs?v=3';
-import { favoriteButton } from './favorites.mjs?v=1';
+import { getPublic, isQuotaNotice, ordered, quotaCountdown, quotaTiming, quotaTimingLabel, refreshQuota } from './quota-sources.mjs';
+import { favoriteButton } from './favorites.mjs';
 import { t } from './language.mjs';
 
 const remote = 'https://raw.githubusercontent.com/shanweiqiao/information-board/main/data';

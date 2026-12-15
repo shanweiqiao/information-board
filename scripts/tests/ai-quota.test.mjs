@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isQuotaNotice, quotaTiming, refreshQuota, seedQuota, verify } from '../../site/public/live/quota-sources.mjs';
+import { isQuotaNotice, quotaTiming, refreshQuota, seedQuota, verify } from '../../site/src/live/quota-sources.mjs';
 
 const id = '2129999999999999999';
 const link = (account = 'antigravity', post = id) => `https://x.com/${account}/status/${post}`;

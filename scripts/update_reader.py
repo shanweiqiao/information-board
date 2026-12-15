@@ -39,6 +39,14 @@ OVERSEAS_RESEARCH = re.compile(
     r"spatial intelligence|scientist AI|robotics?|GPT\w*|Claude|Gemini|DeepSeek|Qwen|"
     r"OpenAI|Anthropic|DeepMind|Mistral|LawZero|World Labs)\b", re.I,
 )
+# Python's \b does not separate Latin keywords from adjacent Chinese characters.
+# Keep wider news coverage confined to verified WeChat accounts, not the arXiv feed.
+WECHAT_TOPICS = {
+    "agents": re.compile(r"(?<![a-z0-9])(?:agents?|agentic)(?![a-z0-9])|智能体", re.I),
+    "multimodal": re.compile(r"多模态|世界模型|(?:AI|生成式)视频|文生视频|视频生成|图像生成|文生图|图生视频", re.I),
+    "llm": re.compile(r"(?<![a-z0-9])(?:LLMs?|GPT|ChatGPT|Qwen|DeepSeek|Claude|Gemini|SenseNova)(?![a-z])", re.I),
+}
+WECHAT_AI = re.compile(r"(?<![a-z0-9])(?:AI(?:GC)?|OpenAI)(?![a-z0-9])|人工智能|生成式模型", re.I)
 MODEL_FAMILY = re.compile(
     r"qwen|千问|通义|deepseek|chatglm|glm[\s-]*\d|智谱|\bz\.ai\b|kimi|moonshot|minimax|stepfun|阶跃星辰|internlm|书生浦语", re.I,
 )
@@ -397,6 +405,12 @@ def social_items(source, now):
             tags.append("loop")
         if "early-exit" in tags and "conditional" not in tags:
             tags.append("conditional")
+        if source["platform"] == "wechat":
+            for topic, pattern in WECHAT_TOPICS.items():
+                if topic not in tags and pattern.search(text):
+                    tags.append(topic)
+            if not tags and WECHAT_AI.search(text):
+                tags.append("ai-news")
         if tags:
             record = {
                 "source": source["id"], "url": raw_url, "title": clean(item["title"]),

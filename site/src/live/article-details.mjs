@@ -26,14 +26,24 @@ export function setReadingPoints(panel, points, origin) {
   }
   list.hidden = false;
   panel.querySelector('[data-reading-origin]').textContent = origin;
-  panel.querySelector('[data-codex-export]').disabled = false;
+  const button = panel.querySelector('[data-codex-export]');
+  if (button) button.disabled = false;
 }
 
 export function initArticleDetails(root) {
+  const actions = root.querySelector('template[data-article-actions]');
+  function onOpen(panel) {
+    loadImages(panel);
+    if (!actions || panel.querySelector('[data-codex-export]')) return;
+    const controls = actions.content.cloneNode(true);
+    const points = panel.querySelector('[data-reading-points]');
+    controls.querySelector('[data-codex-export]').disabled = !points.textContent.trim();
+    panel.querySelector('.article-body').append(controls);
+  }
   root.addEventListener('toggle', (event) => {
-    if (event.target.matches(OPEN_ARTICLE)) loadImages(event.target);
+    if (event.target.matches(OPEN_ARTICLE)) onOpen(event.target);
   }, true);
-  root.querySelectorAll(OPEN_ARTICLE).forEach(loadImages);
+  root.querySelectorAll(OPEN_ARTICLE).forEach(onOpen);
   root.addEventListener('click', (event) => {
     const button = event.target.closest('[data-codex-export]');
     if (!button) return;

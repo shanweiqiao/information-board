@@ -311,7 +311,7 @@ const siteConfig = defineCollection({
         en: nonEmptyStringSchema(defaultFontConfig.en),
         code: nonEmptyStringSchema(defaultFontConfig.code),
         zh: nonEmptyStringSchema(defaultFontConfig.zh),
-        file: nonEmptyStringSchema(defaultFontConfig.file),
+        file: z.string().trim().default(defaultFontConfig.file),
       })
       .optional()
       .default(defaultFontConfig),

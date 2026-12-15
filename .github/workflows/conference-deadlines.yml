@@ -15,6 +15,7 @@ on:
       - 'scripts/*reader*.py'
       - 'scripts/update_overseas_briefs.py'
       - 'scripts/tests/test_overseas_briefs.py'
+      - 'scripts/tests/test_reader_news.py'
       - 'scripts/paper_authorship.py'
       - 'scripts/update_paper_index.mjs'
       - 'site/**'
@@ -51,8 +52,10 @@ jobs:
           node-version: '24'
       - name: Install reading parser
         run: python -m pip install --disable-pip-version-check beautifulsoup4==4.13.5
-      - name: Collect public reading sources
-        if: github.event_name != 'push'
+      - name: Check news filters and collection windows
+        run: python -m unittest discover -s scripts/tests -p 'test_reader_news.py'
+      # A site push can catch up after a delayed hourly run. Only dispatch forces all sources.
+      - name: Collect due public reading sources
         run: |
           reader_args=()
           if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then

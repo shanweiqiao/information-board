@@ -1,7 +1,7 @@
-import { initPaperSearch } from './papers.mjs?v=15';
-import { initArticleDetails } from './article-details.mjs?v=8';
-import { initArticleChat } from './article-chat.mjs?v=4';
-import { initOverseasRecommendations } from './overseas-recommendations.mjs?v=1';
+import { initPaperSearch } from './papers.mjs';
+import { initArticleDetails } from './article-details.mjs';
+import { initArticleChat } from './article-chat.mjs';
+import { initOverseasRecommendations } from './overseas-recommendations.mjs';
 
 const week = 7 * 24 * 60 * 60 * 1000;
 const initialized = new WeakSet();

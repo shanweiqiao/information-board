@@ -12,10 +12,10 @@ palette = "green-soft"
 lang = "zh-CN"
 
 [config.fonts]
-en = "Maple Mono"
+en = "Menlo"
 code = "Menlo"
-zh = "Board Rounded UI"
-file = "/fonts/board-rounded-ui.woff2"
+zh = "PingFang SC"
+file = ""
 
 [config.search]
 enabled = false

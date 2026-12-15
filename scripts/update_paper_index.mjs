@@ -1,5 +1,5 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
-import { findCitationPapers, getRecentAuthorWorks } from '../site/public/live/paper-index.mjs';
+import { findCitationPapers, getRecentAuthorWorks } from '../site/src/live/paper-index.mjs';
 
 const readJson = (file) => readFile(file, 'utf8').then(JSON.parse);
 const input = new URL('../data/reader-citation-topics.json', import.meta.url);

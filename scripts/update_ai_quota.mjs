@@ -2,7 +2,7 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { refreshQuota, seedQuota, quotaProviders } from '../site/public/live/quota-sources.mjs';
+import { refreshQuota, seedQuota, quotaProviders } from '../site/src/live/quota-sources.mjs';
 
 const output = fileURLToPath(new URL('../data/ai-quota.json', import.meta.url));
 const previous = await readFile(output, 'utf8').then(JSON.parse).catch((error) => {

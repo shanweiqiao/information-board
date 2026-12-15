@@ -93,12 +93,11 @@ const syncEnabled = /^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(memoSync.url)
 </div>
 
 <FavoriteDialog />
-<script is:inline type="module" src={`${base}/live/site-workspace.mjs?v=8`}></script>
-
 <script>
+  import '../../live/site-workspace.mjs';
+  import '../../live/favorites.mjs';
   import '../../utils/memo-panel.mjs';
 </script>
-<script is:inline type="module" src={`${base}/live/favorites.mjs?v=1`}></script>
 
 <style is:global>
   .site-workspace {

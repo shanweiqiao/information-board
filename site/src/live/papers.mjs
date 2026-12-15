@@ -1,9 +1,9 @@
-import { setReadingPoints } from './article-details.mjs?v=8';
-import { favoriteButton } from './favorites.mjs?v=1';
+import { setReadingPoints } from './article-details.mjs';
+import { favoriteButton } from './favorites.mjs';
 import { articleChatButton } from './article-chat.mjs';
 import { t } from './language.mjs';
 import { fold, initPaperTopics } from './paper-topic-settings.mjs';
-import { initPaperImpact } from './paper-impact.mjs?v=3';
+import { initPaperImpact } from './paper-impact.mjs';
 import { paperTitle } from './paper-titles.mjs';
 
 const WEEK = 7 * 24 * 60 * 60 * 1000;

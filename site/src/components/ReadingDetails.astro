@@ -61,11 +61,5 @@ const { title = '', url = '', label = t('查看摘要', 'View summary'), origina
     {!!reading?.links.length && <div class="article-links" aria-label={t('相关链接', 'Related links')}>
       {reading.links.map((link) => <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}
     </div>}
-    <div class="article-actions">
-      <button type="button" data-codex-export disabled={!reading?.points.length}>{t('导出给 Codex', 'Export to Codex')}</button>
-      <label>{t('导入 Codex 摘要', 'Import Codex summary')}<input type="file" accept=".json,application/json" data-codex-import /></label>
-    </div>
-    <p class="article-origin" data-codex-status role="status" hidden></p>
-    <p class="article-codex" data-codex-result hidden></p>
   </div>
 </details>

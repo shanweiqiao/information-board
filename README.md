@@ -30,7 +30,7 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 ## 阅读与订阅
 
-阅读页与侧栏最新动态由公开来源快照静态生成，访问无需登录。[GitHub Actions](.github/workflows/conference-deadlines.yml) 在每小时第 23 分钟安排公众号、官方发布和海外动态的采集与部署。论文与阅读目录按来源当地日期检查。GitHub 可能延迟调度，页面显示最近一次成功采集的时间。备忘录跨设备同步仍使用 Supabase 登录。
+阅读页与侧栏最新动态由公开来源快照静态生成，访问无需登录。[GitHub Actions](.github/workflows/conference-deadlines.yml) 在每小时第 23 分钟安排公众号、官方发布和海外动态的采集与部署。论文与阅读目录按来源当地日期检查。发布网站改动时也会补查到期的来源。公众号使用 [Wechat-Scholar](https://github.com/osnsyc/Wechat-Scholar) 的公开索引，按研究主题、智能体、多模态及 AI 相关词筛选。GitHub 调度和索引同步都可能延迟。阅读页单独显示公众号索引检查时间和每篇原文的发布时间。备忘录跨设备同步仍使用 Supabase 登录。
 
 「海外研究动态」通过公开 RSS 收录独立技术通讯，包括 [Deep (Learning) Focus](https://cameronrwolfe.substack.com/)。如果 GitHub Actions 无法访问某个来源，可在能访问该 RSS 的本机运行 `python scripts/update_reader.py --overseas-feed cameron-wolfe-blog`，只刷新该来源的快照，再提交 `data/reader.json` 发布。
 

@@ -3,12 +3,11 @@ import quota from '../../../data/ai-quota.json';
 import news from '../../../data/ai-news.json';
 import FavoriteButton from './FavoriteButton.astro';
 import AiBriefing from './AiBriefing.astro';
-import { quotaTiming, quotaTimingLabel } from '../../public/live/quota-sources.mjs';
+import { quotaTiming, quotaTimingLabel } from '../live/quota-sources.mjs';
 import { isEnglish, languageText } from '../utils/site-language';
 
 const english = isEnglish(Astro.url.pathname);
 const t = languageText(Astro.url.pathname);
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const mark = new Intl.DateTimeFormat(t('zh-CN', 'en'), {
   timeZone: 'Asia/Shanghai', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
 });
@@ -141,7 +140,9 @@ const title = (item: QuotaNotice) => item.tags[0] === '赠送重置次数' && ('
   </section>
 </main>
 <script is:inline id="quota-seed" type="application/json" set:html={JSON.stringify({ quota: Object.fromEntries(products.map(({ id }) => [id, snapshots[id] ?? []])), tags, summaries, kindLabel, english }).replace(/</g, '\\u003c')} />
-<script is:inline type="module" src={`${base}/live/ai-watch.mjs?v=4`}></script>
+<script>
+  import '../live/ai-watch.mjs';
+</script>
 
 <style is:global>
   .watch {

@@ -20,6 +20,7 @@ const projectRoot = process.cwd();
 const uiCharsPath = join(projectRoot, 'scripts/fonts/ui-chars.txt');
 const friendCirclePath = join(projectRoot, 'public/friend-circle.json');
 const fontConfig = readFontConfig();
+if (!fontConfig.file) process.exit(0);
 const subsetFontUrl = getSubsetFontUrl(fontConfig.file);
 const outputFontPath = resolveProjectPath(subsetFontUrl);
 const sourceFontPath = resolveProjectPath(fontConfig.file);
@@ -115,7 +116,7 @@ function readFontConfig(): FontConfig {
   return {
     en: normalizeConfigString(fonts.en, defaults.en),
     zh: normalizeConfigString(fonts.zh, defaults.zh),
-    file: normalizeConfigString(fonts.file, defaults.file),
+    file: typeof fonts.file === 'string' ? fonts.file.trim() : defaults.file,
   };
 }
 
