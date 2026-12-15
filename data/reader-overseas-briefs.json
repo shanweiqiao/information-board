@@ -1257,9 +1257,10 @@
       "scope": "excerpt",
       "model": "Hy-MT3-7B",
       "titleZh": "两党法案拟要求开放权重AI模型用户进行身份核验（KYC）",
-      "summaryEn": "Bipartisan bill would require KYC checks for open-weight AI models, with fines up to $50,000 for non-compliant platforms.",
-      "summaryZh": "两党法案将要求对开放权重AI模型进行身份核验（KYC），对不合规平台处以最高5万美元的罚款。",
-      "summaryModel": "Qwen3-1.7B"
+      "summaryEn": "The bill would require platforms to verify the identities of users uploading or downloading certain AI models and tools. Platforms could face fines of up to $50,000 for noncompliance.",
+      "summaryZh": "该法案拟要求平台核验上传或下载特定 AI 模型和工具的用户身份。未遵守规定的平台可能面临最高 5 万美元的罚款。",
+      "summaryModel": "Qwen3-1.7B",
+      "summaryReviewed": true
     }
   }
 }
