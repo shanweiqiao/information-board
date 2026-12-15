@@ -4,6 +4,16 @@
       "tags": [
         "已确认刷新"
       ],
+      "summary": "Happy GPT-6.3 Astra day. Reset landed.",
+      "id": "2131602423676641488",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "account": "thsottiaux",
+      "at": "2026-12-12T04:09:55.719Z"
+    },
+    {
+      "tags": [
+        "已确认刷新"
+      ],
       "summary": "My dot just confirmed that the reset is done",
       "id": "2128395632465576043",
       "url": "https://x.com/thsottiaux/status/2128395632465576043",
@@ -21,17 +31,6 @@
       "account": "thsottiaux",
       "at": "2026-12-02T04:44:12.784Z",
       "nextResetBy": "2026-12-03T08:00:00Z"
-    },
-    {
-      "tags": [
-        "官方预告"
-      ],
-      "summary": "Tibo 预告美西时间 12 月 1 日 16:00 左右进行全局重置，对应北京时间 12 月 2 日 08:00 左右。",
-      "id": "2127647342405054646",
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
-      "account": "thsottiaux",
-      "at": "2026-12-01T06:13:50.862Z",
-      "estimatedResetAt": "2026-12-02T00:00:00Z"
     }
   ],
   "claude": [
@@ -48,6 +47,16 @@
     }
   ],
   "antigravity": [
+    {
+      "tags": [
+        "额度调整"
+      ],
+      "summary": "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity!…",
+      "id": "2129671417801441444",
+      "url": "https://x.com/_mohansolo/status/2129671417801441444",
+      "account": "_mohansolo",
+      "at": "2026-12-06T20:16:48.042Z"
+    },
     {
       "tags": [
         "官方刷新公告"
@@ -69,17 +78,6 @@
       "url": "https://x.com/_mohansolo/status/2127648858826223888",
       "account": "_mohansolo",
       "at": "2026-12-01T06:19:52.405Z"
-    },
-    {
-      "tags": [
-        "官方刷新公告"
-      ],
-      "summary": "Varun Mohan 宣布感恩节期间为所有 Antigravity 用户重置 Gemini 额度；没有宣布第三方模型额度重置。",
-      "summaryEnglish": "Varun Mohan announced a Thanksgiving Gemini quota reset for all Antigravity users, without announcing a third-party-model reset.",
-      "id": "2125851902009311306",
-      "url": "https://x.com/_mohansolo/status/2125851902009311306",
-      "account": "_mohansolo",
-      "at": "2026-11-26T07:19:24.514Z"
     }
   ]
 }
