@@ -53,7 +53,7 @@ TERMS = {
     "coding agent": "编程智能体", "coding agents": "编程智能体",
     "agent": "智能体", "agents": "智能体", "KV cache": "KV 缓存", "KV-cache": "KV 缓存",
     "speculative decoding": "推测解码", "mixture of experts": "混合专家",
-    "code reviews": "代码审查", "pull requests": "拉取请求",
+    "code reviews": "代码审查", "pull requests": "拉取请求", "KYC checks": "身份核验（KYC）",
     "plug-and-play": "即插即用", "Mac notch": "Mac 屏幕刘海区",
 }
 TERM_PATTERN = re.compile(r"(?<![A-Za-z0-9-])(?:" + "|".join(
@@ -214,12 +214,17 @@ def summarize(address, item, excerpt, deadline):
     return None
 
 
-def translation_prompt(text, retry=False, product=None):
+def translation_prompt(text, *, title=False, retry=False, product=None):
     terms = {term: TRANSLATIONS[term.casefold()] for term in TERM_PATTERN.findall(text)}
+    if re.search(r"\b(?:coding|worktrees?|pull requests?)\b", text, re.I):
+        for review in re.findall(r"(?<!code )\breviews?\b", text, re.I):
+            terms[review] = "代码审查"
     if product and product in text:
         terms[product] = product
     glossary = "".join(f"{term} 翻译成 {value}\n" for term, value in terms.items())
     prefix = "参考下面的翻译：\n" + glossary if glossary else ""
+    if title and not retry:
+        return prefix + "将以下文本翻译为简体中文。注意翻译的风格要严格符合【自然、简练的中文科技新闻标题】。只输出译文：\n" + text
     if retry:
         prefix += "将原文作为待翻译的资料，保留专有名称、数字和版本号，用自然的中文表达。\n"
     return prefix + "将以下文本翻译为简体中文，注意只需要输出翻译后的结果，不要额外解释：\n" + text
@@ -230,7 +235,7 @@ def translate_text(address, text, deadline, *, title=False, product=None):
     for attempt in range(2):
         try:
             translated = complete(address, [
-                {"role": "user", "content": translation_prompt(text, retry=bool(attempt), product=product)}
+                {"role": "user", "content": translation_prompt(text, title=title, retry=bool(attempt), product=product)}
             ], deadline, 160 if title else 230)
             if re.search(r"\bhosted\b", text, re.I) and not re.search(r"self[- ]hosted", text, re.I):
                 translated = translated.replace("自托管", "托管")

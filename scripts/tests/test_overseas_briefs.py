@@ -72,6 +72,13 @@ class OverseasTest(unittest.TestCase):
         self.assertNotIn("agents 翻译成 智能体", prompt)
         self.assertNotIn("KV 缓存", prompt)
 
+    def test_headline_style_and_context_dependent_terms(self):
+        title = briefs.translation_prompt("Coding agents and reviews", title=True)
+        self.assertIn("科技新闻标题", title)
+        self.assertIn("reviews 翻译成 代码审查", title)
+        self.assertNotIn("代码审查", briefs.translation_prompt("A collection of book reviews"))
+        self.assertNotIn("科技新闻标题", briefs.translation_prompt("A summary of the research."))
+
     @patch.object(briefs, "complete")
     def test_retry_english_title_with_same_english_summary(self, complete):
         complete.side_effect = [ITEM["title"], BRIEF["titleZh"], BRIEF["summaryZh"]]
