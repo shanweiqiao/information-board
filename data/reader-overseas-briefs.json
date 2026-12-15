@@ -1178,35 +1178,35 @@
     },
     "https://github.com/gettsw/kv-cartridge": {
       "sourceTitle": "KV-Cartridge – Plug-and-play KV-cache modules for LLMs (up to 8.85x TTFT)",
-      "scope": "excerpt",
-      "model": "Qwen3-1.7B",
-      "titleZh": "KV-Cartridge – 开放权重的KV缓存模块用于大模型",
-      "summaryZh": "KV-Cartridge 是一种插件式KV缓存模块，可将AGENTS.md和SKILL.md编译为二进制张量文件，实现零提示令牌、15微秒挂载和动态技能热替换。",
-      "summaryEn": "KV-Cartridge is a plug-and-play KV-cache module for LLMs, compiling AGENTS.md and SKILL.md into binary tensor files for zero prompt tokens, 15-microsecond mounting, and dynamic skill hot-swapping."
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "KV-Cartridge 让大模型即插即用预计算的 KV 缓存",
+      "summaryZh": "项目把 AGENTS.md 和 SKILL.md 里的固定指令预先编译成键值张量，请求时直接载入模型的 KV 缓存，省去重复处理相同提示词的开销。",
+      "summaryEn": "KV-Cartridge compiles standing instructions into tensors that can be loaded directly into the KV cache, avoiding repeated processing of the same prompt."
     },
     "https://medium.com/ekino-france/vibe-training-a-small-open-weight-model-to-write-regular-expressions-c7224472d685": {
       "sourceTitle": "Vibe-training a small open-weight model to write regular expressions",
-      "scope": "headline",
-      "model": "Qwen3-1.7B",
-      "titleZh": "给小型开放权重模型训练韵律",
-      "summaryZh": "这条动态的主题是“给小型开放权重模型训练韵律”。",
-      "summaryEn": "Vibe-training a small open-weight model to write regular expressions"
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "用小型开放权重模型把英文描述变成正则表达式",
+      "summaryZh": "作者用 Qwen3 训练生成 JavaScript 正则表达式的模型。简单题约有六成能通过全部测试，难题降至约一成，作者不建议直接用于生产。",
+      "summaryEn": "The author trained small Qwen3 models to generate JavaScript regular expressions. About 60% of easy prompts passed all tests, compared with 10% of difficult prompts."
     },
     "https://humanrights.berkeley.edu/publications/an-international-analysis-of-the-human-rights-impacts-of-large-language-models/": {
       "sourceTitle": "An International Analysis of the Human Rights Impacts of Large Language Models",
-      "scope": "excerpt",
-      "model": "Qwen3-1.7B",
-      "titleZh": "国际大型语言模型的人权影响分析",
-      "summaryZh": "报告分析大型语言模型在法律、新闻和教育领域使用对人权的影响，包括客户、受众和学生的人权。",
-      "summaryEn": "Analysis of the Human Rights Impacts of Large Language Models by International Experts"
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "跨国研究考察大语言模型对人权的影响",
+      "summaryZh": "报告分析律师、记者和教师使用大模型时，可能给客户、受众和学生的权利带来的影响，并考察不同地区和社会经济条件下的差异。",
+      "summaryEn": "The report explores how professional use of language models affects clients, audiences and students across different regions and socioeconomic conditions."
     },
     "https://tinker-docs.thinkingmachines.ai/tinker/serving/overview/": {
       "sourceTitle": "Tinker Serving: Thinky's hosted inference API for custom fine-tuned LLMs",
-      "scope": "excerpt",
-      "model": "Qwen3-1.7B",
-      "titleZh": "Tinker Serving：Thinky 自托管推理 API 用于定制微调 LLMs",
-      "summaryZh": "Tinker Serving 是 Thinky 提供的托管推理 API，用于运行自定义微调的大型语言模型。",
-      "summaryEn": "Tinker Serving is Thinky's hosted inference API for custom fine-tuned LLMs."
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "Tinker Serving 为微调后的大模型提供托管推理接口",
+      "summaryZh": "用户可以通过兼容 OpenAI 或 Anthropic 的接口直接调用训练检查点，按词元付费，无需自行合并权重或部署模型。",
+      "summaryEn": "Tinker serves fine-tuned checkpoints through compatible APIs with per-token billing and no need to merge weights or deploy the model."
     }
   }
 }

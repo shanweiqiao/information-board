@@ -20,6 +20,13 @@ BRIEF = {"sourceTitle": ITEM["title"], "scope": "excerpt", "titleZh": "用 Skydi
 
 
 class OverseasTest(unittest.TestCase):
+    def setUp(self):
+        # Simulated failures must not emit annotations in GitHub Actions.
+        silence = patch("builtins.print")
+        silence.start()
+        self.addCleanup(silence.stop)
+
+
     def test_queue_includes_new_stale_and_untranslated_items(self):
         entry = {ITEM["url"]: BRIEF}
         self.assertFalse(list(briefs.missing([ITEM], entry)))
@@ -38,6 +45,23 @@ class OverseasTest(unittest.TestCase):
         self.assertEqual(result["titleZh"], BRIEF["titleZh"])
         self.assertEqual(generate.call_count, 2)
 
+    @patch.object(briefs, "generate")
+    def test_output_limit_retries_with_a_shorter_description(self, generate):
+        short = {field: BRIEF[field] for field in ("titleZh", "summaryZh")}
+        generate.side_effect = [ValueError("output limit"), short]
+        source = "First sentence. Second sentence. Additional material. " * 30
+        result = briefs.translate("", ITEM, (source, "excerpt"), 0)
+        self.assertTrue(briefs.validated(result))
+        self.assertEqual(result["summaryEn"], "First sentence. Second sentence.")
+        self.assertNotIn("Additional material", generate.call_args.args[2]["description"])
+
+    @patch.object(briefs, "generate")
+    def test_distinguish_hosted_from_self_hosted(self, generate):
+        for headline, prefix in (("Hosted inference", "托管"), ("Self-hosted inference", "自托管")):
+            generate.return_value = {**BRIEF, "titleZh": "自托管推理服务"}
+            result = briefs.translate("", {**ITEM, "title": headline}, articles.material(ITEM), 0)
+            self.assertEqual(result["titleZh"], prefix + "推理服务")
+
     @patch.object(articles, "article_text")
     def test_fetch_an_excerpt_only_if_needed(self, fetch):
         self.assertEqual(articles.material(ITEM), (ITEM["excerpt"], "excerpt"))
@@ -53,8 +77,7 @@ class OverseasTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 articles.public_address(host)
 
-    @patch("builtins.print")
-    def test_incomplete_run_keeps_successes_for_the_next_refresh(self, _print):
+    def test_incomplete_run_keeps_successes_for_the_next_refresh(self):
         other = {**ITEM, "url": "https://example.org/follow-up"}
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory)
