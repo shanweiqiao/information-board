@@ -1560,6 +1560,68 @@
       "summaryEn": "The author presents two new updates to the August 2026 Risk Report, focusing on catastrophic risks related to misalignment and automated AI research and development.",
       "summaryZh": "作者提出了对2026年8月风险报告的两项新更新，重点关注与不对齐以及自动化人工智能研究与开发相关的灾难性风险。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/": {
+      "sourceTitle": "xkcd 3338: Internet Friends",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "xkcd 3338：网络好友",
+      "summaryEn": "xkcd 3338: Internet Friends, tags: internet-history, xkcd, ai, generative-ai, llms",
+      "summaryZh": "xkcd 3338：互联网好友，标签：互联网历史、xkcd、人工智能、生成式人工智能、大语言模型",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://nostrface.co/": {
+      "sourceTitle": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "NostrFace——Nostr上的不可审查开放权重AI模型与数据集",
+      "summaryEn": "NostrFace indexes 2129 open models and 147 datasets on Nostr relays, verified with SHA-256, no central server, and no takedowns.",
+      "summaryZh": "NostrFace 对 Nostr 中继上的 2129 个开放模型和 147 个数据集进行索引，采用 SHA-256 验证，无中心服务器，且不会被下架。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.reddit.com/r/ClaudeAI/comments/1ymdmbr/anthropic_api_pricing_limits_diff_verified_16_dec/": {
+      "sourceTitle": "Anthropic API traps: 5x Haiku cliff, cache minimums, and Jan 2027 sunsets",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Anthropic API 潜在陷阱：Haiku 五倍悬崖、缓存最小值与 2027 年 1 月日落",
+      "summaryEn": "Anthropic API traps: 5x Haiku cliff, cache minimums, and Jan 2027 sunsets",
+      "summaryZh": "这条动态的主题是“Anthropic API 潜在陷阱：Haiku 五倍悬崖、缓存最小值与 2027 年 1 月日落”。"
+    },
+    "https://www.youtube.com/watch?v=_Fzmfsmu_9w": {
+      "sourceTitle": "Large language models can rewrite their own weights",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型可重写自身权重",
+      "summaryEn": "Large language models can rewrite their own weights, revealing how they address failures and the risks of catastrophic forgetting.",
+      "summaryZh": "大语言模型能够重写自身的权重，从而揭示它们如何应对失败以及灾难性遗忘的风险。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html": {
+      "sourceTitle": "Kimi Wins on Intelligence, DeepSeek on Efficiency",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Kimi凭智能取胜，DeepSeek凭效率取胜",
+      "summaryEn": "Kimi K3.1 Pro outperformed DeepSeek V4.1 Flash 1214 on the Intelligence Index but was more expensive per task.",
+      "summaryZh": "Kimi K3.1 Pro 在智能指数上优于 DeepSeek V4.1 Flash 1214，但每项任务的成本更高。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://hypersetai.com": {
+      "sourceTitle": "Hyperset, a coding agent with runtime vision and automatic verification",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Hyperset：具备运行时感知与自动验证能力的编程智能体",
+      "summaryEn": "Hyperset is a coding agent that uses runtime vision and automatic verification to debug and inspect app behavior.",
+      "summaryZh": "Hyperset 是一个编程智能体，它利用运行时视觉与自动验证来调试和检查应用行为。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://epoch.ai/publications/inference-scaling-research-mathematics": {
+      "sourceTitle": "Testing the limits of inference scaling for research mathematics",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "测试推理扩展在研究数学中的极限",
+      "summaryEn": "Testing the limits of inference scaling for research mathematics showed that math capability gains did not plateau with longer trajectories and more agents.",
+      "summaryZh": "对研究数学的推理扩展极限进行的测试表明，随着轨迹更长、智能体更多，数学能力提升并未趋于平稳。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
