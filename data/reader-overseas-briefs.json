@@ -1517,6 +1517,49 @@
       "summaryEn": "Vibe coding and agentic coding involve AI writing code, with the difference being four steps in agentic coding that require a developer for production readiness.",
       "summaryZh": "氛围编程与智能体编程都涉及人工智能编写代码，二者的区别在于智能体编程包含四个步骤，这些步骤需要开发者介入才能达到可投入生产的状态。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.intrace.ai/resources/article/geographic-extraction-physical-risk-intelligence": {
+      "sourceTitle": "Geographic extraction in 84ms using speculative decoding and custom GPU kernels",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "基于推测解码与自定义GPU内核，84毫秒内完成地理提取",
+      "summaryEn": "Geographic extraction in 84ms using speculative decoding and custom GPU kernels, with location detection from 123 reports taking 4.83 seconds, highlights the efficiency of the system in identifying incidents in conflict zones.",
+      "summaryZh": "使用推测解码和自定义GPU内核在84毫秒内完成地理提取，其中基于123份报告的位置检测耗时4.83秒，凸显了该系统在冲突地区识别事件的效率。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/rainer-sharp/Ai-Swarms.net": {
+      "sourceTitle": "Show HN: AI-Swarms – Connect local LLMs across locations into one network",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "AI集群——跨地域连接本地大语言模型，构建统一网络",
+      "summaryEn": "Show HN: AI-Swarms – Connect local LLMs across locations into one network",
+      "summaryZh": "这条动态的主题是“AI集群——跨地域连接本地大语言模型，构建统一网络”。"
+    },
+    "https://github.com/codebyNJ/minimo": {
+      "sourceTitle": "Show HN: Minimo – htop for AI coding agents (context, cost and burn rate)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Minimo——面向AI编程智能体的htop（上下文、成本与消耗率）",
+      "summaryEn": "Minimo is a terminal dashboard for AI coding agent sessions (Claude Code, OpenCode) that displays real-time context, cost, and burn rate without requiring a browser, with cost estimates based on LiteLLM pricing and provider-specific data.",
+      "summaryZh": "Minimo 是一个面向 AI 编程智能体会话（Claude Code、OpenCode）的终端仪表盘，可实时显示上下文、成本和消耗速率，无需浏览器；其成本估算基于 LiteLLM 定价及特定提供商数据。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/": {
+      "sourceTitle": "Open-weight models are a powerful check on market leaders",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "开放权重模型是对市场龙头的有力制衡",
+      "summaryEn": "Open-weight models are a powerful check on market leaders",
+      "summaryZh": "这条动态的主题是“开放权重模型是对市场龙头的有力制衡”。"
+    },
+    "https://www.anthropic.com/news/risk-report-updates": {
+      "sourceTitle": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "更新我们8月风险报告中的对齐情况与AI研发风险评估",
+      "summaryEn": "The author presents two new updates to the August 2026 Risk Report, focusing on catastrophic risks related to misalignment and automated AI research and development.",
+      "summaryZh": "作者提出了对2026年8月风险报告的两项新更新，重点关注与不对齐以及自动化人工智能研究与开发相关的灾难性风险。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
