@@ -1395,6 +1395,51 @@
       "summaryEn": "The author discusses the potential for preventing AI-assisted cyberattacks through the implementation of adequate security measures, highlighting the concern over well-funded groups with access to advanced resources.",
       "summaryZh": "作者探讨了通过实施充分的安全措施来防范人工智能辅助网络攻击的潜力，同时强调了人们对资金充裕且能够获取先进资源的团体的担忧。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+      "sourceTitle": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "智能体中模型移交的NVIDIA Nemotron 3.5 Decision微调",
+      "summaryEn": "Fine-tuning NVIDIA Nemotron 3.5 Decision improves agent handoffs by reducing API costs and maintaining solve rates on Terminal-Bench 2.1 and DeepSWE 1.1.",
+      "summaryZh": "对 NVIDIA Nemotron 3.5 Decision 进行微调，可通过降低 API 成本并在 Terminal-Bench 2.1 和 DeepSWE 1.1 上保持解决率，从而提升智能体的交接效果。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/trailhq/coffeehouse": {
+      "sourceTitle": "Show HN: Coffeehouse – Chat rooms for your team's coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Coffeehouse——面向团队编程智能体的聊天室",
+      "summaryEn": "Coffeehouse is a chat room for team's coding agents, enabling communication between instances of Claude Code.",
+      "summaryZh": "Coffeehouse 是面向团队编程智能体的聊天室，可实现 Claude Code 实例之间的通信。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/jonidimo/sfoltire": {
+      "sourceTitle": "Show HN: Sfoltire, Rust context proxy and pgvector memory for local LLMs",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "精简、Rust 上下文代理与 pgvector 内存，面向本地大语言模型",
+      "summaryEn": "Sfoltire is a Rust-based OpenAI context gateway and episodic memory system using PostgreSQL 17, pgvector, and a truth ledger for local LLMs, supporting 4-Leg RAG and autonomous coding sessions on a single consumer GPU.",
+      "summaryZh": "Sfoltire 是一个基于 Rust 的 OpenAI 上下文网关与情节记忆系统，采用 PostgreSQL 17、pgvector 以及用于本地大语言模型的真相账本，支持在单块消费级 GPU 上实现 4-Leg RAG 和自主编码会话。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/": {
+      "sourceTitle": "datasette-enrichments-re2 0.2a0",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "datasette-enrichments-re2 0.2a0 版本发布",
+      "summaryEn": "Datasette-enrichments-re2 0.2a0 is an enrichment plugin for SQLite that uses Google's re2 library to apply regular expression transformations, featuring hints for Datasette Agent and a preview of expected edits in Pyodide/WebAssembly.",
+      "summaryZh": "Datasette-enrichments-re2 0.2a0 是一个用于 SQLite 的富集插件，它使用 Google 的 re2 库来应用正则表达式转换，具备针对 Datasette 智能体的提示，以及在 Pyodide/WebAssembly 中对预期编辑的预览功能。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://epoch.ai/data-insights/slay-the-spire-2-dread-mode": {
+      "sourceTitle": "GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "GPT-6.3 Astra 在《杀戮尖塔2》恐惧模式中击败普通人类玩家，但仍落后于顶尖人类玩家",
+      "summaryEn": "GPT-6.3 Astra wins 17% of Dread Mode runs, trailing the top human player by 29%.",
+      "summaryZh": "GPT-6.3 Astra 在“恐惧模式”运行中赢得 17%，落后顶尖人类玩家 29%。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
