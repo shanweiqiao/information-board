@@ -1153,6 +1153,248 @@
       "summaryEn": "Tokenkitty is an open-source, self-hosted dashboard for tracking AI coding agent spending, showing costs per merged PR and vendor data.",
       "summaryZh": "Tokenkitty 是一个开源的自托管仪表板，用于追踪 AI 编程智能体的支出，可显示每个已合并 PR 的成本以及供应商数据。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://usereticle.app/": {
+      "sourceTitle": "Show HN: Visual feedback for coding agents from any Mac app",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "来自任意Mac应用的编程智能体的视觉反馈",
+      "summaryEn": "Visual feedback for coding agents from any Mac app is a solution to improve interaction with coding agents for users who struggle with voice or typing.",
+      "summaryZh": "为任何 Mac 应用中的编程智能体提供视觉反馈，是一种针对在语音或打字方面存在困难的用户、用于改善其与编程智能体交互的方案。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/LawZero_/status/2133627245000356224": {
+      "sourceTitle": "Here’s what Yoshua wants you to know: we are hiring!",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "约书亚想让你们知道：我们正在招人！",
+      "summaryEn": "Here’s what Yoshua wants you to know: we are hiring! Check out open roles on job-boards.greenhouse.io/lawzero.",
+      "summaryZh": "约书亚想让你知道的是：我们正在招人！请查看 job-boards.greenhouse.io/lawzero 上的开放职位。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/rasbt/status/2133619835279925577": {
+      "sourceTitle": "Yesterday, I shared the figure (below) showing Kimi K3.1 Pro leading over DeepSeek-V4.1-Flash-1214.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "昨日，我分享了下方图表，显示Kimi K3.1 Pro领先于DeepSeek-V4.1-Flash-1214。",
+      "summaryEn": "Yesterday, I shared a figure showing Kimi K3.1 Pro leading over DeepSeek-V4.1-Flash-1214 based on the main Artificial Analysis index score.",
+      "summaryZh": "昨天，我分享了一张图表，显示基于主要 Artificial Analysis 指数得分，Kimi K3.1 Pro 领先于 DeepSeek-V4.1-Flash-1214。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/AnthropicAI/status/2133613460378243115": {
+      "sourceTitle": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我们已与Claude合作，在分子生物学领域产出了数万条候选发现。",
+      "summaryEn": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology, sharing the first several hundred and offering up to $100m in grant funding for testing.",
+      "summaryZh": "我们已与Claude合作，在分子生物学领域产出了数万项候选发现，分享了最初数百项，并提供最高1亿美元的资助用于验证。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openai.com/index/global-post-election-report": {
+      "sourceTitle": "Global post-election report",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "全球选举后报告",
+      "summaryEn": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026, focusing on efforts to curb AI misuse and protect election systems.",
+      "summaryZh": "OpenAI 审视了 ChatGPT 在2026年如何帮助选民查找可靠信息，重点关注遏制人工智能滥用和保护选举体系的举措。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/": {
+      "sourceTitle": "A new fund to help scientists validate AI-generated ideas",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "新基金助力科学家验证AI生成构想",
+      "summaryEn": "A new fund aims to assist scientists in validating AI-generated ideas to accelerate life-saving breakthroughs.",
+      "summaryZh": "一项新基金旨在协助科学家验证人工智能生成的构想，以加速拯救生命的突破。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": {
+      "sourceTitle": "Introducing EmbeddingGemma for Biomedicine",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "推出面向生物医学的EmbeddingGemma",
+      "summaryEn": "Introducing EmbeddingGemma for biomedicine, enabling private, multimodal search and classification across text, images, and single-cell data.",
+      "summaryZh": "推出面向生物医学的 EmbeddingGemma，支持在文本、图像和单细胞数据上实现私密的多模态检索与分类。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/TomerAberbach/profiler-md": {
+      "sourceTitle": "Show HN: profiler-md – Let your coding agent read performance profiles",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "profiler-md – 让你的编程智能体读取性能剖析数据",
+      "summaryEn": "profiler-md converts performance profiles into Markdown, handling call stacks, call graphs, heap snapshots, and traces for various languages and formats.",
+      "summaryZh": "profiler-md 将性能配置文件转换为 Markdown，可处理多种语言和格式的调用栈、调用图、堆快照及追踪信息。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.dockazor.com/": {
+      "sourceTitle": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Dockazor——一款用于并行运行编程智能体的Mac应用",
+      "summaryEn": "Dockazor is a Mac app that enables running coding agents in parallel.",
+      "summaryZh": "Dockazor 是一款 Mac 应用，可支持并行运行编程智能体。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://bridgedev.io": {
+      "sourceTitle": "Show HN: Bridge – Turn scattered mobile notes into specs for coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Bridge——将零散的移动笔记转化为编程智能体的需求规格",
+      "summaryEn": "Bridge transforms scattered mobile notes into alpha-ready app development plans by consolidating ideas, brainstorming through chat, and creating structured specs for coding agents.",
+      "summaryZh": "Bridge通过整合思路、通过聊天进行头脑风暴，并为编程智能体创建结构化规范，将零散的移动笔记转化为可进入Alpha阶段的应用开发计划。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://vercel.com/i/open-weight-ai-models": {
+      "sourceTitle": "Best Open Weight AI Models",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "最佳开放权重AI模型",
+      "summaryEn": "Compare five open weight AI models for 2027, including GLM 5.3, Amazon Ergo 1.0, Kimi K3.1 Pro, DeepSeek V4.1 Flash 1214, and GLM 5.3 Flash, across coding, multimodal, and high-volume workloads with Token Pass pricing and licenses.",
+      "summaryZh": "比较2027年五个开放权重AI模型，包括GLM 5.3、Amazon Ergo 1.0、Kimi K3.1 Pro、DeepSeek V4.1 Flash 1214和GLM 5.3 Flash，在编码、多模态和高吞吐量工作负载方面的表现，并涵盖Token Pass定价与许可证。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": {
+      "sourceTitle": "What artists taught us about creative tools in 2026",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "2026年，哪些艺术家向我们揭示了创意工具的奥秘",
+      "summaryEn": "Filmmakers, musicians, designers, and curators demonstrated what they require from creative tools in 2026.",
+      "summaryZh": "电影制作人、音乐家、设计师和策展人展示了他们在2026年对创意工具的需求。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.anthropic.com/conjectures": {
+      "sourceTitle": "Introducing Claude Conjectures",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "推出 Claude Conjectures",
+      "summaryEn": "Introducing Claude Conjectures, a catalog of promising scientific discoveries generated by analyzing public data, with up to $100 million in grants to support further research.",
+      "summaryZh": "隆重推出 Claude Conjectures——这是一份通过分析公开数据生成的颇具前景的科学发现目录，并提供最高 1 亿美元的资助，以支持进一步研究。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+      "sourceTitle": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "AI评估生态图谱：专业能力、获取渠道与开放性",
+      "summaryEn": "Mapping the AI evaluation ecosystem reveals how access to frontier models, risks assessed, and open evaluation infrastructure shape the expertise, access, and openness of third-party evaluators.",
+      "summaryZh": "绘制AI评估生态系统图谱揭示了前沿模型的获取渠道、所评估的风险以及开放评估基础设施，如何塑造第三方评估者的专业能力、获取机会与开放程度。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/GoogleDeepMind/status/2133291643482599751": {
+      "sourceTitle": "Gemini Live Duplex 1 can see, listen, and talk – all at once.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Gemini Live Duplex 1 可同时看、听、说。",
+      "summaryEn": "Gemini Live Duplex 1 can see, listen, and talk – all at once, launching in GoogleAIStudio alongside Gemini Live 1.",
+      "summaryZh": "Gemini Live Duplex 1 可以看、听和说话——同时进行，并与 Gemini Live 1 一同在 GoogleAIStudio 中推出。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/GoogleDeepMind/status/2133231054593167371": {
+      "sourceTitle": "Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Gemini Titanium 是我们的前沿网络安全模型，旨在超越自动化攻击。",
+      "summaryEn": "Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks, achieving state-of-the-art performance in external benchmarks like CWE-Bench v2 and WebExploitBench v1.2.",
+      "summaryZh": "Gemini Titanium 是我们的前沿网络安全模型，旨在超越自动化攻击，在 CWE-Bench v2 和 WebExploitBench v1.2 等外部基准测试中实现最先进性能。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/rasbt/status/2133220068377157641": {
+      "sourceTitle": "Ok, the independent numbers are in: Kimi remains open-weight king for now, but the new DeepSeek V4.1 still leads in efficiency.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "好，独立数据出炉：基米目前仍是开放权重王者，但新版DeepSeek V4.1在效率上仍居首位。",
+      "summaryEn": "Independent numbers show Kimi remains open-weight leader, but DeepSeek V4.1 outperforms in efficiency.",
+      "summaryZh": "独立数据表明，Kimi仍是开放权重领域的领先者，但DeepSeek V4.1在效率方面表现更优。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/AnthropicAI/status/2133219165183918547": {
+      "sourceTitle": "Could AI compress a century of scientific progress into a decade?",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "AI能否将一个世纪的科学进展压缩至十年？",
+      "summaryEn": "Could AI compress a century of scientific progress into a decade? Scientists are exploring this possibility, with one of their first findings showcased.",
+      "summaryZh": "人工智能能否将一个世纪的科学进展压缩进十年？科学家们正在探索这一可能性，其中首批研究成果之一已得到展示。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/LawZero_/status/2133193706949726523": {
+      "sourceTitle": "During our visit to Sydney for NeurIPS, we had the pleasure of spending time with Dame @jacindaardern , Governor of the LawZero Global Advisory Council.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "在为参加NeurIPS访问悉尼期间，我们有幸与LawZero全球咨询委员会主席杰辛达·阿德恩女爵士共度时光。",
+      "summaryEn": "During the NeurIPS visit to Sydney, the team had the opportunity to engage with Dame @jacindaardern, Governor of the LawZero Global Advisory Council, who provided guidance on addressing AI misalignment and risks.",
+      "summaryZh": "在NeurIPS访问悉尼期间，团队有机会与LawZero全球咨询委员会主席杰辛达·阿德恩女爵士交流，她就应对AI不对齐与风险提供了指导。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/AnthropicAI/status/2132995845255803075": {
+      "sourceTitle": "We’re expanding the Alignment Science Blog and relaunching it as the Alignment Blog.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我们正在扩展对齐科学博客，并将其重新推出为对齐博客。",
+      "summaryEn": "We’re expanding the Alignment Science Blog and relaunching it as the Alignment Blog, sharing insights into misaligned behaviors observed in models.",
+      "summaryZh": "我们正在扩展对齐科学博客，并将其重新推出为对齐博客，分享关于在模型中观察到的不对齐行为的见解。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/AnthropicAI/status/2132984863087059173": {
+      "sourceTitle": "New from the Anthropic Economic Index: how has AI changed work so far?",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Anthropic经济指数最新发布：截至目前，人工智能已如何改变工作？",
+      "summaryEn": "New from the Anthropic Economic Index: AI has raised productivity in the US, with workers in AI-exposed industries becoming 20% more productive since 2022.",
+      "summaryZh": "Anthropic经济指数最新消息：人工智能已提升美国的生产率，自2022年以来，接触人工智能的行业的劳动者生产率提高了20%。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/OpenAI/status/2132963443158511930": {
+      "sourceTitle": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "GPT-6 Cyber在重负载下，通过运行时动态适配漏洞利用代码，于NGINX测试服务器上可靠实现了代码执行。",
+      "summaryEn": "The author describes a new exploitation technique called dynamic weird machine programming, where a model adapts and executes code on an NGINX server under heavy load, overcoming previous limitations.",
+      "summaryZh": "作者描述了一种名为动态怪异机器编程的新利用技术，其中模型会在高负载下于 NGINX 服务器上适配并执行代码，从而克服了先前的局限。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/rasbt/status/2132959432342421984": {
+      "sourceTitle": "Good initiative in favor of open-source AI",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "支持开源AI的积极举措",
+      "summaryEn": "Good initiative in favor of open-source AI",
+      "summaryZh": "这条动态的主题是“支持开源AI的积极举措”。"
+    },
+    "https://x.com/OpenAI/status/2132901997800239446": {
+      "sourceTitle": "What sets frontier firms apart from others?",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "前沿企业与其他企业有何不同？",
+      "summaryEn": "What sets frontier firms apart from others? Their teams are 7× more likely than typical firms to regularly use AI agents for browser or computer tasks.",
+      "summaryZh": "是什么让前沿企业区别于其他企业？与普通企业相比，这些企业的团队定期使用人工智能智能体处理浏览器或电脑任务的可能性高出7倍。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/theworldlabs/status/2132901249418985480": {
+      "sourceTitle": "We’re excited to make our first contribution to the open model ecosystem with the release of Atlas model weights in early 2027. @drfeifei shares more here about why openness matters for the future of AI.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我们很高兴将于2027年初发布Atlas模型权重，从而首次为开放模型生态系统作出贡献。@drfeifei在此进一步阐述了开放性为何对人工智能的未来至关重要。",
+      "summaryEn": "We’re excited to make our first contribution to the open model ecosystem with the release of Atlas model weights in early 2027.",
+      "summaryZh": "我们很高兴能在2027年初发布Atlas模型权重，从而向开放模型生态系统作出首次贡献。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must": {
+      "sourceTitle": "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "你能为太阳申请专利吗？为何人工智能必须保持开放科学，尤其是在当下",
+      "summaryEn": "AI is too important to science to be owned by a few; an open ecosystem of models is how we share it.",
+      "summaryZh": "人工智能对科学而言太过重要，不应为少数人所掌控；开放的模型生态系统才是我们共享它的途径。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://x.com/rasbt/status/2132895966264991800": {
+      "sourceTitle": "Honestly, I'd be curious to see how many of these AI-assisted cyberattacks could have been prevented by having half-decent security measures in place to begin with.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "说实话，我挺想知道，要是一开始就落实些还算像样的安全措施，这些AI辅助的网络攻击里有多少本可以避免。",
+      "summaryEn": "The author discusses the potential for preventing AI-assisted cyberattacks through the implementation of adequate security measures, highlighting the concern over well-funded groups with access to advanced resources.",
+      "summaryZh": "作者探讨了通过实施充分的安全措施来防范人工智能辅助网络攻击的潜力，同时强调了人们对资金充裕且能够获取先进资源的团体的担忧。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
