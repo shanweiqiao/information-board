@@ -1,7 +1,7 @@
 {
   "topics": {
     "learning": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "papers": [
         {
           "id": "W2970971581",
@@ -22,7 +22,7 @@
               ]
             }
           ],
-          "recentCitations": 1056
+          "recentCitations": 1015
         },
         {
           "id": "W2899283552",
@@ -43,7 +43,7 @@
               ]
             }
           ],
-          "recentCitations": 1212
+          "recentCitations": 1157
         },
         {
           "id": "W2531409750",
@@ -64,7 +64,7 @@
               ]
             }
           ],
-          "recentCitations": 172
+          "recentCitations": 163
         },
         {
           "id": "W2257979135",
@@ -85,7 +85,7 @@
               ]
             }
           ],
-          "recentCitations": 116
+          "recentCitations": 110
         },
         {
           "id": "W2581082771",
@@ -106,7 +106,7 @@
               ]
             }
           ],
-          "recentCitations": 202
+          "recentCitations": 194
         },
         {
           "id": "W4407684077",
@@ -221,7 +221,7 @@
       ]
     },
     "llm": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "papers": [
         {
           "id": "W3168867926",
@@ -247,7 +247,7 @@
               ]
             }
           ],
-          "recentCitations": 2199
+          "recentCitations": 2130
         },
         {
           "id": "W7133224126",
@@ -268,7 +268,7 @@
               ]
             }
           ],
-          "recentCitations": 860
+          "recentCitations": 826
         },
         {
           "id": "W4323655724",
@@ -289,7 +289,7 @@
               ]
             }
           ],
-          "recentCitations": 1095
+          "recentCitations": 1053
         },
         {
           "id": "W7133239970",
@@ -310,7 +310,7 @@
               ]
             }
           ],
-          "recentCitations": 831
+          "recentCitations": 789
         },
         {
           "id": "W3177813494",
@@ -331,7 +331,7 @@
               ]
             }
           ],
-          "recentCitations": 458
+          "recentCitations": 438
         },
         {
           "id": "W7125861034",
@@ -352,7 +352,7 @@
               ]
             }
           ],
-          "recentCitations": 93
+          "recentCitations": 91
         },
         {
           "id": "W4364320763",
@@ -373,7 +373,7 @@
               ]
             }
           ],
-          "recentCitations": 39
+          "recentCitations": 36
         },
         {
           "id": "W4407570917",
@@ -394,7 +394,7 @@
               ]
             }
           ],
-          "recentCitations": 21
+          "recentCitations": 20
         },
         {
           "id": "W7154505894",
@@ -420,7 +420,7 @@
               ]
             }
           ],
-          "recentCitations": 41
+          "recentCitations": 38
         },
         {
           "id": "W4416249188",
@@ -441,12 +441,12 @@
               ]
             }
           ],
-          "recentCitations": 29
+          "recentCitations": 25
         }
       ]
     },
     "conditional": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "papers": [
         {
           "id": "W2242818861",
@@ -467,7 +467,7 @@
               ]
             }
           ],
-          "recentCitations": 154
+          "recentCitations": 150
         },
         {
           "id": "W3040573126",
@@ -497,7 +497,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 63
+          "recentCitations": 60
         },
         {
           "id": "W3122317902",
@@ -518,7 +518,7 @@
               ]
             }
           ],
-          "recentCitations": 48
+          "recentCitations": 46
         },
         {
           "id": "W2962944050",
@@ -539,7 +539,7 @@
               ]
             }
           ],
-          "recentCitations": 13
+          "recentCitations": 11
         },
         {
           "id": "W7125931475",
@@ -650,7 +650,7 @@
       ]
     },
     "moe": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "papers": [
         {
           "id": "W2581624817",
@@ -671,7 +671,7 @@
               ]
             }
           ],
-          "recentCitations": 290
+          "recentCitations": 275
         },
         {
           "id": "W3119866685",
@@ -692,7 +692,7 @@
               ]
             }
           ],
-          "recentCitations": 208
+          "recentCitations": 202
         },
         {
           "id": "W4390723197",
@@ -707,7 +707,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 90
+          "recentCitations": 89
         },
         {
           "id": "W4396815229",
@@ -722,7 +722,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 93
+          "recentCitations": 90
         },
         {
           "id": "W2809290718",
@@ -743,7 +743,7 @@
               ]
             }
           ],
-          "recentCitations": 43
+          "recentCitations": 42
         },
         {
           "id": "W4404308452",
@@ -779,7 +779,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 13
+          "recentCitations": 12
         },
         {
           "id": "W4404942814",
@@ -815,7 +815,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 22
+          "recentCitations": 21
         },
         {
           "id": "W7125788182",
@@ -836,12 +836,12 @@
               ]
             }
           ],
-          "recentCitations": 7
+          "recentCitations": 6
         }
       ]
     },
     "early-exit": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "papers": [
         {
           "id": "W2962677625",
@@ -862,7 +862,7 @@
               ]
             }
           ],
-          "recentCitations": 46
+          "recentCitations": 43
         },
         {
           "id": "W3035038672",
@@ -883,7 +883,7 @@
               ]
             }
           ],
-          "recentCitations": 28
+          "recentCitations": 26
         },
         {
           "id": "W4402671987",
@@ -898,7 +898,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 52
+          "recentCitations": 51
         },
         {
           "id": "W3033737024",
@@ -961,7 +961,7 @@
               ]
             }
           ],
-          "recentCitations": 5
+          "recentCitations": 4
         },
         {
           "id": "W4415991023",
@@ -1025,7 +1025,7 @@
               ]
             }
           ],
-          "recentCitations": 1
+          "recentCitations": 0
         },
         {
           "id": "W4414819077",
@@ -1051,7 +1051,7 @@
       ]
     },
     "audio": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "papers": [
         {
           "id": "W4388718054",
@@ -1265,7 +1265,7 @@
       ]
     },
     "loop": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "papers": [
         {
           "id": "W4407310640",
@@ -1291,7 +1291,7 @@
               ]
             }
           ],
-          "recentCitations": 115
+          "recentCitations": 113
         },
         {
           "id": "W4318719568",
@@ -1317,7 +1317,7 @@
               ]
             }
           ],
-          "recentCitations": 53
+          "recentCitations": 52
         },
         {
           "id": "W4414850566",
@@ -1338,7 +1338,7 @@
               ]
             }
           ],
-          "recentCitations": 58
+          "recentCitations": 56
         },
         {
           "id": "W4388962886",
@@ -1416,7 +1416,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 12
+          "recentCitations": 11
         },
         {
           "id": "W7154180940",
@@ -1477,12 +1477,12 @@
               ]
             }
           ],
-          "recentCitations": 10
+          "recentCitations": 9
         }
       ]
     },
     "voice-agent": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "papers": [
         {
           "id": "W4404390495",
@@ -1649,7 +1649,7 @@
               ]
             }
           ],
-          "recentCitations": 2
+          "recentCitations": 1
         },
         {
           "id": "W7154695734",
@@ -1696,7 +1696,7 @@
       ]
     },
     "speculative-decoding": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "papers": [
         {
           "id": "W4310561894",
@@ -1717,7 +1717,7 @@
               ]
             }
           ],
-          "recentCitations": 216
+          "recentCitations": 207
         },
         {
           "id": "W4319166707",
@@ -1732,7 +1732,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 114
+          "recentCitations": 107
         },
         {
           "id": "W4391335474",
@@ -1753,7 +1753,7 @@
               ]
             }
           ],
-          "recentCitations": 80
+          "recentCitations": 76
         },
         {
           "id": "W4402671987",
@@ -1768,7 +1768,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 52
+          "recentCitations": 51
         },
         {
           "id": "W4402683901",
@@ -1789,7 +1789,7 @@
               ]
             }
           ],
-          "recentCitations": 27
+          "recentCitations": 25
         },
         {
           "id": "W7128006584",
@@ -1810,7 +1810,7 @@
               ]
             }
           ],
-          "recentCitations": 71
+          "recentCitations": 67
         },
         {
           "id": "W7167612858",
@@ -1836,7 +1836,7 @@
               ]
             }
           ],
-          "recentCitations": 42
+          "recentCitations": 40
         },
         {
           "id": "W7154242594",

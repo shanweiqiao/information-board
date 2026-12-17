@@ -5745,6 +5745,16 @@
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/esann.yml"
     },
     {
+      "conference": "CVC",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Round 2",
+      "cutoff": "2026-12-02T11:59:59+00:00",
+      "url": "https://saiconference.com/CVC",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvc.yml"
+    },
+    {
       "conference": "RSS",
       "year": 2027,
       "rank": "N",
@@ -5795,16 +5805,6 @@
       "pairedCutoff": "2026-12-08T11:59:59+00:00",
       "url": "https://icaps27.icaps-conference.org/",
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
-    },
-    {
-      "conference": "CVC",
-      "year": 2027,
-      "rank": "N",
-      "kind": "paper",
-      "comment": "Round 2",
-      "cutoff": "2026-12-16T11:59:59+00:00",
-      "url": "https://saiconference.com/CVC",
-      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvc.yml"
     },
     {
       "conference": "IntelliSys",
@@ -5878,6 +5878,16 @@
       "pairedCutoff": "2027-01-23T11:59:59+00:00",
       "url": "https://icml.cc/Conferences/2027",
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icml.yml"
+    },
+    {
+      "conference": "CVC",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Late Breaking Round",
+      "cutoff": "2027-01-16T11:59:59+00:00",
+      "url": "https://saiconference.com/CVC",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvc.yml"
     },
     {
       "conference": "GECCO",
