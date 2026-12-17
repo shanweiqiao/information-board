@@ -1666,6 +1666,33 @@
       "summaryEn": "OpenRouter reports that open-weight models now dominate token traffic, with their share rising from 31% to 78%, driven by agentic AI and rapid growth in AI usage.",
       "summaryZh": "OpenRouter报告称，开放权重模型如今主导着Token流量，其份额从31%升至78%，这得益于智能体AI以及AI使用的快速增长。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits": {
+      "sourceTitle": "Understanding ChatGPT and Codex shared usage limits",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "了解ChatGPT与Codex共享使用限额",
+      "summaryEn": "ChatGPT and Codex share usage allowances on Plus, Pro, and Business plans, with token-based measurement depending on model complexity and tasks, and Instant chats are unlimited.",
+      "summaryZh": "ChatGPT与Codex在Plus、Pro和Business套餐中共享使用额度，采用基于Token的计量方式，具体取决于模型复杂度和任务类型，即时聊天则不限量。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/werk-dev/werk": {
+      "sourceTitle": "How HN: Werk, file-based stages, script checks, and guardrails for coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "HN 如何：面向编程智能体的 Werk、基于文件的阶段、脚本检查与护栏",
+      "summaryEn": "Agent workspaces with stages, checks, and a journal, offering structured environments for AI coding agents across multiple platforms.",
+      "summaryZh": "配备阶段、检查和日志的智能体工作区，为跨多个平台的AI编程智能体提供结构化环境。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openintelligence.foundation/protect-open-models/": {
+      "sourceTitle": "We call upon Congress to protect open source and open-weight A.I.",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我们呼吁国会保护开源与开放权重人工智能。",
+      "summaryEn": "The text provides a link to an archived web page containing an excerpt from a source that discusses various topics, but the specific content of the excerpt is not provided.",
+      "summaryZh": "该文本提供了一个指向存档网页的链接，该网页包含来自某来源的节选内容，该来源涉及多个主题，但并未提供该节选的具体内容。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
