@@ -1486,6 +1486,14 @@
       "summaryEn": "We built an ML engineer agent that autonomously handles the entire ML lifecycle, including data preparation, model training, evaluation, deployment, and retraining.",
       "summaryZh": "我们构建了一个机器学习工程智能体，该智能体可自主处理整个机器学习生命周期，包括数据准备、模型训练、评估、部署和再训练。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://mistral.ai/news/mistral-5/": {
+      "sourceTitle": "Mistral 5. Nano and Flash",
+      "scope": "article",
+      "model": "Codex",
+      "titleZh": "Mistral 5 Nano 和 Flash 预览版发布",
+      "summaryEn": "Mistral developed both open-weight models with NVIDIA and the Nemotron Coalition. Nano activates 7 billion of its 95 billion parameters per token, while Flash activates 24 billion of 422 billion.",
+      "summaryZh": "Mistral 与英伟达及 Nemotron 联盟合作开发了这两款开放权重模型。Nano 共有 950 亿参数，每个 token 激活 70 亿。Flash 共有 4220 亿参数，每个 token 激活 240 亿。"
     }
   }
 }
