@@ -4,7 +4,7 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-18T04:54:53+00:00",
+      "checkedAt": "2026-12-18T04:57:06+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -55,7 +55,7 @@
     "claude-articles": {
       "provider": "anthropic",
       "url": "https://claude.com/resources/articles/rss.xml",
-      "checkedAt": "2026-12-18T04:54:53+00:00",
+      "checkedAt": "2026-12-18T04:57:06+00:00",
       "items": [
         {
           "title": "How the Claude Code team uses Artifacts",
@@ -146,7 +146,7 @@
     "anthropic-launches": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-18T04:54:53+00:00",
+      "checkedAt": "2026-12-18T04:57:06+00:00",
       "items": [
         {
           "title": "Introducing Claude Conjectures",
@@ -160,7 +160,7 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-18T04:54:53+00:00",
+      "checkedAt": "2026-12-18T04:57:06+00:00",
       "items": [
         {
           "title": "Anthropic Economic Index report: Undercurrents",
@@ -251,7 +251,7 @@
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-18T04:54:53+00:00",
+      "checkedAt": "2026-12-18T04:57:06+00:00",
       "items": [
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -342,7 +342,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-18T04:54:53+00:00",
+      "checkedAt": "2026-12-18T04:57:06+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -434,7 +434,7 @@
     "openai-products": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-18T04:54:53+00:00",
+      "checkedAt": "2026-12-18T04:57:06+00:00",
       "items": [
         {
           "title": "Meet Skydive",
