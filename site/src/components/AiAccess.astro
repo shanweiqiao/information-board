@@ -36,6 +36,8 @@ const usd = new Intl.NumberFormat(t('zh-CN', 'en'), {
 });
 const money = (amount: number) => usd.format(amount);
 const sampleOutput = .2;
+const apiChecks: Record<string, string> = apiCosts.checks ?? {};
+const costModels = [...apiCosts.models].sort((a, b) => Number(b.flagship) - Number(a.flagship));
 ---
 
 <section class="access-section" id="claude-access-heading" aria-labelledby="china-access-heading">
@@ -73,21 +75,25 @@ const sampleOutput = .2;
   <h2 id="usage-costs-heading">{t('GPT、Claude 与 Gemini 使用成本', 'GPT, Claude, and Gemini costs')}</h2>
   {apiCosts?.models?.length > 0 && <div class="cost-group">
     <h3>{t('模型 API · 美元/百万 token', 'Model API · USD/million tokens')}</h3>
-    <span class="access-meta">{t('最近核验', 'Checked')} <time datetime={apiCosts.checkedAt}>{apiCosts.checkedAt.slice(0, 10)}</time></span>
-    <div class="cost-scroll" role="region" aria-label={t('模型 API 价格表', 'Model API prices')} tabindex="0">
+    <p class="cost-note">{t('前三款为旗舰模型，其余为各家在 LiveBench 综合或编程评测中领先的型号。示例用量为 100 万输入和 20 万输出 token。', 'The three flagships are followed by other family leaders in overall or coding scores on LiveBench. The example uses 1M input and 200K output tokens.')}</p>
+    <div class="cost-scroll api-prices" role="region" aria-label={t('模型 API 价格表', 'Model API prices')} tabindex="0">
       <table>
-        <thead><tr><th scope="col">{t('代表模型', 'Model')}</th><th scope="col">{t('输入', 'Input')}</th><th scope="col">{t('输出', 'Output')}</th><th scope="col">{t('100 万输入 + 20 万输出', '1M input + 200K output')}</th></tr></thead>
+        <thead><tr><th scope="col">{t('模型', 'Model')}</th><th scope="col">{t('输入', 'Input')}</th><th scope="col">{t('输出', 'Output')}</th><th scope="col">{t('示例费用', 'Example')}</th><th scope="col">{t('核验日期', 'Checked')}</th></tr></thead>
         <tbody>
-          {apiCosts.models.map((model) => <tr>
-            <th scope="row"><a href={model.url}>{model.model}</a></th>
+          {costModels.map((model) => <tr>
+            <th scope="row">
+              <a href={model.url}>{model.model}</a>{model.flagship && <span class="cost-tier">{t('旗舰', 'Flagship')}</span>}
+              <span class="mobile-check">{t('核验', 'Checked')} <time datetime={apiChecks[model.provider]}>{apiChecks[model.provider]?.slice(0, 10) ?? '—'}</time></span>
+            </th>
             <td>{money(model.inputPrice)}</td>
             <td>{money(model.outputPrice)}</td>
             <td><strong>{money(model.inputPrice + sampleOutput * model.outputPrice)}</strong></td>
+            <td><time datetime={apiChecks[model.provider]}>{apiChecks[model.provider]?.slice(0, 10) ?? '—'}</time></td>
           </tr>)}
         </tbody>
       </table>
     </div>
-    <p class="cost-note">{t('估算按标准文本 API 费率。实际费用还取决于缓存、上下文长度、推理 token、工具调用和税费。', 'The estimate uses standard text API rates. Actual costs depend on caching, context length, reasoning tokens, tools, and taxes.')}</p>
+    <p class="cost-note">{t('示例按多次短上下文请求的标准文本费率计算。缓存、长上下文、额外推理 token、工具及税费可能改变实际费用。', 'The example adds up multiple short-context requests at standard text rates. Actual costs depend on caching, context length, reasoning tokens, tools, and taxes.')}</p>
   </div>}
   <div class="cost-group">
     <h3>{t('个人订阅 · 美元/月', 'Individual subscriptions · USD/month')}</h3>
@@ -158,6 +164,8 @@ const sampleOutput = .2;
     border: 1px solid var(--paper-line); border-radius: .35rem; padding: .22rem .45rem;
     background: var(--paper-control); color: var(--paper-ink); font: inherit; cursor: pointer;
   }
+  .cost-tier { display: inline-block; margin-inline-start: .4rem; color: var(--paper-accent); font-size: .72rem; font-weight: 500; }
+  .cost-scroll time { white-space: nowrap; color: var(--paper-ink-soft); font-size: .78rem; }
   .cost-group { margin-block: 1.1rem; }
   .cost-group h3 { display: inline-block; margin: 0 .55rem .4rem 0; font-size: .96rem; }
   .cost-group > .access-meta { display: inline; }
@@ -170,5 +178,14 @@ const sampleOutput = .2;
   .plans { display: flex; flex-wrap: wrap; gap: .18rem .65rem; padding: 0; margin: 0; list-style: none; }
   .plans li { white-space: nowrap; }
   .cost-note { color: var(--paper-ink-soft); font-size: .82rem; margin: .5rem 0; }
-  @media (max-width: 46rem) { .access-grid { grid-template-columns: minmax(0, 1fr); } }
+  .mobile-check { display: none; }
+  @media (max-width: 46rem) {
+    .access-grid { grid-template-columns: minmax(0, 1fr); }
+    .api-prices table, .api-prices th:first-child { min-width: 0; }
+    .api-prices :is(th, td) { padding-inline: .25rem; font-size: .8rem; }
+    .api-prices td { white-space: nowrap; }
+    .api-prices tr > :last-child { display: none; }
+    .mobile-check { display: block; color: var(--paper-ink-soft); font-size: .72rem; font-weight: 400; }
+    .mobile-check time { font-size: inherit; }
+  }
 </style>

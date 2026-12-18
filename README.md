@@ -14,6 +14,12 @@ Codex、Claude Code 和 Google Antigravity 的额度卡片收录经 X 官方嵌�
 
 GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署，无需个人访问令牌。失败的来源保留上次收录记录。页面上的研究列表链接到两家公司的官网。
 
+### 模型价格与官方更新
+
+[使用成本](https://shanweiqiao.github.io/information-board/ai-watch/#usage-costs-heading) 与 [性能对比](https://shanweiqiao.github.io/information-board/ai-watch/#model-comparison-heading) 由 Pages 工作流按 UTC 日期复核。OpenAI 读取模型目录的旗舰标记和对应型号页，Claude 读取官方最新模型表首列，Gemini 读取官方标注的最强推理模型。另列 LiveBench 当前综合或编程领先且能匹配官方价格的型号。每家独立保存最近核验日期，无法解析时沿用该厂商的已核验数据。示例累计多次短上下文标准文本 API 用量，订阅费另表列出。可用 `python scripts/update_ai_briefing.py --force` 立即复核。
+
+[产品与功能](https://shanweiqiao.github.io/information-board/ai-watch/?news=product#research-heading) 随每小时的 Pages 工作流检查 OpenAI 官方 RSS 的 Product 分类、Anthropic 新闻发布和 Claude 官方文章。科研和模型另行分类，重复链接优先标为模型。中文版优先复用阅读页中原文链接和标题都匹配的译名，暂无译名时保留原题。各来源保留最近最多 14 条，打开网页后约每五分钟检查快照。可用 `python scripts/update_ai_news.py` 重采。调度可能延迟，单一来源失败时保留其上一份快照。
+
 ## 共享边栏
 
 备忘录和天气地点默认保存在当前浏览器，并在各页面共用。通过「复制地点链接」可以把已选城市带到另一台设备，打开链接后确认导入。允许设备定位后，天气查询会把保留两位小数的经纬度发给 Open-Meteo。右侧显示设备时间和所选地点的当地时间与天气。天气默认展示沈阳和杭州，地点可通过城市搜索或主动定位修改。 [Open-Meteo](https://open-meteo.com/)
@@ -58,7 +64,7 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 ## 本地构建
 
-1. 在仓库根目录运行 `python -m pip install beautifulsoup4==4.13.5`，然后运行 `python scripts/update_ai_news.py`、`node scripts/update_ai_quota.mjs` 和 `python scripts/update_models.py --force` 更新快照。
+1. 在仓库根目录运行 `python -m pip install beautifulsoup4==4.13.5`，然后运行 `python scripts/update_ai_briefing.py --force`、`python scripts/update_ai_news.py`、`node scripts/update_ai_quota.mjs` 和 `python scripts/update_models.py --force` 更新快照。
 2. 在 `site/` 运行 `bun install --frozen-lockfile --ignore-scripts` 和 `node node_modules/.bin/astro build`。Node 需满足 Navfolio 的版本要求。
 
 ## 同步精简版个人主页

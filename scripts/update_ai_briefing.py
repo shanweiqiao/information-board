@@ -1,4 +1,4 @@
-"""Refresh the official Claude region policy and the public LiveBench comparison."""
+"""Refresh Claude regions, LiveBench leaders and official API prices."""
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -7,6 +7,7 @@ from datetime import date, datetime, timezone
 from decimal import Decimal, ROUND_HALF_UP
 from html import unescape
 from html.parser import HTMLParser
+from http.client import HTTPException
 import io
 import json
 from pathlib import Path
@@ -15,6 +16,8 @@ import subprocess
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
+
+from ai_prices import usage_costs
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -173,56 +176,9 @@ def livebench():
             "providers": parse_scores(table, categories, bundle)}
 
 
-
-COST_SOURCES = {
-    "openai": ("GPT-6.2 Astra", "https://developers.openai.com/api/docs/models/gpt-6.2-astra"),
-    "claude": ("Claude Fable 5.2", "https://platform.claude.com/docs/en/models/fable-5-2/overview.md"),
-    "gemini": ("Gemini 4 Neon", "https://aistudio.google.com/docs/pricing.md"),
-}
-USD = r"\$(\d+(?:\.\d+)?)"
-
-
-def api_price(entry):
-    provider, (model, url) = entry
-    document = fetch(url)
-    if provider == "openai":
-        block = text(document)
-        price = re.search(
-            rf"Text tokens\s+Per 1M tokens\s+Input\s+{USD}\s+Cached input\s+{USD}"
-            rf".{{0,130}}?\s+Output\s+{USD}", block
-        )
-        values = (price[1], price[3]) if price else ()
-    elif provider == "claude":
-        price = re.search(
-            rf"Input pricing:\s*{USD}\s*/\s*MTok\s*·\s*Output pricing:\s*{USD}\s*/\s*MTok", document
-        )
-        values = price.groups() if price else ()
-    else:
-        model_section = re.search(r"(?ms)^## Gemini 4 Neon\b.*?(?=^## |\Z)", document)
-        standard = re.search(r'(?s)\{% tab title="Standard" %\}(.*?)\{% /tab %\}', model_section[0]) if model_section else None
-        if standard and "per 1M tokens in USD" in standard[1]:
-            blocks = re.split(r"(?m)^\s*---\s*$", standard[1])
-            rows = [next((block for block in blocks if re.search(rf"(?m)^\s*\* {feature}\b", block)), "")
-                    for feature in ("Input price", "Output price")]
-            values = tuple(match[1] for block in rows
-                           if (match := re.search(rf"(?m)^\s*\* {USD}\s*$", block)))
-        else:
-            values = ()
-    if len(values) != 2 or not all(0 < Decimal(value) < 1000 for value in values):
-        raise ValueError(f"{model}: could not verify standard USD prices for one million tokens")
-    return {"provider": provider, "model": model, "inputPrice": float(values[0]),
-            "outputPrice": float(values[1]), "url": url.removesuffix(".md")}
-
-
-def usage_costs():
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        return {"models": list(pool.map(api_price, COST_SOURCES.items()))}
-
-
 def update(previous, now, force=False):
     sources = (("claude", "America/Los_Angeles", "effectiveOn", claude_policy),
-               ("benchmarks", "UTC", "release", livebench),
-               ("apiCosts", "UTC", None, usage_costs))
+               ("benchmarks", "UTC", "release", livebench))
 
     def refresh(source):
         key, zone, date_key, collect = source
@@ -234,7 +190,7 @@ def update(previous, now, force=False):
             record = collect()
             if date_key and record[date_key] < cached.get(date_key, ""):
                 raise ValueError("source returned an older release than the saved snapshot")
-        except (OSError, ValueError, ArithmeticError, KeyError, TypeError) as error:
+        except (OSError, HTTPException, ValueError, ArithmeticError, KeyError, TypeError) as error:
             print(f"{key}: {error}. Kept the last verified snapshot.", flush=True)
             return key, cached
         if {k: v for k, v in cached.items() if k not in {"checkedAt", "localDay", "changedAt"}} == record:
@@ -245,7 +201,9 @@ def update(previous, now, force=False):
         return key, {**record, "changedAt": changed, "checkedAt": now.isoformat(timespec="seconds"), "localDay": day}
 
     with ThreadPoolExecutor(max_workers=len(sources)) as pool:
-        return dict(pool.map(refresh, sources))
+        result = dict(pool.map(refresh, sources))
+    result["apiCosts"] = usage_costs(fetch, result["benchmarks"], previous.get("apiCosts", {}), now, force)
+    return result
 
 
 def main():

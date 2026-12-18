@@ -1,9 +1,9 @@
 import { getPublic, isQuotaNotice, ordered, quotaCountdown, quotaTiming, quotaTimingLabel, refreshQuota } from './quota-sources.mjs';
 import { favoriteButton } from './favorites.mjs';
+import { newsTitle, officialNews } from './official-news.mjs';
 import { t } from './language.mjs';
 
 const remote = 'https://raw.githubusercontent.com/shanweiqiao/information-board/main/data';
-const authorities = { openai: 'openai.com', anthropic: 'www.anthropic.com' };
 
 function watch(root) {
   const filters = root.querySelector('[data-filter-group]');
@@ -12,7 +12,9 @@ function watch(root) {
     timeZone: 'Asia/Shanghai', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
   });
   const formatTime = (date) => timeFormat.format(new Date(date));
-  let selected = 'all';
+  const requested = new URLSearchParams(location.search).get('news');
+  let selected = [...filters.querySelectorAll('[data-filter]')].some((b) => b.dataset.filter === requested)
+    ? requested : 'all';
   let lastNews = 0;
   let lastQuota = 0;
   let updatingQuota = false;
@@ -23,15 +25,6 @@ function watch(root) {
     item.textContent = text;
     if (className) item.className = className;
     return item;
-  }
-
-  function officialLink(value, host) {
-    try {
-      const url = new URL(value);
-      return url.protocol === 'https:' && url.hostname === host && !url.username;
-    } catch {
-      return false;
-    }
   }
 
   function applyFilter() {
@@ -55,6 +48,10 @@ function watch(root) {
     const button = event.target.closest('button[data-filter]');
     if (!button) return;
     selected = button.dataset.filter;
+    const url = new URL(location.href);
+    if (selected === 'all') url.searchParams.delete('news');
+    else url.searchParams.set('news', selected);
+    history.replaceState(history.state, '', url);
     applyFilter();
   });
   applyFilter();
@@ -159,9 +156,7 @@ function watch(root) {
       if (!checked || (displayed?.dateTime && Date.parse(displayed.dateTime) >= Date.parse(checked))) return;
       for (const panel of root.querySelectorAll('[data-provider]')) {
         const provider = panel.dataset.provider;
-        const items = feeds.filter((feed) => feed.provider === provider && Array.isArray(feed.items))
-          .flatMap((feed) => feed.items).filter((item) => officialLink(item.url, authorities[provider]) && Object.hasOwn(kindLabel, item.kind) && /^\d{4}-\d{2}-\d{2}$/.test(item.date))
-          .sort((a,b) => b.date.localeCompare(a.date));
+        const items = officialNews(feeds, provider);
         if (!items.length) continue;
         const rows = items.map((item) => {
           const row = node('li', '');
@@ -169,11 +164,12 @@ function watch(root) {
           const meta = node('div', '', 'row-meta');
           const date = node('time', item.date);
           date.dateTime = item.date;
-          const link = node('a', item.title);
+          const link = node('a', newsTitle(item, english));
+          link.title = item.title;
           link.href = item.url;
           meta.append(date, node('span', kindLabel[item.kind]));
           row.append(meta, link, favoriteButton({
-            url: item.url, title: item.title, source: provider === 'openai' ? 'OpenAI' : 'Anthropic', date: item.date,
+            url: item.url, title: link.textContent, source: provider === 'openai' ? 'OpenAI' : 'Anthropic', date: item.date,
           }));
           return row;
         });

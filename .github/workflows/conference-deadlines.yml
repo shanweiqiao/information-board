@@ -10,6 +10,13 @@ on:
     paths:
       - '.github/workflows/conference-deadlines.yml'
       - 'scripts/update_conference_deadlines.py'
+      - 'scripts/ai_prices.py'
+      - 'scripts/update_ai_briefing.py'
+      - 'scripts/update_ai_news.py'
+      - 'scripts/tests/test_ai_watch.py'
+      - 'scripts/tests/official-news.test.mjs'
+      - 'data/ai-briefing.json'
+      - 'data/ai-news.json'
       - 'data/conference-*.json'
       - 'data/reader*.json'
       - 'scripts/*reader*.py'
@@ -52,6 +59,10 @@ jobs:
           node-version: '24'
       - name: Install reading parser
         run: python -m pip install --disable-pip-version-check beautifulsoup4==4.13.5
+      - name: Test model prices and official releases
+        run: |
+          python -m unittest discover -s scripts/tests -p 'test_ai_watch.py'
+          node --test scripts/tests/official-news.test.mjs
       - name: Check news filters and collection windows
         run: python -m unittest discover -s scripts/tests -p 'test_reader_news.py'
       # A site push can catch up after a delayed hourly run. Only dispatch forces all sources.
@@ -96,13 +107,25 @@ jobs:
           if ! timeout 125s node scripts/update_paper_index.mjs; then
             echo '::warning::Citation refresh did not complete. Keeping the last index.'
           fi
+      - name: Refresh vendor news, prices and benchmarks
+        run: |
+          args=()
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            args+=(--force)
+          fi
+          if ! timeout 80s python scripts/update_ai_briefing.py "${args[@]}"; then
+            echo "::warning::Keeping previous model prices and benchmark results."
+          fi
+          if ! timeout 60s python scripts/update_ai_news.py; then
+            echo "::warning::Keeping previous official release news."
+          fi
       - name: Save refreshed snapshots
         run: |
-          git add -- data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json
+          git add -- data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Refresh public reading and conference deadlines'
+            git commit -m 'Refresh AI updates, reading and conference deadlines'
             # A concurrent snapshot refresh may have advanced main.
             for attempt in 1 2 3; do
               if git push origin HEAD:main; then break; fi

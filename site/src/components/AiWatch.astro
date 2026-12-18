@@ -3,6 +3,7 @@ import quota from '../../../data/ai-quota.json';
 import news from '../../../data/ai-news.json';
 import FavoriteButton from './FavoriteButton.astro';
 import AiBriefing from './AiBriefing.astro';
+import { newsTitle, officialNews } from '../live/official-news.mjs';
 import { quotaTiming, quotaTimingLabel } from '../live/quota-sources.mjs';
 import { isEnglish, languageText } from '../utils/site-language';
 
@@ -25,7 +26,7 @@ const providers = [
   { id: 'openai', name: 'OpenAI', research: 'https://openai.com/news/research/', models: 'https://openai.com/news/rss.xml' },
   { id: 'anthropic', name: 'Anthropic', research: 'https://www.anthropic.com/research', models: 'https://www.anthropic.com/news/models' },
 ];
-const kindLabel = { research: t('科研', 'Research'), model: t('模型', 'Model'), preview: t('模型预告', 'Model preview') };
+const kindLabel = { product: t('产品与功能', 'Products and features'), research: t('科研', 'Research'), model: t('模型', 'Model'), preview: t('模型预告', 'Model preview') };
 const tags: Record<string, string> = english ? {
   '已确认刷新': 'Reset confirmed', '下一轮预告': 'Next reset announced', '官方预告': 'Official announcement',
   '赠送重置次数': 'Bonus reset', '赠送重置已过期': 'Bonus reset expired',
@@ -38,8 +39,7 @@ const summaries: Record<string, string> = english ? {
 } : {};
 const tag = (value: string) => tags[value] ?? value;
 const allSources = Object.values(news.sources);
-const allItems = (provider: string) => allSources.filter((feed) => feed.provider === provider)
-  .flatMap((feed) => feed.items).sort((a,b) => b.date.localeCompare(a.date));
+const allItems = (provider: string) => officialNews(allSources, provider);
 const checkedAt = allSources.map((source) => source.checkedAt).filter(Boolean).sort().at(-1);
 type QuotaNotice = { id: string; tags: string[]; summary: string; summaryEnglish?: string; url: string; account: string; at: string; expiresAt?: string; nextResetBy?: string; estimatedResetAt?: string };
 const snapshots: Partial<Record<typeof products[number]['id'], QuotaNotice[]>> = quota;
@@ -55,7 +55,11 @@ const title = (item: QuotaNotice) => item.tags[0] === '赠送重置次数' && ('
     </div>
     <div class="archive-copy">
       <p class="archive-subtitle">{t('Codex、Claude Code 和 Google Antigravity 的额度信息', 'Usage updates for Codex, Claude Code, and Google Antigravity')}</p>
-      <p class="archive-note">{t('时间统一采用北京时间。', 'Times are shown in China Standard Time.')}</p>
+      <p class="archive-note">
+        <a href="#usage-costs-heading">{t('使用成本', 'Costs')}</a> ·
+        <a href="#model-comparison-heading">{t('性能对比', 'Benchmarks')}</a> ·
+        <a href="?news=product#research-heading">{t('产品与功能', 'Products and features')}</a>
+      </p>
     </div>
   </header>
 
@@ -111,11 +115,12 @@ const title = (item: QuotaNotice) => item.tags[0] === '赠送重置次数' && ('
 
   <section aria-labelledby="research-heading" class="research">
     <div class="research-header">
-      <div><h2 id="research-heading">{t('研究与模型动态', 'Research and model updates')}</h2><p class="quiet">{t('按来源当地午夜刷新 · 美国太平洋时间', 'Refreshed at midnight US Pacific time')}</p></div>
+      <div><h2 id="research-heading">{t('产品、模型与研究动态', 'Product, model and research updates')}</h2><p class="quiet">{t('每小时安排检查，发布日期按美国太平洋时间显示。', 'Checks are scheduled hourly. Publication dates use US Pacific time.')}</p></div>
       {checkedAt && <time class="quiet" data-news-checked datetime={checkedAt}>{t('最近核验', 'Last verified')} {mark.format(new Date(checkedAt))} {t('（北京时间）', '(China Standard Time)')}</time>}
     </div>
     <div class="filters" aria-label={t('消息分类', 'Update categories')} role="group" hidden data-filter-group>
       <button type="button" aria-pressed="true" data-filter="all">{t('全部', 'All')}</button>
+      <button type="button" aria-pressed="false" data-filter="product">{t('产品与功能', 'Products and features')}</button>
       <button type="button" aria-pressed="false" data-filter="research">{t('科研', 'Research')}</button>
       <button type="button" aria-pressed="false" data-filter="model">{t('模型与预告', 'Models and previews')}</button>
     </div>
@@ -127,13 +132,15 @@ const title = (item: QuotaNotice) => item.tags[0] === '赠送重置次数' && ('
             {allItems(provider.id).map((item) => (
               <li data-kind={item.kind}>
                 <div class="row-meta"><time datetime={item.date}>{item.date}</time><span>{kindLabel[item.kind as keyof typeof kindLabel]}</span></div>
-                <a href={item.url}>{item.title}</a>
-                <FavoriteButton url={item.url} title={item.title} source={provider.name} date={item.date} />
+                <a href={item.url} title={item.title}>{newsTitle(item, english)}</a>
+                <FavoriteButton url={item.url} title={newsTitle(item, english)} source={provider.name} date={item.date} />
               </li>
             ))}
           </ul>
           <p data-empty hidden class="quiet">{t('暂无此分类的官方消息。', 'No official updates in this category.')}</p>
-          <div class="official-links"><a href={provider.research}>{t('官方研究', 'Official research')}</a><a href={provider.models}>{provider.id === 'openai' ? t('官方新闻 RSS', 'Official news RSS') : t('官方模型公告', 'Official model updates')}</a></div>
+          <div class="official-links"><a href={provider.research}>{t('官方研究', 'Official research')}</a><a href={provider.models}>{provider.id === 'openai' ? t('官方新闻 RSS', 'Official news RSS') : t('官方模型公告', 'Official model updates')}</a>
+            {provider.id === 'anthropic' && <a href="https://claude.com/resources/articles">{t('Claude 官方文章', 'Claude articles')}</a>}
+          </div>
         </section>
       ))}
     </div>
@@ -158,6 +165,7 @@ const title = (item: QuotaNotice) => item.tags[0] === '赠送重置次数' && ('
   .watch a { text-underline-offset: .24em; overflow-wrap: anywhere; }
   .watch h2, .watch h3 { margin: 0; }
   .watch-header { margin-block: 0 clamp(1.5rem, 3vw, 2.35rem); }
+  .watch-header .archive-note a { color: var(--paper-accent); }
   .watch-header .archive-copy { align-self: center; }
 
   .quota-meta, .official-links, .filters, .row-meta {
@@ -234,6 +242,7 @@ const title = (item: QuotaNotice) => item.tags[0] === '赠送重置次数' && ('
     gap: .6rem;
     margin-bottom: 1rem;
   }
+  #research-heading { scroll-margin-block-start: 5rem; }
   .research-header h2 { font-family: var(--font-page-heading); font-size: 1.52rem; }
   .research-header p { margin: .28rem 0 0; }
   .filters { margin-bottom: 1.25rem; }

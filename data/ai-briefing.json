@@ -4,37 +4,37 @@
     "effectiveOn": "2026-11-12",
     "mainlandSupported": false,
     "changedAt": "2026-12-03T07:32:40+00:00",
-    "checkedAt": "2026-12-07T09:43:00+00:00",
-    "localDay": "2026-12-07"
+    "checkedAt": "2026-12-18T03:49:27+00:00",
+    "localDay": "2026-12-17"
   },
   "benchmarks": {
     "url": "https://livebench.ai/",
-    "dataset": "https://livebench.ai/data/20261106/table.csv?v=1796428554",
-    "release": "2026-11-06",
+    "dataset": "https://livebench.ai/data/20261216/table.csv?v=1797552794",
+    "release": "2026-12-16",
     "providers": [
       {
         "provider": "OpenAI",
         "overall": {
-          "id": "gpt-6.2-astra",
-          "name": "GPT-6.2 Astra",
+          "id": "gpt-6.3-astra",
+          "name": "GPT-6.3 Astra",
           "provider": "OpenAI",
           "effort": "max",
           "scores": {
-            "overall": 84.9,
-            "coding": 91.9,
-            "agentic": 70.8,
-            "reasoning": 91.6,
-            "research": 91.5,
-            "dataAnalysis": 84.1,
-            "browser": 93.0,
-            "design": 82.8
+            "overall": 85.0,
+            "coding": 88.6,
+            "agentic": 74.4,
+            "reasoning": 90.1,
+            "research": 86.8,
+            "dataAnalysis": 82.9,
+            "browser": 96.6,
+            "design": 84.8
           }
         },
         "coding": {
-          "id": "gpt-6.2-astra",
-          "name": "GPT-6.2 Astra",
+          "id": "gpt-6.3-astra",
+          "name": "GPT-6.3 Astra",
           "effort": "max",
-          "score": 91.9
+          "score": 88.6
         }
       },
       {
@@ -45,21 +45,21 @@
           "provider": "Google",
           "effort": "xhigh",
           "scores": {
-            "overall": 87.4,
-            "coding": 89.7,
+            "overall": 85.7,
+            "coding": 79.0,
             "agentic": 82.6,
             "reasoning": 89.6,
             "research": 94.5,
             "dataAnalysis": 85.3,
             "browser": 95.6,
-            "design": 81.5
+            "design": 81.7
           }
         },
         "coding": {
           "id": "gemini-4-carbon",
           "name": "Gemini 4 Carbon",
           "effort": "high",
-          "score": 91.0
+          "score": 83.3
         }
       },
       {
@@ -70,54 +70,77 @@
           "provider": "Anthropic",
           "effort": "xhigh",
           "scores": {
-            "overall": 84.9,
+            "overall": 85.1,
             "coding": 79.2,
             "agentic": 82.9,
             "reasoning": 88.8,
             "research": 94.5,
             "dataAnalysis": 81.5,
             "browser": 86.9,
-            "design": 85.1
+            "design": 86.5
           }
         },
         "coding": {
-          "id": "claude-fable-5.1",
-          "name": "Claude Fable 5.1",
+          "id": "claude-opus-5.5",
+          "name": "Claude Opus 5.5",
           "effort": "max",
-          "score": 89.7
+          "score": 79.3
         }
       }
     ],
-    "changedAt": "2026-12-05T04:37:15+00:00",
-    "checkedAt": "2026-12-07T01:02:18+00:00",
-    "localDay": "2026-12-07"
+    "changedAt": "2026-12-18T03:38:14+00:00",
+    "checkedAt": "2026-12-18T03:49:27+00:00",
+    "localDay": "2026-12-18"
   },
   "apiCosts": {
     "models": [
       {
         "provider": "openai",
-        "model": "GPT-6.2 Astra",
+        "model": "GPT-6.3 Astra",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
         "inputPrice": 8.0,
         "outputPrice": 40.0,
-        "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+        "flagship": true
       },
       {
         "provider": "claude",
         "model": "Claude Fable 5.2",
+        "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
         "inputPrice": 8.0,
         "outputPrice": 40.0,
-        "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview"
+        "flagship": true
+      },
+      {
+        "provider": "claude",
+        "model": "Claude Opus 5.5",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+        "inputPrice": 4.0,
+        "outputPrice": 20.0,
+        "flagship": false
+      },
+      {
+        "provider": "gemini",
+        "model": "Gemini 4 Carbon",
+        "url": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
+        "inputPrice": 4.0,
+        "outputPrice": 20.0,
+        "flagship": true
       },
       {
         "provider": "gemini",
         "model": "Gemini 4 Neon",
+        "url": "https://aistudio.google.com/docs/pricing#gemini-4-neon",
         "inputPrice": 3.0,
         "outputPrice": 15.0,
-        "url": "https://aistudio.google.com/docs/pricing"
+        "flagship": false
       }
     ],
-    "changedAt": "2026-12-03T08:20:06+00:00",
-    "checkedAt": "2026-12-07T01:02:18+00:00",
-    "localDay": "2026-12-07"
+    "checks": {
+      "openai": "2026-12-18T03:49:27+00:00",
+      "claude": "2026-12-18T03:49:27+00:00",
+      "gemini": "2026-12-18T03:49:27+00:00"
+    },
+    "checkedAt": "2026-12-18T03:49:27+00:00",
+    "changedAt": "2026-12-18T03:38:14+00:00"
   }
 }

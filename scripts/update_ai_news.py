@@ -20,6 +20,8 @@ OPENAI_RESEARCH = 'https://openai.com/news/research/'
 OPENAI_FEED = 'https://openai.com/news/rss.xml'
 ANTHROPIC_RESEARCH = 'https://www.anthropic.com/research'
 ANTHROPIC_MODELS = 'https://www.anthropic.com/news/models'
+ANTHROPIC_NEWS = 'https://www.anthropic.com/news'
+CLAUDE_FEED = 'https://claude.com/resources/articles/rss.xml'
 HEADERS = {'User-Agent': 'Mozilla/5.0 (compatible; PublicAIResearchBoard/1.0)', 'Accept': '*/*'}
 
 
@@ -32,7 +34,9 @@ def fetch(url):
 
 
 def record(title, url, published, kind):
-    return {'title': title, 'url': url.rstrip('/') + '/', 'date': published, 'kind': kind}
+    # Use the official canonical path for each site and avoid redirecting every Claude link.
+    canonical = url.rstrip('/') + ('/' if urlsplit(url).hostname == 'openai.com' else '')
+    return {'title': title, 'url': canonical, 'date': published, 'kind': kind}
 
 
 def normalized_title(value):
@@ -41,7 +45,7 @@ def normalized_title(value):
 
 def link_on(source, href):
     parsed = urlsplit(urljoin(source, href))
-    if parsed.hostname != urlsplit(source).hostname or parsed.scheme != 'https':
+    if parsed.netloc != urlsplit(source).netloc or parsed.scheme != 'https':
         return None
     return f'{parsed.scheme}://{parsed.netloc}{parsed.path}'
 
@@ -68,27 +72,59 @@ def openai_research():
     return unique_latest(results)
 
 
-def openai_models():
-    feed = ElementTree.fromstring(fetch(OPENAI_FEED))
-    results = []
-    announcement = re.compile(
-        r'^(?:introducing |announcing |meet |previewing |releasing |launching )?(?:openai )?(?:GPT[-– ]|o[134](?:\b|[-–])|Sora\b)', re.I
-    )
-    preview = re.compile(r'\b(?:preview|early access|coming soon)\b', re.I)
+# Some official headlines use a nonbreaking hyphen, e.g. GPT‑6.3.
+MODEL = re.compile(
+    r'^(?:(?:introducing|announcing|meet|previewing|releasing|launching) )?(?:openai )?'
+    r'(?:GPT[- ]\d|o[134](?:\b|-)|Sora\b)', re.I
+)
+PREVIEW = re.compile(r'\b(?:preview|early access|coming soon)\b', re.I)
+
+
+def feed_records(url):
+    feed = ElementTree.fromstring(fetch(url))
     for item in feed.findall('./channel/item'):
-        title = normalized_title(item.findtext('title', ''))
-        url = link_on(OPENAI_FEED, item.findtext('link', ''))
-        date = item.findtext('pubDate')
-        if not url or '/index/' not in url or not date:
+        title = normalized_title(item.findtext('title') or '')
+        link = link_on(url, item.findtext('link') or '')
+        if not title or not link:
             continue
-        categories = {tag.text for tag in item.findall('category')}
-        if categories.intersection({'Science', 'Research', 'Engineering', 'Safety'}):
+        try:
+            day = parsedate_to_datetime(item.findtext('pubDate') or '').astimezone(PACIFIC).date().isoformat()
+        except (TypeError, ValueError, OverflowError):
             continue
-        if not announcement.search(title) and not re.search(r'\b(?:introducing|announcing|releasing) (?:openai )?(?:GPT[-– ]|o[134]\b|Sora\b)', title, re.I):
+        yield title, link, day, {tag.text for tag in item.findall('category')}
+
+
+def openai_announcements():
+    groups = {'model': [], 'product': []}
+    for title, url, day, categories in feed_records(OPENAI_FEED):
+        if not urlsplit(url).path.startswith('/index/'):
             continue
-        day = parsedate_to_datetime(date).astimezone(PACIFIC).date().isoformat()
-        results.append(record(title, url, day, 'preview' if preview.search(title) else 'model'))
-    return unique_latest(results)
+        normalized = re.sub(r'[‐‑‒–—−]', '-', title)
+        if MODEL.search(normalized) and not categories.intersection({'Research', 'Science', 'Safety', 'Engineering'}):
+            groups['model'].append(record(title, url, day, 'preview' if PREVIEW.search(title) else 'model'))
+        elif 'Product' in categories:
+            groups['product'].append(record(title, url, day, 'product'))
+    return {kind: unique_latest(rows) for kind, rows in groups.items()}
+
+
+def claude_articles():
+    return unique_latest([
+        record(title, url, day, 'product') for title, url, day, _ in feed_records(CLAUDE_FEED)
+        if urlsplit(url).path.startswith('/resources/articles/')
+    ])
+
+
+def anthropic_launches():
+    # The main newsroom also links to releases outside /news/product.
+    from reader_overseas import newsroom_items
+    source = {'index': 'anthropic', 'url': ANTHROPIC_NEWS, 'zone': 'America/Los_Angeles'}
+    return unique_latest([
+        record(item['title'], url, item['publishedDay'], 'product')
+        for item in newsroom_items(source, fetch(ANTHROPIC_NEWS))
+        if (url := link_on(ANTHROPIC_NEWS, item['url']))
+        and re.match(r'(?:introducing|announcing|meet|launching|releasing)\b', item['title'], re.I)
+        and not re.search(r'Claude (?:Opus|Fable|Haiku|Sonnet|Mythos)\s+\d', item['title'], re.I)
+    ])
 
 
 def anthropic_index(source, kind):
@@ -134,10 +170,24 @@ def anthropic_index(source, kind):
 
 SOURCES = {
     'openai-research': ('openai', OPENAI_RESEARCH, openai_research),
-    'openai-models': ('openai', OPENAI_FEED, openai_models),
+    'claude-articles': ('anthropic', CLAUDE_FEED, claude_articles),
+    'anthropic-launches': ('anthropic', ANTHROPIC_NEWS, anthropic_launches),
     'anthropic-research': ('anthropic', ANTHROPIC_RESEARCH, lambda: anthropic_index(ANTHROPIC_RESEARCH, 'research')),
     'anthropic-models': ('anthropic', ANTHROPIC_MODELS, lambda: anthropic_index(ANTHROPIC_MODELS, 'model')),
 }
+
+
+def reuse_translations(sources, previous, briefs):
+    # Keep a matched translation when the article ages out of the seven-day reader.
+    saved = {(item['url'].rstrip('/'), item['title']): item['titleZh']
+             for feed in previous.values() for item in feed['items'] if item.get('titleZh')}
+    saved.update({(url.rstrip('/'), brief['sourceTitle']): brief['titleZh']
+                  for url, brief in briefs.items() if brief.get('titleZh') and brief.get('sourceTitle')})
+    for feed in sources.values():
+        for item in feed['items']:
+            title = saved.get((item['url'].rstrip('/'), item['title']))
+            if title:
+                item['titleZh'] = title
 
 
 def update_news():
@@ -154,13 +204,21 @@ def update_news():
             print(f'{key}: {len(items)} records', flush=True)
             return key, {'provider': provider, 'url': url, 'checkedAt': current, 'items': items}
         except Exception as error:
-            print(f'{key}: {error}', flush=True)
+            print(f'::warning::{key}: {error}. Keeping previous items.', flush=True)
             return key, {'provider': provider, 'url': url, 'checkedAt': cached.get('checkedAt'), 'items': cached.get('items', [])}
 
-    with ThreadPoolExecutor(max_workers=len(SOURCES)) as pool:
-        sources = dict(pool.map(refresh, SOURCES.items()))
+    with ThreadPoolExecutor(max_workers=len(SOURCES) + 1) as pool:
+        # Submit the shared feed first; each category retains its own last good snapshot.
+        announcements = pool.submit(openai_announcements)
+        feeds = {**SOURCES,
+                 'openai-models': ('openai', OPENAI_FEED, lambda: announcements.result()['model']),
+                 'openai-products': ('openai', OPENAI_FEED, lambda: announcements.result()['product'])}
+        sources = dict(pool.map(refresh, feeds.items()))
     if not any(feed['items'] for feed in sources.values()):
         raise SystemExit('No verified news available.')
+    translations = ROOT / 'data' / 'reader-overseas-briefs.json'
+    briefs = json.loads(translations.read_text(encoding='utf-8'))['items'] if translations.exists() else {}
+    reuse_translations(sources, previous.get('sources', {}), briefs)
     result = {'schema': 1, 'sources': sources}
     temporary = SNAPSHOT.with_suffix('.tmp')
     temporary.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
@@ -168,5 +226,5 @@ def update_news():
 
 
 if __name__ == '__main__':
-    argparse.ArgumentParser(description='Collect the official OpenAI and Anthropic research and model news.').parse_args()
+    argparse.ArgumentParser(description='Collect the official OpenAI and Anthropic research, model and product news.').parse_args()
     update_news()

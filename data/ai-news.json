@@ -4,8 +4,22 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-07T11:27:32+00:00",
+      "checkedAt": "2026-12-18T03:51:17+00:00",
       "items": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "date": "2026-12-11",
+          "kind": "research",
+          "titleZh": "OpenAI 发布旗舰模型 GPT-6.3 Astra"
+        },
+        {
+          "title": "Reconstructing molecular structures with AI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+          "date": "2026-12-10",
+          "kind": "research",
+          "titleZh": "用 AI 从冷冻电镜数据重建分子结构"
+        },
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
           "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
@@ -35,36 +49,318 @@
           "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
           "date": "2026-11-17",
           "kind": "research"
+        }
+      ]
+    },
+    "claude-articles": {
+      "provider": "anthropic",
+      "url": "https://claude.com/resources/articles/rss.xml",
+      "checkedAt": "2026-12-18T03:51:17+00:00",
+      "items": [
+        {
+          "title": "How the Claude Code team uses Artifacts",
+          "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+          "date": "2026-12-16",
+          "kind": "product"
         },
         {
-          "title": "Broadening access to AI for scientists",
-          "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers/",
+          "title": "Advancing Claude for Microsoft 365",
+          "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+          "date": "2026-12-16",
+          "kind": "product"
+        },
+        {
+          "title": "Let users sign up and connect to your plugin with their Claude account",
+          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+          "date": "2026-12-16",
+          "kind": "product"
+        },
+        {
+          "title": "Making Claude Science easier to use and share",
+          "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+          "date": "2026-12-15",
+          "kind": "product"
+        },
+        {
+          "title": "Bringing Salesforce into Claude",
+          "url": "https://claude.com/resources/articles/salesforce-in-claude",
+          "date": "2026-12-15",
+          "kind": "product"
+        },
+        {
+          "title": "Introducing the reseller program for the Claude Partner Network",
+          "url": "https://claude.com/resources/articles/introducing-reseller-program",
+          "date": "2026-12-14",
+          "kind": "product"
+        },
+        {
+          "title": "Make your own phone widgets with Claude",
+          "url": "https://claude.com/resources/articles/make-widgets",
+          "date": "2026-12-14",
+          "kind": "product"
+        },
+        {
+          "title": "Introducing a model router for Claude Enterprise",
+          "url": "https://claude.com/resources/articles/auto-model-router",
+          "date": "2026-12-14",
+          "kind": "product"
+        },
+        {
+          "title": "Don't let infrastructure slow down your agent build",
+          "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+          "date": "2026-12-14",
+          "kind": "product"
+        },
+        {
+          "title": "Giving defenders the advantage in the AI transition",
+          "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+          "date": "2026-12-11",
+          "kind": "product"
+        },
+        {
+          "title": "Work has a new rhythm with Claude Duet",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "date": "2026-12-10",
+          "kind": "product"
+        },
+        {
+          "title": "Keep agents working while they wait for tools",
+          "url": "https://claude.com/resources/articles/async-tools",
+          "date": "2026-12-09",
+          "kind": "product"
+        },
+        {
+          "title": "Find and build on artifacts your coworkers share",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "date": "2026-12-09",
+          "kind": "product"
+        },
+        {
+          "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+          "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+          "date": "2026-12-09",
+          "kind": "product"
+        }
+      ]
+    },
+    "anthropic-launches": {
+      "provider": "anthropic",
+      "url": "https://www.anthropic.com/news",
+      "checkedAt": "2026-12-18T03:51:17+00:00",
+      "items": [
+        {
+          "title": "Introducing Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures",
+          "date": "2026-12-17",
+          "kind": "product",
+          "titleZh": "推出 Claude Conjectures"
+        }
+      ]
+    },
+    "anthropic-research": {
+      "provider": "anthropic",
+      "url": "https://www.anthropic.com/research",
+      "checkedAt": "2026-12-18T03:51:17+00:00",
+      "items": [
+        {
+          "title": "Anthropic Economic Index report: Undercurrents",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "date": "2026-12-15",
+          "kind": "research"
+        },
+        {
+          "title": "Anthropic Economic Index data release: December 2026",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "date": "2026-12-15",
+          "kind": "research"
+        },
+        {
+          "title": "Understanding the acceleration in AI capabilities",
+          "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+          "date": "2026-12-10",
+          "kind": "research"
+        },
+        {
+          "title": "The political economy of multi-agent governance",
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
+          "date": "2026-12-09",
+          "kind": "research"
+        },
+        {
+          "title": "A new dwarf planet, hidden in public data",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "date": "2026-12-08",
+          "kind": "research"
+        },
+        {
+          "title": "Can coding agents accelerate social science?",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "date": "2026-12-07",
+          "kind": "research"
+        },
+        {
+          "title": "Measuring model capabilities for pacing the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "date": "2026-12-04",
+          "kind": "research"
+        },
+        {
+          "title": "Looking back on the 2026 midterms",
+          "url": "https://www.anthropic.com/research/2026-midterms",
+          "date": "2026-12-03",
+          "kind": "research"
+        },
+        {
+          "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+          "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+          "date": "2026-12-02",
+          "kind": "research"
+        },
+        {
+          "title": "Migrating our Messages API to Rust",
+          "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+          "date": "2026-11-25",
+          "kind": "research"
+        },
+        {
+          "title": "Working with AI",
+          "url": "https://www.anthropic.com/research/working-with-ai",
+          "date": "2026-11-23",
+          "kind": "research"
+        },
+        {
+          "title": "Claude solves two open problems in the physics of black holes",
+          "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+          "date": "2026-11-17",
+          "kind": "research"
+        },
+        {
+          "title": "Updating our coordinated vulnerability disclosure policy timelines",
+          "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
           "date": "2026-11-16",
           "kind": "research"
         },
         {
-          "title": "Measuring how AI agents handle everyday wet-lab science",
-          "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
-          "date": "2026-11-06",
+          "title": "Building strong safety evaluations",
+          "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+          "date": "2026-11-13",
           "kind": "research"
+        }
+      ]
+    },
+    "anthropic-models": {
+      "provider": "anthropic",
+      "url": "https://www.anthropic.com/news/models",
+      "checkedAt": "2026-12-18T03:51:17+00:00",
+      "items": [
+        {
+          "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "date": "2026-11-09",
+          "kind": "model"
         },
         {
-          "title": "A thousand fewer paths to root",
-          "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
-          "date": "2026-11-04",
-          "kind": "research"
+          "title": "Introducing Claude Haiku 5.5",
+          "url": "https://www.anthropic.com/claude-haiku-5-5",
+          "date": "2026-10-07",
+          "kind": "model"
+        },
+        {
+          "title": "Introducing Claude Sonnet 5.5",
+          "url": "https://www.anthropic.com/claude-sonnet-5-5",
+          "date": "2026-09-28",
+          "kind": "model"
+        },
+        {
+          "title": "Introducing Claude Opus 5.5",
+          "url": "https://www.anthropic.com/claude-opus-5-5",
+          "date": "2026-09-22",
+          "kind": "model"
+        },
+        {
+          "title": "Introducing Claude Mythos and Fable 5.1",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+          "date": "2026-09-15",
+          "kind": "model"
+        },
+        {
+          "title": "Introducing Claude Opus 5",
+          "url": "https://www.anthropic.com/news/claude-opus-5",
+          "date": "2026-07-24",
+          "kind": "model"
+        },
+        {
+          "title": "Redeploying Fable 5",
+          "url": "https://www.anthropic.com/news/redeploying-fable-5",
+          "date": "2026-06-30",
+          "kind": "model"
+        },
+        {
+          "title": "Introducing Claude Sonnet 5",
+          "url": "https://www.anthropic.com/news/claude-sonnet-5",
+          "date": "2026-06-30",
+          "kind": "model"
+        },
+        {
+          "title": "Claude Fable 5 and Claude Mythos 5",
+          "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+          "date": "2026-06-09",
+          "kind": "model"
+        },
+        {
+          "title": "Introducing Claude Opus 4.8",
+          "url": "https://www.anthropic.com/news/claude-opus-4-8",
+          "date": "2026-05-28",
+          "kind": "model"
+        },
+        {
+          "title": "Introducing Claude Opus 4.7",
+          "url": "https://www.anthropic.com/news/claude-opus-4-7",
+          "date": "2026-04-16",
+          "kind": "model"
+        },
+        {
+          "title": "An update on our model deprecation commitments for Claude Opus 3",
+          "url": "https://www.anthropic.com/news/deprecation-updates-opus-3",
+          "date": "2026-02-25",
+          "kind": "model"
+        },
+        {
+          "title": "Introducing Claude Sonnet 4.6",
+          "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
+          "date": "2026-02-17",
+          "kind": "model"
+        },
+        {
+          "title": "Introducing Claude Opus 4.6",
+          "url": "https://www.anthropic.com/news/claude-opus-4-6",
+          "date": "2026-02-05",
+          "kind": "model"
         }
       ]
     },
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-07T11:27:32+00:00",
+      "checkedAt": "2026-12-18T03:51:17+00:00",
       "items": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "date": "2026-12-11",
+          "kind": "model",
+          "titleZh": "OpenAI 发布旗舰模型 GPT-6.3 Astra"
+        },
         {
           "title": "Introducing GPT-6.2 Astra and Sol",
           "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
           "date": "2026-11-17",
+          "kind": "model"
+        },
+        {
+          "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+          "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+          "date": "2026-11-05",
           "kind": "model"
         },
         {
@@ -104,12 +400,6 @@
           "kind": "model"
         },
         {
-          "title": "GPT-Red: Unlocking Self-Improvement for Robustness",
-          "url": "https://openai.com/index/unlocking-self-improvement-gpt-red/",
-          "date": "2026-07-15",
-          "kind": "model"
-        },
-        {
           "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
           "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot/",
           "date": "2026-07-09",
@@ -119,12 +409,6 @@
           "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
           "url": "https://openai.com/index/gpt-5-6/",
           "date": "2026-07-09",
-          "kind": "model"
-        },
-        {
-          "title": "Introducing GPT-Live",
-          "url": "https://openai.com/index/introducing-gpt-live/",
-          "date": "2026-07-07",
           "kind": "model"
         },
         {
@@ -147,185 +431,95 @@
         }
       ]
     },
-    "anthropic-research": {
-      "provider": "anthropic",
-      "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-07T11:27:32+00:00",
+    "openai-products": {
+      "provider": "openai",
+      "url": "https://openai.com/news/rss.xml",
+      "checkedAt": "2026-12-18T03:51:17+00:00",
       "items": [
         {
-          "title": "Measuring model capabilities for pacing the frontier",
-          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier/",
-          "date": "2026-12-04",
-          "kind": "research"
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "date": "2026-12-14",
+          "kind": "product",
+          "titleZh": "认识 Skydive，让 ChatGPT 实时操作 Mac"
         },
         {
-          "title": "Looking back on the 2026 midterms",
-          "url": "https://www.anthropic.com/research/2026-midterms/",
-          "date": "2026-12-03",
-          "kind": "research"
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "date": "2026-12-01",
+          "kind": "product"
         },
         {
-          "title": "Wellbeing and AI use: A study of 2,000 Claude users",
-          "url": "https://www.anthropic.com/research/wellbeing-ai-use/",
-          "date": "2026-12-02",
-          "kind": "research"
-        },
-        {
-          "title": "Migrating our Messages API to Rust",
-          "url": "https://www.anthropic.com/research/migrating-api-to-rust/",
-          "date": "2026-11-25",
-          "kind": "research"
-        },
-        {
-          "title": "Working with AI",
-          "url": "https://www.anthropic.com/research/working-with-ai/",
-          "date": "2026-11-23",
-          "kind": "research"
-        },
-        {
-          "title": "Claude solves two open problems in the physics of black holes",
-          "url": "https://www.anthropic.com/research/claude-black-hole-physics/",
+          "title": "Introducing ChatGPT for Sales",
+          "url": "https://openai.com/index/introducing-chatgpt-for-sales/",
           "date": "2026-11-17",
-          "kind": "research"
+          "kind": "product"
         },
         {
-          "title": "Updating our coordinated vulnerability disclosure policy timelines",
-          "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines/",
-          "date": "2026-11-16",
-          "kind": "research"
+          "title": "Advancing computer-use agents for healthcare teams",
+          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
+          "date": "2026-11-15",
+          "kind": "product"
         },
         {
-          "title": "Building strong safety evaluations",
-          "url": "https://www.anthropic.com/research/building-strong-safety-evaluations/",
+          "title": "More ways to move care forward with ChatGPT for Healthcare",
+          "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/",
+          "date": "2026-11-15",
+          "kind": "product"
+        },
+        {
+          "title": "Introducing ChatGPT Wallet",
+          "url": "https://openai.com/index/introducing-chatgpt-wallet/",
           "date": "2026-11-13",
-          "kind": "research"
+          "kind": "product"
         },
         {
-          "title": "Testing Claude on real-world electronics design",
-          "url": "https://www.anthropic.com/research/claude-electronics-design/",
+          "title": "Introducing Businesses in ChatGPT",
+          "url": "https://openai.com/index/introducing-businesses-chatgpt/",
+          "date": "2026-11-10",
+          "kind": "product"
+        },
+        {
+          "title": "ChatGPT Enterprise now available in AWS Marketplace",
+          "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace/",
           "date": "2026-11-09",
-          "kind": "research"
+          "kind": "product"
         },
         {
-          "title": "Teaching AI to build scientific models",
-          "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models/",
-          "date": "2026-11-06",
-          "kind": "research"
+          "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+          "url": "https://openai.com/index/daybreak-red-aws-govcloud/",
+          "date": "2026-11-03",
+          "kind": "product"
         },
         {
-          "title": "The components of agent memory",
-          "url": "https://www.anthropic.com/research/components-of-agent-memory/",
-          "date": "2026-11-06",
-          "kind": "research"
+          "title": "Introducing Images 2.6",
+          "url": "https://openai.com/index/introducing-images-2-6/",
+          "date": "2026-11-03",
+          "kind": "product"
         },
         {
-          "title": "AI for scientific discovery: How researchers use Claude",
-          "url": "https://www.anthropic.com/research/how-researchers-use-claude/",
-          "date": "2026-11-05",
-          "kind": "research"
+          "title": "Build more responsive apps with the Decisions API",
+          "url": "https://openai.com/index/decisions-api/",
+          "date": "2026-10-22",
+          "kind": "product"
         },
         {
-          "title": "Investigating vault particles with Claude",
-          "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude/",
-          "date": "2026-11-04",
-          "kind": "research"
+          "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
+          "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries/",
+          "date": "2026-10-21",
+          "kind": "product"
         },
         {
-          "title": "Progress on provable inference for large language models",
-          "url": "https://www.anthropic.com/research/provable-inference/",
-          "date": "2026-11-02",
-          "kind": "research"
-        }
-      ]
-    },
-    "anthropic-models": {
-      "provider": "anthropic",
-      "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-07T11:27:32+00:00",
-      "items": [
-        {
-          "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2/",
-          "date": "2026-11-09",
-          "kind": "model"
-        },
-        {
-          "title": "Introducing Claude Haiku 5.5",
-          "url": "https://www.anthropic.com/claude-haiku-5-5/",
+          "title": "Helping teens learn, plan, and shape the future of AI",
+          "url": "https://openai.com/index/teens-learn-and-plan/",
           "date": "2026-10-07",
-          "kind": "model"
+          "kind": "product"
         },
         {
-          "title": "Introducing Claude Sonnet 5.5",
-          "url": "https://www.anthropic.com/claude-sonnet-5-5/",
-          "date": "2026-09-28",
-          "kind": "model"
-        },
-        {
-          "title": "Introducing Claude Opus 5.5",
-          "url": "https://www.anthropic.com/claude-opus-5-5/",
-          "date": "2026-09-22",
-          "kind": "model"
-        },
-        {
-          "title": "Introducing Claude Mythos and Fable 5.1",
-          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1/",
-          "date": "2026-09-15",
-          "kind": "model"
-        },
-        {
-          "title": "Introducing Claude Opus 5",
-          "url": "https://www.anthropic.com/news/claude-opus-5/",
-          "date": "2026-07-24",
-          "kind": "model"
-        },
-        {
-          "title": "Redeploying Fable 5",
-          "url": "https://www.anthropic.com/news/redeploying-fable-5/",
-          "date": "2026-06-30",
-          "kind": "model"
-        },
-        {
-          "title": "Introducing Claude Sonnet 5",
-          "url": "https://www.anthropic.com/news/claude-sonnet-5/",
-          "date": "2026-06-30",
-          "kind": "model"
-        },
-        {
-          "title": "Claude Fable 5 and Claude Mythos 5",
-          "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5/",
-          "date": "2026-06-09",
-          "kind": "model"
-        },
-        {
-          "title": "Introducing Claude Opus 4.8",
-          "url": "https://www.anthropic.com/news/claude-opus-4-8/",
-          "date": "2026-05-28",
-          "kind": "model"
-        },
-        {
-          "title": "Introducing Claude Opus 4.7",
-          "url": "https://www.anthropic.com/news/claude-opus-4-7/",
-          "date": "2026-04-16",
-          "kind": "model"
-        },
-        {
-          "title": "An update on our model deprecation commitments for Claude Opus 3",
-          "url": "https://www.anthropic.com/news/deprecation-updates-opus-3/",
-          "date": "2026-02-25",
-          "kind": "model"
-        },
-        {
-          "title": "Introducing Claude Sonnet 4.6",
-          "url": "https://www.anthropic.com/news/claude-sonnet-4-6/",
-          "date": "2026-02-17",
-          "kind": "model"
-        },
-        {
-          "title": "Introducing Claude Opus 4.6",
-          "url": "https://www.anthropic.com/news/claude-opus-4-6/",
-          "date": "2026-02-05",
-          "kind": "model"
+          "title": "Building advertising for the way people use AI",
+          "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/",
+          "date": "2026-10-05",
+          "kind": "product"
         }
       ]
     }
