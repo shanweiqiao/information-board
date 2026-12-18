@@ -1558,6 +1558,60 @@
       "summaryEn": "The finest Qwen4 harness adapters enable efficient agentic coding at every reasoning level with a single LoRA adapter, offering 21% fewer output tokens per solved attempt compared to the base model.",
       "summaryZh": "最优质的 Qwen4 调度适配器仅需单个 LoRA 适配器，即可在每个推理层级实现高效的智能体编码；与基础模型相比，每次成功求解的输出 token 数少 21%。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://stencil.so/blog/joining-fal": {
+      "sourceTitle": "Stencil (creators of Oh-My-Pi coding agent) Is Joining fal",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Stencil（Oh-My-Pi 编程智能体的创建者）即将加入 fal",
+      "summaryEn": "Stencil Labs, creators of the Oh-My-Pi coding agent, is joining fal, expanding their efforts to support creative engineering with tools like omp and Tern.",
+      "summaryZh": "Oh-My-Pi 编程智能体的创建者 Stencil Labs 正加入 fal，进一步扩大其利用 omp 和 Tern 等工具支持创意工程的举措。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/helasaoudi/llm-inspector": {
+      "sourceTitle": "LLM Inspector – htop for LLM inference",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型检查器——面向大语言模型推理的htop",
+      "summaryEn": "LLM Inspector provides real-time insights into GPU memory usage, quantization savings, and optimization opportunities for LLM inference.",
+      "summaryZh": "大语言模型检查器可实时洞察GPU内存使用情况、量化节省效果以及大语言模型推理的优化机会。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://chaty2k.com": {
+      "sourceTitle": "ChatY2K: 20B vintage LLM with 31 Dec 1999 knowledge cutoff",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "ChatY2K：参数量200亿的复古大语言模型，知识截止时间为1999年12月31日",
+      "summaryEn": "ChatY2K is a 20B vintage LLM with 31 Dec 1999 knowledge cutoff, best viewed in Netscape Navigator 4.7 at 800x600.",
+      "summaryZh": "ChatY2K 是一个 200 亿参数的老款大语言模型，知识截止时间为 1999 年 12 月 31 日，最佳显示效果为在 Netscape Navigator 4.7 中以 800x600 分辨率查看。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": {
+      "sourceTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "谷歌2026年度回顾：智能体时代的科研突破",
+      "summaryEn": "The excerpt describes a year of progress at Google that transformed how people work, create, and solve problems.",
+      "summaryZh": "这段摘录描述了谷歌一年来的进展，这些进展改变了人们工作、创造和解决问题的方式。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openai.com/index/human-oversight-of-ai-research": {
+      "sourceTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "随时掌握动态：衡量人类对智能体介导的人工智能研究的监督",
+      "summaryEn": "OpenAI measures human oversight in AI research by tracking Codex's decisions and researchers' ability to identify them.",
+      "summaryZh": "OpenAI通过追踪Codex的决策以及研究人员识别这些决策的能力，来衡量人工智能研究中的人工监督。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://epoch.ai/publications/evidence-of-distillation": {
+      "sourceTitle": "Evidence of distillation in AI models' outputs",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "AI模型输出中存在蒸馏的证据",
+      "summaryEn": "Evidence of distillation in AI models' outputs shows that Kimi K3 and GLM-5.3 closely resemble Claude Fable 5, while ByteDance models are similar only to each other.",
+      "summaryZh": "AI模型输出中蒸馏的证据表明，Kimi K3和GLM-5.3与Claude Fable 5高度相似，而字节跳动模型之间仅彼此相似。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }

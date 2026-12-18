@@ -4,8 +4,15 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-18T18:17:05+00:00",
+      "checkedAt": "2026-12-18T22:16:17+00:00",
       "items": [
+        {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "date": "2026-12-18",
+          "kind": "research",
+          "titleZh": "随时掌握动态：衡量人类对智能体介导的人工智能研究的监督"
+        },
         {
           "title": "Introducing GPT-Live-1.2 with full-duplex video",
           "url": "https://openai.com/index/introducing-gpt-live-1-2/",
@@ -49,19 +56,13 @@
           "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
           "date": "2026-11-18",
           "kind": "research"
-        },
-        {
-          "title": "Introducing GPT-6.2 Astra and Sol",
-          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-          "date": "2026-11-17",
-          "kind": "research"
         }
       ]
     },
     "claude-articles": {
       "provider": "anthropic",
       "url": "https://claude.com/resources/articles/rss.xml",
-      "checkedAt": "2026-12-18T18:17:05+00:00",
+      "checkedAt": "2026-12-18T22:16:17+00:00",
       "items": [
         {
           "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
@@ -152,7 +153,7 @@
     "anthropic-launches": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-18T18:17:05+00:00",
+      "checkedAt": "2026-12-18T22:16:17+00:00",
       "items": [
         {
           "title": "Introducing Claude Conjectures",
@@ -166,7 +167,7 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-18T18:17:05+00:00",
+      "checkedAt": "2026-12-18T22:16:17+00:00",
       "items": [
         {
           "title": "Progress on FlashProve: New features and improved efficiency",
@@ -257,7 +258,7 @@
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-18T18:17:05+00:00",
+      "checkedAt": "2026-12-18T22:16:17+00:00",
       "items": [
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -348,7 +349,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-18T18:17:05+00:00",
+      "checkedAt": "2026-12-18T22:16:17+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -440,7 +441,7 @@
     "openai-products": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-18T18:17:05+00:00",
+      "checkedAt": "2026-12-18T22:16:17+00:00",
       "items": [
         {
           "title": "Market beyond your means",
