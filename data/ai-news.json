@@ -4,8 +4,14 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-18T13:06:02+00:00",
+      "checkedAt": "2026-12-18T18:17:05+00:00",
       "items": [
+        {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "date": "2026-12-18",
+          "kind": "research"
+        },
         {
           "title": "Introducing GPT‑6.3 Astra",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -55,7 +61,7 @@
     "claude-articles": {
       "provider": "anthropic",
       "url": "https://claude.com/resources/articles/rss.xml",
-      "checkedAt": "2026-12-18T13:06:02+00:00",
+      "checkedAt": "2026-12-18T18:17:05+00:00",
       "items": [
         {
           "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
@@ -146,7 +152,7 @@
     "anthropic-launches": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-18T13:06:02+00:00",
+      "checkedAt": "2026-12-18T18:17:05+00:00",
       "items": [
         {
           "title": "Introducing Claude Conjectures",
@@ -160,8 +166,14 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-18T13:06:02+00:00",
+      "checkedAt": "2026-12-18T18:17:05+00:00",
       "items": [
+        {
+          "title": "Progress on FlashProve: New features and improved efficiency",
+          "url": "https://www.anthropic.com/research/progress-on-flashprove",
+          "date": "2026-12-17",
+          "kind": "research"
+        },
         {
           "title": "Anthropic Economic Index report: Undercurrents",
           "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
@@ -239,19 +251,13 @@
           "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
           "date": "2026-11-16",
           "kind": "research"
-        },
-        {
-          "title": "Building strong safety evaluations",
-          "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
-          "date": "2026-11-13",
-          "kind": "research"
         }
       ]
     },
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-18T13:06:02+00:00",
+      "checkedAt": "2026-12-18T18:17:05+00:00",
       "items": [
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -342,7 +348,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-18T13:06:02+00:00",
+      "checkedAt": "2026-12-18T18:17:05+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -434,8 +440,15 @@
     "openai-products": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-18T13:06:02+00:00",
+      "checkedAt": "2026-12-18T18:17:05+00:00",
       "items": [
+        {
+          "title": "Market beyond your means",
+          "url": "https://openai.com/index/market-beyond-your-means/",
+          "date": "2026-12-17",
+          "kind": "product",
+          "titleZh": "超出你承受能力的市场"
+        },
         {
           "title": "Meet Skydive",
           "url": "https://openai.com/index/meet-skydive/",
@@ -513,12 +526,6 @@
           "title": "Helping teens learn, plan, and shape the future of AI",
           "url": "https://openai.com/index/teens-learn-and-plan/",
           "date": "2026-10-07",
-          "kind": "product"
-        },
-        {
-          "title": "Building advertising for the way people use AI",
-          "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/",
-          "date": "2026-10-05",
           "kind": "product"
         }
       ]

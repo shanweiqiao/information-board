@@ -1477,6 +1477,87 @@
       "summaryEn": "Audit of 30 major sites revealed 51.7% publish /llms.txt, 17.2% block AI bots at WAF despite robots.txt rules, and 48.3% miss root JSON-LD, with average GEO/SEO readiness scoring 60.2/100.",
       "summaryZh": "对30个主要站点的审计显示，51.7%发布/llms.txt，17.2%尽管有robots.txt规则仍通过WAF拦截AI机器人，48.3%遗漏根JSON-LD，平均GEO/SEO就绪评分达60.2/100。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://llama.app/docs/speculative-decoding": {
+      "sourceTitle": "Speculative Decoding",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "推测解码",
+      "summaryEn": "Speculative decoding speeds up inference by using a faster model to guess tokens ahead, then verifying them in a single forward pass.",
+      "summaryZh": "推测解码通过使用更快的模型来提前猜测词元，随后在单次前向传播中对其进行验证，从而加快推理速度。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/shenli/mini-infer": {
+      "sourceTitle": "Mini-infer – Build an LLM inference engine from scratch",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Mini-infer——从零构建大语言模型推理引擎",
+      "summaryEn": "Mini-infer explores the inner workings of LLM inference engines by building a single-device engine for dense Qwen3 models in PyTorch, focusing on scheduling, memory management, and execution efficiency.",
+      "summaryZh": "Mini-infer 通过在 PyTorch 中为密集型 Qwen3 模型构建单设备引擎，探索大语言模型推理引擎的内部运作机制，重点关注调度、内存管理和执行效率。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://explainx.ai/blog/anthropic-rattle-verified-rust-like-language-antt-proof-checker-x86-model-research-preview-december-2026": {
+      "sourceTitle": "Anthropic Rattle: Verified Rust-Like Language Explained",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Anthropic Rattle：已验证的类Rust语言解析",
+      "summaryEn": "Anthropic's Rattle repository presents a verified Rust-like language, AnTT proof assistant, and x86 model for Linux, but it is a research-preview and not secure or maintained.",
+      "summaryZh": "Anthropic 的 Rattle 仓库提供了一个经过验证的类 Rust 语言、AnTT 证明助手以及适用于 Linux 的 x86 模型，但它属于研究预览版本，既不安全也不受维护。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://builders.ramp.com/post/decision-models-for-reporting": {
+      "sourceTitle": "Using decision models over LLMs to build queries 6x faster",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "使用基于大语言模型的决策模型构建查询，速度提升6倍",
+      "summaryEn": "The author describes how Ramp's AI-powered reporting system achieved a 6× speedup in query processing by implementing a decision model that optimizes data retrieval and analysis.",
+      "summaryZh": "作者描述了Ramp的AI驱动报告系统如何通过实施一种优化数据检索与分析的决策模型，在查询处理方面实现了6倍的速度提升。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://brtkwr.com/posts/2026-12-11-the-orchestrator-pattern-i-use-for-coding-agents/": {
+      "sourceTitle": "Orchestrator Pattern for Coding Agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "编程智能体的编排模式",
+      "summaryEn": "The Orchestrator Pattern involves running a coding-agent session as an orchestrator, delegating tasks to worker sessions, tracking PR ownership, and managing workstreams with rules in a role file, using tools like Claude Code and ccs.",
+      "summaryZh": "编排器模式涉及将编码代理会话作为编排器运行，将任务委托给工作会话，跟踪 PR 所有权，并使用 Claude Code 和 ccs 等工具，通过角色文件中的规则来管理工作流。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": {
+      "sourceTitle": "Mistral 5 Architecture Notes",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Mistral 5 架构说明",
+      "summaryEn": "Mistral 5 Flash and Nano utilize sparse MQA, gated delta product, and shortcut latent MoE, with comparisons to Qwen4 on DGX Spark showing speed and memory performance.",
+      "summaryZh": "Mistral 5 Flash 和 Nano 采用稀疏 MQA、门控增量积以及捷径潜在 MoE，并在 DGX Spark 上与 Qwen4 进行了对比，展示了速度和内存性能。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openai.com/index/how-we-built-intelligent-ui": {
+      "sourceTitle": "How we built Intelligent UI in ChatGPT",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我们如何在ChatGPT中构建智能UI",
+      "summaryEn": "OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "summaryZh": "OpenAI 在 ChatGPT 中构建了智能 UI，采用了新的响应格式、服务端编译器、客户端运行时以及平台原生渲染器。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openai.com/index/market-beyond-your-means": {
+      "sourceTitle": "Market beyond your means",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "超出你承受能力的市场",
+      "summaryEn": "Market beyond your means with ChatGPT's Marketing plugin to create on-brand campaign briefs, emails, ads, and videos from customer research.",
+      "summaryZh": "借助 ChatGPT 的营销插件，以超出你能力范围的规模开展营销，根据客户调研生成契合品牌调性的活动简报、电子邮件、广告和视频。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://huggingface.co/blog/qwen4-harness-adapters": {
+      "sourceTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "最优Qwen4框架适配器：单一LoRA适配器，实现各推理层级的高效智能体编程",
+      "summaryEn": "The finest Qwen4 harness adapters enable efficient agentic coding at every reasoning level with a single LoRA adapter, offering 21% fewer output tokens per solved attempt compared to the base model.",
+      "summaryZh": "最优质的 Qwen4 调度适配器仅需单个 LoRA 适配器，即可在每个推理层级实现高效的智能体编码；与基础模型相比，每次成功求解的输出 token 数少 21%。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }

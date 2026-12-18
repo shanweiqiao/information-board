@@ -272,8 +272,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-17T19:08:43Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "lil-log": {
       "localDay": "2026-12-18",
@@ -332,8 +332,8 @@
       "checkedAt": "2026-12-18T13:03:23Z"
     },
     "hylee": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-17T19:08:43Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "arxiv-cl": {
       "localDay": "2026-12-18",
@@ -352,148 +352,148 @@
       "checkedAt": "2026-12-18T05:38:56Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-zhixingxing": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-liucongnlp": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-ai-tech-review": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-paperagent": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-deep-learning-nlp": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-paperweekly": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-giantpandallm": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-qingke-ai": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-ml-nlp": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-msra": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-zhuanzhi": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-xixiaoyao": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-extrememart": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-qbitai": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-aiera": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "qwen-models": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "qwen-audio-models": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "deepseek-models": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "glm-models": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "openai-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-17",
@@ -501,31 +501,31 @@
     },
     "bengio-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "hf-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "simon-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "raschka-blog": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "clark-blog": {
       "localDay": "2026-12-17",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "checkedAt": "2026-12-18T18:13:15Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-17",
@@ -7677,6 +7677,96 @@
   "overseas": [
     {
       "source": "hn-discovery",
+      "url": "https://llama.app/docs/speculative-decoding",
+      "title": "Speculative Decoding",
+      "publishedAt": "2026-12-18T17:38:20Z",
+      "topics": [
+        "speculative-decoding",
+        "inference",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50954659",
+      "firstSeenAt": "2026-12-18T18:13:15Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/shenli/mini-infer",
+      "title": "Mini-infer – Build an LLM inference engine from scratch",
+      "publishedAt": "2026-12-18T16:51:51Z",
+      "topics": [
+        "llm",
+        "inference"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50953901",
+      "firstSeenAt": "2026-12-18T18:13:15Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://explainx.ai/blog/anthropic-rattle-verified-rust-like-language-antt-proof-checker-x86-model-research-preview-december-2026",
+      "title": "Anthropic Rattle: Verified Rust-Like Language Explained",
+      "publishedAt": "2026-12-18T16:28:42Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50953529",
+      "firstSeenAt": "2026-12-18T18:13:15Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://builders.ramp.com/post/decision-models-for-reporting",
+      "title": "Using decision models over LLMs to build queries 6x faster",
+      "publishedAt": "2026-12-18T15:54:01Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50953056",
+      "firstSeenAt": "2026-12-18T18:13:15Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://brtkwr.com/posts/2026-12-11-the-orchestrator-pattern-i-use-for-coding-agents/",
+      "title": "Orchestrator Pattern for Coding Agents",
+      "publishedAt": "2026-12-18T14:49:30Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50952251",
+      "firstSeenAt": "2026-12-18T18:13:15Z"
+    },
+    {
+      "source": "raschka-blog",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "title": "Mistral 5 Architecture Notes",
+      "publishedAt": "2026-12-18T13:00:00Z",
+      "topics": [
+        "moe"
+      ],
+      "excerpt": "Mistral 5 Flash and Nano use sparse MQA, Gated DeltaProduct, and shortcut latent…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Mistral 5 Flash and Nano use sparse MQA, Gated DeltaProduct, and shortcut latent MoE.",
+          "I compared Nano’s speed and memory use with Qwen4 on my DGX Spark."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-18T18:13:15Z"
+    },
+    {
+      "source": "hn-discovery",
       "url": "https://hardenedvault.com/articles/training-fixed-point-security-slms-with-sonicboom",
       "title": "Training Fixed-Point Kernel Security Small Language Model with SonicBoom",
       "publishedAt": "2026-12-18T12:41:16Z",
@@ -7742,6 +7832,23 @@
         ]
       },
       "firstSeenAt": "2026-12-18T13:03:23Z"
+    },
+    {
+      "source": "openai-blog",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "topics": [],
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, se…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-18T18:13:15Z"
     },
     {
       "source": "simon-blog",
@@ -7841,6 +7948,37 @@
       "reading": {},
       "discussionId": "50945211",
       "firstSeenAt": "2026-12-18T05:38:56Z"
+    },
+    {
+      "source": "openai-blog",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "title": "Market beyond your means",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "topics": [],
+      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-bra…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-18T18:13:15Z"
+    },
+    {
+      "source": "hf-blog",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "topics": [
+        "coding-agent",
+        "reasoning",
+        "agents"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "firstSeenAt": "2026-12-18T18:13:15Z"
     },
     {
       "source": "hn-discovery",
