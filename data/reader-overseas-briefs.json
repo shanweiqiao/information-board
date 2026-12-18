@@ -1494,6 +1494,24 @@
       "titleZh": "Mistral 5 Nano 和 Flash 预览版发布",
       "summaryEn": "Mistral developed both open-weight models with NVIDIA and the Nemotron Coalition. Nano activates 7 billion of its 95 billion parameters per token, while Flash activates 24 billion of 422 billion.",
       "summaryZh": "Mistral 与英伟达及 Nemotron 联盟合作开发了这两款开放权重模型。Nano 共有 950 亿参数，每个 token 激活 70 亿。Flash 共有 4220 亿参数，每个 token 激活 240 亿。"
+    },
+    "https://github.com/12123124/0prompt": {
+      "sourceTitle": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "0prompt——面向大语言模型端点的全自动红队测试与提示注入",
+      "summaryEn": "0prompt is an early-stage tool for automated red-teaming and security benchmarking of LLM endpoints, generating adversarial test cases and evaluating responses independently.",
+      "summaryZh": "0prompt 是一款用于大语言模型端点自动化红队测试与安全基准测试的早期工具，可独立生成对抗性测试用例并评估响应。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://atfzl.com/coding-agents-need-better-systems/": {
+      "sourceTitle": "Coding agents need better systems, not smarter models",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "编程智能体需要更好的系统，而非更智能的模型",
+      "summaryEn": "Coding agents enhance productivity but require robust systems to ensure quality and efficiency.",
+      "summaryZh": "编程智能体能提升生产力，但需要稳健的系统来确保质量和效率。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
