@@ -376,14 +376,6 @@
       "summaryEn": "The poster questions Amodei’s position on the TRACE Act and its possible consequences for open-weight models.",
       "summaryZh": "发帖人质疑 Dario Amodei 对 TRACE 法案的立场，并提出这一法案可能影响开放权重模型发展的担忧。"
     },
-    "https://github.com/rabira-hierpa/nightshift": {
-      "sourceTitle": "Nightshift – overnight coding agents that stay inside your subscriptions",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Nightshift 让编程智能体利用已有订阅在夜间工作",
-      "summaryEn": "Nightshift routes Notion tasks through Claude Code and Cursor to produce draft pull requests overnight.",
-      "summaryZh": "这个自托管工具从 Notion 读取任务，由 Claude Code 做计划和审查、Cursor 写代码，最后生成拉取请求草稿。"
-    },
     "https://le.qun.ch/en/blog/2026/12/10/lotus-2611-agentsys/": {
       "sourceTitle": "Engineering a Minimalist LLM Trainer with Coding Agents",
       "scope": "excerpt",
@@ -415,14 +407,6 @@
       "titleZh": "Llmutils 用 Rust 构建面向大模型的 Unix 工具集",
       "summaryEn": "Llmutils offers composable Rust command-line tools for working with prompts, schemas and model calls.",
       "summaryZh": "作者希望通过可组合的命令行工具，统一处理提示词、数据结构和模型调用，减少不同项目的重复开发。"
-    },
-    "https://rhaas.dev/blog/2026/12/llm-bug-finders-vs-human-bug-fixers/": {
-      "sourceTitle": "LLM Bug Finders vs. Human Bug Fixers",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "当大模型查出问题的速度超过人类修复的速度",
-      "summaryEn": "The author uses the delay to PostgreSQL 19 to examine the gap between automated bug discovery and human repair capacity.",
-      "summaryZh": "作者以 PostgreSQL 19 延期为例，讨论自动发现的缺陷不断增加时，开发团队如何应对修复压力。"
     },
     "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/": {
       "sourceTitle": "Grafana introduces open-weight models for Observability",
@@ -464,14 +448,6 @@
       "summaryEn": "Additional funding from Coefficient Giving supports LawZero’s work on misalignment and safety by design.",
       "summaryZh": "Coefficient Giving 的新增资金将支持 LawZero 探索如何在设计阶段就把安全性纳入 AI 系统。"
     },
-    "https://openai.com/index/investing-in-san-francisco-housing": {
-      "sourceTitle": "Investing in San Francisco",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "OpenAI 拟为旧金山住房项目提供贷款支持",
-      "summaryEn": "OpenAI commits up to $100 million in loans to help stalled San Francisco housing projects begin construction.",
-      "summaryZh": "OpenAI 承诺向住房加速基金提供最高 1 亿美元贷款，帮助陷入停滞的住房项目启动建设。"
-    },
     "https://x.com/GoogleDeepMind/status/2131026645905551768": {
       "sourceTitle": "AlphaFold mapped the 3D shapes of 200M+ proteins.",
       "scope": "excerpt",
@@ -479,22 +455,6 @@
       "titleZh": "从蛋白质结构到细胞信号，AlphaFold 推出 Kinome 模型",
       "summaryEn": "AlphaFold Kinome extends the team’s work from protein structures to predicting how cells process signals.",
       "summaryZh": "继预测超过 2 亿种蛋白质的三维结构后，团队开始用 AlphaFold Kinome 研究蛋白质之间如何传递信号。"
-    },
-    "https://openai.com/index/honoring-human-rights-defenders": {
-      "sourceTitle": "Honoring human rights defenders",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "OpenAI 为人权工作者发布 AI 使用指南",
-      "summaryEn": "The guide covers account protection, data controls and reporting concerns for human rights defenders using AI.",
-      "summaryZh": "这份资源介绍如何保护账号、管理数据，以及在使用 AI 时向平台反馈问题。"
-    },
-    "https://caviar-app.com/en": {
-      "sourceTitle": "Show HN: Caviar – Redact screenshots locally before sending them to ChatGPT",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Caviar 在截图发给 ChatGPT 前先做本地脱敏",
-      "summaryEn": "Caviar is a native Mac app that lets users redact sensitive details from screenshots before sharing them with hosted models.",
-      "summaryZh": "开发者担心截图会泄露敏感信息，因此制作了一款原生 Mac 应用，让用户在上传前先在本机遮盖隐私内容。"
     },
     "https://ideogram.ai/models/4.6-dev/": {
       "sourceTitle": "Ideogram – First open-weight image model for precise edits",
@@ -512,22 +472,6 @@
       "summaryEn": "Anthropic researchers present evidence linking pretraining data to misaligned behavior and call for mitigation.",
       "summaryZh": "研究团队追查模型目标错位的成因，认为多项证据指向预训练数据，并建议开发者设法降低相关影响。"
     },
-    "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
-      "sourceTitle": "Reconstructing molecular structures with AI",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "用 AI 从冷冻电镜数据重建分子结构",
-      "summaryEn": "The partners built a 100-task cryo-EM benchmark and found Astra matched experts on some simpler structures.",
-      "summaryZh": "OpenAI 与 Ligo Biosciences 用 100 项任务评估模型。GPT-6.2 Astra 在部分较简单的结构上达到了专家水平。"
-    },
-    "https://epoch.ai/data-insights/context-cache-efficiency-open-models": {
-      "sourceTitle": "Open-weight models store 2.3× more context tokens per GB of memory per layer each year",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "开放权重模型每层每 GB 内存可存的上下文词元数每年增至 2.3 倍",
-      "summaryEn": "An analysis of 79 models since 2023 tracks gains in context memory efficiency and their implications for inference.",
-      "summaryZh": "研究分析了 2023 年以来的 79 个模型，考察上下文缓存的内存效率如何变化，以及这对推理意味着什么。"
-    },
     "https://www.unite.ai/microsoft-asks-congress-to-pass-comprehensive-ai-safety-legislation/": {
       "sourceTitle": "Trace Act Brings KYC Requirements for Open-Weight Models",
       "scope": "excerpt",
@@ -544,22 +488,6 @@
       "summaryEn": "A live visualization labels how the GeForce2 MX uses video memory during language-model inference.",
       "summaryZh": "演示让模型在 GeForce2 MX 的固定功能 3D 引擎上运行，并用图层标出计算时各显存区域的用途。"
     },
-    "https://pulkitbanta.com/blogs/2026-12-08_voice-agents-latency-quality-interruptions/": {
-      "sourceTitle": "Voice agents: latency, quality, interruptions",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "语音智能体如何平衡延迟、音质和打断处理",
-      "summaryEn": "The article examines delays, interruptions and tool use across custom and managed speech pipelines.",
-      "summaryZh": "作者拆解从语音识别、大模型响应到语音合成的过程，比较自建和托管方案中的延迟来源与工具调用。"
-    },
-    "https://github.com/Mesh-LLM/mesh-llm": {
-      "sourceTitle": "Mesh-LLM – Decentralized LLM inference across heterogeneous devices",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Mesh-LLM 在不同类型的设备间分配大模型推理",
-      "summaryEn": "Mesh-LLM pools GPUs and memory across machines behind one OpenAI-compatible endpoint.",
-      "summaryZh": "项目把多台机器的 GPU 和内存汇集起来，通过统一的 OpenAI 兼容接口为对话和智能体提供算力。"
-    },
     "https://github.com/1broseidon/hotline": {
       "sourceTitle": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
       "scope": "excerpt",
@@ -575,14 +503,6 @@
       "titleZh": "Dooly 复用性能数据来分析和模拟大模型推理",
       "summaryEn": "Dooly combines reusable profiling data, a community latency database and a simulator for predicting inference performance.",
       "summaryZh": "框架把减少重复测量的分析工具、社区延迟数据库和模拟器结合起来，用已有测量结果预测推理性能。"
-    },
-    "https://olivares.cl/blog/2026/12/07/open-weight-models-don-t-read-pdfs-their-providers-do-differently/": {
-      "sourceTitle": "Open-weight models don't read PDFs. Their providers do, differently",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "开放权重模型怎样读取 PDF，取决于服务商如何解析",
-      "summaryEn": "Only two of nine tested providers accepted raw PDFs for the same Qwen model on OpenRouter, with differing results.",
-      "summaryZh": "作者在 OpenRouter 上测试 Qwen4-35B-A3B，发现九家提供商中只有两家接受原始 PDF，而且解读方式不同。"
     },
     "https://github.com/speakrail/speakrail": {
       "sourceTitle": "Show HN: I turned Qwen into an interactive voice agent",
@@ -1511,6 +1431,51 @@
       "titleZh": "编程智能体需要更好的系统，而非更智能的模型",
       "summaryEn": "Coding agents enhance productivity but require robust systems to ensure quality and efficiency.",
       "summaryZh": "编程智能体能提升生产力，但需要稳健的系统来确保质量和效率。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://hardenedvault.com/articles/training-fixed-point-security-slms-with-sonicboom": {
+      "sourceTitle": "Training Fixed-Point Kernel Security Small Language Model with SonicBoom",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "使用SonicBoom训练定点内核安全小型语言模型",
+      "summaryEn": "HardenedLinux's Animula-Boom-Sec-Blue-0.5B-Community fixed-point security SLM is trained with SonicBoom using cross-OS semantic lifting, real fixed-point hidden state QAT, Pure Static CLO, and blind validation.",
+      "summaryZh": "HardenedLinux 的 Animula-Boom-Sec-Blue-0.5B-Community 固定点安全 SLM 是使用 SonicBoom，结合跨操作系统语义迁移、真实固定点隐藏状态 QAT、Pure Static CLO 以及盲验证进行训练的。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://rex.mindmeld360.com/blog/outbox-and-inbox-pattern-coding-agents": {
+      "sourceTitle": "The Outbox and Inbox Pattern When Coding Agents Write Your Back End",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "编程智能体编写后端时的发件箱与收件箱模式",
+      "summaryEn": "A crash between a PostgreSQL write and a message call can cause alerts or writes to be duplicated, and the outbox and inbox pattern ensures both operations are handled within a single transaction to prevent data inconsistencies.",
+      "summaryZh": "PostgreSQL 写操作与消息调用之间的冲突可能导致告警或写入被重复，而发件箱与收件箱模式可确保这两项操作均在单个事务内处理，从而防止数据不一致。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/18/hang-xu/": {
+      "sourceTitle": "Quoting Hang Xu",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "援引杭旭的话",
+      "summaryEn": "Al design tools start with broad complexity, requiring designers to scale back, shifting from builders to de-constructors.",
+      "summaryZh": "所有设计工具都始于较高的复杂性，要求设计师进行缩减，从构建者转向解构者。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": {
+      "sourceTitle": "llm-openai-via-codex 0.1a1",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型-OpenAI-通过Codex 0.1a1版本发布",
+      "summaryEn": "llm-openai-via-codex 0.1a1 improves compatibility with recent LLM releases, utilizing existing OpenAI Codex/ChatGPT sessions for model access and billing.",
+      "summaryZh": "llm-openai-via-codex 0.1a1 提高了与近期大语言模型版本的兼容性，利用现有的 OpenAI Codex/ChatGPT 会话来进行模型访问和计费。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026": {
+      "sourceTitle": "We audited 30 major websites for /llms.txt, robots.txt, and AI bot WAF blocks",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我们审计了30个主要网站，核查其/llms.txt、robots.txt及AI机器人WAF拦截规则。",
+      "summaryEn": "Audit of 30 major sites revealed 51.7% publish /llms.txt, 17.2% block AI bots at WAF despite robots.txt rules, and 48.3% miss root JSON-LD, with average GEO/SEO readiness scoring 60.2/100.",
+      "summaryZh": "对30个主要站点的审计显示，51.7%发布/llms.txt，17.2%尽管有robots.txt规则仍通过WAF拦截AI机器人，48.3%遗漏根JSON-LD，平均GEO/SEO就绪评分达60.2/100。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

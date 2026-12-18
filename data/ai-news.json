@@ -4,7 +4,7 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-18T05:41:07+00:00",
+      "checkedAt": "2026-12-18T13:06:02+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -55,8 +55,38 @@
     "claude-articles": {
       "provider": "anthropic",
       "url": "https://claude.com/resources/articles/rss.xml",
-      "checkedAt": "2026-12-18T05:41:07+00:00",
+      "checkedAt": "2026-12-18T13:06:02+00:00",
       "items": [
+        {
+          "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+          "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+          "date": "2026-12-17",
+          "kind": "product"
+        },
+        {
+          "title": "How to evaluate new models: four best practices from six teams",
+          "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+          "date": "2026-12-17",
+          "kind": "product"
+        },
+        {
+          "title": "How T-Mobile uses Claude to reimagine the customer experience",
+          "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+          "date": "2026-12-17",
+          "kind": "product"
+        },
+        {
+          "title": "The path to an AI-native SDLC: where and how to start",
+          "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+          "date": "2026-12-17",
+          "kind": "product"
+        },
+        {
+          "title": "Talk instead of type with Claude in more apps and languages",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type",
+          "date": "2026-12-17",
+          "kind": "product"
+        },
         {
           "title": "How the Claude Code team uses Artifacts",
           "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
@@ -110,43 +140,13 @@
           "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
           "date": "2026-12-14",
           "kind": "product"
-        },
-        {
-          "title": "Giving defenders the advantage in the AI transition",
-          "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
-          "date": "2026-12-11",
-          "kind": "product"
-        },
-        {
-          "title": "Work has a new rhythm with Claude Duet",
-          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-          "date": "2026-12-10",
-          "kind": "product"
-        },
-        {
-          "title": "Keep agents working while they wait for tools",
-          "url": "https://claude.com/resources/articles/async-tools",
-          "date": "2026-12-09",
-          "kind": "product"
-        },
-        {
-          "title": "Find and build on artifacts your coworkers share",
-          "url": "https://claude.com/resources/articles/explore-artifacts",
-          "date": "2026-12-09",
-          "kind": "product"
-        },
-        {
-          "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
-          "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
-          "date": "2026-12-09",
-          "kind": "product"
         }
       ]
     },
     "anthropic-launches": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-18T05:41:07+00:00",
+      "checkedAt": "2026-12-18T13:06:02+00:00",
       "items": [
         {
           "title": "Introducing Claude Conjectures",
@@ -160,7 +160,7 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-18T05:41:07+00:00",
+      "checkedAt": "2026-12-18T13:06:02+00:00",
       "items": [
         {
           "title": "Anthropic Economic Index report: Undercurrents",
@@ -251,7 +251,7 @@
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-18T05:41:07+00:00",
+      "checkedAt": "2026-12-18T13:06:02+00:00",
       "items": [
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -342,7 +342,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-18T05:41:07+00:00",
+      "checkedAt": "2026-12-18T13:06:02+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -434,7 +434,7 @@
     "openai-products": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-18T05:41:07+00:00",
+      "checkedAt": "2026-12-18T13:06:02+00:00",
       "items": [
         {
           "title": "Meet Skydive",
