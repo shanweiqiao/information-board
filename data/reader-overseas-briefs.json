@@ -520,14 +520,6 @@
       "summaryEn": "The partners built a 100-task cryo-EM benchmark and found Astra matched experts on some simpler structures.",
       "summaryZh": "OpenAI 与 Ligo Biosciences 用 100 项任务评估模型。GPT-6.2 Astra 在部分较简单的结构上达到了专家水平。"
     },
-    "https://huggingface.co/blog/evaleval-eu-ai-office": {
-      "sourceTitle": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "欧盟 AI 办公室公开有害操纵行为评测的标准化结果",
-      "summaryEn": "An initial 16 evaluations are available in a common schema with results and run details on Evaluation Cards.",
-      "summaryZh": "首批 16 项评测采用 Every Eval Ever 格式发布，研究人员可在 Evaluation Cards 查看结果和运行细节。"
-    },
     "https://epoch.ai/data-insights/context-cache-efficiency-open-models": {
       "sourceTitle": "Open-weight models store 2.3× more context tokens per GB of memory per layer each year",
       "scope": "excerpt",
@@ -1475,6 +1467,24 @@
       "titleZh": "Muxlio：用于混合AI编程智能体与Shell命令的持久化编排",
       "summaryEn": "Muxlio is a durable workflow coordinator for mixing AI agents and shell commands, enabling multi-step processes with tracking and execution.",
       "summaryZh": "Muxlio 是一个耐用的工作流协调器，用于混合 AI 智能体和 Shell 命令，支持具备跟踪与执行功能的多步骤流程。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/momonpya/eggshell": {
+      "sourceTitle": "Eggshell – Agent memory as an incremental work cache, zero LLM calls (Lean 4)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Eggshell——智能体记忆作为增量工作缓存，零次大语言模型调用（Lean 4）",
+      "summaryEn": "Eggshell provides a local memory cache for coding agents, storing source excerpts and tool outputs without LLM calls, to avoid redundant work and improve efficiency.",
+      "summaryZh": "Eggshell 为编程智能体提供本地记忆缓存，用于存储源代码片段和工具输出而无需调用大语言模型，从而避免重复工作并提升效率。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.impulselabs.ai/": {
+      "sourceTitle": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我们构建了一个机器学习工程智能体，位居OpenAI MLE-bench榜首。",
+      "summaryEn": "We built an ML engineer agent that autonomously handles the entire ML lifecycle, including data preparation, model training, evaluation, deployment, and retraining.",
+      "summaryZh": "我们构建了一个机器学习工程智能体，该智能体可自主处理整个机器学习生命周期，包括数据准备、模型训练、评估、部署和再训练。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
