@@ -1630,6 +1630,42 @@
       "summaryEn": "Linux in the Land of LLMs – Greg Kroah-Hartman, Linux Kernel Maintainer & Fellow, The Linux Foundation.",
       "summaryZh": "大语言模型领域的 Linux——Greg Kroah-Hartman，Linux 内核维护者兼研究员，Linux 基金会。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
+      "sourceTitle": "Quoting Maciej Cegłowski",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "援引马切伊·采格沃夫斯基的话",
+      "summaryEn": "Quoting Maciej Cegłowski, participants using AI coding assistants were convinced AI was transformative, while those in humanities and social sciences were more skeptical, highlighting a code/text divide.",
+      "summaryZh": "引用马切伊·采格沃夫斯基的话，使用AI编程助手的参与者确信AI具有变革性，而人文与社会科学领域的参与者则更为怀疑，凸显了代码/文本鸿沟。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://heronetic.com/articles/obviousqa/": {
+      "sourceTitle": "ObviousQA: Objectively obvious questions that stump small language models",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "ObviousQA：令小型语言模型束手无策的客观显而易见问题",
+      "summaryEn": "Heronetic's ObviousQA benchmark features 800 test questions and 2,476 training questions, assessing small language models' ability to determine the truth of simple statements, with an expected 100% score.",
+      "summaryZh": "Heronetic的ObviousQA基准包含800道测试题和2476道训练题，用于评估小型语言模型判断简单陈述真伪的能力，预期得分率为100%。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/lucas-gonzales-dev/pkgpls": {
+      "sourceTitle": "Show HN: Pkgpls–coding agents fix missing Linux packages without guessing names",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Pkgpls——编程智能体无需猜测名称即可修复缺失的Linux软件包",
+      "summaryEn": "Pkgpls is an AI agent that identifies and installs missing Linux packages by analyzing error messages, ensuring accurate package selection and installation across 22 distro releases.",
+      "summaryZh": "Pkgpls 是一个人工智能体，它通过分析错误信息来识别并安装缺失的 Linux 软件包，从而确保在 22 个发行版版本中实现准确的软件包选择与安装。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/ElunGR/first-person-tales": {
+      "sourceTitle": "Show HN: First Person Tales – a roleplay with LLM app",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "第一人称故事——一款与大语言模型进行角色扮演的应用",
+      "summaryEn": "First Person Tales is a roleplay app with LLM that allows users to create characters, describe worlds, and play with features like image generation and translation.",
+      "summaryZh": "First Person Tales 是一款搭载大语言模型的角色扮演应用，允许用户创建角色、描述世界，并体验图像生成和翻译等功能。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
