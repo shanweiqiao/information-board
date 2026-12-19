@@ -4,7 +4,7 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-18T22:16:17+00:00",
+      "checkedAt": "2026-12-19T01:28:48+00:00",
       "items": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -62,7 +62,7 @@
     "claude-articles": {
       "provider": "anthropic",
       "url": "https://claude.com/resources/articles/rss.xml",
-      "checkedAt": "2026-12-18T22:16:17+00:00",
+      "checkedAt": "2026-12-19T01:28:48+00:00",
       "items": [
         {
           "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
@@ -153,7 +153,7 @@
     "anthropic-launches": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-18T22:16:17+00:00",
+      "checkedAt": "2026-12-19T01:28:48+00:00",
       "items": [
         {
           "title": "Introducing Claude Conjectures",
@@ -167,7 +167,7 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-18T22:16:17+00:00",
+      "checkedAt": "2026-12-19T01:28:48+00:00",
       "items": [
         {
           "title": "Progress on FlashProve: New features and improved efficiency",
@@ -258,7 +258,7 @@
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-18T22:16:17+00:00",
+      "checkedAt": "2026-12-19T01:28:48+00:00",
       "items": [
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -349,7 +349,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-18T22:16:17+00:00",
+      "checkedAt": "2026-12-19T01:28:48+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -441,7 +441,7 @@
     "openai-products": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-18T22:16:17+00:00",
+      "checkedAt": "2026-12-19T01:28:48+00:00",
       "items": [
         {
           "title": "Market beyond your means",
@@ -470,14 +470,14 @@
           "kind": "product"
         },
         {
-          "title": "Advancing computer-use agents for healthcare teams",
-          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
+          "title": "More ways to move care forward with ChatGPT for Healthcare",
+          "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/",
           "date": "2026-11-15",
           "kind": "product"
         },
         {
-          "title": "More ways to move care forward with ChatGPT for Healthcare",
-          "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/",
+          "title": "Advancing computer-use agents for healthcare teams",
+          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
           "date": "2026-11-15",
           "kind": "product"
         },

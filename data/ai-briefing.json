@@ -9,7 +9,7 @@
   },
   "benchmarks": {
     "url": "https://livebench.ai/",
-    "dataset": "https://livebench.ai/data/20261216/table.csv?v=1797552794",
+    "dataset": "https://livebench.ai/data/20261216/table.csv?v=1797619168",
     "release": "2026-12-16",
     "providers": [
       {
@@ -88,9 +88,9 @@
         }
       }
     ],
-    "changedAt": "2026-12-18T03:38:14+00:00",
-    "checkedAt": "2026-12-18T03:49:27+00:00",
-    "localDay": "2026-12-18"
+    "changedAt": "2026-12-19T01:28:46+00:00",
+    "checkedAt": "2026-12-19T01:28:46+00:00",
+    "localDay": "2026-12-19"
   },
   "apiCosts": {
     "models": [
@@ -136,8 +136,8 @@
       }
     ],
     "checks": {
-      "openai": "2026-12-18T03:49:27+00:00",
-      "claude": "2026-12-18T03:49:27+00:00",
+      "openai": "2026-12-19T01:28:46+00:00",
+      "claude": "2026-12-19T01:28:46+00:00",
       "gemini": "2026-12-18T03:49:27+00:00"
     },
     "checkedAt": "2026-12-18T03:49:27+00:00",

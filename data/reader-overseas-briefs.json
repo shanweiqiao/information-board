@@ -1612,6 +1612,33 @@
       "summaryEn": "Evidence of distillation in AI models' outputs shows that Kimi K3 and GLM-5.3 closely resemble Claude Fable 5, while ByteDance models are similar only to each other.",
       "summaryZh": "AI模型输出中蒸馏的证据表明，Kimi K3和GLM-5.3与Claude Fable 5高度相似，而字节跳动模型之间仅彼此相似。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/dreamiurg/karen-ai": {
+      "sourceTitle": "Karen AI – A plugin marketplace for entitled coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Karen AI——面向特权化编程智能体的插件市场",
+      "summaryEn": "Karen AI is a plugin marketplace for entitled coding agents powered by the world's first Large Complaint Model, enabling subagents to escalate grievances to the original prompter.",
+      "summaryZh": "Karen AI 是一个面向特权化编程智能体的插件市场，由全球首个大型投诉模型驱动，使子智能体能够将申诉升级至原始提示者。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/Dmytroportianka/local-ai-toolkit": {
+      "sourceTitle": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "基于 llama.cpp 与 Markdown 知识的本地 AI 终端工具",
+      "summaryEn": "Local AI terminal tools enable interactive setup and tuning of a local llama.cpp-based terminal AI toolkit for specific hardware, OS, and shell, with offline capabilities and no cloud inference.",
+      "summaryZh": "本地 AI 终端工具支持针对特定硬件、操作系统和 Shell，对基于 llama.cpp 的本地终端 AI 工具包进行交互式设置与调优，具备离线能力，且不涉及云端推理。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://lab.connorjdavis.com/posts/snarklens/": {
+      "sourceTitle": "SNARKLens: Proving White-Box Monitoring and Steering for Untrusted LLM Inference",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "SNARKLens：证明不可信大语言模型推理的白盒监控与引导",
+      "summaryEn": "SNARKLens is a technical report on extending FlashProve to enable cryptographically proven white-box monitoring and steering for untrusted LLM inference.",
+      "summaryZh": "SNARKLens 是一份技术报告，内容涉及扩展 FlashProve，以实现针对不可信大语言模型推理的经密码学证明的白盒监控与引导。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
