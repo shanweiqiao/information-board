@@ -264,14 +264,6 @@
       "summaryEn": "Netflix traces its move from in-process inference to a shared service built on Triton and the Open Inference Protocol.",
       "summaryZh": "Netflix 介绍如何将进程内执行的推理任务迁移到基于 Triton 和开放推理协议的统一服务。"
     },
-    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": {
-      "sourceTitle": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "为 Datasette 加入 GraphQL，并用智能体编写查询",
-      "summaryEn": "A GraphQL plugin update adds Datasette Agent support to help users assemble queries.",
-      "summaryZh": "新版插件接入 Datasette Agent，用户可以借助 AI 构建 GraphQL 查询。"
-    },
     "https://securebio.substack.com/p/open-weight-bio-capabilities": {
       "sourceTitle": "Open-weight models that run on a gaming GPU, can outperform PhD virologists",
       "scope": "excerpt",
@@ -280,30 +272,6 @@
       "summaryEn": "The authors report that 15 of 86 open-weight models scored above the virologist baseline on their assessment.",
       "summaryZh": "研究团队评估了 86 个开放权重模型，其中 15 个在该项测试中超过病毒学博士的基准表现。"
     },
-    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": {
-      "sourceTitle": "GPT-6.3 Astra",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "GPT-6.3 Astra 的基准成绩和任务成本如何",
-      "summaryEn": "The post compares OpenAI’s Terminal-Bench results and task costs with an independent ranking that places Fable ahead.",
-      "summaryZh": "作者对照 OpenAI 公布的 Terminal-Bench 4.1 成绩与第三方排名，指出不同评测中 Astra 和 Claude Fable 5.2 的相对表现并不一致。"
-    },
-    "https://simonwillison.net/2026/Dec/11/datasette-graphql/": {
-      "sourceTitle": "datasette-graphql 3.2a0",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "datasette-graphql 3.2a0 预览版发布",
-      "summaryEn": "The author demonstrates the new preview release of the GraphQL plugin in a video.",
-      "summaryZh": "作者在最新一期系列演示视频中展示了这个版本的 Datasette GraphQL 插件。"
-    },
-    "https://blog.aperiodic.io/p/quant-reads-weekly-3-llm-forecasts-extrapolate": {
-      "sourceTitle": "LLMs asked to forecast the Nasdaq-100 mostly repeat yesterday's move",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "预测纳斯达克 100 指数时，大模型多半照搬前一天的走势",
-      "summaryEn": "Five models tested on unseen Nasdaq-100 data mostly extrapolated the previous trading day’s move.",
-      "summaryZh": "一项研究用训练期之外一年多的数据测试了五个模型，发现它们给出的预测大多延续上一交易日的涨跌方向。"
-    },
     "https://github.com/SamsungLabs/NanoQuant": {
       "sourceTitle": "NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models",
       "scope": "excerpt",
@@ -311,14 +279,6 @@
       "titleZh": "NanoQuant 将大模型权重量化到平均不足 1 比特",
       "summaryEn": "NanoQuant combines matrix decomposition with learned binary bases for post-training weight compression below one bit.",
       "summaryZh": "这种训练后量化方法结合权重矩阵分解与可学习的二值基底，在极低位宽下压缩大模型。"
-    },
-    "https://openai.com/index/introducing-gpt-6-3-astra": {
-      "sourceTitle": "Introducing GPT‑6.3 Astra",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
-      "summaryEn": "OpenAI presents Astra as its new flagship model for demanding tasks.",
-      "summaryZh": "OpenAI 将新款 Astra 定位为处理高难度工作任务的旗舰模型。"
     },
     "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4": {
       "sourceTitle": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
@@ -335,14 +295,6 @@
       "titleZh": "借助 Claude 调查近 50 万人对 AI 的看法",
       "summaryEn": "The team used Claude to survey nearly half a million people and is sharing close to 200,000 transcripts with consent.",
       "summaryZh": "研究团队在获得受访者许可后，公开近 20 万份访谈记录，供其他研究者进一步分析。"
-    },
-    "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html": {
-      "sourceTitle": "Anthropic’s Model 7 in context: Reasoning without a chain of thought, GPT-6 Astra, and the looped transformer hypothesis",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Anthropic Model 7 与 GPT-6 Astra 在没有思维链时如何推理",
-      "summaryEn": "The author compares reasoning without chains of thought and examines Astra’s math performance with and without them.",
-      "summaryZh": "作者比较两款模型不使用思维链时的表现，并在 OTIS 模拟 AIME 数学题上对照 Astra 开启和关闭思维链的成绩。"
     },
     "https://x.com/GoogleDeepMind/status/2131403865073274908": {
       "sourceTitle": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.",
@@ -376,14 +328,6 @@
       "summaryEn": "The poster questions Amodei’s position on the TRACE Act and its possible consequences for open-weight models.",
       "summaryZh": "发帖人质疑 Dario Amodei 对 TRACE 法案的立场，并提出这一法案可能影响开放权重模型发展的担忧。"
     },
-    "https://le.qun.ch/en/blog/2026/12/10/lotus-2611-agentsys/": {
-      "sourceTitle": "Engineering a Minimalist LLM Trainer with Coding Agents",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "借助编程智能体构建极简大模型训练框架",
-      "summaryEn": "Perplexity’s Lequn Chen outlines the design of a minimalist training framework developed with coding agents.",
-      "summaryZh": "Perplexity 的 Lequn Chen 介绍团队自研训练框架时，如何把编程智能体的参与纳入设计和开发过程。"
-    },
     "https://x.com/AnthropicAI/status/2131186019987063040": {
       "sourceTitle": "We’re publishing two updates to our August 2026 Risk Report.",
       "scope": "excerpt",
@@ -391,14 +335,6 @@
       "titleZh": "Anthropic 更新自动化 AI 研究与目标错位风险评估",
       "summaryEn": "Anthropic revises two assessments from its August risk report based on newer internal models.",
       "summaryZh": "团队根据新一代内部模型的表现，修订了 2026 年 8 月风险报告中对这两项风险的判断。"
-    },
-    "https://epoch.ai/data-insights/anthropic-life-sciences-hiring": {
-      "sourceTitle": "Anthropic’s life sciences job postings have grown 6× since March",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Anthropic 生命科学岗位数量增至 3 月的六倍",
-      "summaryEn": "Life sciences led a more than threefold rise in Anthropic openings across three health-related fields between March and December.",
-      "summaryZh": "统计显示，3 月到 12 月间，该公司生命科学、医疗和生物安全领域的招聘岗位总数增至三倍多，其中生命科学增长最明显。"
     },
     "https://github.com/Fohlen/llmutils": {
       "sourceTitle": "Show HN: Llmutils – Unix Coreutils for LLMs in Rust",
@@ -456,14 +392,6 @@
       "summaryEn": "AlphaFold Kinome extends the team’s work from protein structures to predicting how cells process signals.",
       "summaryZh": "继预测超过 2 亿种蛋白质的三维结构后，团队开始用 AlphaFold Kinome 研究蛋白质之间如何传递信号。"
     },
-    "https://ideogram.ai/models/4.6-dev/": {
-      "sourceTitle": "Ideogram – First open-weight image model for precise edits",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Ideogram 发布支持精细编辑的开放权重图像模型",
-      "summaryEn": "Ideogram 4.6 Dev is a 9.3-billion-parameter editing model with ComfyUI support, multiple weight formats and LoRA training.",
-      "summaryZh": "Ideogram 4.6 Dev 拥有 93 亿参数，可在 ComfyUI 中运行，提供多种精度的权重并支持训练 LoRA。"
-    },
     "https://alignment.anthropic.com/2026/pretraining-misalignment/": {
       "sourceTitle": "Anthropic model switches to a secret language to hide its thoughts",
       "scope": "excerpt",
@@ -480,14 +408,6 @@
       "summaryEn": "The report covers proposed AI safety legislation, including government evaluations and identity checks for access to open weights.",
       "summaryZh": "文章介绍微软推动美国国会制定 AI 安全法规的主张，讨论前沿模型评估以及开放权重模型的用户身份核验问题。"
     },
-    "https://www.mikeayles.com/geforce2llm/": {
-      "sourceTitle": "Show HN: Live view of VRAM on GeForce 2 during language model inference",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "实时观察 GeForce 2 运行语言模型时的显存变化",
-      "summaryEn": "A live visualization labels how the GeForce2 MX uses video memory during language-model inference.",
-      "summaryZh": "演示让模型在 GeForce2 MX 的固定功能 3D 引擎上运行，并用图层标出计算时各显存区域的用途。"
-    },
     "https://github.com/1broseidon/hotline": {
       "sourceTitle": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
       "scope": "excerpt",
@@ -495,22 +415,6 @@
       "titleZh": "Hotline 让你用手机发消息或打电话给本地编程智能体",
       "summaryEn": "Hotline connects a phone to local coding agents through messages and calls, with separate browsing and computing environments.",
       "summaryZh": "这个自托管项目为 Claude Code 和 Codex 提供手机端交互方式，并支持让智能体使用独立浏览器和计算环境。"
-    },
-    "https://github.com/dooly-project/dooly": {
-      "sourceTitle": "Show HN: Dooly – LLM Inference Profiling and Simulation with Reusable Profiles",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Dooly 复用性能数据来分析和模拟大模型推理",
-      "summaryEn": "Dooly combines reusable profiling data, a community latency database and a simulator for predicting inference performance.",
-      "summaryZh": "框架把减少重复测量的分析工具、社区延迟数据库和模拟器结合起来，用已有测量结果预测推理性能。"
-    },
-    "https://github.com/speakrail/speakrail": {
-      "sourceTitle": "Show HN: I turned Qwen into an interactive voice agent",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "把 Qwen 改造成可实时互动的本地语音智能体",
-      "summaryEn": "The project demonstrates an interactive local voice agent powered by a quantized Qwen model on Strata.",
-      "summaryZh": "开发者展示了在 Strata 上运行量化版 Qwen4-35B-A3B 的效果，目标是在本地实现实用的语音交互。"
     },
     "https://github.com/gettsw/kv-cartridge": {
       "sourceTitle": "KV-Cartridge – Plug-and-play KV-cache modules for LLMs (up to 8.85x TTFT)",
@@ -1681,6 +1585,32 @@
       "titleZh": "Tl-spec：面向人类与编程智能体的纯文本任务格式",
       "summaryEn": "Tl-spec is a plain-file task format for humans and AI coding agents, stored in a Git repository, with each task as a Markdown file containing state and content.",
       "summaryZh": "Tl-spec 是一种面向人类和 AI 编程智能体的纯文本任务格式，存储于 Git 仓库中，每个任务均为一个包含状态和内容的 Markdown 文件。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference": {
+      "sourceTitle": "Finding communities in a token graph speeds up long-context LLM inference",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "在令牌图中发现社区可加速长上下文大语言模型的推理",
+      "summaryEn": "Finding communities in a token graph speeds up long-context LLM inference by enabling sparse attention without retraining.",
+      "summaryZh": "在令牌图中查找社区能够实现无需重新训练的稀疏注意力，从而加速长上下文大语言模型的推理。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7669918": {
+      "sourceTitle": "The flow, not the headline: point-in-time LLM sentiment and crypto returns",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "关注趋势而非头条：时点大语言模型情绪与加密货币回报",
+      "summaryEn": "The flow, not the headline: point-in-time LLM sentiment and crypto returns",
+      "summaryZh": "这条动态的主题是“关注趋势而非头条：时点大语言模型情绪与加密货币回报”。"
+    },
+    "https://github.com/ktnyt/cclsp": {
+      "sourceTitle": "Claude Code LSP: non-IDE dependent LSP integration for coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Claude Code LSP：面向编程智能体的非IDE依赖型LSP集成",
+      "summaryEn": "Claude Code LSP enables non-IDE dependent integration of LLM-based coding agents with LSP servers, resolving symbol conflicts and providing robust code navigation.",
+      "summaryZh": "Claude Code LSP 实现了基于大语言模型的编程智能体与 LSP 服务器的非 IDE 依赖式集成，可解决符号冲突，并提供稳健的代码导航能力。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
