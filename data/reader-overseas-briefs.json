@@ -1639,6 +1639,22 @@
       "summaryEn": "SNARKLens is a technical report on extending FlashProve to enable cryptographically proven white-box monitoring and steering for untrusted LLM inference.",
       "summaryZh": "SNARKLens 是一份技术报告，内容涉及扩展 FlashProve，以实现针对不可信大语言模型推理的经密码学证明的白盒监控与引导。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://dmnk.co/ferrislm/app/": {
+      "sourceTitle": "FerrisLM – Run a local LLM in the browser (open source)",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "FerrisLM——在浏览器中运行本地大语言模型（开源）",
+      "summaryEn": "FerrisLM – Run a local LLM in the browser (open source)",
+      "summaryZh": "这条动态的主题是“FerrisLM——在浏览器中运行本地大语言模型（开源）”。"
+    },
+    "https://www.perplexity.ai/hub/solutions/engineering": {
+      "sourceTitle": "Perplexity for Engineering – AI Coding Agents for Your Stack",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "面向工程的 Perplexity——适配您技术栈的 AI 编程智能体",
+      "summaryEn": "Perplexity for Engineering – AI Coding Agents for Your Stack",
+      "summaryZh": "这条动态的主题是“面向工程的 Perplexity——适配您技术栈的 AI 编程智能体”。"
     }
   }
 }
