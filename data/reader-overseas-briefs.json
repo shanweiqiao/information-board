@@ -1612,6 +1612,24 @@
       "summaryEn": "Claude Code LSP enables non-IDE dependent integration of LLM-based coding agents with LSP servers, resolving symbol conflicts and providing robust code navigation.",
       "summaryZh": "Claude Code LSP 实现了基于大语言模型的编程智能体与 LSP 服务器的非 IDE 依赖式集成，可解决符号冲突，并提供稳健的代码导航能力。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://guise.nightmode.dev/": {
+      "sourceTitle": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Guise——适用于 Claude Code、Codex 及其他 CLI 工具的配置文件切换器",
+      "summaryEn": "Guise is a profile switcher for Claude Code, Codex, and other CLI tools, enabling seamless account switching and sharing of skills and configuration files.",
+      "summaryZh": "Guise 是一款适用于 Claude Code、Codex 及其他 CLI 工具的配置文件切换器，可实现无缝账户切换以及技能和配置文件的共享。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.youtube.com/watch?v=YGoV73qx12c": {
+      "sourceTitle": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型领域的 Linux——Greg Kroah-Hartman",
+      "summaryEn": "Linux in the Land of LLMs – Greg Kroah-Hartman, Linux Kernel Maintainer & Fellow, The Linux Foundation.",
+      "summaryZh": "大语言模型领域的 Linux——Greg Kroah-Hartman，Linux 内核维护者兼研究员，Linux 基金会。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }

@@ -272,8 +272,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-18T18:13:15Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "lil-log": {
       "localDay": "2026-12-19",
@@ -332,8 +332,8 @@
       "checkedAt": "2026-12-19T08:09:34Z"
     },
     "hylee": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-18T18:13:15Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "arxiv-cl": {
       "localDay": "2026-12-19",
@@ -352,148 +352,148 @@
       "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-zhixingxing": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-liucongnlp": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-ai-tech-review": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-paperagent": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-deep-learning-nlp": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-paperweekly": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-giantpandallm": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-qingke-ai": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-ml-nlp": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-msra": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-zhuanzhi": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-xixiaoyao": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-extrememart": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-qbitai": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-aiera": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "qwen-models": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "qwen-audio-models": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "deepseek-models": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "glm-models": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "openai-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-17",
@@ -501,31 +501,31 @@
     },
     "bengio-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "hf-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "simon-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "raschka-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "clark-blog": {
       "localDay": "2026-12-17",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T14:22:48Z"
+      "checkedAt": "2026-12-19T18:40:05Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-17",
@@ -7806,6 +7806,43 @@
     }
   ],
   "overseas": [
+    {
+      "source": "hn-discovery",
+      "url": "https://guise.nightmode.dev/",
+      "title": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+      "publishedAt": "2026-12-19T18:13:08Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "I work across multiple contracts, each with its own GitHub, cloud, and AI coding…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "I work across multiple contracts, each with its own GitHub, cloud, and AI coding accounts.",
+          "I got tired of switching accounts in half a dozen CLI tools every time I changed projects, so I built Guise to switch them all at once, either with a single command or automatically when I cd into a project.",
+          "Guise can also facilitate sharing of skills, AGENTS.md/CLAUDE.md files, and more, and leverages existing configuration management regimes like gcloud configurations, etc."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50968169",
+      "firstSeenAt": "2026-12-19T18:40:05Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "title": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+      "publishedAt": "2026-12-19T16:08:32Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50966500",
+      "firstSeenAt": "2026-12-19T18:40:05Z"
+    },
     {
       "source": "hn-discovery",
       "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
