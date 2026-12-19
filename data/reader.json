@@ -189,6 +189,11 @@
     ],
     "quanta": [
       {
+        "title": "Why Does Nature Rhyme?",
+        "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+        "date": "2026-12-18"
+      },
+      {
         "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
         "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
         "date": "2026-12-16"
@@ -197,11 +202,6 @@
         "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
         "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
         "date": "2026-12-09"
-      },
-      {
-        "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
-        "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
-        "date": "2026-12-07"
       }
     ],
     "one-universe": [
@@ -276,16 +276,16 @@
       "checkedAt": "2026-12-18T18:13:15Z"
     },
     "lil-log": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "ahead-of-ai": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "jay-alammar": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T05:38:56Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "cameron-wolfe": {
       "localDay": "2026-12-17",
@@ -300,12 +300,12 @@
       "checkedAt": "2026-12-19T01:26:12Z"
     },
     "tim-dettmers": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "nathan-lambert": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "eugene-yan": {
       "localDay": "2026-12-19",
@@ -316,216 +316,216 @@
       "checkedAt": "2026-12-19T01:26:12Z"
     },
     "quanta": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T05:38:56Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "one-universe": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T05:38:56Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "stronger-by-science": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T05:38:56Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "meal-prep-manual": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T13:03:23Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "hylee": {
       "localDay": "2026-12-19",
       "checkedAt": "2026-12-18T18:13:15Z"
     },
     "arxiv-cl": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T05:38:56Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "arxiv-lg": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T05:38:56Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "arxiv-sd": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T05:38:56Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "arxiv-as": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-18T05:38:56Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-frontier": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-zhixingxing": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-liucongnlp": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-ai-tech-review": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-paperagent": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-deep-learning-nlp": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-paperweekly": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-giantpandallm": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-qingke-ai": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-ml-nlp": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-msra": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-zhuanzhi": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-xixiaoyao": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-extrememart": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "qwen-audio-jev": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "qwen-audio-agent-releases": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "livekit-agents-releases": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "pipecat-releases": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-qbitai": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-aiera": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "wechat-aigc-community": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "qwen-models": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "qwen-audio-models": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "deepseek-models": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "glm-models": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "openai-blog": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "anthropic-blog": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "worldlabs-blog": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-17",
       "checkedAt": "2026-12-17T19:08:43Z"
     },
     "bengio-blog": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "epoch-blog": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "hf-blog": {
       "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "simon-blog": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "karpathy-blog": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "lilian-blog": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "raschka-blog": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "clark-blog": {
       "localDay": "2026-12-17",
@@ -580,8 +580,8 @@
       "checkedAt": "2026-12-17T19:08:43Z"
     },
     "hn-discovery": {
-      "localDay": "2026-12-18",
-      "checkedAt": "2026-12-19T02:16:37Z"
+      "localDay": "2026-12-19",
+      "checkedAt": "2026-12-19T08:09:34Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-17",
@@ -1266,7 +1266,7 @@
       "reading": {
         "kind": "论文摘要摘编",
         "points": [
-          "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck.",
+          "MoE ( MoE ) models reduce inference computation through sparse expert activation, but loading expert-weights remains a performance bottleneck.",
           "Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution.",
           "We propose ExpertFetch, an autonomous caching unit alongside GPU L2 that coordinates expert prediction, prefetching, and residency management."
         ],
@@ -1287,6 +1287,14 @@
           {
             "url": "https://arxiv.org/pdf/2612.27039v1",
             "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2412.19437v2",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2305.07759",
+            "label": "Link"
           }
         ]
       },
@@ -1812,6 +1820,26 @@
           {
             "url": "https://arxiv.org/pdf/2612.26895",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.26895",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.26895v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.26895v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://doi.org/10.65109/MQDV9851",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.26895v1/__stdout.txt",
+            "label": "view the build logs"
           }
         ]
       },
@@ -4557,6 +4585,58 @@
     }
   ],
   "social": [
+    {
+      "source": "wechat-qingke-ai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ%3D%3D&mid=2247522245&idx=1&sn=4b75934df0fb3d229ad2456c4de4dde0",
+      "title": "MiniSkydive: 基于 DeepSeek-V4.1 探索开源 Skydive",
+      "publishedAt": "2026-12-19T04:00:00Z",
+      "topics": [
+        "llm",
+        "open-model"
+      ],
+      "excerpt": "主页：http://qingkeai.online/ 项目已完全开源，现支持 macOS / Windows / Android 多端及 MCP Plugin…",
+      "reading": {},
+      "firstSeenAt": "2026-12-19T08:09:34Z"
+    },
+    {
+      "source": "wechat-paperagent",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA%3D%3D&mid=2247514640&idx=1&sn=84db5cea0a30eed1ad367e2c75fdc493",
+      "title": "刚刚，DeepSeek新模型官宣RSI新突破",
+      "publishedAt": "2026-12-19T03:04:12Z",
+      "topics": [
+        "open-model",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "大家好，我是PaperTody！DeepSeek又又又开源了，悄悄更新了模型DeepSeek-V4.1-Flash-1214。DeepSeek官方推文我翻来覆去…",
+      "reading": {},
+      "firstSeenAt": "2026-12-19T08:09:34Z"
+    },
+    {
+      "source": "wechat-paperagent",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA%3D%3D&mid=2247514640&idx=2&sn=9c4842455d130d1169ffc83276ea7171",
+      "title": "同济&寰宇心生WorldTruth：世界模型检验新范式",
+      "publishedAt": "2026-12-19T03:04:12Z",
+      "topics": [
+        "agents",
+        "multimodal"
+      ],
+      "excerpt": "大家好，我是PaperAgent，不是Agent！如果让Codex写一段专门让机器人抓取失败的代码，能用来做什么？这一次，目标不是修复失败，而是用失败检验世界模…",
+      "reading": {},
+      "firstSeenAt": "2026-12-19T08:09:34Z"
+    },
+    {
+      "source": "wechat-zhixingxing",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODExNDA2MA%3D%3D&mid=2450026768&idx=1&sn=bfa3da0c62a903f96e8a82e8539cbc0d",
+      "title": "同济校友孙振俗将入职港科广，三次获得ACM SIGSOFT杰出论文奖！",
+      "publishedAt": "2026-12-19T01:00:00Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "智猩猩AI整理编辑：六六同济大学校友孙振俗近日更新了个人主页，宣布将于2027年1月入职香港科技大学（广州）数据科学与分析（DSA）学域担任助理教授，并组建码语…",
+      "reading": {},
+      "firstSeenAt": "2026-12-19T08:09:34Z"
+    },
     {
       "source": "livekit-agents-releases",
       "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
@@ -7861,6 +7941,30 @@
   "overseas": [
     {
       "source": "hn-discovery",
+      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "publishedAt": "2026-12-19T05:22:59Z",
+      "topics": [
+        "llm",
+        "inference",
+        "reasoning"
+      ],
+      "excerpt": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidi…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime.",
+          "Made one for the Intel Arc Pro B70 too, btw.",
+          "So you can, let's say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50961785",
+      "firstSeenAt": "2026-12-19T08:09:34Z"
+    },
+    {
+      "source": "hn-discovery",
       "url": "https://dmnk.co/ferrislm/app/",
       "title": "FerrisLM – Run a local LLM in the browser (open source)",
       "publishedAt": "2026-12-19T01:57:31Z",
@@ -7886,6 +7990,20 @@
       "reading": {},
       "discussionId": "50959503",
       "firstSeenAt": "2026-12-19T01:26:12Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/moutasemalakkad/context-lift",
+      "title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
+      "publishedAt": "2026-12-18T23:12:59Z",
+      "topics": [
+        "llm",
+        "agents"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50958775",
+      "firstSeenAt": "2026-12-19T08:09:34Z"
     },
     {
       "source": "hn-discovery",
@@ -8218,6 +8336,21 @@
       "reading": {},
       "discussionId": "50946037",
       "firstSeenAt": "2026-12-18T13:03:23Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/aholbreich/tl-spec",
+      "title": "Tl-spec: A plain-file task format for humans and coding agents",
+      "publishedAt": "2026-12-18T00:59:38Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50945480",
+      "firstSeenAt": "2026-12-19T08:09:34Z"
     },
     {
       "source": "simon-blog",

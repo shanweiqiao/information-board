@@ -1655,6 +1655,33 @@
       "titleZh": "面向工程的 Perplexity——适配您技术栈的 AI 编程智能体",
       "summaryEn": "Perplexity for Engineering – AI Coding Agents for Your Stack",
       "summaryZh": "这条动态的主题是“面向工程的 Perplexity——适配您技术栈的 AI 编程智能体”。"
+    },
+    "https://git.exil.es/chaos/chaOS-sn-mc-blackwell": {
+      "sourceTitle": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "基于英伟达或B70的裸机Ring-0 Rust大语言模型引擎（无Linux，无CUDA）",
+      "summaryEn": "Bare-metal Rust Ring-0 LLM engine for Nvidia Blackwell GB202 and Intel Arc Pro B70 via VFIO PCIe passthrough without Linux or CUDA.",
+      "summaryZh": "用于 Nvidia Blackwell GB202 和 Intel Arc Pro B70 的裸机 Rust Ring-0 大语言模型引擎，通过 VFIO PCIe 直通实现，无需 Linux 或 CUDA。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/moutasemalakkad/context-lift": {
+      "sourceTitle": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Contextlift：面向智能体的零LLM SQL陷阱透视与评估工具",
+      "summaryEn": "Contextlift is a zero-LLM SQL trap X-ray and evaluation tool for agents, identifying and assessing database traps, ensuring certified context over MCP, and providing verdicts before merging changes.",
+      "summaryZh": "Contextlift 是一款面向智能体的零大语言模型 SQL 陷阱透视与评估工具，可识别和评估数据库陷阱，确保通过 MCP 实现经过认证的上下文，并在合并变更前提供判定结果。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/aholbreich/tl-spec": {
+      "sourceTitle": "Tl-spec: A plain-file task format for humans and coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Tl-spec：面向人类与编程智能体的纯文本任务格式",
+      "summaryEn": "Tl-spec is a plain-file task format for humans and AI coding agents, stored in a Git repository, with each task as a Markdown file containing state and content.",
+      "summaryZh": "Tl-spec 是一种面向人类和 AI 编程智能体的纯文本任务格式，存储于 Git 仓库中，每个任务均为一个包含状态和内容的 Markdown 文件。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }

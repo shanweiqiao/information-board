@@ -4,7 +4,7 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-19T02:18:13+00:00",
+      "checkedAt": "2026-12-19T08:12:24+00:00",
       "items": [
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -62,8 +62,26 @@
     "claude-articles": {
       "provider": "anthropic",
       "url": "https://claude.com/resources/articles/rss.xml",
-      "checkedAt": "2026-12-19T02:18:13+00:00",
+      "checkedAt": "2026-12-19T08:12:24+00:00",
       "items": [
+        {
+          "title": "Seven security projects for defenders to start now",
+          "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+          "date": "2026-12-18",
+          "kind": "product"
+        },
+        {
+          "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+          "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+          "date": "2026-12-18",
+          "kind": "product"
+        },
+        {
+          "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+          "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+          "date": "2026-12-18",
+          "kind": "product"
+        },
         {
           "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
           "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
@@ -129,31 +147,13 @@
           "url": "https://claude.com/resources/articles/introducing-reseller-program",
           "date": "2026-12-14",
           "kind": "product"
-        },
-        {
-          "title": "Make your own phone widgets with Claude",
-          "url": "https://claude.com/resources/articles/make-widgets",
-          "date": "2026-12-14",
-          "kind": "product"
-        },
-        {
-          "title": "Introducing a model router for Claude Enterprise",
-          "url": "https://claude.com/resources/articles/auto-model-router",
-          "date": "2026-12-14",
-          "kind": "product"
-        },
-        {
-          "title": "Don't let infrastructure slow down your agent build",
-          "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-          "date": "2026-12-14",
-          "kind": "product"
         }
       ]
     },
     "anthropic-launches": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-19T02:18:13+00:00",
+      "checkedAt": "2026-12-19T08:12:24+00:00",
       "items": [
         {
           "title": "Introducing Claude Conjectures",
@@ -167,7 +167,7 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-19T02:18:13+00:00",
+      "checkedAt": "2026-12-19T08:12:24+00:00",
       "items": [
         {
           "title": "Progress on FlashProve: New features and improved efficiency",
@@ -258,7 +258,7 @@
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-19T02:18:13+00:00",
+      "checkedAt": "2026-12-19T08:12:24+00:00",
       "items": [
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -349,7 +349,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-19T02:18:13+00:00",
+      "checkedAt": "2026-12-19T08:12:24+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -441,7 +441,7 @@
     "openai-products": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-19T02:18:13+00:00",
+      "checkedAt": "2026-12-19T08:12:24+00:00",
       "items": [
         {
           "title": "Market beyond your means",
