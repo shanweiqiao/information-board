@@ -1666,6 +1666,33 @@
       "summaryEn": "First Person Tales is a roleplay app with LLM that allows users to create characters, describe worlds, and play with features like image generation and translation.",
       "summaryZh": "First Person Tales 是一款搭载大语言模型的角色扮演应用，允许用户创建角色、描述世界，并体验图像生成和翻译等功能。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/19/datasette-io/": {
+      "sourceTitle": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "datasette.io（及 Datasette 冬日历）如何基于 Datasette 构建（第19天）",
+      "summaryEn": "How datasette.io and the Datasette advent calendar are built on top of Datasette (Advent Day 19).",
+      "summaryZh": "datasette.io 和 Datasette 冬日历是如何构建在 Datasette 之上的（冬日第 19 天）。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner": {
+      "sourceTitle": "Google releases an open-source tool that reduces coding agent token usage",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "谷歌发布开源工具，可降低编程智能体的Token消耗",
+      "summaryEn": "Google releases an open-source tool, SpannerCG, that reduces coding agent token usage by up to 50% and minimizes tool calls in large codebases.",
+      "summaryZh": "谷歌发布了一个开源工具 SpannerCG，该工具可将编程智能体的 Token 使用量最多降低 50%，并在大型代码库中最大限度减少工具调用。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/sshah03/tasklings": {
+      "sourceTitle": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Tasklings：将一次顺利进行的CC/法典会话转化为可复用的智能体",
+      "summaryEn": "Tasklings allow users to capture and reuse terminal sessions from CC/Codex for efficient LLM task execution.",
+      "summaryZh": "Tasklings 允许用户捕获并复用来自 CC/Codex 的终端会话，从而高效地执行大语言模型任务。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
