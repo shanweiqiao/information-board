@@ -49,6 +49,16 @@
       "tags": [
         "额度调整"
       ],
+      "summary": "Gemini Helium is now available in Antigravity across all tiers. It performs well on evals for its model class. More importantly, in…",
+      "id": "2133981701261189459",
+      "url": "https://x.com/_mohansolo/status/2133981701261189459",
+      "account": "_mohansolo",
+      "at": "2026-12-18T17:44:19.700Z"
+    },
+    {
+      "tags": [
+        "额度调整"
+      ],
       "summary": "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity!…",
       "id": "2129671417801441444",
       "url": "https://x.com/_mohansolo/status/2129671417801441444",
@@ -65,17 +75,6 @@
       "url": "https://x.com/_mohansolo/status/2129336314948681895",
       "account": "_mohansolo",
       "at": "2026-12-05T22:05:13.296Z"
-    },
-    {
-      "tags": [
-        "官方刷新公告"
-      ],
-      "summary": "Varun Mohan 宣布为所有 Antigravity 用户重置 Gemini 额度，并介绍模型选择器调整：Gemini 3.8 Flash 和 Argon 将退出，以集中资源支持 Neon 等模型。",
-      "summaryEnglish": "Varun Mohan announced a Gemini reset for all Antigravity users alongside removal of Gemini 3.8 Flash and Argon from the model selector to concentrate capacity on models such as Neon.",
-      "id": "2127648858826223888",
-      "url": "https://x.com/_mohansolo/status/2127648858826223888",
-      "account": "_mohansolo",
-      "at": "2026-12-01T06:19:52.405Z"
     }
   ]
 }
