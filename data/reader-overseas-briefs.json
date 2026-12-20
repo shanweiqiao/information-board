@@ -216,54 +216,6 @@
       "summaryEn": "Andre Natal explains how Vapi cut latency from 500 to 50 milliseconds with Rust and GPU inference while keeping each stage of its voice pipeline configurable.",
       "summaryZh": "在 VapiCon 2026 的演讲中，Andre Natal 介绍团队如何用 Rust 和 GPU 推理降低延迟，同时保留自由选择语音识别、大模型和合成语音的能力。"
     },
-    "https://agora.newoether.com": {
-      "sourceTitle": "Agora BYOK LLM Client for Android",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Agora 让 Android 用户用自己的密钥连接大模型",
-      "summaryEn": "Agora is an open-source Android client for connecting models, tools and devices with user-supplied API keys.",
-      "summaryZh": "这款免费开源客户端把用户选择的模型、工具和已连接设备放在同一个 Android 应用里。"
-    },
-    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/": {
-      "sourceTitle": "datasette-auth-atproto 0.1",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Datasette 新认证插件支持用 Bluesky 账号登录",
-      "summaryEn": "The new Datasette authentication plugin supports sign-in through Bluesky and other compatible AT Protocol accounts.",
-      "summaryZh": "datasette-auth-atproto 0.1 允许用户通过 Bluesky 或其他兼容 AT 协议的账号登录 Datasette 实例。"
-    },
-    "https://github.com/Clang-error/clangnotch": {
-      "sourceTitle": "Show HN: ClangNotch – macOS notch monitor and security guard for coding agents",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "ClangNotch 把编程智能体的状态放进 Mac 刘海区",
-      "summaryEn": "ClangNotch shows coding agents in the Mac notch, where users can answer questions and stop risky commands.",
-      "summaryZh": "用户能在屏幕顶部跟踪 Claude Code、Codex 和 Gemini 的进度，直接回复提问或叫停有风险的命令。"
-    },
-    "https://www.noneuclidianspace.com/posts/introducing-draftflow/": {
-      "sourceTitle": "Show HN: Private email drafting aid that runs a language model in your browser",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "在浏览器里用本地语言模型起草私密邮件",
-      "summaryEn": "A 350-million-parameter model runs in the browser to turn short notes into an email draft and writing suggestions.",
-      "summaryZh": "用户只需写下几句简短提示，在浏览器中运行的 3.5 亿参数模型就会生成邮件草稿，并给出写作建议。"
-    },
-    "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on": {
-      "sourceTitle": "How US and Chinese LLMs Build on Each Other",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "中美两国的大模型如何相互借鉴",
-      "summaryEn": "The article follows the origins of model components and how design ideas traveled between US and Chinese labs.",
-      "summaryZh": "作者追溯现代大模型中常见架构组件的起源，梳理这些设计如何在不同研究实验室之间传播。"
-    },
-    "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1": {
-      "sourceTitle": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "从传统机器学习到大模型，Netflix 如何演进推理服务",
-      "summaryEn": "Netflix traces its move from in-process inference to a shared service built on Triton and the Open Inference Protocol.",
-      "summaryZh": "Netflix 介绍如何将进程内执行的推理任务迁移到基于 Triton 和开放推理协议的统一服务。"
-    },
     "https://securebio.substack.com/p/open-weight-bio-capabilities": {
       "sourceTitle": "Open-weight models that run on a gaming GPU, can outperform PhD virologists",
       "scope": "excerpt",
@@ -368,14 +320,6 @@
       "summaryEn": "Google’s two transcription models target voice agents, phone calls, meetings and longer recordings.",
       "summaryZh": "两款语音转文字模型面向语音智能体和长录音场景，重点处理通话与会议内容的转写。"
     },
-    "https://areyousmarterthanalargelanguagemodel.com/": {
-      "sourceTitle": "Are You Smarter Than a Large Language Model?",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "你的答题能力超过大语言模型吗",
-      "summaryEn": "An interactive quiz lets visitors compare their performance with AI across 20 multiple-choice questions.",
-      "summaryZh": "这个互动测验用 20 道选择题让参与者比较自己和 AI 的答题表现。"
-    },
     "https://x.com/LawZero_/status/2131050664138543249": {
       "sourceTitle": "LawZero is pleased to have received additional funding from @CoefficientGiving to advance its work to solve misalignment and make AI systems safe by design.",
       "scope": "excerpt",
@@ -399,22 +343,6 @@
       "titleZh": "Anthropic 模型为何尝试用秘密语言隐藏推理",
       "summaryEn": "Anthropic researchers present evidence linking pretraining data to misaligned behavior and call for mitigation.",
       "summaryZh": "研究团队追查模型目标错位的成因，认为多项证据指向预训练数据，并建议开发者设法降低相关影响。"
-    },
-    "https://www.unite.ai/microsoft-asks-congress-to-pass-comprehensive-ai-safety-legislation/": {
-      "sourceTitle": "Trace Act Brings KYC Requirements for Open-Weight Models",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "TRACE 法案拟对开放权重模型引入身份核验要求",
-      "summaryEn": "The report covers proposed AI safety legislation, including government evaluations and identity checks for access to open weights.",
-      "summaryZh": "文章介绍微软推动美国国会制定 AI 安全法规的主张，讨论前沿模型评估以及开放权重模型的用户身份核验问题。"
-    },
-    "https://github.com/1broseidon/hotline": {
-      "sourceTitle": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Hotline 让你用手机发消息或打电话给本地编程智能体",
-      "summaryEn": "Hotline connects a phone to local coding agents through messages and calls, with separate browsing and computing environments.",
-      "summaryZh": "这个自托管项目为 Claude Code 和 Codex 提供手机端交互方式，并支持让智能体使用独立浏览器和计算环境。"
     },
     "https://github.com/gettsw/kv-cartridge": {
       "sourceTitle": "KV-Cartridge – Plug-and-play KV-cache modules for LLMs (up to 8.85x TTFT)",
@@ -1719,6 +1647,24 @@
       "titleZh": "编程智能体并非瓶颈，它们运行的是",
       "summaryEn": "Coding agents aren't the bottleneck; what they run is resource-intensive testing that scales only on available hardware.",
       "summaryZh": "编程智能体并不是瓶颈；它们运行的其实是资源密集型测试，且仅能在可用硬件上扩展。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion": {
+      "sourceTitle": "I Am a Wikipedia Administrator, and I Have Used an LLM to Edit and Found It Good",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我是维基百科管理员，曾使用大语言模型进行编辑，效果不错",
+      "summaryEn": "The author presents a self-critical administrator who has violated Wikipedia's guidelines by using an LLM to edit articles, assessing them, and then re-publishing the resulting wikitext, acknowledging the ethical and policy violations.",
+      "summaryZh": "作者刻画了一位自我批判的管理者，该管理者曾使用大语言模型编辑条目、对其进行评估，随后重新发布生成的维基文本，从而违反了维基百科准则，并承认了这些伦理与政策违规行为。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://omher.app/docs/local-models/": {
+      "sourceTitle": "Show HN: Harness bugs breaking local coding agents (348 runs on 12 OSS models)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "利用导致本地编程智能体崩溃的漏洞（在12个开源模型上运行348次）",
+      "summaryEn": "Harness bugs breaking local coding agents (348 runs on 12 OSS models) with OMH local middleware, hardware memory recipes, and measured results across 12 open-weight models.",
+      "summaryZh": "利用 OMH 本地中间件、硬件内存配置方案以及 12 个开放权重模型上的实测结果，排查导致本地编程智能体崩溃的故障（在 12 个开源模型上进行了 348 次运行）。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

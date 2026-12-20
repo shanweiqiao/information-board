@@ -138,6 +138,11 @@
     ],
     "nathan-lambert": [
       {
+        "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+        "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+        "date": "2026-12-19"
+      },
+      {
         "title": "Can you trust Hugging Face downloads as a metric of success?",
         "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
         "date": "2026-12-15"
@@ -146,11 +151,6 @@
         "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
         "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
         "date": "2026-12-14"
-      },
-      {
-        "title": "Advice for new people in ML",
-        "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
-        "date": "2026-12-11"
       }
     ],
     "eugene-yan": [
@@ -276,8 +276,8 @@
       "checkedAt": "2026-12-19T18:40:05Z"
     },
     "lil-log": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T08:09:34Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "ahead-of-ai": {
       "localDay": "2026-12-20",
@@ -300,12 +300,12 @@
       "checkedAt": "2026-12-20T01:13:45Z"
     },
     "tim-dettmers": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T08:09:34Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "nathan-lambert": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-19T08:09:34Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "eugene-yan": {
       "localDay": "2026-12-20",
@@ -353,147 +353,147 @@
     },
     "wechat-frontier": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-zhixingxing": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-liucongnlp": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-ai-tech-review": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-paperagent": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-deep-learning-nlp": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-paperweekly": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-giantpandallm": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-qingke-ai": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-ml-nlp": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-msra": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-zhuanzhi": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-xixiaoyao": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-extrememart": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "qwen-audio-jev": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "qwen-audio-agent-releases": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "livekit-agents-releases": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "pipecat-releases": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-qbitai": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-aiera": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "wechat-aigc-community": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "qwen-models": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "qwen-audio-models": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "deepseek-models": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "glm-models": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "openai-blog": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "anthropic-blog": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "worldlabs-blog": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-17",
@@ -501,31 +501,31 @@
     },
     "bengio-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "epoch-blog": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "hf-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "simon-blog": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "karpathy-blog": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "lilian-blog": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "raschka-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "clark-blog": {
       "localDay": "2026-12-17",
@@ -580,8 +580,8 @@
       "checkedAt": "2026-12-17T19:08:43Z"
     },
     "hn-discovery": {
-      "localDay": "2026-12-19",
-      "checkedAt": "2026-12-20T06:38:57Z"
+      "localDay": "2026-12-20",
+      "checkedAt": "2026-12-20T13:34:48Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-17",
@@ -4586,6 +4586,94 @@
   ],
   "social": [
     {
+      "source": "wechat-ainlp",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ%3D%3D&mid=2650459531&idx=1&sn=a57fc36e21299a6c01e679c2e2d0d331",
+      "title": "Anthropic公开内部打法：AI原生软件开发怎么落地",
+      "publishedAt": "2026-12-20T07:55:03Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "不少研发团队用上AI编程工具后，很快会碰到一个现实局面：写代码确实从几天缩到了几分钟，可一个需求从立项到上线，整体周期并没有明显变短。Anthropic放出的这…",
+      "reading": {},
+      "firstSeenAt": "2026-12-20T13:34:48Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247971343&idx=1&sn=a1ee34fea266470c783d2cbe838fe04c",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "publishedAt": "2026-12-20T06:24:24Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "henry 发自 凹非寺 量子位 | 公众号 QbitAI最近，关于「国芯训推国模」的消息，可谓是一个接一个地往外冒：一边是DeepSeek在昇腾950DT上跑…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "henry 发自 凹非寺 量子位 | 公众号 QbitAI最近，关于「国芯训推国模」的消息，可谓是一个接一个地往外冒：一边是DeepSeek在昇腾950DT上跑起联合训练、开源一整套昇腾950算子库；"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-20T13:34:48Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247971343&idx=2&sn=c13f2cb81e9ab85dc98e41501a6c493b",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "publishedAt": "2026-12-20T06:24:24Z",
+      "topics": [
+        "llm",
+        "learning",
+        "multimodal"
+      ],
+      "excerpt": "编辑部 整理自MEET2027量子位 | 公众号QbitAI端侧AI与智能硬件的联动正在明显加速。从端侧多模态模型首次结合NPU在手机上跑通，到百亿参数级的Mo…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "从端侧多模态模型首次结合NPU在手机上跑通，到百亿参数级的MoE大模型无损上端，曾经作为远景的端侧智能"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-20T13:34:48Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247971343&idx=4&sn=8f318259dcfa9a0fffd3af7a14fc10d8",
+      "title": "量子位编辑作者招聘",
+      "publishedAt": "2026-12-20T06:24:24Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "编辑部 发自 凹非寺量子位 | 公众号 QbitAIAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来量子位呢？我们是一家以追踪AI新进展为核心的内容平…",
+      "reading": {},
+      "firstSeenAt": "2026-12-20T13:34:48Z"
+    },
+    {
+      "source": "wechat-ai-frontline",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247670400&idx=1&sn=a540b2c005a8ca119e516d56fecee1ba",
+      "title": "微信疑似更新马赛克加密防GPT-6.3 Astra；Anthropic推编程新语言Rattle；“2027 AI 10倍加速！99%的人还活在过去”｜AI 周报",
+      "publishedAt": "2026-12-20T06:05:59Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "整理 | 傅宇琪、飞野编辑｜四月把 Rust 和 Lean 合二为一，Anthropic 开源面向 AI 时代的新编程语言 Rattle；众擎量产版人形机器人…",
+      "reading": {},
+      "firstSeenAt": "2026-12-20T13:34:48Z"
+    },
+    {
+      "source": "wechat-ai-tech-review",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247751885&idx=1&sn=9d9d2e2b64bd2787e94f9846822b3b79",
+      "title": "六代同台、四章为序，GAIR 2026全球人工智能与机器人大会主论坛在深圳前海举行",
+      "publishedAt": "2026-12-20T04:51:47Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "七十年前，人工智能从一间会议室出发；七十年后，它在深圳前海，汇聚了六代人的目光。 作者丨刘 伟 编辑丨林觉民",
+      "reading": {},
+      "firstSeenAt": "2026-12-20T13:34:48Z"
+    },
+    {
       "source": "wechat-giantpandallm",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ%3D%3D&mid=2247533186&idx=1&sn=fb7430609f57e3a7a516dd225bb1faf7",
       "title": "PD Next：重构长上下文稀疏MoE的Prefill与Decode",
@@ -7466,18 +7554,6 @@
       "firstSeenAt": "2026-12-14T10:49:48Z"
     },
     {
-      "source": "wechat-ai-frontline",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247670225&idx=1&sn=1a4c1939ebe77e360b51cea01984fc52",
-      "title": "GPT-6.3 Astra使用额度增至3倍；DeepSeek IPO估值升至1.6万亿；Kimi、Minimax等多家模型厂商完成与昇腾适配｜AI 周报",
-      "publishedAt": "2026-12-13T05:52:42Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "整理 | 傅宇琪、飞野编辑｜四月OpenAI 公开多篇数学论文，宣布攻克广义黎曼猜想等多项长期难题；中央经济工作会议首提关注人工智能就业影响，要求加强监测评估；…",
-      "reading": {},
-      "firstSeenAt": "2026-12-13T10:00:55Z"
-    },
-    {
       "source": "wechat-ainlp",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ%3D%3D&mid=2650458855&idx=1&sn=bbe8f0e6ca40f9ed2bc92c24b208f922",
       "title": "GPT-6.3 Astra 实测后，不得不说。。",
@@ -7488,26 +7564,6 @@
       "excerpt": "昨天 GPT-6.3 Astra 发布了，奥特曼又扬眉吐气了一回：GPT-6 Astra 发布的时候，3D 建模能力独树一帜，我也狠狠地测了一把。这之后，国内外…",
       "reading": {},
       "firstSeenAt": "2026-12-15T09:22:31Z"
-    },
-    {
-      "source": "wechat-jiqizhixin",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651080250&idx=2&sn=3cf8c21b75d590c01786a27da71f525a",
-      "title": "显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash",
-      "publishedAt": "2026-12-13T04:00:00Z",
-      "topics": [
-        "llm",
-        "open-model"
-      ],
-      "excerpt": "机器之心编辑部一台只有 48GB 统一内存的 Mac mini M5 Pro，跑起了总参数量 180B 的 Qwen 3.8 Flash Next！生成速度达到…",
-      "reading": {
-        "kind": "公开索引摘编",
-        "points": [
-          "机器之心编辑部一台只有 48GB 统一内存的 Mac mini M5 Pro，跑起了总参数量 180B 的 Qwen 3.8 Flash Next！"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-13T10:00:55Z"
     },
     {
       "source": "wechat-zhixingxing",
@@ -7532,20 +7588,6 @@
       "excerpt": "编辑｜山辉OpenAI 怎么跟在 Anthropic 屁股后面发论文？Anthropic 刚公布 abc 猜想、扩展黎曼假设等研究进展，OpenAI 立马一口气…",
       "reading": {},
       "firstSeenAt": "2026-12-15T09:22:31Z"
-    },
-    {
-      "source": "wechat-paperagent",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA%3D%3D&mid=2247514497&idx=1&sn=e3066d07509e7fec8b64c1c79d32e3df",
-      "title": "阿里&浙大：LLM组织智能进化全新综述",
-      "publishedAt": "2026-12-13T03:51:10Z",
-      "topics": [
-        "llm",
-        "learning",
-        "agents"
-      ],
-      "excerpt": "大家好，我是PaperAgent，不是Agent！从会答题到能上班，新时代大模型该如何扛起组织智能闭环的大旗。CMU&英伟达：让LLM做AI科研的新范式浙大&阿…",
-      "reading": {},
-      "firstSeenAt": "2026-12-13T10:00:55Z"
     },
     {
       "source": "wechat-paperagent",
@@ -7582,18 +7624,6 @@
       "excerpt": "编辑部 整理自 MEET2027凹非寺量子位 | 公众号QbitAI从卖商品、卖制造，到卖故事，中国出海正在进入3.0时代。而这一次，内容生产迎来了一个前所未有…",
       "reading": {},
       "firstSeenAt": "2026-12-15T09:22:31Z"
-    },
-    {
-      "source": "wechat-qingke-ai",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ%3D%3D&mid=2247521909&idx=1&sn=d7e976067e7b0f1a61eb851fe236705f",
-      "title": "直播预告！探索面向长程操作任务的 VLA 在线强化学习",
-      "publishedAt": "2026-12-12T16:00:00Z",
-      "topics": [
-        "learning"
-      ],
-      "excerpt": "主页：http://qingkeai.online/青稞社区为科研人员提供成果宣传支持，如有优秀研究成果分享推广，投稿联系：aiFreeCode 一台机器人练烤…",
-      "reading": {},
-      "firstSeenAt": "2026-12-13T10:00:55Z"
     },
     {
       "source": "wechat-deep-learning-nlp",
@@ -8071,6 +8101,19 @@
   "overseas": [
     {
       "source": "hn-discovery",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion",
+      "title": "I Am a Wikipedia Administrator, and I Have Used an LLM to Edit and Found It Good",
+      "publishedAt": "2026-12-20T11:31:09Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50975749",
+      "firstSeenAt": "2026-12-20T13:34:48Z"
+    },
+    {
+      "source": "hn-discovery",
       "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
       "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
       "publishedAt": "2026-12-20T02:34:15Z",
@@ -8366,6 +8409,21 @@
       },
       "discussionId": "50961785",
       "firstSeenAt": "2026-12-19T08:09:34Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://omher.app/docs/local-models/",
+      "title": "Show HN: Harness bugs breaking local coding agents (348 runs on 12 OSS models)",
+      "publishedAt": "2026-12-19T04:17:32Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50961338",
+      "firstSeenAt": "2026-12-20T13:34:48Z"
     },
     {
       "source": "hn-discovery",
@@ -11242,70 +11300,6 @@
     },
     {
       "source": "hn-discovery",
-      "url": "https://agora.newoether.com",
-      "title": "Agora BYOK LLM Client for Android",
-      "publishedAt": "2026-12-13T00:03:09Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50871244",
-      "firstSeenAt": "2026-12-13T10:00:55Z"
-    },
-    {
-      "source": "simon-blog",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "title": "datasette-auth-atproto 0.1",
-      "publishedAt": "2026-12-12T23:35:39Z",
-      "topics": [],
-      "excerpt": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, a…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Release: datasette-auth-atproto 0.1",
-          "A new authentication plugin for Datasette, and the subject of today's advent video .",
-          "It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1",
-            "label": "datasette-auth-atproto 0.1"
-          },
-          {
-            "url": "https://github.com/datasette/datasette-auth-atproto",
-            "label": "today's advent video"
-          },
-          {
-            "url": "https://simonwillison.net/tags/bluesky",
-            "label": "bluesky"
-          },
-          {
-            "url": "https://simonwillison.net/tags/datasette",
-            "label": "datasette"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-13T10:00:55Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://github.com/Clang-error/clangnotch",
-      "title": "Show HN: ClangNotch – macOS notch monitor and security guard for coding agents",
-      "publishedAt": "2026-12-12T21:59:09Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50870156",
-      "firstSeenAt": "2026-12-13T10:00:55Z"
-    },
-    {
-      "source": "hn-discovery",
       "url": "https://github.com/rithvik-708/turbo.cpp",
       "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
       "publishedAt": "2026-12-12T16:12:51Z",
@@ -11329,31 +11323,6 @@
     },
     {
       "source": "hn-discovery",
-      "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
-      "title": "Show HN: Private email drafting aid that runs a language model in your browser",
-      "publishedAt": "2026-12-12T15:38:51Z",
-      "topics": [
-        "llm",
-        "learning",
-        "reasoning",
-        "training"
-      ],
-      "excerpt": "This demo lets you jot a terse, messenger-style text and get an email draft alon…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "This demo lets you jot a terse, messenger-style text and get an email draft along with a few writing tips.",
-          "Under the hood there's a local 350M parameter model fine-tuned for the task and running straight in your browser.",
-          "Article goes into engineering aspects of fine-tuning a model: knowledge distillation, datamix, training, evaluation with LLM-as-a-judge and capability benchmarks."
-        ],
-        "images": [],
-        "links": []
-      },
-      "discussionId": "50866433",
-      "firstSeenAt": "2026-12-13T10:00:55Z"
-    },
-    {
-      "source": "hn-discovery",
       "url": "https://github.com/SergiioB/xe-serve",
       "title": "Standalone C++20 / Intel Level Zero LLM inference engine and server",
       "publishedAt": "2026-12-12T13:40:32Z",
@@ -11365,39 +11334,6 @@
       "reading": {},
       "discussionId": "50865465",
       "firstSeenAt": "2026-12-15T09:28:13Z"
-    },
-    {
-      "source": "raschka-blog",
-      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-      "title": "How US and Chinese LLMs Build on Each Other",
-      "publishedAt": "2026-12-12T12:21:28Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "Where Components in Modern LLM Architectures Came From and How These Ideas Trave…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-13T10:00:55Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
-      "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "publishedAt": "2026-12-12T03:23:44Z",
-      "topics": [
-        "llm",
-        "inference"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50862311",
-      "firstSeenAt": "2026-12-13T10:00:55Z"
     },
     {
       "source": "hn-discovery",
@@ -11659,19 +11595,6 @@
       "firstSeenAt": "2026-12-15T04:55:01Z"
     },
     {
-      "source": "hn-discovery",
-      "url": "https://areyousmarterthanalargelanguagemodel.com/",
-      "title": "Are You Smarter Than a Large Language Model?",
-      "publishedAt": "2026-12-10T16:55:44Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50840744",
-      "firstSeenAt": "2026-12-13T10:00:55Z"
-    },
-    {
       "source": "x-lawzero",
       "url": "https://x.com/LawZero_/status/2131050664138543249",
       "title": "LawZero is pleased to have received additional funding from @CoefficientGiving to advance its work to solve misalignment and make AI systems safe by design.",
@@ -11769,20 +11692,6 @@
     },
     {
       "source": "hn-discovery",
-      "url": "https://www.unite.ai/microsoft-asks-congress-to-pass-comprehensive-ai-safety-legislation/",
-      "title": "Trace Act Brings KYC Requirements for Open-Weight Models",
-      "publishedAt": "2026-12-09T23:40:15Z",
-      "topics": [
-        "open-model",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50830984",
-      "firstSeenAt": "2026-12-13T10:00:55Z"
-    },
-    {
-      "source": "hn-discovery",
       "url": "https://tinker-docs.thinkingmachines.ai/tinker/serving/overview/",
       "title": "Tinker Serving: Thinky's hosted inference API for custom fine-tuned LLMs",
       "publishedAt": "2026-12-09T23:25:19Z",
@@ -11796,30 +11705,6 @@
       "reading": {},
       "discussionId": "50830764",
       "firstSeenAt": "2026-12-15T06:52:20Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://github.com/1broseidon/hotline",
-      "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
-      "publishedAt": "2026-12-08T19:39:22Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "Hi HN, I’m George, I like to build (relatively) beautiful things. This is yet an…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Hi HN, I’m George, I like to build (relatively) beautiful things.",
-          "This is yet another agent team, like Grok bot, but it’s my take on it.",
-          "It’s self hosted, supports a lot of complex features like: an agent gets it’s own browser, it’s own computer (separate repo, also open source), supports sharing secrets with the agent, supports voice calls, su…"
-        ],
-        "images": [],
-        "links": []
-      },
-      "discussionId": "50813415",
-      "firstSeenAt": "2026-12-13T10:00:55Z"
     }
   ]
 }
