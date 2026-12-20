@@ -1666,6 +1666,24 @@
       "summaryEn": "Harness bugs breaking local coding agents (348 runs on 12 OSS models) with OMH local middleware, hardware memory recipes, and measured results across 12 open-weight models.",
       "summaryZh": "利用 OMH 本地中间件、硬件内存配置方案以及 12 个开放权重模型上的实测结果，排查导致本地编程智能体崩溃的故障（在 12 个开源模型上进行了 348 次运行）。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://vespin.dev/": {
+      "sourceTitle": "Show HN: Vespin – a Slack style workspace for coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Vespin——面向编程智能体的Slack风格工作空间",
+      "summaryEn": "Vespin is an open-source Slack-style workspace for managing coding agents, with a demo and playground available.",
+      "summaryZh": "Vespin 是一个开源的类似 Slack 的工作空间，用于管理编程智能体，并提供演示和沙盒。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://rex.mindmeld360.com/blog/stop-writing-rules-for-coding-agents": {
+      "sourceTitle": "Stop Writing Rules for Coding Agents When Code Can Enforce Them",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "当代码即可强制执行时，无需再为编程智能体制定规则",
+      "summaryEn": "Markdown rules in AGENTS.md and CLAUDE.md drift after refactors, leading to inconsistent enforcement and potential database issues.",
+      "summaryZh": "AGENTS.md 和 CLAUDE.md 中的 Markdown 规则在重构后会发生漂移，从而导致执行不一致以及潜在的数据库问题。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }

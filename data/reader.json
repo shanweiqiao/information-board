@@ -272,8 +272,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-19T18:40:05Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "lil-log": {
       "localDay": "2026-12-20",
@@ -332,8 +332,8 @@
       "checkedAt": "2026-12-20T06:38:57Z"
     },
     "hylee": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-19T18:40:05Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "arxiv-cl": {
       "localDay": "2026-12-20",
@@ -352,148 +352,148 @@
       "checkedAt": "2026-12-20T06:38:57Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-zhixingxing": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-liucongnlp": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-ai-tech-review": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-paperagent": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-deep-learning-nlp": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-paperweekly": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-giantpandallm": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-qingke-ai": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-ml-nlp": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-msra": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-zhuanzhi": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-xixiaoyao": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-extrememart": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-qbitai": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-aiera": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "qwen-models": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "qwen-audio-models": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "deepseek-models": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "glm-models": {
-      "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "localDay": "2026-12-21",
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "openai-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-17",
@@ -501,31 +501,31 @@
     },
     "bengio-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "hf-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "simon-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "raschka-blog": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "clark-blog": {
       "localDay": "2026-12-17",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-20",
-      "checkedAt": "2026-12-20T13:34:48Z"
+      "checkedAt": "2026-12-20T18:39:10Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-17",
@@ -8101,6 +8101,31 @@
   "overseas": [
     {
       "source": "hn-discovery",
+      "url": "https://vespin.dev/",
+      "title": "Show HN: Vespin – a Slack style workspace for coding agents",
+      "publishedAt": "2026-12-20T16:06:19Z",
+      "topics": [
+        "voice-agent",
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "Hey HN, we’re Charles and Dean. We’re building Vespin, an open-source Slack styl…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Hey HN, we’re Charles and Dean.",
+          "We’re building Vespin, an open-source Slack style app for working with your coding agents.",
+          "Demo: https://www.tella.com/video/vespin-demo-video-h1dia49f Playground: https://vespin.dev/demo Repo (Apache 2.0): https://github.com/ReviewStage/vespin When we worked on our last projects, we found it mental…"
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50978303",
+      "firstSeenAt": "2026-12-20T18:39:10Z"
+    },
+    {
+      "source": "hn-discovery",
       "url": "https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion",
       "title": "I Am a Wikipedia Administrator, and I Have Used an LLM to Edit and Found It Good",
       "publishedAt": "2026-12-20T11:31:09Z",
@@ -8385,6 +8410,21 @@
       "reading": {},
       "discussionId": "50963578",
       "firstSeenAt": "2026-12-19T14:22:48Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://rex.mindmeld360.com/blog/stop-writing-rules-for-coding-agents",
+      "title": "Stop Writing Rules for Coding Agents When Code Can Enforce Them",
+      "publishedAt": "2026-12-19T09:17:54Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50963271",
+      "firstSeenAt": "2026-12-20T18:39:10Z"
     },
     {
       "source": "hn-discovery",
