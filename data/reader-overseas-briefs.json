@@ -1684,6 +1684,33 @@
       "summaryEn": "Markdown rules in AGENTS.md and CLAUDE.md drift after refactors, leading to inconsistent enforcement and potential database issues.",
       "summaryZh": "AGENTS.md 和 CLAUDE.md 中的 Markdown 规则在重构后会发生漂移，从而导致执行不一致以及潜在的数据库问题。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.hybridinference.org/": {
+      "sourceTitle": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "HybridInference：面向本地GPU与云API的混合大语言模型推理网关",
+      "summaryEn": "HybridInference is an open-source LLM gateway that serves inference on local GPUs and offloads bursts to cloud providers, optimizing cost and latency.",
+      "summaryZh": "HybridInference 是一个开源大语言模型网关，可在本地 GPU 上提供推理服务，并将突发负载卸载至云服务商，从而优化成本与延迟。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://apps.apple.com/us/app/sanctuary-offline-ai/id6830720963": {
+      "sourceTitle": "Show HN: Sanctuary – Running fine-tuned 3B LLMs offline on iOS via Metal",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Sanctuary——通过Metal在iOS上离线运行微调后的30亿参数大语言模型",
+      "summaryEn": "Sanctuary is a privacy-focused app that runs 3B LLMs locally on iOS using Apple Metal Unified Memory, offering offline AI without Wi-Fi or data centers.",
+      "summaryZh": "Sanctuary 是一款注重隐私的应用，它使用 Apple Metal 统一内存在 iOS 上本地运行 3B 大语言模型，无需 Wi-Fi 或数据中心即可提供离线 AI。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/xibe-ai/xibe": {
+      "sourceTitle": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Xibe——一款启动仅需47毫秒、仅占用21MB内存的编程智能体",
+      "summaryEn": "Xibe is an open-source coding agent that starts in 47ms and uses just 21MB RAM, supporting multiple model providers and features.",
+      "summaryZh": "Xibe 是一个开源编程智能体，启动仅需 47 毫秒，仅占用 21MB 内存，支持多种模型提供商和功能。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
