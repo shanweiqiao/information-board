@@ -1693,6 +1693,33 @@
       "summaryEn": "Tasklings allow users to capture and reuse terminal sessions from CC/Codex for efficient LLM task execution.",
       "summaryZh": "Tasklings 允许用户捕获并复用来自 CC/Codex 的终端会话，从而高效地执行大语言模型任务。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820": {
+      "sourceTitle": "Open-weight models as good as frontier LLMs for diagnosing outages",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "开放权重模型在故障诊断方面已媲美前沿大语言模型",
+      "summaryEn": "Open-weight models can match the performance of frontier LLMs in diagnosing outages by leveraging contextual input and tracking metric behavior.",
+      "summaryZh": "开放权重模型能够通过利用上下文输入和追踪指标行为，在故障诊断方面达到前沿大语言模型的性能水平。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://veriline.org": {
+      "sourceTitle": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "VeriLine——面向AI代码的SoC认证与大语言模型网关鉴证",
+      "summaryEn": "VeriLine provides secure attestation for AI code at the LLM Gateway, binding prompt, model, spec, and proof before execution, using SHA-256 hashing and Ed25519 signatures.",
+      "summaryZh": "VeriLine 在大语言模型网关处为 AI 代码提供安全认证，在执行前将提示词、模型、规范和证明绑定在一起，采用 SHA-256 哈希与 Ed25519 签名。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://paolino.me/takt/": {
+      "sourceTitle": "Coding Agents Aren't the Bottleneck. What They Run Is",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "编程智能体并非瓶颈，它们运行的是",
+      "summaryEn": "Coding agents aren't the bottleneck; what they run is resource-intensive testing that scales only on available hardware.",
+      "summaryZh": "编程智能体并不是瓶颈；它们运行的其实是资源密集型测试，且仅能在可用硬件上扩展。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
