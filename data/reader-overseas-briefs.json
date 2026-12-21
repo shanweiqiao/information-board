@@ -1711,6 +1711,24 @@
       "summaryEn": "Xibe is an open-source coding agent that starts in 47ms and uses just 21MB RAM, supporting multiple model providers and features.",
       "summaryZh": "Xibe 是一个开源编程智能体，启动仅需 47 毫秒，仅占用 21MB 内存，支持多种模型提供商和功能。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/localixai/localix-cli": {
+      "sourceTitle": "I built llx to be the fastest, most efficient coding agent on the market",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我打造了llx，使其成为市场上最快、最高效的编程智能体。",
+      "summaryEn": "I built llx to be the fastest, most efficient coding agent on the market, with a lightweight Rust implementation under 4 MB, 17 ms start, and 24 MB idle.",
+      "summaryZh": "我构建 llx，旨在使其成为市场上最快、最高效的编程智能体，配备小于 4 MB 的轻量级 Rust 实现，启动时间为 17 毫秒，空闲占用为 24 MB。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://oldmanrahul.com/2026/12/18/who-decides-your-agent-is-done/": {
+      "sourceTitle": "Who decides your coding agent is done?",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "谁来判定你的编程智能体已完成？",
+      "summaryEn": "Who decides your coding agent is done? The model controls when it stops by not requesting additional tool calls, similar to hitting EOF in a file read API.",
+      "summaryZh": "谁来决定你的编程智能体已经完成？模型通过不请求额外的工具调用来控制其停止时机，类似于在文件读取 API 中遇到 EOF。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
