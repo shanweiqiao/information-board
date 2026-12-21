@@ -4,7 +4,7 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-21T15:52:59+00:00",
+      "checkedAt": "2026-12-21T23:11:21+00:00",
       "items": [
         {
           "title": "Introducing OpenAI Voyager",
@@ -56,7 +56,7 @@
     "claude-articles": {
       "provider": "anthropic",
       "url": "https://claude.com/resources/articles/rss.xml",
-      "checkedAt": "2026-12-21T15:52:59+00:00",
+      "checkedAt": "2026-12-21T23:11:21+00:00",
       "items": [
         {
           "title": "Seven security projects for defenders to start now",
@@ -147,7 +147,7 @@
     "anthropic-launches": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-21T15:52:59+00:00",
+      "checkedAt": "2026-12-21T23:11:21+00:00",
       "items": [
         {
           "title": "Introducing Claude Conjectures",
@@ -161,8 +161,15 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-21T15:52:59+00:00",
+      "checkedAt": "2026-12-21T23:11:21+00:00",
       "items": [
+        {
+          "title": "Sharing our current approach to aligning Claude",
+          "url": "https://www.anthropic.com/research/aligning-claude",
+          "date": "2026-12-21",
+          "kind": "research",
+          "titleZh": "分享我们当前用于对齐Claude的方法"
+        },
         {
           "title": "Progress on FlashProve: New features and improved efficiency",
           "url": "https://www.anthropic.com/research/progress-on-flashprove",
@@ -240,20 +247,20 @@
           "url": "https://www.anthropic.com/research/claude-black-hole-physics",
           "date": "2026-11-17",
           "kind": "research"
-        },
-        {
-          "title": "Updating our coordinated vulnerability disclosure policy timelines",
-          "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
-          "date": "2026-11-16",
-          "kind": "research"
         }
       ]
     },
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-21T15:52:59+00:00",
+      "checkedAt": "2026-12-21T23:11:21+00:00",
       "items": [
+        {
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "date": "2026-12-21",
+          "kind": "model"
+        },
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
           "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
@@ -331,20 +338,21 @@
           "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
           "date": "2026-02-17",
           "kind": "model"
-        },
-        {
-          "title": "Introducing Claude Opus 4.6",
-          "url": "https://www.anthropic.com/news/claude-opus-4-6",
-          "date": "2026-02-05",
-          "kind": "model"
         }
       ]
     },
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-21T15:52:59+00:00",
+      "checkedAt": "2026-12-21T23:11:21+00:00",
       "items": [
+        {
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "date": "2026-12-20",
+          "kind": "model",
+          "titleZh": "Daybreak 推出 GPT-6.2 网络与网络关键领域模型"
+        },
         {
           "title": "Introducing GPT‑6.3 Astra",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -423,19 +431,13 @@
           "url": "https://openai.com/index/gpt-5-5-instant/",
           "date": "2026-05-05",
           "kind": "model"
-        },
-        {
-          "title": "Introducing GPT-5.5",
-          "url": "https://openai.com/index/introducing-gpt-5-5/",
-          "date": "2026-04-23",
-          "kind": "model"
         }
       ]
     },
     "openai-products": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-21T15:52:59+00:00",
+      "checkedAt": "2026-12-21T23:11:21+00:00",
       "items": [
         {
           "title": "Market beyond your means",

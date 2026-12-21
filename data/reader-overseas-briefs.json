@@ -1703,6 +1703,105 @@
       "summaryEn": "Anytok is a 100% local, zero-latency, and self-contained Rust-based LLM token counter and context X-Ray tool with support for 810 model specifications and 6.57 million rules across 20 pre-tokenization grammars.",
       "summaryZh": "Anytok 是一款 100% 本地化、零延迟且自包含的基于 Rust 的大语言模型令牌计数器与上下文 X-Ray 工具，支持 20 种预分词语法的 810 种模型规范以及 657 万条规则。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.vals.ai/research/hand-built-language-model": {
+      "sourceTitle": "A Language Model Built by Hand",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "手工构建的语言模型",
+      "summaryEn": "A language model built by hand, constructed by 100 agents without training, optimization, or example fitting, reveals the limits of training and the role of optimizers in model development.",
+      "summaryZh": "一个手工构建的语言模型，由100个智能体在无需训练、优化或示例拟合的情况下构建而成，揭示了训练的局限以及优化器在模型开发中的作用。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/theogravity/white-whale": {
+      "sourceTitle": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我为DeepSeek Flash 4.1构建了定制推理引擎，以超越vLLM",
+      "summaryEn": "I built a custom inference engine for DeepSeek Flash 4.1 called White Whale to outperform vLLM, targeting the Diffbot EXL3 3bpw checkpoint.",
+      "summaryZh": "我为DeepSeek Flash 4.1构建了一个名为White Whale的自定义推理引擎，旨在超越vLLM，目标为Diffbot EXL3 3bpw检查点。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/rishi-sangare/frontdesk-ledger": {
+      "sourceTitle": "Show HN: A voice agent that has to prove what it booked",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "一款亟待验证其预订成果的语音智能体",
+      "summaryEn": "A demo open AI front desk (Retell + n8n + Postgres) for a made-up plumbing company that requires a checker to verify booked services, with a public page showing evidence of calls and bookings.",
+      "summaryZh": "一个用于虚构管道公司的开放AI前台演示（Retell + n8n + Postgres），需要检查员验证已预订的服务，并配有公开页面展示通话和预订凭证。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://koivualeksi.github.io/blog/main-content-is-a-policy/": {
+      "sourceTitle": "Main Content Is a Policy: HTML Benchmarks and LLM Pipelines Disagree",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "主要内容即策略：HTML基准与大语言模型流水线存在分歧",
+      "summaryEn": "A controlled 3-way ablation study shows HTML main-content annotation policies invert benchmark rankings and affect token yields in LLM pipelines.",
+      "summaryZh": "一项受控的三向消融研究表明，HTML主要内容标注策略会反转基准排名，并影响大语言模型流水线中的词元产出。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+      "sourceTitle": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "从提示到行动：Isaac Sim与Jetson Orin Nano中Microduck的智能体控制",
+      "summaryEn": "NVIDIA Isaac Sim supports Microduck's native APIs, enabling developers to build and test robot applications in simulation with Hermes agent and Newton Physics Engine on Jetson Orin Nano.",
+      "summaryZh": "NVIDIA Isaac Sim 支持 Microduck 原生 API，使开发人员能够在 Jetson Orin Nano 上，借助 Hermes 智能体和 Newton 物理引擎，在仿真环境中构建和测试机器人应用。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://harnessindex.dev": {
+      "sourceTitle": "Show HN: Harness Index (264 Docker runs across 8 coding agent harnesses)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Harness指数（覆盖8个编程智能体Harness的264次Docker运行）",
+      "summaryEn": "Harness Index (264 Docker runs across 8 coding agent harnesses) compares pass rates in clean and messy repos, showing fix costs and agent performance.",
+      "summaryZh": "Harness指数（在8个编程智能体Harness上进行的264次Docker运行）比较了整洁仓库与混乱仓库中的通过率，展示了修复成本和智能体性能。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+      "sourceTitle": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "推出 Claude Opus 5.6 与 Claude Sonnet 5.6",
+      "summaryEn": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, enhancing coding, analysis, and visual work with new depth and higher quality in reports and bug fixes.",
+      "summaryZh": "推出 Claude Opus 5.6 和 Claude Sonnet 5.6，在编码、分析与可视化工作方面带来全新深度，并在报告和错误修复中实现更高质量。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.anthropic.com/research/aligning-claude": {
+      "sourceTitle": "Sharing our current approach to aligning Claude",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "分享我们当前用于对齐Claude的方法",
+      "summaryEn": "We’re publishing two technical reports on our process for alignment.",
+      "summaryZh": "我们正在发布两份关于我们对齐流程的技术报告。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.anthropic.com/news/updating-claudes-constitution": {
+      "sourceTitle": "Updating Claude’s constitution",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "更新Claude的宪法",
+      "summaryEn": "We’ve updated Claude’s constitution to define the character and behavior intended for training Claude.",
+      "summaryZh": "我们已更新 Claude 的章程，以界定用于训练 Claude 的角色与行为。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://worldlabs.ai/blog/martel": {
+      "sourceTitle": "Martel: A Persistent 3D World Generator",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Martel：持久化3D世界生成器",
+      "summaryEn": "Martel generates persistent 3D worlds from a single image, representing them as 3D Gaussian splats or textured meshes.",
+      "summaryZh": "Martel从单张图像生成持久性的3D世界，并将其表示为3D高斯泼溅或带纹理的网格。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openai.com/index/introducing-gpt-6-2-cyber": {
+      "sourceTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Daybreak 推出 GPT-6.2 网络与网络关键领域模型",
+      "summaryEn": "Introducing GPT-6.2 Cyber, OpenAI's cybersecurity model for vulnerability research and binary reverse engineering, via Daybreak Red.",
+      "summaryZh": "隆重推出 GPT-6.2 Cyber——OpenAI 用于漏洞研究与二进制逆向工程的网络安全模型，通过 Daybreak Red 推出。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
