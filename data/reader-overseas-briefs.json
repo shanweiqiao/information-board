@@ -1729,6 +1729,24 @@
       "summaryEn": "Who decides your coding agent is done? The model controls when it stops by not requesting additional tool calls, similar to hitting EOF in a file read API.",
       "summaryZh": "谁来决定你的编程智能体已经完成？模型通过不请求额外的工具调用来控制其停止时机，类似于在文件读取 API 中遇到 EOF。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/sigmashakeinc/sigmashake": {
+      "sourceTitle": "Show HN: Open-source guardrails for AI coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "AI编程智能体的开源规范",
+      "summaryEn": "Open-source guardrails for AI coding agents were developed to centralize configurations and enforce rules across multiple AI tools, with support available on YouTube and Twitch.",
+      "summaryZh": "已开发出面向AI编程智能体的开源管控框架，用于在多个AI工具中集中配置并强制执行规则，相关支持可在YouTube和Twitch上获取。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus": {
+      "sourceTitle": "Researchers develop energy-efficient LLM that cuts energy use 96%",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "研究人员研发出节能大语言模型，能耗降低96%",
+      "summaryEn": "Researchers develop energy-efficient LLM that cuts energy use 96% by replacing matrix multiplication with a simpler approach for inference.",
+      "summaryZh": "研究人员开发出一种能效型大语言模型，通过用更简单的推理方法替代矩阵乘法，将能耗降低了96%。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
