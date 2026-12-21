@@ -120,14 +120,6 @@
       "summaryEn": "OpenAI describes how it intends to keep people in charge of research and why it rules out fully recursive self-improvement.",
       "summaryZh": "OpenAI 说明如何让人类继续主导 AI 研究，并解释为何不追求完全递归的自我改进。"
     },
-    "https://github.com/atul48kumar90/mutaprobe": {
-      "sourceTitle": "Show HN: Mutaprobe – Zero-LLM test-theater audit and diff mutation gate",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Mutaprobe 无需大模型也能查出形同虚设的测试",
-      "summaryEn": "Mutaprobe uses mutation testing on changed code to identify weak assertions in TypeScript, JavaScript and Python.",
-      "summaryZh": "工具对本次改动做变异测试，检查 TypeScript、JavaScript 和 Python 测试能否真正发现代码行为的变化。"
-    },
     "https://epoch.ai/data-insights/ai-data-center-build-times": {
       "sourceTitle": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
       "scope": "excerpt",
@@ -152,22 +144,6 @@
       "summaryEn": "Lower-quality benchmark data reduced a leading model’s index score by four points, roughly three months of frontier progress.",
       "summaryZh": "换用质量较差的评测数据后，领先模型的能力指数从 172 降到 168，差距约相当于三个月的技术进展。"
     },
-    "https://simonwillison.net/2026/Dec/13/shot-scraper-video/": {
-      "sourceTitle": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "用 shot-scraper video 让智能体录下自己的操作",
-      "summaryEn": "The new command records a website interaction sequence specified in YAML, letting agents demonstrate their work.",
-      "summaryZh": "新命令能按 YAML 文件描述的步骤操作网站，并把整个过程录成演示视频。"
-    },
-    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": {
-      "sourceTitle": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "GPT-6.3 Astra 的视频创作和三维建模表现如何",
-      "summaryEn": "The author examines personal experiments and other users’ examples of animation and modeling with Astra.",
-      "summaryZh": "作者分享自己和其他用户的实验，分析 Astra 在二维、三维动画和建模任务中的表现。"
-    },
     "https://github.com/jundot/omlx": {
       "sourceTitle": "OMLX, Apple-optimized LLM inference",
       "scope": "excerpt",
@@ -176,30 +152,6 @@
       "summaryEn": "oMLX combines continuous batching with tiered KV caching and menu-bar controls on Apple Silicon Macs.",
       "summaryZh": "oMLX 支持连续批处理和分层 KV 缓存，可把缓存放到 SSD，并通过 macOS 菜单栏管理推理服务。"
     },
-    "https://capstan-operator.github.io/": {
-      "sourceTitle": "Capstan: Kubernetes operator framework for people and coding agents",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Capstan 为开发者和编程智能体提供 Kubernetes Operator 框架",
-      "summaryEn": "Capstan standardizes Go operator projects and lets developers and agents run tests without a Kubernetes cluster.",
-      "summaryZh": "框架统一 Go 项目的目录结构与测试工具，开发者无需启动 Kubernetes 集群就能测试控制器。"
-    },
-    "https://hitl.systems/articles/llm-architecture-evolution/": {
-      "sourceTitle": "LLM Architecture Evolution from 2018 – 26",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "2018 至 2026 年，大语言模型架构如何演变",
-      "summaryEn": "The overview traces the move from dense Transformers to selective computation, context access and reasoning budgets.",
-      "summaryZh": "文章梳理模型如何从单一的大型 Transformer，演进到按需选择专家、读取内容并分配推理时间。"
-    },
-    "https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html": {
-      "sourceTitle": "Where Does Europe Fit Into the Open-Weight LLM Timeline?",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "欧洲在开放权重大模型的发展史上扮演了什么角色",
-      "summaryEn": "The article traces ideas across Mistral, LLaMA and Qwen3-Next, including European work on RMSNorm and DeltaNet.",
-      "summaryZh": "文章追溯 Mistral 7B 如何吸收中美团队的成果，以及欧洲的 RMSNorm 和 DeltaNet 如何被 LLaMA 与 Qwen3-Next 采用。"
-    },
     "https://x.com/rasbt/status/2132133060837769481": {
       "sourceTitle": "By popular request, here’s the US/China <-> Europe version of my chart showing how open-weight LLMs build on each other.",
       "scope": "excerpt",
@@ -207,14 +159,6 @@
       "titleZh": "一张图看中美与欧洲开放权重模型的相互借鉴",
       "summaryEn": "An expanded diagram shows how open-weight models from Europe, China and the US build on each other.",
       "summaryZh": "作者应读者要求扩展了原有图表，把欧洲模型加入中美模型的技术传承关系图。"
-    },
-    "https://www.youtube.com/watch?v=vuX5gpiRUpU": {
-      "sourceTitle": "Voice agents with speech-to-speech speed and the cascade flexibility [video]",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Vapi 如何让级联语音智能体的延迟从 500 毫秒降到 50 毫秒",
-      "summaryEn": "Andre Natal explains how Vapi cut latency from 500 to 50 milliseconds with Rust and GPU inference while keeping each stage of its voice pipeline configurable.",
-      "summaryZh": "在 VapiCon 2026 的演讲中，Andre Natal 介绍团队如何用 Rust 和 GPU 推理降低延迟，同时保留自由选择语音识别、大模型和合成语音的能力。"
     },
     "https://securebio.substack.com/p/open-weight-bio-capabilities": {
       "sourceTitle": "Open-weight models that run on a gaming GPU, can outperform PhD virologists",
@@ -288,22 +232,6 @@
       "summaryEn": "Anthropic revises two assessments from its August risk report based on newer internal models.",
       "summaryZh": "团队根据新一代内部模型的表现，修订了 2026 年 8 月风险报告中对这两项风险的判断。"
     },
-    "https://github.com/Fohlen/llmutils": {
-      "sourceTitle": "Show HN: Llmutils – Unix Coreutils for LLMs in Rust",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Llmutils 用 Rust 构建面向大模型的 Unix 工具集",
-      "summaryEn": "Llmutils offers composable Rust command-line tools for working with prompts, schemas and model calls.",
-      "summaryZh": "作者希望通过可组合的命令行工具，统一处理提示词、数据结构和模型调用，减少不同项目的重复开发。"
-    },
-    "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/": {
-      "sourceTitle": "Grafana introduces open-weight models for Observability",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Grafana 发布面向可观测性的开放权重模型",
-      "summaryEn": "Grafana introduces a self-hosted observability model and a second model for judging whether agents fulfilled user requests.",
-      "summaryZh": "O11y-1 Flash 可在团队自有基础设施上运行，Gavel-1 则用于判断 AI 智能体是否完成了用户要求的任务。"
-    },
     "https://x.com/AnthropicAI/status/2131077830750732795": {
       "sourceTitle": "This fall, nearly half a million people in 180 countries told us how AI is changing their lives and what they want from the companies building it.",
       "scope": "excerpt",
@@ -335,14 +263,6 @@
       "titleZh": "从蛋白质结构到细胞信号，AlphaFold 推出 Kinome 模型",
       "summaryEn": "AlphaFold Kinome extends the team’s work from protein structures to predicting how cells process signals.",
       "summaryZh": "继预测超过 2 亿种蛋白质的三维结构后，团队开始用 AlphaFold Kinome 研究蛋白质之间如何传递信号。"
-    },
-    "https://alignment.anthropic.com/2026/pretraining-misalignment/": {
-      "sourceTitle": "Anthropic model switches to a secret language to hide its thoughts",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Anthropic 模型为何尝试用秘密语言隐藏推理",
-      "summaryEn": "Anthropic researchers present evidence linking pretraining data to misaligned behavior and call for mitigation.",
-      "summaryZh": "研究团队追查模型目标错位的成因，认为多项证据指向预训练数据，并建议开发者设法降低相关影响。"
     },
     "https://github.com/gettsw/kv-cartridge": {
       "sourceTitle": "KV-Cartridge – Plug-and-play KV-cache modules for LLMs (up to 8.85x TTFT)",
@@ -1746,6 +1666,42 @@
       "titleZh": "研究人员研发出节能大语言模型，能耗降低96%",
       "summaryEn": "Researchers develop energy-efficient LLM that cuts energy use 96% by replacing matrix multiplication with a simpler approach for inference.",
       "summaryZh": "研究人员开发出一种能效型大语言模型，通过用更简单的推理方法替代矩阵乘法，将能耗降低了96%。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://vulcanveil.com/blog/open-weight-models": {
+      "sourceTitle": "Why Vulcan Veil runs on Chinese open weight models",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Vulcan Veil 为何基于中国开源权重模型运行",
+      "summaryEn": "Vulcan Veil uses Chinese open weight models hosted in the US with zero data retention due to cost, as these models offer commodity pricing and US hosting without data retention, contrasting with more expensive closed models.",
+      "summaryZh": "Vulcan Veil 使用托管于美国的中文开放权重模型，出于成本考虑实行零数据留存，因为这些模型提供通用定价和无需数据留存的美式托管，这与更昂贵的闭源模型形成对比。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://rex.mindmeld360.com/blog/should-you-run-another-ai-review-round-after-clean": {
+      "sourceTitle": "The Coding Agent Said No More Reviews Needed, Then a Fresh Judge Caught a Bug",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "编程智能体称无需再进行代码审查，随后另一位新评审员发现了一个漏洞",
+      "summaryEn": "The author describes how even after a coding agent recommends skipping a review round, a fresh review can still uncover real bugs, highlighting the importance of thorough testing even when initial tests pass.",
+      "summaryZh": "作者阐述了即使编程智能体建议跳过一轮代码审查，全新的代码审查仍可能发现真实缺陷，从而突显了即便初始测试通过，进行彻底测试的重要性。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openai.com/index/gpt-ada-physics": {
+      "sourceTitle": "GPT-Ada helps physicists make progress on decades-old problems",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "GPT-Ada助力物理学家攻克数十年难题取得进展",
+      "summaryEn": "GPT-Ada assists physicists in modeling an accelerating universe and advancing research toward simulating the Standard Model in real time.",
+      "summaryZh": "GPT-Ada协助物理学家对加速膨胀的宇宙进行建模，并推动研究朝着实时模拟标准模型的方向发展。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/tidert/anytok": {
+      "sourceTitle": "Anytok – Offline LLM token counter and context X-Ray in Rust",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Anytok——基于Rust的离线大语言模型令牌计数器与上下文X-Ray",
+      "summaryEn": "Anytok is a 100% local, zero-latency, and self-contained Rust-based LLM token counter and context X-Ray tool with support for 810 model specifications and 6.57 million rules across 20 pre-tokenization grammars.",
+      "summaryZh": "Anytok 是一款 100% 本地化、零延迟且自包含的基于 Rust 的大语言模型令牌计数器与上下文 X-Ray 工具，支持 20 种预分词语法的 810 种模型规范以及 657 万条规则。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

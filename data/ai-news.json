@@ -4,8 +4,20 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-21T05:57:43+00:00",
+      "checkedAt": "2026-12-21T15:52:59+00:00",
       "items": [
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/",
+          "date": "2026-12-21",
+          "kind": "research"
+        },
+        {
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development/",
+          "date": "2026-12-21",
+          "kind": "research"
+        },
         {
           "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "url": "https://openai.com/index/human-oversight-of-ai-research/",
@@ -38,31 +50,13 @@
           "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
           "date": "2026-11-24",
           "kind": "research"
-        },
-        {
-          "title": "MedChemBench: Benchmarking AI for medicinal chemistry",
-          "url": "https://openai.com/index/introducing-medchembench/",
-          "date": "2026-11-20",
-          "kind": "research"
-        },
-        {
-          "title": "Research acceleration: The jagged frontier",
-          "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
-          "date": "2026-11-18",
-          "kind": "research"
-        },
-        {
-          "title": "Advancing chip design with OpenAI models",
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
-          "date": "2026-11-18",
-          "kind": "research"
         }
       ]
     },
     "claude-articles": {
       "provider": "anthropic",
       "url": "https://claude.com/resources/articles/rss.xml",
-      "checkedAt": "2026-12-21T05:57:43+00:00",
+      "checkedAt": "2026-12-21T15:52:59+00:00",
       "items": [
         {
           "title": "Seven security projects for defenders to start now",
@@ -153,7 +147,7 @@
     "anthropic-launches": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-21T05:57:43+00:00",
+      "checkedAt": "2026-12-21T15:52:59+00:00",
       "items": [
         {
           "title": "Introducing Claude Conjectures",
@@ -167,7 +161,7 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-21T05:57:43+00:00",
+      "checkedAt": "2026-12-21T15:52:59+00:00",
       "items": [
         {
           "title": "Progress on FlashProve: New features and improved efficiency",
@@ -258,7 +252,7 @@
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-21T05:57:43+00:00",
+      "checkedAt": "2026-12-21T15:52:59+00:00",
       "items": [
         {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -349,7 +343,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-21T05:57:43+00:00",
+      "checkedAt": "2026-12-21T15:52:59+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -441,7 +435,7 @@
     "openai-products": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-21T05:57:43+00:00",
+      "checkedAt": "2026-12-21T15:52:59+00:00",
       "items": [
         {
           "title": "Market beyond your means",
