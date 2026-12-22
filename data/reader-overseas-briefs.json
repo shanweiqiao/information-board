@@ -1802,6 +1802,41 @@
       "summaryEn": "Introducing GPT-6.2 Cyber, OpenAI's cybersecurity model for vulnerability research and binary reverse engineering, via Daybreak Red.",
       "summaryZh": "隆重推出 GPT-6.2 Cyber——OpenAI 用于漏洞研究与二进制逆向工程的网络安全模型，通过 Daybreak Red 推出。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis/": {
+      "sourceTitle": "Quoting Artificial Analysis",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "援引人工分析",
+      "summaryEn": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 achieving a 65 Intelligence Index score, surpassing Fable 5.2 in cost efficiency and performance across all effort levels.",
+      "summaryZh": "Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6，其中Opus 5.6获得了65的智能指数得分，在所有投入水平下，其在成本效益与性能方面均超越了Fable 5.2。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/21/claude-5-6/": {
+      "sourceTitle": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Claude 5.6 Sonnet与Opus，前提是Anthropic允许它们为你工作",
+      "summaryEn": "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6, priced the same as predecessors, with enhanced capabilities and a 2x usage limit for holiday use.",
+      "summaryZh": "Anthropic发布了Claude Sonnet 5.6和Claude Opus 5.6，定价与前代产品相同，具备更强能力，并在节日期间将使用限额提高至原来的两倍。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/": {
+      "sourceTitle": "Researchers Develop Efficient LLM That Cuts Energy Use 96%, Uses Only 2.5 Watts",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "研究人员研发高效大语言模型，能耗降低96%，功耗仅2.5瓦",
+      "summaryEn": "Researchers Develop Efficient LLM That Cuts Energy Use 96%, Uses Only 2.5 Watts",
+      "summaryZh": "这条动态的主题是“研究人员研发高效大语言模型，能耗降低96%，功耗仅2.5瓦”。"
+    },
+    "https://github.com/n8n-io/werk": {
+      "sourceTitle": "Show HN: Werk by n8n – Open-source desktop app for running coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "n8n 工作台——用于运行编程智能体的开源桌面应用",
+      "summaryEn": "Werk by n8n is an open-source agent workspace with a SoTA harness and autonomous bots, offering a collaborative platform for coding agents and recurring tasks.",
+      "summaryZh": "n8n 的 Werk 是一个开源智能体工作空间，配备 SOTA 驱动框架与自主机器人，为编程智能体和重复性任务提供协作平台。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }

@@ -9,7 +9,7 @@
   },
   "benchmarks": {
     "url": "https://livebench.ai/",
-    "dataset": "https://livebench.ai/data/20261216/table.csv?v=1797619168",
+    "dataset": "https://livebench.ai/data/20261216/table.csv?v=1797908529",
     "release": "2026-12-16",
     "providers": [
       {
@@ -65,32 +65,32 @@
       {
         "provider": "Anthropic",
         "overall": {
-          "id": "claude-fable-5.2",
-          "name": "Claude Fable 5.2",
+          "id": "claude-opus-5.6",
+          "name": "Claude Opus 5.6",
           "provider": "Anthropic",
-          "effort": "xhigh",
+          "effort": "max",
           "scores": {
-            "overall": 85.1,
-            "coding": 79.2,
-            "agentic": 82.9,
-            "reasoning": 88.8,
-            "research": 94.5,
-            "dataAnalysis": 81.5,
-            "browser": 86.9,
-            "design": 86.5
+            "overall": 87.4,
+            "coding": 88.5,
+            "agentic": 80.0,
+            "reasoning": 92.1,
+            "research": 93.4,
+            "dataAnalysis": 84.9,
+            "browser": 97.4,
+            "design": 83.8
           }
         },
         "coding": {
-          "id": "claude-opus-5.5",
-          "name": "Claude Opus 5.5",
+          "id": "claude-opus-5.6",
+          "name": "Claude Opus 5.6",
           "effort": "max",
-          "score": 79.3
+          "score": 88.5
         }
       }
     ],
-    "changedAt": "2026-12-19T01:28:46+00:00",
-    "checkedAt": "2026-12-21T02:17:58+00:00",
-    "localDay": "2026-12-21"
+    "changedAt": "2026-12-22T03:59:57+00:00",
+    "checkedAt": "2026-12-22T03:59:57+00:00",
+    "localDay": "2026-12-22"
   },
   "apiCosts": {
     "models": [
@@ -112,8 +112,8 @@
       },
       {
         "provider": "claude",
-        "model": "Claude Opus 5.5",
-        "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+        "model": "Claude Opus 5.6",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
         "inputPrice": 4.0,
         "outputPrice": 20.0,
         "flagship": false
@@ -136,11 +136,11 @@
       }
     ],
     "checks": {
-      "openai": "2026-12-21T02:17:58+00:00",
-      "claude": "2026-12-21T02:17:58+00:00",
+      "openai": "2026-12-22T03:59:57+00:00",
+      "claude": "2026-12-22T03:59:57+00:00",
       "gemini": "2026-12-18T03:49:27+00:00"
     },
     "checkedAt": "2026-12-18T03:49:27+00:00",
-    "changedAt": "2026-12-18T03:38:14+00:00"
+    "changedAt": "2026-12-22T03:59:57+00:00"
   }
 }
