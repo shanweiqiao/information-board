@@ -8,124 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://github.com/gettsw/kv-cartridge": {
-      "sourceTitle": "KV-Cartridge – Plug-and-play KV-cache modules for LLMs (up to 8.85x TTFT)",
-      "scope": "article",
-      "model": "Codex",
-      "titleZh": "KV-Cartridge 让大模型即插即用预计算的 KV 缓存",
-      "summaryZh": "项目把 AGENTS.md 和 SKILL.md 里的固定指令预先编译成键值张量，请求时直接载入模型的 KV 缓存，省去重复处理相同提示词的开销。",
-      "summaryEn": "KV-Cartridge compiles standing instructions into tensors that can be loaded directly into the KV cache, avoiding repeated processing of the same prompt."
-    },
-    "https://medium.com/ekino-france/vibe-training-a-small-open-weight-model-to-write-regular-expressions-c7224472d685": {
-      "sourceTitle": "Vibe-training a small open-weight model to write regular expressions",
-      "scope": "article",
-      "model": "Codex",
-      "titleZh": "用小型开放权重模型把英文描述变成正则表达式",
-      "summaryZh": "作者用 Qwen3 训练生成 JavaScript 正则表达式的模型。简单题约有六成能通过全部测试，难题降至约一成，作者不建议直接用于生产。",
-      "summaryEn": "The author trained small Qwen3 models to generate JavaScript regular expressions. About 60% of easy prompts passed all tests, compared with 10% of difficult prompts."
-    },
-    "https://humanrights.berkeley.edu/publications/an-international-analysis-of-the-human-rights-impacts-of-large-language-models/": {
-      "sourceTitle": "An International Analysis of the Human Rights Impacts of Large Language Models",
-      "scope": "article",
-      "model": "Codex",
-      "titleZh": "跨国研究考察大语言模型对人权的影响",
-      "summaryZh": "报告分析律师、记者和教师使用大模型时，可能给客户、受众和学生的权利带来的影响，并考察不同地区和社会经济条件下的差异。",
-      "summaryEn": "The report explores how professional use of language models affects clients, audiences and students across different regions and socioeconomic conditions."
-    },
-    "https://tinker-docs.thinkingmachines.ai/tinker/serving/overview/": {
-      "sourceTitle": "Tinker Serving: Thinky's hosted inference API for custom fine-tuned LLMs",
-      "scope": "article",
-      "model": "Codex",
-      "titleZh": "Tinker Serving 为微调后的大模型提供托管推理接口",
-      "summaryZh": "用户可以通过兼容 OpenAI 或 Anthropic 的接口直接调用训练检查点，按词元付费，无需自行合并权重或部署模型。",
-      "summaryEn": "Tinker serves fine-tuned checkpoints through compatible APIs with per-token billing and no need to merge weights or deploy the model."
-    },
-    "https://www.mjanssen.nl/devbeacon/": {
-      "sourceTitle": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
-      "scope": "article",
-      "model": "Codex",
-      "titleZh": "DevBeacon 在 Mac 屏幕顶部提醒你哪些编程智能体需要回应",
-      "summaryZh": "用户可以从 Mac 菜单栏或刘海区查看 Claude Code、Codex、Antigravity 等智能体的任务状态，检查 Git 改动和用量限制，也可用 iPhone 小组件跟踪会话。",
-      "summaryEn": "DevBeacon shows coding agent activity and requests for attention on Mac, with Git changes, usage limits and iPhone widgets for following sessions."
-    },
-    "https://chordcast.app/": {
-      "sourceTitle": "Show HN: Synced chord charts for bands (that LLMs can write)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "乐队同步和弦谱（可由大语言模型生成）",
-      "summaryEn": "Synced chord charts for bands (that LLMs can write), featuring rhythms and rests in a Google Docs-like collaborative editor.",
-      "summaryZh": "乐队同步和弦谱（可由大语言模型编写），在类似 Google Docs 的协作编辑器中呈现节奏与休止符。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://rex.mindmeld360.com/blog/organizing-parallel-coding-agents": {
-      "sourceTitle": "Organizing Parallel Coding Agents Without Drowning in Reviews",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "统筹并行编程智能体，避免陷入代码审查洪流",
-      "summaryEn": "Organizing parallel coding agents without drowning in reviews requires structured worktrees, disciplined merge processes, and investment in robust testing and automation.",
-      "summaryZh": "在不被代码审查淹没的情况下组织并行编程智能体，需要结构化的工作树、规范的合并流程，以及对稳健测试和自动化的投入。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/rithvik-708/turbo.cpp": {
-      "sourceTitle": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Turbo.cpp——基于C++20的大语言模型推理，采用手写AVX2内核",
-      "summaryEn": "Turbo.cpp is a C++20 project that implements LLM inference with hand-written AVX2 kernels for quantized Q4_K and Q6_K dot-product operations, including a GGUF loader and tokenizer.",
-      "summaryZh": "Turbo.cpp 是一个 C++20 项目，它使用手写的 AVX2 内核实现大语言模型的推理，用于量化后的 Q4_K 和 Q6_K 点积运算，并包含一个 GGUF 加载器和分词器。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://peter.laceybordeaux.com/blog/posts/pooldpp-layer-sweep/": {
-      "sourceTitle": "Extending \"A Model of Diverse Sampling from Language Models\"",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "扩展“语言模型多样化采样模型”",
-      "summaryEn": "A model extends PoolDPP by evaluating the best hidden layer for diversity measurement, using semantic embedders and internal layer information to enhance output diversity.",
-      "summaryZh": "该模型通过评估用于多样性测量的最佳隐藏层来扩展PoolDPP，利用语义嵌入器和内部层信息来增强输出多样性。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/": {
-      "sourceTitle": "Bipartisan bill would require KYC checks for users of open-weight AI models",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "两党法案拟要求开放权重AI模型用户进行身份核验（KYC）",
-      "summaryEn": "The bill would require platforms to verify the identities of users uploading or downloading certain AI models and tools. Platforms could face fines of up to $50,000 for noncompliance.",
-      "summaryZh": "该法案拟要求平台核验上传或下载特定 AI 模型和工具的用户身份。未遵守规定的平台可能面临最高 5 万美元的罚款。",
-      "summaryModel": "Qwen3-1.7B",
-      "summaryReviewed": true
-    },
-    "https://gremlins.dev/0.9/usage/agents/": {
-      "sourceTitle": "Show HN: Gremlins – Go mutation testing that a coding agent can run end to end",
-      "scope": "article",
-      "model": "Codex",
-      "titleZh": "Gremlins 让编程智能体独立完成 Go 变异测试",
-      "summaryEn": "Gremlins reports small code changes that pass the existing Go tests. A coding agent can add a test for each surviving change and rerun just that case to check the result.",
-      "summaryZh": "Gremlins 会对 Go 代码做微小改动，找出现有测试未能识别的变化。编程智能体可以根据报告补写测试，再按编号单独重跑，验证新测试是否发现了问题。"
-    },
-    "https://emacsconf.org/2026/talks/llms/": {
-      "sourceTitle": "Panel: Emacs, LLMs, and Free Software",
-      "scope": "article",
-      "model": "Codex",
-      "titleZh": "EmacsConf 圆桌讨论：Emacs、大语言模型与自由软件",
-      "summaryEn": "Emacs developers and free software advocates discuss what they would want from AI tools inside the editor, which uses concern them, and how those choices affect users’ control over their software.",
-      "summaryZh": "Emacs 开发者和自由软件倡导者讨论了编辑器里的 AI 工具应该怎样设计，哪些用途值得尝试，哪些令人担忧，以及用户如何保留对软件的控制权。"
-    },
-    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md": {
-      "sourceTitle": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "scope": "article",
-      "model": "Codex",
-      "titleZh": "如何让同一份开放权重模型生成相同的 BitTorrent 信息哈希",
-      "summaryEn": "The PirateFace specification fixes file order, piece size, padding and directory naming so independent tools can pack the same model into torrents with matching identifiers, keeping peers in a single swarm.",
-      "summaryZh": "不同工具打包同一份模型时，文件顺序和分块方式的差异会让下载者分散到不同的共享网络。PirateFace 统一了排序、分块、填充和目录命名规则，让相同模型得到一致的种子标识。"
-    },
-    "https://github.com/SergiioB/xe-serve": {
-      "sourceTitle": "Standalone C++20 / Intel Level Zero LLM inference engine and server",
-      "scope": "article",
-      "model": "Codex",
-      "titleZh": "xe-serve：基于 C++20 和 Intel Level Zero 的独立大模型推理引擎与服务端",
-      "summaryEn": "xe-serve runs language models on Intel Arc Battlemage GPUs under Linux. Its C++20 engine uses Level Zero directly and moves mixture-of-experts weights between GPU memory, system RAM and NVMe storage.",
-      "summaryZh": "xe-serve 面向 Linux 上的英特尔 Arc Battlemage 独立显卡，使用 C++20 直接调用 Level Zero。推理时，它可在显存、系统内存和 NVMe 存储之间调度混合专家模型的权重。"
-    },
     "https://github.com/inSeas0n/SphereLUT": {
       "sourceTitle": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
       "scope": "excerpt",
@@ -1607,6 +1489,59 @@
       "titleZh": "回放——摇晃你的 iOS 应用，提交一个可让编程智能体修复的漏洞",
       "summaryEn": "Playback allows iOS app testers to send bug reports via shaking the phone, capturing screenshots, the last 30 seconds of activity, and steps to reproduce, with no forms or screenshots to attach.",
       "summaryZh": "回放功能允许 iOS 应用测试人员通过摇晃手机、截取截图、捕获最近 30 秒的活动记录以及复现步骤来提交缺陷报告，无需附加表单或截图。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/": {
+      "sourceTitle": "Bringing real-time security oversight to AI agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "为AI智能体带来实时安全监管",
+      "summaryEn": "Google DeepMind developed a security oversight agent that reduces prompt injections by nearly 3x on Gemini.",
+      "summaryZh": "Google DeepMind 开发了一个安全监督智能体，可在 Gemini 上使提示注入减少近三倍。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/kamalmosadegh/quota-extractor": {
+      "sourceTitle": "Show HN: Count what your coding agent sends while it waits",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "统计你的编程智能体在等待期间发送的内容",
+      "summaryEn": "Free Python script analyzes local session logs to detect Codex or Claude Code quota burn, providing aggregate counters and rate-limit snapshots without network or file access.",
+      "summaryZh": "免费 Python 脚本分析本地会话日志，以检测 Codex 或 Claude Code 配额消耗情况，无需网络或文件访问即可提供汇总计数器和速率限制快照。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/LakBud/vernLLM": {
+      "sourceTitle": "Show HN: VernLLM – Those annoying LLM issues? Yeah it fixes them",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "VernLLM——那些烦人的大语言模型问题？没错，它能解决。",
+      "summaryEn": "VernLLM is a TypeScript LLM call framework that addresses issues like incomplete responses and failed streams by observing the entire call, supporting multiple providers with zero runtime dependencies.",
+      "summaryZh": "VernLLM 是一个 TypeScript 大语言模型调用框架，它通过观察整个调用来应对响应不完整和流失败等问题，并支持多个提供者，且无需任何运行时依赖。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1": {
+      "sourceTitle": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Netflix模型服务中的推理：从经典机器学习到大语言模型",
+      "summaryEn": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+      "summaryZh": "这条动态的主题是“Netflix模型服务中的推理：从经典机器学习到大语言模型”。"
+    },
+    "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0": {
+      "sourceTitle": "Open Weight Model Primer",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "开放权重模型入门指南",
+      "summaryEn": "Open Weight Model Primer provides a quick-start guide to using open-source coding harnesses and inference APIs for LLMs, emphasizing practical steps over theoretical reading.",
+      "summaryZh": "开源模型入门指南提供了使用开源大语言模型编码框架与推理 API 的快速入门指南，侧重于实际操作步骤而非理论阅读。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openai.com/index/opening-an-openai-office-in-canada": {
+      "sourceTitle": "Opening an OpenAI Office in Canada",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "OpenAI将在加拿大开设办公室",
+      "summaryEn": "OpenAI is opening an office in Toronto and hiring locally, with the office focusing on AI applications in inventory management and financial document review.",
+      "summaryZh": "OpenAI正在多伦多开设办公室并在当地招聘，该办公室将重点关注人工智能在库存管理和财务文件审核中的应用。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
