@@ -272,8 +272,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-21T23:07:55Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "lil-log": {
       "localDay": "2026-12-22",
@@ -332,8 +332,8 @@
       "checkedAt": "2026-12-22T06:52:04Z"
     },
     "hylee": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-21T23:07:55Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "arxiv-cl": {
       "localDay": "2026-12-22",
@@ -352,148 +352,148 @@
       "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-zhixingxing": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-liucongnlp": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-ai-tech-review": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-paperagent": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-deep-learning-nlp": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-paperweekly": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-giantpandallm": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-qingke-ai": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-ml-nlp": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-msra": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-zhuanzhi": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-xixiaoyao": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-extrememart": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-qbitai": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-aiera": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "qwen-models": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "qwen-audio-models": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "deepseek-models": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "glm-models": {
-      "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "localDay": "2026-12-23",
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "openai-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-17",
@@ -501,31 +501,31 @@
     },
     "bengio-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "hf-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "simon-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "raschka-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "clark-blog": {
       "localDay": "2026-12-17",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T15:08:10Z"
+      "checkedAt": "2026-12-22T20:54:06Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-17",
@@ -7583,6 +7583,123 @@
   "overseas": [
     {
       "source": "deepmind-blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "title": "How we got Gemini back to the frontier",
+      "publishedAt": "2026-12-22T19:20:00Z",
+      "topics": [
+        "training",
+        "agents"
+      ],
+      "excerpt": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe age…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-22T20:54:06Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/HarnessRouter/RealtimeHarness",
+      "title": "Show HN: A harness running on realtime models to build voice agents",
+      "publishedAt": "2026-12-22T19:13:16Z",
+      "topics": [
+        "voice-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51011610",
+      "firstSeenAt": "2026-12-22T20:54:06Z"
+    },
+    {
+      "source": "openai-blog",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "publishedAt": "2026-12-22T19:00:00Z",
+      "topics": [
+        "reasoning"
+      ],
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger fina…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-22T20:54:06Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://mlq.ai/news/anthropic-will-block-llm-pretraining-research-on-its-next-claude-opus/",
+      "title": "Mistral's Mensch joins Musk and LeCun against Anthropic's research block",
+      "publishedAt": "2026-12-22T17:47:42Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51010364",
+      "firstSeenAt": "2026-12-22T20:54:06Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://mkagenius.com/writing/learnings-after-43b-tokens-use/",
+      "title": "What I learned after analyzing my 5 months and 43B tokens of using coding agents",
+      "publishedAt": "2026-12-22T17:24:32Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51009995",
+      "firstSeenAt": "2026-12-22T20:54:06Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://www.unsupervised.com/resources/what-agent-work-costs",
+      "title": "Structure makes frontier models more expensive and open-weights models cheaper",
+      "publishedAt": "2026-12-22T17:23:59Z",
+      "topics": [
+        "open-model",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51009988",
+      "firstSeenAt": "2026-12-22T20:54:06Z"
+    },
+    {
+      "source": "raschka-blog",
+      "url": "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html",
+      "title": "Ahead of AI to Go: A Little Podcast for Your Commute",
+      "publishedAt": "2026-12-22T14:47:11Z",
+      "topics": [
+        "loop",
+        "learning"
+      ],
+      "excerpt": "I started a podcast called Ahead of AI to Go. The first 2 episodes cover looped…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "I started a podcast called Ahead of AI to Go.",
+          "The first 2 episodes cover looped transformers, Qwen4 on my DGX Spark, and whether it's still worth learning to code."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-22T20:54:06Z"
+    },
+    {
+      "source": "deepmind-blog",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
       "title": "Bringing real-time security oversight to AI agents",
       "publishedAt": "2026-12-22T14:30:00Z",
@@ -7644,6 +7761,24 @@
       "firstSeenAt": "2026-12-22T15:08:10Z"
     },
     {
+      "source": "mistral-blog",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "publishedAt": "2026-12-22T12:00:42Z",
+      "topics": [],
+      "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets an…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Mistral Discovery is our new research team for science.",
+          "Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-22T20:54:06Z"
+    },
+    {
       "source": "hn-discovery",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "title": "Open Weight Model Primer",
@@ -7688,6 +7823,25 @@
         "links": []
       },
       "firstSeenAt": "2026-12-22T15:08:10Z"
+    },
+    {
+      "source": "epoch-blog",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "topics": [
+        "open-model"
+      ],
+      "excerpt": "Open-weight models under 40 billion parameters match frontier capability an aver…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-22T20:54:06Z"
     },
     {
       "source": "simon-blog",
@@ -10587,20 +10741,6 @@
       "firstSeenAt": "2026-12-16T02:30:45Z"
     },
     {
-      "source": "hn-discovery",
-      "url": "https://github.com/inSeas0n/SphereLUT",
-      "title": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
-      "publishedAt": "2026-12-15T16:23:29Z",
-      "topics": [
-        "llm",
-        "inference"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50906833",
-      "firstSeenAt": "2026-12-15T16:51:59Z"
-    },
-    {
       "source": "simon-blog",
       "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
       "title": "Ask HN: How do I stop getting dumber",
@@ -10637,35 +10777,6 @@
       "firstSeenAt": "2026-12-16T02:30:45Z"
     },
     {
-      "source": "hf-blog",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "publishedAt": "2026-12-15T15:13:08Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "firstSeenAt": "2026-12-15T16:51:59Z"
-    },
-    {
-      "source": "deepmind-blog",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "title": "How scientists really use AI, according to new data",
-      "publishedAt": "2026-12-15T15:00:00Z",
-      "topics": [],
-      "excerpt": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists us…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T16:51:59Z"
-    },
-    {
       "source": "hn-discovery",
       "url": "https://github.com/codebyNJ/minimo",
       "title": "Show HN: Minimo – htop for AI coding agents (context, cost and burn rate)",
@@ -10697,21 +10808,6 @@
     },
     {
       "source": "hn-discovery",
-      "url": "https://github.com/ShakedBraimok/cubicle",
-      "title": "Show HN: Cubicle – See all your AI chats and coding agents as one office",
-      "publishedAt": "2026-12-15T10:55:31Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50903335",
-      "firstSeenAt": "2026-12-15T16:51:59Z"
-    },
-    {
-      "source": "hn-discovery",
       "url": "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/",
       "title": "Open-weight models are a powerful check on market leaders",
       "publishedAt": "2026-12-15T09:00:11Z",
@@ -10723,40 +10819,6 @@
       "reading": {},
       "discussionId": "50902547",
       "firstSeenAt": "2026-12-16T14:38:08Z"
-    },
-    {
-      "source": "openai-blog",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "publishedAt": "2026-12-15T06:00:00Z",
-      "topics": [
-        "agents"
-      ],
-      "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
-          "See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T16:51:59Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://ngrok.com/blog/open-weight-models",
-      "title": "3M open-weight models, and what's inside one",
-      "publishedAt": "2026-12-14T17:23:32Z",
-      "topics": [
-        "open-model",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50893372",
-      "firstSeenAt": "2026-12-15T16:51:59Z"
     },
     {
       "source": "hn-discovery",

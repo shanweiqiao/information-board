@@ -8,60 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://github.com/inSeas0n/SphereLUT": {
-      "sourceTitle": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "SphereLUT——零乘大语言模型运行时，JSON处理速度较llama.cpp快3倍",
-      "summaryEn": "SphereLUT is a dequantization-free lattice-native LLM runtime with zero-multiply QAT pipeline, achieving 3x faster JSON than llama.cpp on Qwen/Qwen2.5-7B and Qwen/Qwen2.5-3B checkpoints.",
-      "summaryZh": "SphereLUT 是一个无去量化、原生格点的 大语言模型 运行时，配备零乘法 QAT 流水线，在 Qwen/Qwen2.5-7B 和 Qwen/Qwen2.5-3B 检查点上，其 JSON 处理速度比 llama.cpp 快 3 倍。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://huggingface.co/blog/ibm-research/rad-tfm": {
-      "sourceTitle": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "构建鲁棒且领域自适应的表格基础模型",
-      "summaryEn": "Building Robust and Domain-Adapted Tabular Foundation Models through adaptive synthetic data generation to address model weaknesses and enhance predictive performance across diverse industries.",
-      "summaryZh": "通过自适应合成数据生成构建稳健且领域适配的表格基础模型，以应对模型弱点，并提升跨多元行业的预测性能。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": {
-      "sourceTitle": "How scientists really use AI, according to new data",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "新数据揭示科学家实际如何运用人工智能",
-      "summaryEn": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "summaryZh": "谷歌新研究、谷歌DeepMind与麻省理工学院FutureTech的研究表明，科学家如何利用人工智能节省时间并回答新问题。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/ShakedBraimok/cubicle": {
-      "sourceTitle": "Show HN: Cubicle – See all your AI chats and coding agents as one office",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Cubicle——将所有AI对话与编程智能体整合为一个办公空间",
-      "summaryEn": "Cubicle displays all AI chats and coding agents in one office, showing conversations with ChatGPT, Claude, and others, with no integrations or server required.",
-      "summaryZh": "Cubicle 在同一办公空间内展示所有 AI 聊天和编程智能体，呈现与 ChatGPT、Claude 等的对话，无需任何集成或服务器。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://openai.com/index/enterprise-ai-in-2027": {
-      "sourceTitle": "AI use is accelerating. So is the gap between companies.",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "AI应用正加速推进，企业间的差距也在扩大。",
-      "summaryEn": "AI use is accelerating, with enterprise adoption doubling in 2026 and agents spreading across industries.",
-      "summaryZh": "AI应用正在加速，企业采用率将在2026年翻倍，智能体正遍及各行业。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://ngrok.com/blog/open-weight-models": {
-      "sourceTitle": "3M open-weight models, and what's inside one",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "3M开放权重模型，及其内部构成",
-      "summaryEn": "3M open-weight models allow users to download and modify the model's weights and tokenizer, but they are not open source due to lack of training code and data disclosure.",
-      "summaryZh": "3M开放权重模型允许用户下载并修改模型的权重和分词器，但由于缺乏训练代码和数据披露，它们并非开源。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/": {
       "sourceTitle": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
       "scope": "excerpt",
@@ -1542,6 +1488,86 @@
       "titleZh": "OpenAI将在加拿大开设办公室",
       "summaryEn": "OpenAI is opening an office in Toronto and hiring locally, with the office focusing on AI applications in inventory management and financial document review.",
       "summaryZh": "OpenAI正在多伦多开设办公室并在当地招聘，该办公室将重点关注人工智能在库存管理和财务文件审核中的应用。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/": {
+      "sourceTitle": "How we got Gemini back to the frontier",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我们如何让Gemini重返前沿",
+      "summaryEn": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+      "summaryZh": "梅尔文·约翰逊分享了其团队如何在后训练阶段重构Gemini、构建安全智能体，以及如何与10万名谷歌工程师进行每日测试。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/HarnessRouter/RealtimeHarness": {
+      "sourceTitle": "Show HN: A harness running on realtime models to build voice agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "基于实时模型的框架，用于构建语音智能体",
+      "summaryEn": "An open-source harness for real-time speech models enables voice calls with tools, using Unified Harness Protocol to route calls between devices and models like Azure OpenAI gpt-realtime-2.1 or Gemini Live gemini-3.8-live, with each call step streamed in real time.",
+      "summaryZh": "一个用于实时语音模型的开源框架，支持借助工具进行语音通话，采用统一框架协议在设备与诸如 Azure OpenAI gpt-realtime-2.1 或 Gemini Live gemini-3.8-live 等模型之间路由通话，且每个通话步骤均以实时流式方式传输。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openai.com/index/chatgpt-financial-services-updates": {
+      "sourceTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "面向金融服务的新一代ChatGPT搭载GPT-6.3 Astra，变得更智能",
+      "summaryEn": "The new ChatGPT for Financial Services with GPT-6.3 Astra enhances financial reasoning, search, company screening, and data.",
+      "summaryZh": "搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT 可增强金融推理、搜索、公司筛选及数据处理能力。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://mlq.ai/news/anthropic-will-block-llm-pretraining-research-on-its-next-claude-opus/": {
+      "sourceTitle": "Mistral's Mensch joins Musk and LeCun against Anthropic's research block",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Mistral旗下Mensch加入马斯克与勒昆，共同反对Anthropic的研究禁令",
+      "summaryEn": "Mistral's Mensch joins Musk and LeCun against Anthropic's research block",
+      "summaryZh": "这条动态的主题是“Mistral旗下Mensch加入马斯克与勒昆，共同反对Anthropic的研究禁令”。"
+    },
+    "https://mkagenius.com/writing/learnings-after-43b-tokens-use/": {
+      "sourceTitle": "What I learned after analyzing my 5 months and 43B tokens of using coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "分析自己使用编程智能体的5个月与430亿个token后所得到的启示",
+      "summaryEn": "After analyzing 5 months of 43B tokens with coding agents, compaction thresholds and context settings significantly impacted performance, with Codex's default ceiling at 272k and the chosen threshold at 150k, leading to nearly 5 times more compaction than with Claude Code.",
+      "summaryZh": "在使用编程智能体分析5个月、共计430亿个token的数据后，压缩阈值和上下文设置对性能产生了显著影响，其中Codex的默认上限为272k，所选阈值为150k，这使得压缩量几乎是Claude Code的5倍。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.unsupervised.com/resources/what-agent-work-costs": {
+      "sourceTitle": "Structure makes frontier models more expensive and open-weights models cheaper",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "架构使前沿模型成本更高，开放权重模型成本更低",
+      "summaryEn": "Structure increases frontier model costs and reduces open-weights model costs by tripling the frontier cost per task and cutting the open-weights cost by 70%.",
+      "summaryZh": "该结构通过使每项任务的前沿成本增至三倍，并将开放权重成本降低70%，从而提高前沿模型的成本、降低开放权重模型的成本。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html": {
+      "sourceTitle": "Ahead of AI to Go: A Little Podcast for Your Commute",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "围棋AI登场前：适合通勤的小型播客",
+      "summaryEn": "Ahead of AI to Go is a podcast covering looped transformers, Qwen4 on DGX Spark, and coding worthiness.",
+      "summaryZh": "《Ahead of AI to Go》是一档播客，涵盖循环 Transformer、DGX Spark 上的 Qwen4 以及具备编码资格的条件。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://mistral.ai/news/mistral-discovery/": {
+      "sourceTitle": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Mistral Discovery：前沿AI落入科学家手中",
+      "summaryEn": "Mistral Discovery is a research team for science, offering open models, datasets, and tools developed by scientists in physics, chemistry, and mathematics.",
+      "summaryZh": "Mistral Discovery 是一个科学研究团队，提供由物理、化学和数学领域的科学家开发的开放模型、数据集和工具。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
+      "sourceTitle": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Frontier AI性能于约11个月后登陆笔记本级开放模型",
+      "summaryEn": "The author presents that open-weight models with fewer than 40 billion parameters can achieve frontier capabilities on average 11.2 months after being developed, as measured by the Epoch Capabilities Index.",
+      "summaryZh": "作者指出，参数少于400亿的开放权重模型，在开发后平均11.2个月时，可依据Epoch能力指数达到前沿能力。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

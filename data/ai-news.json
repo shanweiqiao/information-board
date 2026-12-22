@@ -4,7 +4,7 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-22T15:10:41+00:00",
+      "checkedAt": "2026-12-22T20:58:14+00:00",
       "items": [
         {
           "title": "Introducing OpenAI Voyager",
@@ -56,7 +56,7 @@
     "claude-articles": {
       "provider": "anthropic",
       "url": "https://claude.com/resources/articles/rss.xml",
-      "checkedAt": "2026-12-22T15:10:41+00:00",
+      "checkedAt": "2026-12-22T20:58:14+00:00",
       "items": [
         {
           "title": "Turn ideas into physical objects with Claude 3D Builds",
@@ -147,7 +147,7 @@
     "anthropic-launches": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-22T15:10:41+00:00",
+      "checkedAt": "2026-12-22T20:58:14+00:00",
       "items": [
         {
           "title": "Introducing Claude Conjectures",
@@ -161,8 +161,14 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-22T15:10:41+00:00",
+      "checkedAt": "2026-12-22T20:58:14+00:00",
       "items": [
+        {
+          "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+          "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+          "date": "2026-12-22",
+          "kind": "research"
+        },
         {
           "title": "Sharing our current approach to aligning Claude",
           "url": "https://www.anthropic.com/research/aligning-claude",
@@ -241,19 +247,13 @@
           "url": "https://www.anthropic.com/research/migrating-api-to-rust",
           "date": "2026-11-25",
           "kind": "research"
-        },
-        {
-          "title": "Working with AI",
-          "url": "https://www.anthropic.com/research/working-with-ai",
-          "date": "2026-11-23",
-          "kind": "research"
         }
       ]
     },
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-22T15:10:41+00:00",
+      "checkedAt": "2026-12-22T20:58:14+00:00",
       "items": [
         {
           "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -344,7 +344,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-22T15:10:41+00:00",
+      "checkedAt": "2026-12-22T20:58:14+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -437,8 +437,15 @@
     "openai-products": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-22T15:10:41+00:00",
+      "checkedAt": "2026-12-22T20:58:14+00:00",
       "items": [
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "date": "2026-12-22",
+          "kind": "product",
+          "titleZh": "面向金融服务的新一代ChatGPT搭载GPT-6.3 Astra，变得更智能"
+        },
         {
           "title": "Market beyond your means",
           "url": "https://openai.com/index/market-beyond-your-means/",
@@ -517,12 +524,6 @@
           "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
           "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries/",
           "date": "2026-10-21",
-          "kind": "product"
-        },
-        {
-          "title": "Helping teens learn, plan, and shape the future of AI",
-          "url": "https://openai.com/index/teens-learn-and-plan/",
-          "date": "2026-10-07",
           "kind": "product"
         }
       ]
