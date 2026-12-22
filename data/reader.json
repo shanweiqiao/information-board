@@ -36,19 +36,19 @@
     ],
     "ahead-of-ai": [
       {
+        "title": "Is It Still Worth Learning to Code in the Age of AI?",
+        "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+        "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+        "date": "2026-12-21"
+      },
+      {
         "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
         "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
         "date": "2026-12-19"
-      },
-      {
-        "title": "How US and Chinese LLMs Build on Each Other",
-        "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-        "date": "2026-12-12"
-      },
-      {
-        "title": "Understanding Positional Embeddings in Modern LLMs",
-        "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-        "date": "2026-11-15"
       }
     ],
     "jay-alammar": [
@@ -280,12 +280,12 @@
       "checkedAt": "2026-12-21T15:50:01Z"
     },
     "ahead-of-ai": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-21T15:50:01Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "jay-alammar": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-21T05:55:50Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "cameron-wolfe": {
       "localDay": "2026-12-17",
@@ -316,216 +316,216 @@
       "checkedAt": "2026-12-22T03:57:21Z"
     },
     "quanta": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-21T05:55:50Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "one-universe": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-21T05:55:50Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "stronger-by-science": {
       "localDay": "2026-12-21",
       "checkedAt": "2026-12-21T05:55:50Z"
     },
     "meal-prep-manual": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-21T15:50:01Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "hylee": {
       "localDay": "2026-12-22",
       "checkedAt": "2026-12-21T23:07:55Z"
     },
     "arxiv-cl": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-21T05:55:50Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "arxiv-lg": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-21T05:55:50Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "arxiv-sd": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-21T05:55:50Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "arxiv-as": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-21T05:55:50Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-frontier": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-zhixingxing": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-liucongnlp": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-ai-tech-review": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-paperagent": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-deep-learning-nlp": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-paperweekly": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-giantpandallm": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-qingke-ai": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-ml-nlp": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-msra": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-zhuanzhi": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-xixiaoyao": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-extrememart": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "qwen-audio-jev": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "qwen-audio-agent-releases": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-qbitai": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-aiera": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "wechat-aigc-community": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "qwen-models": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "qwen-audio-models": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "deepseek-models": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "glm-models": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "openai-blog": {
       "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-17",
       "checkedAt": "2026-12-17T19:08:43Z"
     },
     "bengio-blog": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "hf-blog": {
       "localDay": "2026-12-22",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "simon-blog": {
       "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "raschka-blog": {
-      "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "localDay": "2026-12-22",
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "clark-blog": {
       "localDay": "2026-12-17",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-21",
-      "checkedAt": "2026-12-22T03:57:21Z"
+      "checkedAt": "2026-12-22T06:52:04Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-17",
@@ -1440,14 +1440,39 @@
         "kind": "论文摘要摘编",
         "points": [
           "Adapting language models to domains is essential for real-world applications while preserving general language capabilities.",
-          "In this work, initiated in the context of the EvalLLM2025 challenge organized by AMIAD, we address the double challenge of domain and language adaptation by adapting large language models for the French defens…",
+          "In this work, initiated in the context of the EvalLLM2025 challenge organized by AMIAD , we address the double challenge of domain and language adaptation by adapting large language models for the French defen…",
           "We frame this setting as a practical trade-off between domain knowledge acquisition, preservation of instruction-following abilities, and adaptation cost."
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.31031v1/images/lossqcm.png",
+            "caption": "Figure 2: Validation loss during full fine-tuning of Mistral-7B-Instruct-v0.3 on the MCQA task for diffe…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.31031",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.31031",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.31031v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.31031v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://huggingface.co/collections/Orange/french-defense-lms",
+            "label": "https://huggingface.co/collections/Orange/french-defense-lms"
+          },
+          {
+            "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture",
+            "label": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture"
           }
         ]
       },
@@ -1497,6 +1522,26 @@
           {
             "url": "https://arxiv.org/pdf/2612.30999",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.30999",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.30999v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.30999v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://huggingface.co/ai-defense/llama-3.1-8b-instruct-defender-lora/tree/08d9220f6d6852a20a9edd2037d822a05d514432",
+            "label": "Llama defender LoRA"
+          },
+          {
+            "url": "https://huggingface.co/ai-defense/phi-4-mini-instruct-defender-lora/tree/4181f4c4d9d3cea5b0fc890fcce9921ffa22c244",
+            "label": "Phi defender LoRA"
           }
         ]
       },
@@ -1534,11 +1579,40 @@
           "Through layer-wise sensitivity analyses, we show that functional degradation under compression is highly non-uniform across transformer depth, with specific layers exhibiting extreme fragility.",
           "To address this discrepancy within tensor-network compression, we introduce the Activation-Aware Matrix Product Operator (AMPO), a post-training formulation that rescales input channels using empirical activat…"
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.30995v1/figure_02_layerwise_kl_sensitivity.png",
+            "caption": "Figure 2: Layer-wise sensitivity in Qwen3-1.7B and Qwen3-8B, measured by KL divergence from the original…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.30995v1/figure_b02_rank_one_endpoints.png",
+            "caption": "Figure 4: Rank-one boundary configurations at 100% nominal compression. The five panels show the measure…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.30995",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.30995",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.30995v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.30995v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/abs/2207.00112",
+            "label": "Link"
+          },
+          {
+            "url": "https://arxiv.org/abs/2310.01382",
+            "label": "Link"
           }
         ]
       },
@@ -1586,11 +1660,40 @@
           "We test this idea with an anchor-based projection method that builds a one-dimensional axis from a small set of labeled examples and predicts target values from positions along that axis.",
           "We compare handcrafted symbolic descriptors extracted with musif (which includes jSymbolic and music21 features) against global MIDI embeddings from the pretrained ARIA and CLaMP3 models."
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.30933v1/figs/asap_predicted_vs_real.png",
+            "caption": "Figure 3: Predicted-versus-observed comparisons of musif, ARIA, and CLaMP3 C2 representations. ASAP chro…"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.30933v1/figs/valence_predicted_vs_real.png",
+            "caption": "Figure 3: Predicted-versus-observed comparisons of musif, ARIA, and CLaMP3 C2 representations. ASAP chro…"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.30933",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.30933",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.30933v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.30933v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.30933v1/__stdout.txt",
+            "label": "view the build logs"
+          },
+          {
+            "url": "https://github.com/arXiv/html_feedback/issues",
+            "label": "the following issues"
           }
         ]
       },
@@ -1630,11 +1733,36 @@
           "In order to systematically study typical LLM behavior along a psychologically meaningful concept in a contextualized setting, we assess the output of a legacy model (GPT-3.5 Turbo) when repeatedly prompted ove…",
           "While no uniform mimicry of human derived SJT scores is observed, repeated calls appear temporally reliable."
         ],
-        "images": [],
+        "images": [
+          {
+            "url": "https://arxiv.org/html/2612.30924v1/mcmc_plots.png",
+            "caption": "Figure 3 : Bayes-diagnostics for neuroticism"
+          }
+        ],
         "links": [
           {
             "url": "https://arxiv.org/pdf/2612.30924",
             "label": "PDF"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.30924",
+            "label": "arXiv HTML"
+          },
+          {
+            "url": "https://arxiv.org/abs/2612.30924v1",
+            "label": "Back to Abstract"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.30924v1",
+            "label": "Download PDF"
+          },
+          {
+            "url": "https://github.com/mpaul0726/gpt-sjt-personality",
+            "label": "https://github.com/mpaul0726/gpt-sjt-personality"
+          },
+          {
+            "url": "https://doi.org/10.1038/s42256-025-01115-6",
+            "label": "https://doi.org/10.1038/s42256-025-01115-6"
           }
         ]
       },
@@ -2979,7 +3107,7 @@
         "source": "https://arxiv.org/abs/2612.27039",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     },
     {
       "url": "https://arxiv.org/abs/2612.26959",
@@ -3046,7 +3174,7 @@
         "source": "https://arxiv.org/abs/2612.26959",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     },
     {
       "url": "https://arxiv.org/abs/2612.26922",
@@ -3386,7 +3514,7 @@
         "source": "https://arxiv.org/abs/2612.26350",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     },
     {
       "url": "https://arxiv.org/abs/2612.26262",
@@ -3486,7 +3614,7 @@
         "source": "https://arxiv.org/abs/2612.26162",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     },
     {
       "url": "https://arxiv.org/abs/2612.26034",
@@ -3579,7 +3707,7 @@
         "source": "https://arxiv.org/abs/2612.25909",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     },
     {
       "url": "https://arxiv.org/abs/2612.25904",
@@ -3627,7 +3755,7 @@
         "source": "https://arxiv.org/abs/2612.25904",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     },
     {
       "url": "https://arxiv.org/abs/2612.25816",
@@ -3676,7 +3804,7 @@
         "source": "https://arxiv.org/abs/2612.25816",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     },
     {
       "url": "https://arxiv.org/abs/2612.25599",
@@ -3868,7 +3996,7 @@
         "source": "https://arxiv.org/abs/2612.25280",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     },
     {
       "url": "https://arxiv.org/abs/2612.24932",
@@ -4174,7 +4302,7 @@
         "source": "https://arxiv.org/abs/2612.24263",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     },
     {
       "url": "https://arxiv.org/abs/2612.24258",
@@ -4371,7 +4499,7 @@
         "source": "https://arxiv.org/abs/2612.23918",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     },
     {
       "url": "https://arxiv.org/abs/2612.23750",
@@ -4582,10 +4710,62 @@
         "source": "https://arxiv.org/abs/2612.23471",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-21"
+      "authorshipChecked": "2026-12-22"
     }
   ],
   "social": [
+    {
+      "source": "wechat-qingke-ai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ%3D%3D&mid=2247522300&idx=1&sn=dfb8b37f069ca0b4c6c0c2c6d3005b2f",
+      "title": "直播预告！聊聊 FlashQLA：面向 Gated Delta Network 的融合线性注意力算子库",
+      "publishedAt": "2026-12-22T04:00:00Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "主页：http://qingkeai.online/ 近年来，融合线性注意力的混合架构逐渐成为大语言模型的重要发展方向。线性注意力在降低计算复杂度的同时，也引入…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "主页：http://qingkeai.online/ 近年来，融合线性注意力的混合架构逐渐成为大语言模型的重要发展方向。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-22T06:52:04Z"
+    },
+    {
+      "source": "wechat-qingke-ai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ%3D%3D&mid=2247522300&idx=2&sn=7c058a6212b984c694a71db53d2ec5e6",
+      "title": "概率论视角下的 LLM：预训练、SFT、RL 与 RSI 的本质",
+      "publishedAt": "2026-12-22T04:00:00Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "主页：http://qingkeai.online/ 作者：Faselhttps://zhuanlan.zhihu.com/p/2109687704275505…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "主页：http://qingkeai.online/ 作者：Faselhttps://zhuanlan.zhihu.com/p/2109687704275505518最近和朋友讨论后训练的一些东西的时"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-22T06:52:04Z"
+    },
+    {
+      "source": "wechat-paperagent",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA%3D%3D&mid=2247514680&idx=1&sn=81b5153dfa7c36622d4853c094e75133",
+      "title": "《AI 基础设施数据层白皮书》重磅发布！（附下载链接，手慢无）",
+      "publishedAt": "2026-12-22T01:00:00Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "企业 AI 正从 “能对话” 走向 “能工作”，但仅靠通用大模型难以独立支撑企业级应用。上海合合信息科技股份有限公司（简称：合合信息，股票代码：688615.S…",
+      "reading": {},
+      "firstSeenAt": "2026-12-22T06:52:04Z"
+    },
     {
       "source": "wechat-xixiaoyao",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ%3D%3D&mid=2247624556&idx=1&sn=e2fc48d99f08ece3417fadc9e6721763",
@@ -7189,27 +7369,6 @@
     },
     {
       "source": "wechat-jiqizhixin",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651080768&idx=1&sn=14f7d9ba9ce2e2abde68f0630247962a",
-      "title": "单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案",
-      "publishedAt": "2026-12-15T03:31:59Z",
-      "topics": [
-        "llm",
-        "learning",
-        "open-model"
-      ],
-      "excerpt": "机器之心发布大模型推理加速是人工智能行业的热点话题。此前大部分 Decode 解码性能优化工作是基于海外高端算力开展的，而国产算力的优化则更多聚焦于 Prefi…",
-      "reading": {
-        "kind": "公开索引摘编",
-        "points": [
-          "机器之心发布大模型推理加速是人工智能行业的热点话题。"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "wechat-jiqizhixin",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651080768&idx=2&sn=8bb127b491068bd036865b40d738a813",
       "title": "当5个AI在没有人类的互联网中醒来...",
       "publishedAt": "2026-12-15T03:31:59Z",
@@ -7263,19 +7422,6 @@
       "excerpt": "北京时间 12 月 15 日凌晨，OpenAI 发布了 Skydive，一个能实时操控你电脑的AI助手。现在在 Mac 版 ChatGPT上，只需要点开左下角头…",
       "reading": {},
       "firstSeenAt": "2026-12-15T09:22:31Z"
-    },
-    {
-      "source": "wechat-zhixingxing",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODExNDA2MA%3D%3D&mid=2450026532&idx=1&sn=6c3f94c2d51d5664f6bf7ad6e8ef1e89",
-      "title": "Token消耗最高降50%，西湖大学、阿里ATH等提出原生全模态视频理解智能体！",
-      "publishedAt": "2026-12-15T02:03:14Z",
-      "topics": [
-        "llm",
-        "agents"
-      ],
-      "excerpt": "智猩猩AI整理核心作者投稿长视频理解的核心难点在于，与问题相关的关键证据往往高度稀疏，但时空输入的计算成本却随视频长度线性增长。近日，来自浙江大学、西湖大学、阿…",
-      "reading": {},
-      "firstSeenAt": "2026-12-15T04:55:01Z"
     },
     {
       "source": "wechat-frontier",
@@ -7420,59 +7566,6 @@
       "firstSeenAt": "2026-12-18T04:52:52Z"
     },
     {
-      "source": "livekit-agents-releases",
-      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.3",
-      "title": "livekit-agents@1.9.3",
-      "publishedAt": "2026-12-14T22:03:46Z",
-      "topics": [
-        "audio",
-        "llm",
-        "voice-agent"
-      ],
-      "excerpt": "Decision guardrails You can now use the beta DecisionGuardrail to check user tur…",
-      "reading": {
-        "kind": "官方发布摘编",
-        "points": [
-          "You can now use the beta DecisionGuardrail to check user turns, outgoing sentences, and completed agent turns with a decision model.",
-          "Block replies, steer a turn’s instructions, or run tools directly and force the LLM’s next tool choice.",
-          "Realtime cancellation, shutdown transcripts, usage metrics, NVIDIA diarization, and preemptive-reply cleanup are also more reliable."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://github.com/shawnfeldman",
-            "label": "@shawnfeldman"
-          },
-          {
-            "url": "https://github.com/livekit/agents/pull/9104",
-            "label": "#9104"
-          },
-          {
-            "url": "https://github.com/AnandaRaju742",
-            "label": "@AnandaRaju742"
-          },
-          {
-            "url": "https://github.com/livekit/agents/pull/8918",
-            "label": "#8918"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "wechat-ml-nlp",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MDYzNzg4Mw%3D%3D&mid=2247582845&idx=2&sn=04f23dc569af6e27e36d9830af7efb77",
-      "title": "学生研讨会论坛@MLNLP2026",
-      "publishedAt": "2026-12-14T16:00:00Z",
-      "topics": [
-        "llm",
-        "learning"
-      ],
-      "excerpt": "“第五届机器学习算法与自然语言处理大会”（MLNLP 2026）将于2026年12月26日-12月27日线上召开，大会由中国中文信息学会青工委、中国中文信息学会…",
-      "reading": {},
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
       "source": "wechat-deep-learning-nlp",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDgzNDg3NQ%3D%3D&mid=2247586461&idx=2&sn=ee64835da56f801826d9497821659e00",
       "title": "震撼，OpenAI扩展黎曼猜想验证全通过！Claude 23分钟验完",
@@ -7564,19 +7657,6 @@
       "firstSeenAt": "2026-12-15T09:22:31Z"
     },
     {
-      "source": "wechat-frontier",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619729&idx=1&sn=3a292aa7f814df0f3618a7ef5204f02c",
-      "title": "通义千问放出 Qwen-Image-2.1，出图时间从 250 秒降到 37 秒",
-      "publishedAt": "2026-12-14T12:02:26Z",
-      "topics": [
-        "llm",
-        "open-model"
-      ],
-      "excerpt": "12 月 11 日，通义千问放出 Qwen-Image-2.1。一张 1024 的图，再给八张同样大的参考图，在一张 H800 上走 40 步，全文注意力要 2…",
-      "reading": {},
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
       "source": "wechat-ai-tech-review",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247751458&idx=1&sn=259f92be2463e0fe4e36f9e540623617",
       "title": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？",
@@ -7631,26 +7711,6 @@
         "links": []
       },
       "firstSeenAt": "2026-12-15T09:22:31Z"
-    },
-    {
-      "source": "wechat-ainlp",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ%3D%3D&mid=2650458951&idx=1&sn=f3868c8b3802cb7eeb533421bbf06c79",
-      "title": "GGUF终于能直接微调了！Unsloth让8GB显存也能训Qwen4-35B",
-      "publishedAt": "2026-12-14T09:19:22Z",
-      "topics": [
-        "open-model",
-        "llm"
-      ],
-      "excerpt": "下载完一个GGUF模型，把它放进llama.cpp、Ollama或LM Studio里跑推理很顺手，但只要想用自己的数据做一轮微调，就得重新拉一套几十GB的16…",
-      "reading": {
-        "kind": "公开索引摘编",
-        "points": [
-          "下载完一个GGUF模型，把它放进llama.cpp、Ollama或LM Studio里跑推理很顺手，但只要想用自己的数据做一轮微调，就得重新拉一套几十GB的16-bit原始权重，跑完QLoRA再合并、"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
     },
     {
       "source": "wechat-aiera",
@@ -7910,31 +7970,6 @@
       "excerpt": "来源 ｜ 机器之心2027 年，还该攻读 AI 博士吗？「对于大多数从事 AI 领域工作的人来说，可能不应该。」一位康奈尔科技学院教授 Pratyush Mai…",
       "reading": {},
       "firstSeenAt": "2026-12-15T09:22:31Z"
-    },
-    {
-      "source": "deepseek-models",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "title": "DeepSeek-V4.1-Flash-1214",
-      "publishedAt": "2026-12-12T15:40:56Z",
-      "topics": [
-        "llm",
-        "open-model"
-      ],
-      "excerpt": "已在 deepseek-ai 官方账号验证到可下载的模型权重。模型卡标注的许可证为 mit。 查看权重文件与许可证",
-      "reading": {
-        "kind": "官方发布摘编",
-        "points": [
-          "已在 deepseek-ai 官方账号验证到可下载的模型权重。"
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/main",
-            "label": "查看权重文件与许可证"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
     },
     {
       "source": "wechat-frontier",
@@ -8362,6 +8397,20 @@
   ],
   "overseas": [
     {
+      "source": "hn-discovery",
+      "url": "https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026",
+      "title": "PRC introduces export controls for open-weight models",
+      "publishedAt": "2026-12-22T06:36:52Z",
+      "topics": [
+        "open-model",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51002623",
+      "firstSeenAt": "2026-12-22T06:52:04Z"
+    },
+    {
       "source": "simon-blog",
       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "title": "Quoting Artificial Analysis",
@@ -8484,6 +8533,28 @@
     },
     {
       "source": "hn-discovery",
+      "url": "https://commontraces.org/",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "publishedAt": "2026-12-21T19:52:37Z",
+      "topics": [
+        "llm",
+        "open-model",
+        "agents"
+      ],
+      "excerpt": "See also https://www.jonat.li/writing/share-your-traces",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "See also https://www.jonat.li/writing/share-your-traces"
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "50996047",
+      "firstSeenAt": "2026-12-22T06:52:04Z"
+    },
+    {
+      "source": "hn-discovery",
       "url": "https://github.com/rishi-sangare/frontdesk-ledger",
       "title": "Show HN: A voice agent that has to prove what it booked",
       "publishedAt": "2026-12-21T18:34:54Z",
@@ -8550,6 +8621,21 @@
       "reading": {},
       "discussionId": "50992747",
       "firstSeenAt": "2026-12-22T03:57:21Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://playback.dev/",
+      "title": "Show HN: Playback – Shake your iOS app to send a bug your coding agent can fix",
+      "publishedAt": "2026-12-21T15:36:27Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "50992088",
+      "firstSeenAt": "2026-12-22T06:52:04Z"
     },
     {
       "source": "hn-discovery",
@@ -11403,161 +11489,6 @@
     },
     {
       "source": "hn-discovery",
-      "url": "https://proton.me/blog/lumo-code-api",
-      "title": "Proton Launches open source Lumo Code zero knowledge coding agent",
-      "publishedAt": "2026-12-15T00:58:23Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50899547",
-      "firstSeenAt": "2026-12-15T06:23:11Z"
-    },
-    {
-      "source": "x-openai",
-      "url": "https://x.com/OpenAI/status/2132612939320553826",
-      "title": "Preserving human understanding is essential to keeping people in control of technology.",
-      "publishedAt": "2026-12-14T23:05:21Z",
-      "topics": [],
-      "excerpt": "Preserving human understanding is essential to keeping people in control of tech…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Preserving human understanding is essential to keeping people in control of technology.",
-          "It’s also a goal in its own right.",
-          "We’re sharing our current thinking on the limits human understanding should place on AI capabilities."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "simon-blog",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "title": "Quoting Sarah Drasner",
-      "publishedAt": "2026-12-14T23:01:10Z",
-      "topics": [
-        "agents"
-      ],
-      "excerpt": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding fricti…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]",
-          "You don't need a Google-sized platform team to care anymore.",
-          "If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
-            "label": "Sarah Drasner"
-          },
-          {
-            "url": "https://simonwillison.net/tags/sandboxing",
-            "label": "sandboxing"
-          },
-          {
-            "url": "https://simonwillison.net/tags/webassembly",
-            "label": "webassembly"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "simon-blog",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "title": "sqlite-utils 4.4",
-      "publishedAt": "2026-12-14T22:41:58Z",
-      "topics": [],
-      "excerpt": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a bef…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "table.transform() and table.extract() now accept a before_swap= callback.",
-          "You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 )",
-          "That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette ."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://github.com/simonw/sqlite-utils/releases/tag/4.4",
-            "label": "sqlite-utils 4.4"
-          },
-          {
-            "url": "https://sqlite-utils.datasette.io/en/latest/python-api.html",
-            "label": "inspect or modify the replacement table"
-          },
-          {
-            "url": "https://github.com/simonw/sqlite-utils/pull/1064",
-            "label": "#1064"
-          },
-          {
-            "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-            "label": "column extraction for Datasette"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "hf-blog",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "publishedAt": "2026-12-14T21:49:44Z",
-      "topics": [
-        "inference"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://github.com/uncooks/unc",
-      "title": "Show HN: Unc – Moving coding agents to a web app works surprisingly well",
-      "publishedAt": "2026-12-14T21:04:15Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "unc is a self-hosted PWA that runs coding and other tasks on Claude Code, Codex…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "unc is a self-hosted PWA that runs coding and other tasks on Claude Code, Codex and OpenCode in docker containers or Kata VMs.",
-          "A task runs as one agent or, if needed, as a team of 20 agents, with shared project memory, cross-harness comms, automatic plan and code review, and PR/CI handling.",
-          "There's a simplified demo on GitHub and 2 more on unc.sh."
-        ],
-        "images": [],
-        "links": []
-      },
-      "discussionId": "50897093",
-      "firstSeenAt": "2026-12-15T06:23:11Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://disein.app/",
-      "title": "Show HN: Dis – Design alongside your coding agents",
-      "publishedAt": "2026-12-14T19:59:31Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50896108",
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "hn-discovery",
       "url": "https://github.com/gettsw/kv-cartridge",
       "title": "KV-Cartridge – Plug-and-play KV-cache modules for LLMs (up to 8.85x TTFT)",
       "publishedAt": "2026-12-14T19:39:46Z",
@@ -11581,61 +11512,6 @@
       "reading": {},
       "discussionId": "50895079",
       "firstSeenAt": "2026-12-15T09:28:13Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://iiotjob.com/blog/llm-agents-and-mcp-on-the-factory-floor-practical-use-cases-for-maintenance-and",
-      "title": "LLM Agents and MCP on the Factory Floor: Practical Use Cases for Maintenance",
-      "publishedAt": "2026-12-14T18:50:52Z",
-      "topics": [
-        "llm",
-        "agents"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50894817",
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "x-bengio",
-      "url": "https://x.com/Yoshua_Bengio/status/2132539341503365273",
-      "title": "It is essential that Canadians better understand the foundations and impacts of AI as it rapidly transforms our daily lives.",
-      "publishedAt": "2026-12-14T18:12:54Z",
-      "topics": [],
-      "excerpt": "It is essential that Canadians better understand the foundations and impacts of…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "It is essential that Canadians better understand the foundations and impacts of AI as it rapidly transforms our daily lives.",
-          "An important resource by @ISED_CA ."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://x.com/ISED_CA",
-            "label": "@ISED_CA"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "openai-blog",
-      "url": "https://openai.com/index/meet-skydive",
-      "title": "Meet Skydive",
-      "publishedAt": "2026-12-14T18:00:00Z",
-      "topics": [],
-      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voi…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Skydive lets ChatGPT see and operate your Mac in real time.",
-          "Give it typed or voice instructions and guide it while it works."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
     },
     {
       "source": "hn-discovery",
@@ -11674,26 +11550,6 @@
       "firstSeenAt": "2026-12-15T16:51:59Z"
     },
     {
-      "source": "x-raschka",
-      "url": "https://x.com/rasbt/status/2132515811189305347",
-      "title": "Doubly impressive since the \"DeepSeek-V4.1-Flash-1214\" upgrade IS NOT even an architecture change.",
-      "publishedAt": "2026-12-14T16:39:24Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "Doubly impressive since the \"DeepSeek-V4.1-Flash-1214\" upgrade IS NOT even an ar…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Doubly impressive since the \"DeepSeek-V4.1-Flash-1214\" upgrade IS NOT even an architecture change.",
-          "Others would have called it V4.2."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
       "source": "hn-discovery",
       "url": "https://www.mjanssen.nl/devbeacon/",
       "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
@@ -11709,51 +11565,6 @@
       "firstSeenAt": "2026-12-15T06:52:20Z"
     },
     {
-      "source": "raschka-blog",
-      "url": "https://sebastianraschka.com/blog/2026/updated-llm-memory-calculator.html",
-      "title": "Updated LLM Memory Calculator",
-      "publishedAt": "2026-12-14T14:38:20Z",
-      "topics": [
-        "llm",
-        "inference"
-      ],
-      "excerpt": "I updated the LLM Memory Calculator so you can see each model’s architecture dia…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "I updated the LLM Memory Calculator so you can see each model’s architecture diagram alongside its estimated memory use for the weights and KV cache."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "x-raschka",
-      "url": "https://x.com/rasbt/status/2132484404379340963",
-      "title": "The LLM Memory Calculator has been one of the most visited resources in my LLM Gallery, so I gave it a visual overhaul this weekend.",
-      "publishedAt": "2026-12-14T14:34:36Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "The LLM Memory Calculator has been one of the most visited resources in my LLM G…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "The LLM Memory Calculator has been one of the most visited resources in my LLM Gallery, so I gave it a visual overhaul this weekend.",
-          "If you haven’t used it in a while, give it a try, you might like it: sebastianraschka.com/llm-architectu…"
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://t.co/fdIvO5AtSI",
-            "label": "sebastianraschka.com/llm-architectu…"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
       "source": "hn-discovery",
       "url": "https://medium.com/ekino-france/vibe-training-a-small-open-weight-model-to-write-regular-expressions-c7224472d685",
       "title": "Vibe-training a small open-weight model to write regular expressions",
@@ -11766,23 +11577,6 @@
       "reading": {},
       "discussionId": "50889311",
       "firstSeenAt": "2026-12-15T06:52:20Z"
-    },
-    {
-      "source": "openai-blog",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "publishedAt": "2026-12-14T12:00:00Z",
-      "topics": [],
-      "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why i…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
     },
     {
       "source": "hn-discovery",
@@ -11811,94 +11605,6 @@
       "reading": {},
       "discussionId": "50886815",
       "firstSeenAt": "2026-12-15T08:35:45Z"
-    },
-    {
-      "source": "epoch-blog",
-      "url": "https://epoch.ai/data-insights/ai-data-center-build-times",
-      "title": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "topics": [],
-      "excerpt": "AI data centers take a median of 31 months to reach 100 MW of IT power, but our…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "AI data centers take a median of 31 months to reach 100 MW of IT power, but our data spreads from 4 months of construction to nearly five years.",
-          "Our breakdown of the build time of 65 sites."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "epoch-blog",
-      "url": "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share",
-      "title": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "topics": [],
-      "excerpt": "An analysis of customs records shows that smuggled AI chip imports into China fe…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "An analysis of customs records shows that smuggled AI chip imports into China fell from 9% of world compute supply in early 2025 to below 2% in 2026."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "epoch-blog",
-      "url": "https://epoch.ai/data-insights/naive-eci-frontier",
-      "title": "Faulty benchmarking could understate frontier AI progress",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "topics": [
-        "reasoning"
-      ],
-      "excerpt": "An AI capability index built on lower-quality benchmark data scores today's best…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "An AI capability index built on lower-quality benchmark data scores today's best model at 168 instead of 172, a gap of about three months of frontier progress."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://github.com/jundot/omlx",
-      "title": "OMLX, Apple-optimized LLM inference",
-      "publishedAt": "2026-12-13T21:06:07Z",
-      "topics": [
-        "llm",
-        "inference"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50881261",
-      "firstSeenAt": "2026-12-15T06:23:11Z"
-    },
-    {
-      "source": "x-raschka",
-      "url": "https://x.com/rasbt/status/2132133060837769481",
-      "title": "By popular request, here’s the US/China <-> Europe version of my chart showing how open-weight LLMs build on each other.",
-      "publishedAt": "2026-12-13T15:18:29Z",
-      "topics": [
-        "llm",
-        "open-model"
-      ],
-      "excerpt": "By popular request, here’s the US/China <-> Europe version of my chart showing h…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "By popular request, here’s the US/China <-> Europe version of my chart showing how open-weight LLMs build on each other."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
     },
     {
       "source": "hn-discovery",
@@ -11967,65 +11673,6 @@
     },
     {
       "source": "hn-discovery",
-      "url": "https://securebio.substack.com/p/open-weight-bio-capabilities",
-      "title": "Open-weight models that run on a gaming GPU, can outperform PhD virologists",
-      "publishedAt": "2026-12-11T23:18:06Z",
-      "topics": [
-        "open-model",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50860661",
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://github.com/SamsungLabs/NanoQuant",
-      "title": "NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models",
-      "publishedAt": "2026-12-11T19:21:30Z",
-      "topics": [
-        "llm",
-        "inference"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50857813",
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-      "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "publishedAt": "2026-12-11T17:05:52Z",
-      "topics": [
-        "llm",
-        "inference"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50855859",
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "x-clark",
-      "url": "https://x.com/jackclarkSF/status/2131430880895816139",
-      "title": "We used Claude to survey nearly half a million people about how they feel about AI, and we’re publishing nearly 200,000 transcripts from those who gave permission for us to share - really excited about the findings here and to see what other scientists do with this dataset!",
-      "publishedAt": "2026-12-11T16:48:16Z",
-      "topics": [],
-      "excerpt": "We used Claude to survey nearly half a million people about how they feel about…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "We used Claude to survey nearly half a million people about how they feel about AI, and we’re publishing nearly 200,000 transcripts from those who gave permission for us to share - really excited about the fin…"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "hn-discovery",
       "url": "https://peter.laceybordeaux.com/blog/posts/pooldpp-layer-sweep/",
       "title": "Extending \"A Model of Diverse Sampling from Language Models\"",
       "publishedAt": "2026-12-11T16:37:43Z",
@@ -12036,159 +11683,6 @@
       "reading": {},
       "discussionId": "50855409",
       "firstSeenAt": "2026-12-15T08:35:45Z"
-    },
-    {
-      "source": "x-deepmind",
-      "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
-      "title": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.",
-      "publishedAt": "2026-12-11T15:00:55Z",
-      "topics": [],
-      "excerpt": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease po…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.",
-          "They use hardware the grid already has to reroute electricity around bottlenecks faster than conventional tools.",
-          "Find out more → goo.gle/3Y3LjTb"
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://t.co/dpbNrc9yXK",
-            "label": "goo.gle/3Y3LjTb"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "x-anthropic",
-      "url": "https://x.com/AnthropicAI/status/2131398848014888976",
-      "title": "We’re making a podcast.",
-      "publishedAt": "2026-12-11T14:40:59Z",
-      "topics": [],
-      "excerpt": "We’re making a podcast. On Inside Anthropic, you’ll meet the people researching…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "On Inside Anthropic, you’ll meet the people researching and building AI here.",
-          "We’ll share the discoveries we’re making and the debates we’re having along the way."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://basil.rhinelab.ai/",
-      "title": "Switzerland's first diffusion language model built for reasoning",
-      "publishedAt": "2026-12-11T13:32:16Z",
-      "topics": [
-        "llm",
-        "learning",
-        "reasoning"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50852680",
-      "firstSeenAt": "2026-12-15T06:23:11Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "publishedAt": "2026-12-11T12:28:05Z",
-      "topics": [
-        "llm",
-        "open-model"
-      ],
-      "excerpt": "See also: US govt and frontier AI labs plotting to kill off open-weight AI model…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856"
-        ],
-        "images": [],
-        "links": []
-      },
-      "discussionId": "50852005",
-      "firstSeenAt": "2026-12-15T06:23:11Z"
-    },
-    {
-      "source": "x-anthropic",
-      "url": "https://x.com/AnthropicAI/status/2131186019987063040",
-      "title": "We’re publishing two updates to our August 2026 Risk Report.",
-      "publishedAt": "2026-12-11T00:35:17Z",
-      "topics": [],
-      "excerpt": "We’re publishing two updates to our August 2026 Risk Report. These updates refle…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "We’re publishing two updates to our August 2026 Risk Report.",
-          "These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment.",
-          "In this post, we summarize these updates, and describe our approach to reducing these risks:"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "x-anthropic",
-      "url": "https://x.com/AnthropicAI/status/2131077830750732795",
-      "title": "This fall, nearly half a million people in 180 countries told us how AI is changing their lives and what they want from the companies building it.",
-      "publishedAt": "2026-12-10T17:25:23Z",
-      "topics": [],
-      "excerpt": "This fall, nearly half a million people in 180 countries told us how AI is chang…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "This fall, nearly half a million people in 180 countries told us how AI is changing their lives and what they want from the companies building it.",
-          "We're sharing the results, along with 187,098 transcripts from people who gave us permission."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "x-deepmind",
-      "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
-      "title": "We’re releasing two new speech-to-text models, Gemini Transcribe 1 and Transcribe Live 1.",
-      "publishedAt": "2026-12-10T17:10:56Z",
-      "topics": [
-        "voice-agent",
-        "agents"
-      ],
-      "excerpt": "We’re releasing two new speech-to-text models, Gemini Transcribe 1 and Transcrib…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "We’re releasing two new speech-to-text models, Gemini Transcribe 1 and Transcribe Live 1.",
-          "Built for voice agents and long-form recordings, they help developers and enterprises capture calls and meetings with higher accuracy."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
-    },
-    {
-      "source": "x-lawzero",
-      "url": "https://x.com/LawZero_/status/2131050664138543249",
-      "title": "LawZero is pleased to have received additional funding from @CoefficientGiving to advance its work to solve misalignment and make AI systems safe by design.",
-      "publishedAt": "2026-12-10T15:37:25Z",
-      "topics": [],
-      "excerpt": "LawZero is pleased to have received additional funding from @CoefficientGiving t…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "LawZero is pleased to have received additional funding from @CoefficientGiving to advance its work to solve misalignment and make AI systems safe by design."
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
     },
     {
       "source": "hn-discovery",
@@ -12202,25 +11696,6 @@
       "reading": {},
       "discussionId": "50838883",
       "firstSeenAt": "2026-12-16T02:30:45Z"
-    },
-    {
-      "source": "x-deepmind",
-      "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
-      "title": "AlphaFold mapped the 3D shapes of 200M+ proteins.",
-      "publishedAt": "2026-12-10T14:01:59Z",
-      "topics": [],
-      "excerpt": "AlphaFold mapped the 3D shapes of 200M+ proteins. Now we're decoding how they co…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "AlphaFold mapped the 3D shapes of 200M+ proteins.",
-          "Now we're decoding how they communicate with each other.",
-          "Meet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell. 🧵"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-15T04:55:01Z"
     },
     {
       "source": "hn-discovery",

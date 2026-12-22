@@ -8,262 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://proton.me/blog/lumo-code-api": {
-      "sourceTitle": "Proton Launches open source Lumo Code zero knowledge coding agent",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Proton 推出开源零知识编程助手 Lumo Code",
-      "summaryEn": "Proton introduces a coding agent for terminals and editors alongside an API for integrating private AI into apps.",
-      "summaryZh": "Lumo Code 可在终端和编辑器里协助开发，配套的 Lumo API 让开发者也能在自己的应用中接入注重隐私的 AI 功能。"
-    },
-    "https://x.com/OpenAI/status/2132612939320553826": {
-      "sourceTitle": "Preserving human understanding is essential to keeping people in control of technology.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "要让人掌控技术，就得让人理解技术",
-      "summaryEn": "The post considers how human understanding should constrain AI development and why understanding matters in itself.",
-      "summaryZh": "作者讨论人类的理解能力应该如何限制 AI 的能力扩张，并指出理解技术本身也值得追求。"
-    },
-    "https://simonwillison.net/2026/Dec/14/sarah-drasner/": {
-      "sourceTitle": "Quoting Sarah Drasner",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Sarah Drasner 谈 AI 如何改变 WebAssembly 的使用门槛",
-      "summaryEn": "Drasner argues that AI eases WebAssembly integration while creating demand for fast, portable sandboxes.",
-      "summaryZh": "她认为，AI 既能帮助团队处理工具链和跨语言绑定的麻烦，也增加了对快速、可移植沙箱的需求。"
-    },
-    "https://simonwillison.net/2026/Dec/14/sqlite-utils/": {
-      "sourceTitle": "sqlite-utils 4.4",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "sqlite-utils 4.4 支持在替换数据表前执行回调",
-      "summaryEn": "The new before_swap callback lets developers inspect or modify a copied table just before it replaces the original.",
-      "summaryZh": "使用 table.transform() 或 table.extract() 时，可通过 before_swap 在数据复制完成后检查或修改新表，再替换旧表。"
-    },
-    "https://huggingface.co/blog/ibm-research/programmatic-inference": {
-      "sourceTitle": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "程序化推理，将请求编译成能自检的程序",
-      "summaryEn": "IBM uses Granite 4.1 to generate Python programs that can check constraints such as length, ordering and totals.",
-      "summaryZh": "IBM 用 Granite 4.1 生成针对单次请求的 Python 程序，把字数、排序和合计等可验证要求交给程序检查。"
-    },
-    "https://github.com/uncooks/unc": {
-      "sourceTitle": "Show HN: Unc – Moving coding agents to a web app works surprisingly well",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Unc 把编程智能体搬进了网页应用",
-      "summaryEn": "Unc runs coding agents in containers or virtual machines and supports teams of up to 20 agents with shared project memory.",
-      "summaryZh": "这个自托管应用让 Claude Code、Codex 和 OpenCode 在容器或虚拟机中工作，单个任务最多可由 20 个智能体共享项目记忆并协作。"
-    },
-    "https://disein.app/": {
-      "sourceTitle": "Show HN: Dis – Design alongside your coding agents",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Dis 让设计师和编程智能体共用一块画布",
-      "summaryEn": "Dis connects coding agents to a shared Mac design canvas over MCP and lets users undo their edits.",
-      "summaryZh": "这款 Mac 设计工具通过 MCP 接入 Claude Code、Codex 和 Cursor，用户可以在同一画布上协作，并撤销智能体的编辑。"
-    },
-    "https://iiotjob.com/blog/llm-agents-and-mcp-on-the-factory-floor-practical-use-cases-for-maintenance-and": {
-      "sourceTitle": "LLM Agents and MCP on the Factory Floor: Practical Use Cases for Maintenance",
-      "scope": "headline",
-      "model": "Codex",
-      "titleZh": "工厂里的大模型智能体与 MCP 如何用于设备维护",
-      "summaryEn": "The article discusses potential uses of LLM agents and MCP in industrial maintenance.",
-      "summaryZh": "文章围绕工厂车间的设备维护，讨论大模型智能体与 MCP 的实际应用场景。"
-    },
-    "https://x.com/Yoshua_Bengio/status/2132539341503365273": {
-      "sourceTitle": "It is essential that Canadians better understand the foundations and impacts of AI as it rapidly transforms our daily lives.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "加拿大公众需要更好地了解 AI 的基础和影响",
-      "summaryEn": "The post recommends a Canadian government resource explaining AI and its effects on daily life.",
-      "summaryZh": "帖子推荐加拿大创新、科学与经济发展部的科普资料，帮助公众理解 AI 如何改变日常生活。"
-    },
-    "https://openai.com/index/meet-skydive": {
-      "sourceTitle": "Meet Skydive",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "认识 Skydive，让 ChatGPT 实时操作 Mac",
-      "summaryEn": "Skydive lets users guide ChatGPT by voice or text while it sees and operates a Mac.",
-      "summaryZh": "用户可用文字或语音下达指令，让 ChatGPT 查看 Mac 屏幕并执行操作，还能在过程中继续指导它。"
-    },
-    "https://x.com/rasbt/status/2132515811189305347": {
-      "sourceTitle": "Doubly impressive since the \"DeepSeek-V4.1-Flash-1214\" upgrade IS NOT even an architecture change.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 在架构不变的情况下完成升级",
-      "summaryEn": "The author highlights the scale of the DeepSeek Flash update despite the architecture staying the same.",
-      "summaryZh": "发帖人认为，这次更新在没有改变架构的情况下取得了值得关注的进展，甚至足以让其他团队改用新的版本号。"
-    },
-    "https://sebastianraschka.com/blog/2026/updated-llm-memory-calculator.html": {
-      "sourceTitle": "Updated LLM Memory Calculator",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "大模型内存计算器新增架构图",
-      "summaryEn": "The updated calculator shows model diagrams alongside estimated memory use for weights and the KV cache.",
-      "summaryZh": "现在可以对照每个模型的架构图，查看权重和 KV 缓存各自预计占用多少内存。"
-    },
-    "https://x.com/rasbt/status/2132484404379340963": {
-      "sourceTitle": "The LLM Memory Calculator has been one of the most visited resources in my LLM Gallery, so I gave it a visual overhaul this weekend.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "LLM Gallery 的内存计算器重新设计了界面",
-      "summaryEn": "The author redesigned one of the most visited tools in LLM Gallery, the memory calculator.",
-      "summaryZh": "作者介绍了周末完成的界面改版。内存计算器是 LLM Gallery 里访问量最高的工具之一。"
-    },
-    "https://openai.com/index/preserving-human-understanding": {
-      "sourceTitle": "Preserving human understanding in the age of superintelligence",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "超级智能时代，如何让人类依然理解 AI 研究",
-      "summaryEn": "OpenAI describes how it intends to keep people in charge of research and why it rules out fully recursive self-improvement.",
-      "summaryZh": "OpenAI 说明如何让人类继续主导 AI 研究，并解释为何不追求完全递归的自我改进。"
-    },
-    "https://epoch.ai/data-insights/ai-data-center-build-times": {
-      "sourceTitle": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "大型 AI 数据中心达到 100 兆瓦通常需约两年半",
-      "summaryEn": "Across 65 sites, the median time to reach 100 MW of IT power was 31 months, with timelines ranging from four months to nearly five years.",
-      "summaryZh": "对 65 个站点的分析显示，IT 用电功率达到 100 兆瓦所需时间的中位数为 31 个月，最短仅 4 个月，最长接近 5 年。"
-    },
-    "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share": {
-      "sourceTitle": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "走私入华芯片占全球新增算力的比例在 2025 年初见顶后下降",
-      "summaryEn": "A customs data analysis estimates that the share fell from 9% in early 2025 to under 2% in 2026.",
-      "summaryZh": "研究者根据海关记录估算，这部分 AI 芯片占全球算力供应的比例从 2025 年初的 9% 降至 2026 年的不足 2%。"
-    },
-    "https://epoch.ai/data-insights/naive-eci-frontier": {
-      "sourceTitle": "Faulty benchmarking could understate frontier AI progress",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "基准测试的偏差可能低估前沿 AI 的进步",
-      "summaryEn": "Lower-quality benchmark data reduced a leading model’s index score by four points, roughly three months of frontier progress.",
-      "summaryZh": "换用质量较差的评测数据后，领先模型的能力指数从 172 降到 168，差距约相当于三个月的技术进展。"
-    },
-    "https://github.com/jundot/omlx": {
-      "sourceTitle": "OMLX, Apple-optimized LLM inference",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "专为苹果芯片优化的大模型推理服务 oMLX",
-      "summaryEn": "oMLX combines continuous batching with tiered KV caching and menu-bar controls on Apple Silicon Macs.",
-      "summaryZh": "oMLX 支持连续批处理和分层 KV 缓存，可把缓存放到 SSD，并通过 macOS 菜单栏管理推理服务。"
-    },
-    "https://x.com/rasbt/status/2132133060837769481": {
-      "sourceTitle": "By popular request, here’s the US/China <-> Europe version of my chart showing how open-weight LLMs build on each other.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "一张图看中美与欧洲开放权重模型的相互借鉴",
-      "summaryEn": "An expanded diagram shows how open-weight models from Europe, China and the US build on each other.",
-      "summaryZh": "作者应读者要求扩展了原有图表，把欧洲模型加入中美模型的技术传承关系图。"
-    },
-    "https://securebio.substack.com/p/open-weight-bio-capabilities": {
-      "sourceTitle": "Open-weight models that run on a gaming GPU, can outperform PhD virologists",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "消费级显卡运行的开放权重模型在部分测试中超过病毒学博士基线",
-      "summaryEn": "The authors report that 15 of 86 open-weight models scored above the virologist baseline on their assessment.",
-      "summaryZh": "研究团队评估了 86 个开放权重模型，其中 15 个在该项测试中超过病毒学博士的基准表现。"
-    },
-    "https://github.com/SamsungLabs/NanoQuant": {
-      "sourceTitle": "NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "NanoQuant 将大模型权重量化到平均不足 1 比特",
-      "summaryEn": "NanoQuant combines matrix decomposition with learned binary bases for post-training weight compression below one bit.",
-      "summaryZh": "这种训练后量化方法结合权重矩阵分解与可学习的二值基底，在极低位宽下压缩大模型。"
-    },
-    "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4": {
-      "sourceTitle": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "从传统机器学习到大模型，Netflix 如何演进推理服务",
-      "summaryEn": "Netflix traces its move from in-process inference to a shared service built on Triton and the Open Inference Protocol.",
-      "summaryZh": "Netflix 介绍如何将进程内执行的推理任务迁移到基于 Triton 和开放推理协议的统一服务。"
-    },
-    "https://x.com/jackclarkSF/status/2131430880895816139": {
-      "sourceTitle": "We used Claude to survey nearly half a million people about how they feel about AI, and we’re publishing nearly 200,000 transcripts from those who gave permission for us to share - really excited about the findings here and to see what other scientists do with this dataset!",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "借助 Claude 调查近 50 万人对 AI 的看法",
-      "summaryEn": "The team used Claude to survey nearly half a million people and is sharing close to 200,000 transcripts with consent.",
-      "summaryZh": "研究团队在获得受访者许可后，公开近 20 万份访谈记录，供其他研究者进一步分析。"
-    },
-    "https://x.com/GoogleDeepMind/status/2131403865073274908": {
-      "sourceTitle": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "两款基于物理规律的 AI 模型尝试在毫秒内缓解电网拥堵",
-      "summaryEn": "The two CANOS models use existing grid equipment to redirect power around bottlenecks on millisecond timescales.",
-      "summaryZh": "CANOS-PST 和 CANOS-Switch 利用电网已有设备重新分配电力，让电流绕开瓶颈。"
-    },
-    "https://x.com/AnthropicAI/status/2131398848014888976": {
-      "sourceTitle": "We’re making a podcast.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Anthropic 推出播客 Inside Anthropic",
-      "summaryEn": "The podcast features Anthropic researchers and builders discussing discoveries and internal debates.",
-      "summaryZh": "节目邀请研究和构建 AI 系统的团队成员分享新发现，以及工作中产生的分歧与讨论。"
-    },
-    "https://basil.rhinelab.ai/": {
-      "sourceTitle": "Switzerland's first diffusion language model built for reasoning",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "瑞士首个面向推理任务的扩散语言模型",
-      "summaryEn": "Rhine AI Lab at the University of Basel trained a billion-parameter diffusion language model from scratch on 89 billion tokens.",
-      "summaryZh": "巴塞尔大学 Rhine AI Lab 团队从头训练了一个 10 亿参数的扩散语言模型，训练数据量为 890 亿个词元。"
-    },
-    "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": {
-      "sourceTitle": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "TRACE 法案会威胁开放权重大模型吗",
-      "summaryEn": "The poster questions Amodei’s position on the TRACE Act and its possible consequences for open-weight models.",
-      "summaryZh": "发帖人质疑 Dario Amodei 对 TRACE 法案的立场，并提出这一法案可能影响开放权重模型发展的担忧。"
-    },
-    "https://x.com/AnthropicAI/status/2131186019987063040": {
-      "sourceTitle": "We’re publishing two updates to our August 2026 Risk Report.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "Anthropic 更新自动化 AI 研究与目标错位风险评估",
-      "summaryEn": "Anthropic revises two assessments from its August risk report based on newer internal models.",
-      "summaryZh": "团队根据新一代内部模型的表现，修订了 2026 年 8 月风险报告中对这两项风险的判断。"
-    },
-    "https://x.com/AnthropicAI/status/2131077830750732795": {
-      "sourceTitle": "This fall, nearly half a million people in 180 countries told us how AI is changing their lives and what they want from the companies building it.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "来自 180 个国家的近 50 万人如何看待 AI",
-      "summaryEn": "Participants described how AI affects their lives and what they expect from developers, with 187,098 transcripts released by consent.",
-      "summaryZh": "受访者谈到 AI 对生活的影响和对开发公司的期待，团队在征得同意后公开了 187,098 份访谈记录。"
-    },
-    "https://x.com/GoogleDeepMind/status/2131074195765227562": {
-      "sourceTitle": "We’re releasing two new speech-to-text models, Gemini Transcribe 1 and Transcribe Live 1.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "谷歌发布 Gemini Transcribe 1 和 Transcribe Live 1",
-      "summaryEn": "Google’s two transcription models target voice agents, phone calls, meetings and longer recordings.",
-      "summaryZh": "两款语音转文字模型面向语音智能体和长录音场景，重点处理通话与会议内容的转写。"
-    },
-    "https://x.com/LawZero_/status/2131050664138543249": {
-      "sourceTitle": "LawZero is pleased to have received additional funding from @CoefficientGiving to advance its work to solve misalignment and make AI systems safe by design.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "LawZero 获得追加资助，继续研究 AI 目标错位",
-      "summaryEn": "Additional funding from Coefficient Giving supports LawZero’s work on misalignment and safety by design.",
-      "summaryZh": "Coefficient Giving 的新增资金将支持 LawZero 探索如何在设计阶段就把安全性纳入 AI 系统。"
-    },
-    "https://x.com/GoogleDeepMind/status/2131026645905551768": {
-      "sourceTitle": "AlphaFold mapped the 3D shapes of 200M+ proteins.",
-      "scope": "excerpt",
-      "model": "Codex",
-      "titleZh": "从蛋白质结构到细胞信号，AlphaFold 推出 Kinome 模型",
-      "summaryEn": "AlphaFold Kinome extends the team’s work from protein structures to predicting how cells process signals.",
-      "summaryZh": "继预测超过 2 亿种蛋白质的三维结构后，团队开始用 AlphaFold Kinome 研究蛋白质之间如何传递信号。"
-    },
     "https://github.com/gettsw/kv-cartridge": {
       "sourceTitle": "KV-Cartridge – Plug-and-play KV-cache modules for LLMs (up to 8.85x TTFT)",
       "scope": "article",
@@ -1836,6 +1580,33 @@
       "titleZh": "n8n 工作台——用于运行编程智能体的开源桌面应用",
       "summaryEn": "Werk by n8n is an open-source agent workspace with a SoTA harness and autonomous bots, offering a collaborative platform for coding agents and recurring tasks.",
       "summaryZh": "n8n 的 Werk 是一个开源智能体工作空间，配备 SOTA 驱动框架与自主机器人，为编程智能体和重复性任务提供协作平台。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026": {
+      "sourceTitle": "PRC introduces export controls for open-weight models",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "中国对开放权重模型实施出口管制",
+      "summaryEn": "China introduces export controls on 23 AI technologies, including model weights, affecting open-weight models and future releases.",
+      "summaryZh": "中国对包括模型权重在内的23项人工智能技术实施出口管制，影响开放权重模型及未来发布版本。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://commontraces.org/": {
+      "sourceTitle": "Upload your agent logs to accelerate open-source LLM research",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "上传您的智能体日志，加速开源大语言模型研究",
+      "summaryEn": "The excerpt provides information about sharing traces, as mentioned in the linked resource.",
+      "summaryZh": "该摘录提供了有关共享轨迹的信息，如所链接资源中所提及。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://playback.dev/": {
+      "sourceTitle": "Show HN: Playback – Shake your iOS app to send a bug your coding agent can fix",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "回放——摇晃你的 iOS 应用，提交一个可让编程智能体修复的漏洞",
+      "summaryEn": "Playback allows iOS app testers to send bug reports via shaking the phone, capturing screenshots, the last 30 seconds of activity, and steps to reproduce, with no forms or screenshots to attach.",
+      "summaryZh": "回放功能允许 iOS 应用测试人员通过摇晃手机、截取截图、捕获最近 30 秒的活动记录以及复现步骤来提交缺陷报告，无需附加表单或截图。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
