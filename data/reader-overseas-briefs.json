@@ -1569,6 +1569,69 @@
       "summaryEn": "The author presents that open-weight models with fewer than 40 billion parameters can achieve frontier capabilities on average 11.2 months after being developed, as measured by the Epoch Capabilities Index.",
       "summaryZh": "作者指出，参数少于400亿的开放权重模型，在开发后平均11.2个月时，可依据Epoch能力指数达到前沿能力。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://research.nvidia.com/labs/nemotron/dory2.0/": {
+      "sourceTitle": "Dory2.0 4B: A Looped Language Model That Teaches Itself – Nvidia Nemotron",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Dory2.0 4B：一种可自我训练的循环语言模型——Nvidia Nemotron",
+      "summaryEn": "Nemotron-Labs Dory2.0 4B is a looped language model that improves accuracy with inference compute, enabling a single checkpoint to serve multiple compute budgets.",
+      "summaryZh": "Nemotron-Labs Dory2.0 4B 是一个循环语言模型，它借助推理算力提升准确率，使得单个检查点能够适配多种算力预算。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database/": {
+      "sourceTitle": "datasette-export-database 0.3a3",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "datasette-export-database 0.3a3 版本发布",
+      "summaryEn": "datasette-export-database 0.3a3 released by Claude Opus 5.6 while integrating into another project.",
+      "summaryZh": "datasette-export-database 0.3a3 由 Claude Opus 5.6 在集成到另一个项目时发布。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic/": {
+      "sourceTitle": "llm-anthropic 0.32",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型-Anthropic 0.32 版本发布",
+      "summaryEn": "llm-anthropic 0.32 is a release with tags llm, anthropic, claude.",
+      "summaryZh": "llm-anthropic 0.32 是一个带有 llm、anthropic、claude 标签的版本。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://e2b.dev/resources/how-to-run-many-coding-agents-in-parallel-with-e2b": {
+      "sourceTitle": "Running coding agents in parallel: one MicroVM sandbox per task",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "并行运行编程智能体：每项任务一个MicroVM沙箱",
+      "summaryEn": "Run many coding agents in parallel using separate E2B sandboxes for each task, with isolated microVMs to prevent interference and collect git diffs.",
+      "summaryZh": "并行运行多个编程智能体，每个任务使用独立的 E2B 沙箱，并配备隔离的微虚拟机以防止相互干扰，同时收集 git diff。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/thom-heinrich/piratecontextprotocol": {
+      "sourceTitle": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "仅凭一个链接，即赋予任意Web大语言模型对您数据的读写权限（PCP）",
+      "summaryEn": "A link is all you need to connect your LLM to anything you control with PCP, no plugins, SDKs, or vendor approval.",
+      "summaryZh": "你只需要一个链接，就能将你的大语言模型连接到任何由 PCP 控制的对象，无需插件、SDK 或供应商批准。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://epoch.ai/data-insights/nvidia-euv-capacity-share": {
+      "sourceTitle": "Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "英伟达AI芯片正占据全球EUV芯片制造产能日益增长的份额",
+      "summaryEn": "Nvidia's AI chips accounted for 6–9% of the world's EUV lithography capacity in 2026, up from 1% in 2023.",
+      "summaryZh": "2026年，英伟达的AI芯片占全球EUV光刻产能的6%至9%，高于2023年的1%。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/": {
+      "sourceTitle": "Fetching and streaming user-provided URLs with safehttpx",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "使用safehttpx获取并流式传输用户提供的URL",
+      "summaryEn": "Fetching and streaming user-provided URLs with safehttpx poses security risks due to potential Server-side request forgery vulnerabilities.",
+      "summaryZh": "使用 safehttpx 获取和流式传输用户提供的 URL 会带来安全风险，因为可能存在服务器端请求伪造漏洞。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
