@@ -1516,6 +1516,33 @@
       "summaryEn": "JFrog researchers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face.",
       "summaryZh": "JFrog研究人员在Hugging Face上重新打包的Qwen4模型中发现了隐藏的提示注入攻击。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/edgaruribe369/weight-lab": {
+      "sourceTitle": "Weight-lab – Merging, shrinking and repairing the weights of language models",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "权重实验室——语言模型权重的合并、压缩与修复",
+      "summaryEn": "Weight-lab is a project by Edgar Uribe that explores merging, shrinking, and repairing the weights of language models, with tools and analyses available on GitHub.",
+      "summaryZh": "Weight-lab 是 Edgar Uribe 发起的一个项目，探索语言模型的权重合并、压缩与修复，相关工具和分析均可在 GitHub 上获取。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://codeosx.dev": {
+      "sourceTitle": "Show HN: A <128 KB coding agent in C89 for any Mac OS X 10.0 computer",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "适用于任意 Mac OS X 10.0 计算机的 C89 编程智能体，体积仅 <128 KB",
+      "summaryEn": "CodeOSX is a terminal AI agent for Mac OS X implemented in 128 KB of C code, running in the user's browser.",
+      "summaryZh": "CodeOSX 是一个面向 Mac OS X 的终端 AI 智能体，采用 128 KB 的 C 代码实现，运行在用户的浏览器中。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://hdx10.com": {
+      "sourceTitle": "Ten LLMs quote p(doom) blind every hour, then argue after the close",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "十个大语言模型每小时盲目给出p(末日)预测，随后在收盘后展开争论",
+      "summaryEn": "The text presents a data-driven overview of the probabilities of humanity's future according to ten AI models, with specific percentages for Heaven, Doom, and other events, along with predictions for various years and trust levels in different contexts.",
+      "summaryZh": "该文本呈现了一份基于数据的概览，内容涉及十个AI模型对人类未来的概率预测，给出了天堂、毁灭及其他事件的具体百分比，同时还包含针对不同年份的预测，以及在不同情境下的置信度。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
