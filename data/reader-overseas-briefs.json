@@ -8,140 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/": {
-      "sourceTitle": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "将Fly Sprites用作Datasette智能体的沙盒代码执行环境（Advent挑战第15天）",
-      "summaryEn": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) enables arbitrary data import and complex operations beyond SQL queries.",
-      "summaryZh": "将Fly Sprites用作Datasette智能体的沙盒代码执行环境（降临节第15天），可实现任意数据导入以及超出SQL查询范围的复杂操作。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/": {
-      "sourceTitle": "datasette-agent-sandbox-sprites 0.1a0",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "datasette-agent-sandbox-sprites 0.1a0 版本发布",
-      "summaryEn": "Datasette Agent's sandbox plugin 0.1a0 uses Fly's Sprites 2.0 for secure code execution.",
-      "summaryZh": "Datasette智能体的沙箱插件0.1a0使用Fly的Sprites 2.0来实现安全代码执行。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/": {
-      "sourceTitle": "datasette-agent-sandbox 0.1a0",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "datasette-agent-sandbox 0.1a0 版本发布",
-      "summaryEn": "Datasette-agent-sandbox 0.1a0 is an abstraction that powers datasette-agent-sprites, tagged with datasette-agent, sandboxing, and datasette.",
-      "summaryZh": "datasette-agent-sandbox 0.1a0 是一个抽象层，为 datasette-agent-sprites 提供支撑，带有 datasette-agent、sandboxing 和 datasette 标签。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/": {
-      "sourceTitle": "GitHub Copilot Fusion can save energy on coding agent tasks",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "GitHub Copilot Fusion 可在编程智能体任务中节省能源",
-      "summaryEn": "GitHub Copilot Fusion uses 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.",
-      "summaryZh": "GitHub Copilot Fusion 每次尝试的能耗比 Terminal-Bench 4.1 中排名第二的产品低 41%。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.lesswrong.com/posts/o4WkH36PtLBw7ZX4v/the-drunk-lens-inducing-disinhibition-in-language-models-1": {
-      "sourceTitle": "The drunk lens: inducing disinhibition in language models",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "醉酒透镜：诱导语言模型解除抑制",
-      "summaryEn": "The drunk lens: inducing disinhibition in language models",
-      "summaryZh": "这条动态的主题是“醉酒透镜：诱导语言模型解除抑制”。"
-    },
-    "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim": {
-      "sourceTitle": "LLM Citations: The API Guarantees the Pointer, Not the Claim",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "大语言模型引用：API 保证的是指针，而非主张",
-      "summaryEn": "LLM Citations: The API ensures accurate quotes but cannot guarantee the cited content supports the sentence.",
-      "summaryZh": "大语言模型引用：该 API 能确保引文准确，但无法保证被引用的内容支持该句子。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://gslf.it/journal/posts/how-asterism-makes-a-cheaper-guess-with-a-dynamic-vocabulary-d634080760770314.html": {
-      "sourceTitle": "Making Speculative Decoding Cheaper",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "降低推测解码成本",
-      "summaryEn": "A model using \"asterism\" with Qwen 3.8 Flash Next 125B reduces speculative decoding work by 73% by using an auxiliary layer to limit token choices, saving 67,223 rows per guess on average.",
-      "summaryZh": "在Qwen 3.8 Flash Next 125B上使用“星号”的模型，通过引入辅助层来限制词元选择，使推测解码的工作量减少了73%，平均每次猜测可节省67,223行。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
-      "sourceTitle": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "英伟达Kumo-Labs表格语言预测模型，将表格上下文学习引入大语言模型",
-      "summaryEn": "NVIDIA Kumo-Labs Tabular Language Prediction (TLP) integrates tabular data with text descriptions to enhance LLMs' ability to make predictions from structured data.",
-      "summaryZh": "NVIDIA Kumo-Labs 表格语言预测（TLP）将表格数据与文本描述相结合，以增强大语言模型从结构化数据中进行预测的能力。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://openai.com/index/dynamic-weird-machine-programming": {
-      "sourceTitle": "Dynamic Weird Machine Programming",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "动态奇异机器编程",
-      "summaryEn": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability, revealing potential exploitable flaws.",
-      "summaryZh": "OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程来评估 NGINX HTTP/2 漏洞，揭示了潜在的可利用缺陷。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/": {
-      "sourceTitle": "Lyria 4: Evolving music generation into co-production",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Lyria 4：推动音乐生成向协同创作演进",
-      "summaryEn": "Lyria 4 enhances music AI with deep musical understanding, studio-grade sound, and targeted editing.",
-      "summaryZh": "Lyria 4 通过深度音乐理解、录音室级音质和定向编辑，增强音乐人工智能。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/": {
-      "sourceTitle": "Introducing Lyria 4 in Google Flow Music",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Google Flow Music 推出 Lyria 4",
-      "summaryEn": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
-      "summaryZh": "Lyria 4 在 Google Flow Music 中推出，具备精准编辑、音频参考、声轨分离、歌词翻译等功能。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://sebastianraschka.com/blog/2026/cybersecurity-and-open-weight-llms.html": {
-      "sourceTitle": "We Have HR Departments. How About Cybersecurity Departments?",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我们有人力资源部门，那网络安全部门呢？",
-      "summaryEn": "The author emphasizes the importance of addressing cybersecurity requirements for organizations that handle personal data before implementing open-weight large language models (LLMs) that may pose security risks.",
-      "summaryZh": "作者强调了在部署可能带来安全风险的开放权重大语言模型（LLMs）之前，满足处理个人数据的组织的网络安全要求的重要性。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": {
-      "sourceTitle": "How Gemini 4 is helping scientists accelerate their research",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Gemini 4如何助力科学家加速科研",
-      "summaryEn": "Gemini 4 and Google Antigravity are accelerating discovery in quantum physics, protein biology, and scientific simulation.",
-      "summaryZh": "Gemini 4与Google Antigravity正在加速量子物理学、蛋白质生物学和科学模拟领域的发现。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/15/hn-50906511/": {
-      "sourceTitle": "Ask HN: How do I stop getting dumber",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "问HN：如何避免越来越笨",
-      "summaryEn": "Ask HN: How do I stop getting dumber, with advice from Brad Fitzpatrick on learning lower layers of the stack.",
-      "summaryZh": "Ask HN：我该如何避免变得越来越笨？附布拉德·菲茨帕特里克关于学习栈较低层的建议。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights": {
-      "sourceTitle": "Phantom Injection: hidden prompts programmed inside model weights",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "幻影注入：嵌入模型权重的隐藏提示词",
-      "summaryEn": "Cyera researchers uncover Phantom Injection, a new AI supply chain attack that embeds malicious instructions in LLM weights.",
-      "summaryZh": "Cyera研究人员发现了Phantom Injection，这是一种新型AI供应链攻击，会将恶意指令嵌入大语言模型权重中。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://github.com/MatteoRaso/Vibesweighting/tree/master": {
       "sourceTitle": "Show HN: I vibesweighted an AI with GPT-6.3 Astra",
       "scope": "excerpt",
@@ -1631,6 +1497,24 @@
       "titleZh": "使用safehttpx获取并流式传输用户提供的URL",
       "summaryEn": "Fetching and streaming user-provided URLs with safehttpx poses security risks due to potential Server-side request forgery vulnerabilities.",
       "summaryZh": "使用 safehttpx 获取和流式传输用户提供的 URL 会带来安全风险，因为可能存在服务器端请求伪造漏洞。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://silkcompute.com/": {
+      "sourceTitle": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "无限制AI碾压Kimi K3.1 Pro、DeepSeek v4.1 Flash与GLM-5.3",
+      "summaryEn": "Silk Compute provides uncensored AI APIs including Kimi K3.1 Pro, Hy4, DeepSeek v4.1, and GLM-5.3, allowing security work, blocking prohibited content, and redacting personal data.",
+      "summaryZh": "Silk Compute 提供无审查 AI API，包括 Kimi K3.1 Pro、Hy4、DeepSeek v4.1 和 GLM-5.3，可用于安全工作、拦截违禁内容以及脱敏个人数据。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://thenewstack.io/qwen4-hugging-face-malware/": {
+      "sourceTitle": "Malicious Qwen4 model on Hugging Face targets coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Hugging Face 上的恶意 Qwen4 模型针对编程智能体",
+      "summaryEn": "JFrog researchers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face.",
+      "summaryZh": "JFrog研究人员在Hugging Face上重新打包的Qwen4模型中发现了隐藏的提示注入攻击。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

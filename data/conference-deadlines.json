@@ -5807,16 +5807,6 @@
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icaps.yml"
     },
     {
-      "conference": "IntelliSys",
-      "year": 2027,
-      "rank": "N",
-      "kind": "paper",
-      "comment": "Round 2",
-      "cutoff": "2026-12-16T11:59:59+00:00",
-      "url": "https://saiconference.com/IntelliSys",
-      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/intellisys.yml"
-    },
-    {
       "conference": "COLING",
       "year": 2027,
       "rank": "B",
@@ -5888,6 +5878,16 @@
       "cutoff": "2027-01-16T11:59:59+00:00",
       "url": "https://saiconference.com/CVC",
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/cvc.yml"
+    },
+    {
+      "conference": "IntelliSys",
+      "year": 2027,
+      "rank": "N",
+      "kind": "paper",
+      "comment": "Round 2",
+      "cutoff": "2027-01-16T11:59:59+00:00",
+      "url": "https://saiconference.com/IntelliSys",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/intellisys.yml"
     },
     {
       "conference": "GECCO",
