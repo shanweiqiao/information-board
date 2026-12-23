@@ -1509,6 +1509,24 @@
       "summaryEn": "Epoch AI estimates Nvidia shipped around 200,000 Rubin GPUs in Q1 2026, worth nearly 1.8 million H100 equivalents, though benchmarks suggest Rubin could fall short of its performance claims.",
       "summaryZh": "Epoch AI估计，英伟达在2026年第一季度出货了约20万台Rubin GPU，价值接近180万个H100当量，不过基准测试表明Rubin可能达不到其宣称的性能。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openai.com/index/animating-worlds": {
+      "sourceTitle": "Animating worlds",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "动态呈现世界",
+      "summaryEn": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "summaryZh": "关于艺术家如何利用AI创作并完善完全可编辑动画的更深入预览。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms": {
+      "sourceTitle": "How US adults used AI for the 2026 midterms",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "美国成年人如何利用AI备战2026年中期选举",
+      "summaryEn": "Half of voters who used AI to research the 2026 midterms say it likely changed how they voted, according to a new Epoch AI/PF Global survey of 2,114 US adults.",
+      "summaryZh": "根据Epoch AI与PF Global针对2114名美国成年人开展的一项新调查，一半曾使用人工智能研究2026年中期选举的选民表示，这很可能改变了他们的投票方式。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
