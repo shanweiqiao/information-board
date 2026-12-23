@@ -4,7 +4,7 @@
     "openai-research": {
       "provider": "openai",
       "url": "https://openai.com/news/research/",
-      "checkedAt": "2026-12-23T08:57:26+00:00",
+      "checkedAt": "2026-12-23T16:55:16+00:00",
       "items": [
         {
           "title": "Introducing OpenAI Voyager",
@@ -56,7 +56,7 @@
     "claude-articles": {
       "provider": "anthropic",
       "url": "https://claude.com/resources/articles/rss.xml",
-      "checkedAt": "2026-12-23T08:57:26+00:00",
+      "checkedAt": "2026-12-23T16:55:16+00:00",
       "items": [
         {
           "title": "Turn ideas into physical objects with Claude 3D Builds",
@@ -147,7 +147,7 @@
     "anthropic-launches": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news",
-      "checkedAt": "2026-12-23T08:57:26+00:00",
+      "checkedAt": "2026-12-23T16:55:16+00:00",
       "items": [
         {
           "title": "Introducing Claude Conjectures",
@@ -161,7 +161,7 @@
     "anthropic-research": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/research",
-      "checkedAt": "2026-12-23T08:57:26+00:00",
+      "checkedAt": "2026-12-23T16:55:16+00:00",
       "items": [
         {
           "title": "Will Claude discover dark matter? No, but it can help (a lot)",
@@ -253,7 +253,7 @@
     "anthropic-models": {
       "provider": "anthropic",
       "url": "https://www.anthropic.com/news/models",
-      "checkedAt": "2026-12-23T08:57:26+00:00",
+      "checkedAt": "2026-12-23T16:55:16+00:00",
       "items": [
         {
           "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -344,7 +344,7 @@
     "openai-models": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-23T08:57:26+00:00",
+      "checkedAt": "2026-12-23T16:55:16+00:00",
       "items": [
         {
           "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -437,7 +437,7 @@
     "openai-products": {
       "provider": "openai",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-23T08:57:26+00:00",
+      "checkedAt": "2026-12-23T16:55:16+00:00",
       "items": [
         {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
