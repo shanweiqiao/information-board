@@ -5995,6 +5995,17 @@
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml"
     },
     {
+      "conference": "ICCV",
+      "year": 2027,
+      "rank": "A",
+      "kind": "abstract",
+      "comment": "",
+      "cutoff": "2027-03-05T11:59:59+00:00",
+      "pairedCutoff": "2027-03-12T11:59:59+00:00",
+      "url": "https://iccv.thecvf.com/Conferences/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml"
+    },
+    {
       "conference": "ICDAR",
       "year": 2027,
       "rank": "C",
@@ -6015,6 +6026,17 @@
       "pairedCutoff": "2027-03-02T11:59:59+00:00",
       "url": "https://www.icpr2027.com/",
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icpr.yml"
+    },
+    {
+      "conference": "ICCV",
+      "year": 2027,
+      "rank": "A",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2027-03-12T11:59:59+00:00",
+      "pairedCutoff": "2027-03-05T11:59:59+00:00",
+      "url": "https://iccv.thecvf.com/Conferences/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iccv.yml"
     },
     {
       "conference": "ICANN",

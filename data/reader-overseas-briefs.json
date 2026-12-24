@@ -8,50 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://www.desmos.com/calculator/ir7m5hxup3": {
-      "sourceTitle": "Desmi: Small Language Model in Stock Desmos",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Desmi：内置Desmos的小型语言模型",
-      "summaryEn": "Desmi: Small Language Model in Stock Desmos",
-      "summaryZh": "这条动态的主题是“Desmi：内置Desmos的小型语言模型”。"
-    },
-    "https://github.com/snchimata/tokenfold": {
-      "sourceTitle": "Tokenfold – Fit more relevant context into your LLM's token budget",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Tokenfold——将更多相关上下文纳入您的大语言模型的令牌预算",
-      "summaryEn": "Tokenfold provides private, provider-neutral context compression for LLMs, reducing token usage in logs and JSON with zero third-party calls.",
-      "summaryZh": "Tokenfold 为大语言模型提供私密且对提供商中立的上下文压缩功能，可在不进行任何第三方调用的情况下减少日志和 JSON 中的 token 使用量。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/": {
-      "sourceTitle": "Datasette Enrichments (Datasette Advent Day 16)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Datasette 增强（Datasette Advent Day 16）",
-      "summaryEn": "Datasette Enrichments (Datasette Advent Day 16) adds support for Datasette Agent, enabling agents to suggest and configure enrichments for data processing.",
-      "summaryZh": "Datasette 增强功能（Datasette Advent Day 16）新增了对 Datasette 智能体的支持，使智能体能够为数据处理建议和配置增强功能。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://kenn.io/blog/building-quixote/": {
-      "sourceTitle": "Building Quixote: A C++20 Arrow Query Engine Written with Coding Agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "构建Quixote：由编程智能体编写的C++20箭头查询引擎",
-      "summaryEn": "Building Quixote: A C++20 Arrow query engine developed with coding agents, featuring a standalone Parquet reader, cost-based SQL optimizer, and ADBC driver, delivering 2.32x faster performance than DuckDB 2.0.1 at TPC-H SF 100.",
-      "summaryZh": "构建 Quixote：一款由编程智能体开发的 C++20 Arrow 查询引擎，配备独立的 Parquet 读取器、基于成本的 SQL 优化器以及 ADBC 驱动程序，在 TPC-H SF 100 测试中，其性能比 DuckDB 2.0.1 快 2.32 倍。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656": {
-      "sourceTitle": "Open-weight models are now dominating OpenRouter",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "开放权重模型如今正主导OpenRouter",
-      "summaryEn": "OpenRouter reports that open-weight models now dominate token traffic, with their share rising from 31% to 78%, driven by agentic AI and rapid growth in AI usage.",
-      "summaryZh": "OpenRouter报告称，开放权重模型如今主导着Token流量，其份额从31%升至78%，这得益于智能体AI以及AI使用的快速增长。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits": {
       "sourceTitle": "Understanding ChatGPT and Codex shared usage limits",
       "scope": "excerpt",
