@@ -8,42 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://atacama.sh/app": {
-      "sourceTitle": "Show HN: Atacama 1 – A large language model trained from scratch in Belfast",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Atacama 1——于贝尔法斯特从零开始训练的大语言模型",
-      "summaryEn": "Atacama 1 is a large language model trained from scratch in Belfast, with 262 million parameters, available for public use.",
-      "summaryZh": "Atacama 1 是一个在贝尔法斯特从零开始训练的大语言模型，拥有2.62亿个参数，可供公众使用。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://karea.app": {
-      "sourceTitle": "Show HN: My coding agents launch from tasks with full context (no signup)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我的编程智能体从完整上下文的任务中启动（无需注册）",
-      "summaryEn": "My coding agents launch from tasks with full context (no signup) on karea.app.",
-      "summaryZh": "我的编程智能体在 karea.app 上从带有完整上下文的任务中启动（无需注册）。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://maincode.com/research/matilda-quokka": {
-      "sourceTitle": "Matilda Quokka 1. An Australian 40B open-weights reasoning model",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Matilda Quokka 1：一款澳大利亚400亿参数开放权重推理模型",
-      "summaryEn": "Matilda Quokka 1 is a 40B open-weights reasoning model built using a retrofit transformer architecture, with open weights on Hugging Face under Apache 2.0, achieving the highest performance among 13 open-weights models.",
-      "summaryZh": "Matilda Quokka 1 是一个基于改造版 Transformer 架构构建的 400 亿参数开放权重推理模型，其开放权重在 Hugging Face 上遵循 Apache 2.0 协议，该模型在 13 个开放权重模型中取得了最高性能。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/tokenkitty/tokenkitty": {
-      "sourceTitle": "Show HN: Tokenkitty – self-hosted dashboard for AI coding agent spend",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Tokenkitty——AI编程智能体支出自托管仪表盘",
-      "summaryEn": "Tokenkitty is an open-source, self-hosted dashboard for tracking AI coding agent spending, showing costs per merged PR and vendor data.",
-      "summaryZh": "Tokenkitty 是一个开源的自托管仪表板，用于追踪 AI 编程智能体的支出，可显示每个已合并 PR 的成本以及供应商数据。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://usereticle.app/": {
       "sourceTitle": "Show HN: Visual feedback for coding agents from any Mac app",
       "scope": "excerpt",
@@ -1456,6 +1420,42 @@
       "titleZh": "面向大语言模型的高吞吐、内存高效推理与服务引擎",
       "summaryEn": "A high-throughput and memory-efficient inference and serving engine for LLMs, developed by vLLM, supports 200+ model architectures and is easy to use.",
       "summaryZh": "由vLLM开发的一款面向大语言模型的高吞吐、内存高效的推理与服务引擎，支持200多种模型架构，且易于使用。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html": {
+      "sourceTitle": "Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "当前三大优秀本地大语言模型：Nemotron Cascade、Qwen4与Muse Glimmer 1.5",
+      "summaryEn": "The author presents a study comparing the memory usage and speculative decoding speed of three models when run at 4 bits using llama.cpp on a DGX Spark system, measuring these factors up to 1 million tokens.",
+      "summaryZh": "作者开展了一项研究，比较了在DGX Spark系统上使用llama.cpp以4位精度运行时，三个模型的内存占用与推测解码速度，并针对多达100万个token对这些因素进行了测量。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/oborchers/open-voice-harness": {
+      "sourceTitle": "Show HN: Open Voice Harness, talk to your coding agents from your phone",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Open Voice Harness，手机即可与你的编程智能体对话",
+      "summaryEn": "Open Voice Harness is a vendor-neutral, local-first voice harness that allows users to communicate with their computers and manage coding agents like Claude Code and Codex via voice, with early alpha features and potential bugs.",
+      "summaryZh": "Open Voice Harness 是一个厂商中立、以本地优先的语音框架，允许用户通过语音与计算机进行交互，并管理 Claude Code 和 Codex 等编程智能体，目前具备早期 Alpha 功能，可能存在缺陷。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/krotname/dsh-opencode-go-usage": {
+      "sourceTitle": "Show HN: Provider Usage – AI Quotas and GPU Health for DeepSeek Harness",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "提供商使用情况——DeepSeek Harness 的 AI 配额与 GPU 状态",
+      "summaryEn": "Live quotas, balances, spend limits, and GPU health for DeepSeek Harness in a composer-dock popover, MIT no telemetry; feedback welcome.",
+      "summaryZh": "DeepSeek Harness 的实时配额、余额、消费限额和 GPU 状态，均显示于 composer-dock 弹出窗口中；采用 MIT 许可证且不收集遥测数据；欢迎反馈。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://quesma.com/blog/gguf-backdoor/": {
+      "sourceTitle": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我在一个Hugging Face GGUF模型中添加了4行代码，并劫持了一个本地编程智能体",
+      "summaryEn": "I added 4 lines to a Hugging Face GGUF chat template and hijacked a local coding agent, highlighting vulnerabilities in the model supply chain.",
+      "summaryZh": "我在一个 Hugging Face GGUF 聊天模板中添加了 4 行代码，并劫持了一个本地编程智能体，凸显了模型供应链中的漏洞。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

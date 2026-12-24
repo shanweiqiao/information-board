@@ -272,8 +272,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-23T16:45:12Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "lil-log": {
       "localDay": "2026-12-24",
@@ -332,8 +332,8 @@
       "checkedAt": "2026-12-24T10:42:45Z"
     },
     "hylee": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-23T16:45:12Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "arxiv-cl": {
       "localDay": "2026-12-24",
@@ -352,148 +352,148 @@
       "checkedAt": "2026-12-24T10:42:45Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-zhixingxing": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-liucongnlp": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-ai-tech-review": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-paperagent": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-deep-learning-nlp": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-paperweekly": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-giantpandallm": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-qingke-ai": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-ml-nlp": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-msra": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-zhuanzhi": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-xixiaoyao": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-extrememart": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-qbitai": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-aiera": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "qwen-models": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "qwen-audio-models": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "deepseek-models": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "glm-models": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "localDay": "2026-12-25",
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "openai-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-23",
@@ -501,31 +501,31 @@
     },
     "bengio-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "hf-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "simon-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "raschka-blog": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "clark-blog": {
       "localDay": "2026-12-23",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-24",
-      "checkedAt": "2026-12-24T10:42:45Z"
+      "checkedAt": "2026-12-24T17:50:39Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-24",
@@ -1741,7 +1741,20 @@
         "Matthew Wicker",
         "Francesco Belardinelli"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Maksim Anisimov",
+          "institutions": []
+        },
+        "last": {
+          "name": "Francesco Belardinelli",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.39528",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39523",
@@ -1773,7 +1786,24 @@
         "Marvin Aguero",
         "Luca Cernuzzi"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Jorge Saldivar",
+          "institutions": [
+            "CIDIT , Asuncion , Paraguay"
+          ]
+        },
+        "last": {
+          "name": "Luca Cernuzzi",
+          "institutions": [
+            "CIDIT , Paraguay"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.39523",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39432",
@@ -1804,7 +1834,20 @@
         "Adrian Celaya",
         "Beatrice Riviere"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "George Chumbipuma",
+          "institutions": []
+        },
+        "last": {
+          "name": "Beatrice Riviere",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.39432",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39401",
@@ -1840,7 +1883,20 @@
         "Takuya Yoda",
         "Shiki Yoshikawa"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Koji Hashimoto",
+          "institutions": []
+        },
+        "last": {
+          "name": "Shiki Yoshikawa",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.39401",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39351",
@@ -1873,7 +1929,20 @@
         "Pyae Bhone Moe",
         "Aye Hninn Khine"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Hein Min Thu",
+          "institutions": []
+        },
+        "last": {
+          "name": "Aye Hninn Khine",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.39351",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39320",
@@ -1904,7 +1973,31 @@
         "Saori Morimoto",
         "Makoto Katori"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Raian Suzuki",
+          "institutions": [
+            "Department of Physics, School of Science and Engineering, Chuo University, Kasuga, Bunkyo-ku, Tokyo 112-8551, Japan"
+          ]
+        },
+        "last": {
+          "name": "Makoto Katori",
+          "institutions": [
+            "Department of Physics, School of Science and Engineering, Chuo University, Kasuga, Bunkyo-ku, Tokyo 112-8551, Japan"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.39320",
+        "corresponding": [
+          {
+            "name": "Makoto Katori",
+            "institutions": [
+              "Department of Physics, School of Science and Engineering, Chuo University, Kasuga, Bunkyo-ku, Tokyo 112-8551, Japan"
+            ]
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39249",
@@ -1937,7 +2030,20 @@
         "David Ologan",
         "Aaron M. Johnson"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Derek Fan",
+          "institutions": []
+        },
+        "last": {
+          "name": "Aaron M. Johnson",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.39249",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39169",
@@ -1983,7 +2089,20 @@
         "Jingdong Wang",
         "Kai Chen"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Shijie Lian",
+          "institutions": []
+        },
+        "last": {
+          "name": "Kai Chen",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.39169",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39101",
@@ -2019,7 +2138,26 @@
         "Zhaoyang Liu",
         "Zhiying Tu"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Can Wang",
+          "institutions": [
+            "Shandong Key Laboratory of Digital Service Computing Technology and Systems",
+            "Alibaba Token Hub",
+            "National University of Singapore"
+          ]
+        },
+        "last": {
+          "name": "Zhiying Tu",
+          "institutions": [
+            "Shandong Key Laboratory of Digital Service Computing Technology and Systems"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.39101",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39087",
@@ -2049,7 +2187,22 @@
         "Kai Syun Hou",
         "James Kwok"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Kai Syun Hou",
+          "institutions": []
+        },
+        "last": {
+          "name": "James Kwok",
+          "institutions": [
+            "HKUST"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.39087",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39059",
@@ -2078,7 +2231,26 @@
       "authorNames": [
         "Yunho Maeng"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Yunho Maeng",
+          "institutions": [
+            "Squarelight Inc.",
+            "Ewha Womans University"
+          ]
+        },
+        "last": {
+          "name": "Yunho Maeng",
+          "institutions": [
+            "Squarelight Inc.",
+            "Ewha Womans University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.39059",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.39014",
@@ -2108,7 +2280,20 @@
         "Ida {\\AA}kerholm",
         "Orcun Goksel"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Ida Åkerholm",
+          "institutions": []
+        },
+        "last": {
+          "name": "Orcun Goksel",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.39014",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.38970",
@@ -2143,7 +2328,26 @@
         "Daniel Paternain",
         "Mikel Galar"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Ruben Pascual",
+          "institutions": []
+        },
+        "last": {
+          "name": "Mikel Galar",
+          "institutions": [
+            "organization=Institute of Smart Cities (ISC) and Department of Statistics, Computer Science and Mathematics, Public University of Navarre (UPNA),addressline=Campus Arrosadia, city=Pamplona, postcode=31006, state=Navarre, country=Spain",
+            "organization=Televitis Research Group, University of La Rioja, addressline=Avenida de La Paz, 93-103, city=Logroño, postcode=26006, state=La Rioja, country=Spain",
+            "organization=Institute of Grapevine and Wine Sciences (University of La Rioja, Consejo Superior de Investigaciones Científicas, Gobierno de La Rioja), addressline=Ctra. de Burgos Km. 6, city=Logroño, postcode=26007, state=La Rioja, country=Spain",
+            "organization=Department of Computer Science and Artificial Intelligence (DECSAI), Andalusian Research Institute in Data Science and Computational Intelligence (DaSCI), University of Granada, addressline=Campus Aynadamar, city=Granada, postcode=18014, state=Andalusia, country=Spain",
+            "organization=Centre for the Research and Technology of Agroenvironmental and Biological Sciences, CITAB, Inov4Agro, Universidade de Trás-os-Montes e Alto Douro, UTAD, addressline=Quinta de Prados, city=Vila Real, postcode=5000-801, state=Vila Real, country=Portugal"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.38970",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.38964",
@@ -2176,7 +2380,23 @@
         "David Valiente",
         "Arturo Gil"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Enrique Heredia-Aguado",
+          "institutions": []
+        },
+        "last": {
+          "name": "Arturo Gil",
+          "institutions": [
+            "organization=Instituto de Investigación en Ingeniería de Elche (I3E), Universidad Miguel Hernández, addressline=Avda. de la Universidad s/n, city=Elche, postcode=03202, state=Alicante, country=Spain",
+            "organization=Universidad Nacional de Educación a Distancia (UNED), addressline=Bravo Murillo, 38, city=Madrid, postcode=28015, state=Madrid, country=Spain"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.38964",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.38938",
@@ -2205,7 +2425,20 @@
       "authorNames": [
         "Daichi Watanabe"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Daichi Watanabe",
+          "institutions": []
+        },
+        "last": {
+          "name": "Daichi Watanabe",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.38938",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.38926",
@@ -2234,7 +2467,20 @@
       "authorNames": [
         "Daichi Watanabe"
       ],
-      "firstSeenAt": "2026-12-24T10:42:45Z"
+      "firstSeenAt": "2026-12-24T10:42:45Z",
+      "authorship": {
+        "first": {
+          "name": "Daichi Watanabe",
+          "institutions": []
+        },
+        "last": {
+          "name": "Daichi Watanabe",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.38926",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-24"
     },
     {
       "url": "https://arxiv.org/abs/2612.38820",
@@ -6665,18 +6911,6 @@
       "firstSeenAt": "2026-12-18T02:26:59Z"
     },
     {
-      "source": "wechat-giantpandallm",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ%3D%3D&mid=2247533153&idx=1&sn=5bafade894ceac3e71197740fdac4ecf",
-      "title": "SGLive：一个只靠截图和语音操作电脑的 agent，跑在 SGLang Omni 上",
-      "publishedAt": "2026-12-17T05:31:01Z",
-      "topics": [
-        "agents"
-      ],
-      "excerpt": "SGLive 是 SGLang Omni 团队的一个示例项目。12 月 17 日凌晨提 PR，上午合入 sglang-omni，cookbook 同时上线。下面…",
-      "reading": {},
-      "firstSeenAt": "2026-12-17T13:30:39Z"
-    },
-    {
       "source": "pipecat-releases",
       "url": "https://github.com/pipecat-ai/pipecat/releases/tag/backup-pre-main-rebase-providers-3",
       "title": "backup-pre-main-rebase-providers-3: Check the LLM service tests' negative outcomes once the work is done",
@@ -6782,6 +7016,78 @@
     }
   ],
   "overseas": [
+    {
+      "source": "raschka-blog",
+      "url": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html",
+      "title": "Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5",
+      "publishedAt": "2026-12-24T14:15:00Z",
+      "topics": [
+        "llm",
+        "speculative-decoding",
+        "inference"
+      ],
+      "excerpt": "I ran all 3 models at 4 bits in llama.cpp on my DGX Spark and measured memory us…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "I ran all 3 models at 4 bits in llama.cpp on my DGX Spark and measured memory use and speculative decoding speed for up to 1M tokens."
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-24T17:50:39Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/oborchers/open-voice-harness",
+      "title": "Show HN: Open Voice Harness, talk to your coding agents from your phone",
+      "publishedAt": "2026-12-24T09:28:59Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51035293",
+      "firstSeenAt": "2026-12-24T17:50:39Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/krotname/dsh-opencode-go-usage",
+      "title": "Show HN: Provider Usage – AI Quotas and GPU Health for DeepSeek Harness",
+      "publishedAt": "2026-12-24T07:16:43Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "Live quotas, balances, spend limits and local GPU health for DeepSeek Harness in…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "Live quotas, balances, spend limits and local GPU health for DeepSeek Harness in one composer-dock popover.",
+          "MIT, no telemetry; feedback welcome."
+        ],
+        "images": [],
+        "links": []
+      },
+      "discussionId": "51034420",
+      "firstSeenAt": "2026-12-24T17:50:39Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://quesma.com/blog/gguf-backdoor/",
+      "title": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
+      "publishedAt": "2026-12-24T06:27:08Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51034076",
+      "firstSeenAt": "2026-12-24T17:50:39Z"
+    },
     {
       "source": "hn-discovery",
       "url": "https://jt-home-build.web.app/blog/llm-agent-edits-a-house.html",
@@ -9374,69 +9680,6 @@
       "firstSeenAt": "2026-12-17T19:08:43Z"
     },
     {
-      "source": "hn-discovery",
-      "url": "https://atacama.sh/app",
-      "title": "Show HN: Atacama 1 – A large language model trained from scratch in Belfast",
-      "publishedAt": "2026-12-17T11:22:02Z",
-      "topics": [
-        "llm",
-        "reasoning",
-        "training"
-      ],
-      "excerpt": "Hi HN, I’m Luke Lucas, founder of Atacama in Belfast. Earlier this week we relea…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Hi HN, I’m Luke Lucas, founder of Atacama in Belfast.",
-          "Earlier this week we released Atacama 1, a [small] large language model we trained from scratch. (262M active params) You can try Atacama 1 Chat at the link above without an account.",
-          "It’s an early research preview, so please only use public information."
-        ],
-        "images": [],
-        "links": []
-      },
-      "discussionId": "50934156",
-      "firstSeenAt": "2026-12-17T13:30:39Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://karea.app",
-      "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
-      "publishedAt": "2026-12-17T09:59:01Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "No sign-up, on karea.app I started off setting up a Claude Code plugin that used…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "No sign-up, on karea.app I started off setting up a Claude Code plugin that used my Macbook's Reminders app as a task manager, but with in-Claude UI.",
-          "Worked for a few weeks, then I got tired of the bad UI and craved a richer experience that also helped me with my work tasks' context management.",
-          "Each new session only had the codebase."
-        ],
-        "images": [],
-        "links": []
-      },
-      "discussionId": "50933468",
-      "firstSeenAt": "2026-12-17T13:30:39Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://maincode.com/research/matilda-quokka",
-      "title": "Matilda Quokka 1. An Australian 40B open-weights reasoning model",
-      "publishedAt": "2026-12-17T08:45:18Z",
-      "topics": [
-        "reasoning",
-        "open-model",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50932818",
-      "firstSeenAt": "2026-12-17T13:30:39Z"
-    },
-    {
       "source": "anthropic-blog",
       "url": "https://www.anthropic.com/conjectures",
       "title": "Introducing Claude Conjectures",
@@ -9613,21 +9856,6 @@
         ]
       },
       "firstSeenAt": "2026-12-17T19:08:43Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://github.com/tokenkitty/tokenkitty",
-      "title": "Show HN: Tokenkitty – self-hosted dashboard for AI coding agent spend",
-      "publishedAt": "2026-12-16T14:50:56Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50920502",
-      "firstSeenAt": "2026-12-17T13:30:39Z"
     },
     {
       "source": "x-lawzero",
