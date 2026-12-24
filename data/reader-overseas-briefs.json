@@ -8,68 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/": {
-      "sourceTitle": "xkcd 3338: Internet Friends",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "xkcd 3338：网络好友",
-      "summaryEn": "xkcd 3338: Internet Friends, tags: internet-history, xkcd, ai, generative-ai, llms",
-      "summaryZh": "xkcd 3338：互联网好友，标签：互联网历史、xkcd、人工智能、生成式人工智能、大语言模型",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://nostrface.co/": {
-      "sourceTitle": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "NostrFace——Nostr上的不可审查开放权重AI模型与数据集",
-      "summaryEn": "NostrFace indexes 2129 open models and 147 datasets on Nostr relays, verified with SHA-256, no central server, and no takedowns.",
-      "summaryZh": "NostrFace 对 Nostr 中继上的 2129 个开放模型和 147 个数据集进行索引，采用 SHA-256 验证，无中心服务器，且不会被下架。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.reddit.com/r/ClaudeAI/comments/1ymdmbr/anthropic_api_pricing_limits_diff_verified_16_dec/": {
-      "sourceTitle": "Anthropic API traps: 5x Haiku cliff, cache minimums, and Jan 2027 sunsets",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Anthropic API 潜在陷阱：Haiku 五倍悬崖、缓存最小值与 2027 年 1 月日落",
-      "summaryEn": "Anthropic API traps: 5x Haiku cliff, cache minimums, and Jan 2027 sunsets",
-      "summaryZh": "这条动态的主题是“Anthropic API 潜在陷阱：Haiku 五倍悬崖、缓存最小值与 2027 年 1 月日落”。"
-    },
-    "https://www.youtube.com/watch?v=_Fzmfsmu_9w": {
-      "sourceTitle": "Large language models can rewrite their own weights",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "大语言模型可重写自身权重",
-      "summaryEn": "Large language models can rewrite their own weights, revealing how they address failures and the risks of catastrophic forgetting.",
-      "summaryZh": "大语言模型能够重写自身的权重，从而揭示它们如何应对失败以及灾难性遗忘的风险。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html": {
-      "sourceTitle": "Kimi Wins on Intelligence, DeepSeek on Efficiency",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Kimi凭智能取胜，DeepSeek凭效率取胜",
-      "summaryEn": "Kimi K3.1 Pro outperformed DeepSeek V4.1 Flash 1214 on the Intelligence Index but was more expensive per task.",
-      "summaryZh": "Kimi K3.1 Pro 在智能指数上优于 DeepSeek V4.1 Flash 1214，但每项任务的成本更高。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://hypersetai.com": {
-      "sourceTitle": "Hyperset, a coding agent with runtime vision and automatic verification",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Hyperset：具备运行时感知与自动验证能力的编程智能体",
-      "summaryEn": "Hyperset is a coding agent that uses runtime vision and automatic verification to debug and inspect app behavior.",
-      "summaryZh": "Hyperset 是一个编程智能体，它利用运行时视觉与自动验证来调试和检查应用行为。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://epoch.ai/publications/inference-scaling-research-mathematics": {
-      "sourceTitle": "Testing the limits of inference scaling for research mathematics",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "测试推理扩展在研究数学中的极限",
-      "summaryEn": "Testing the limits of inference scaling for research mathematics showed that math capability gains did not plateau with longer trajectories and more agents.",
-      "summaryZh": "对研究数学的推理扩展极限进行的测试表明，随着轨迹更长、智能体更多，数学能力提升并未趋于平稳。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://www.desmos.com/calculator/ir7m5hxup3": {
       "sourceTitle": "Desmi: Small Language Model in Stock Desmos",
       "scope": "headline",
@@ -1526,6 +1464,42 @@
       "titleZh": "美国成年人如何利用AI备战2026年中期选举",
       "summaryEn": "Half of voters who used AI to research the 2026 midterms say it likely changed how they voted, according to a new Epoch AI/PF Global survey of 2,114 US adults.",
       "summaryZh": "根据Epoch AI与PF Global针对2114名美国成年人开展的一项新调查，一半曾使用人工智能研究2026年中期选举的选民表示，这很可能改变了他们的投票方式。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/MT25MB/Weightless": {
+      "sourceTitle": "A lightweight LLM distilled from a local teacher model for constrained hardware",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "面向受限硬件的、从本地教师模型蒸馏出的轻量级大语言模型",
+      "summaryEn": "A lightweight LLM distilled from a local teacher model for constrained hardware, designed for narrow, verifiable tasks and running efficiently on limited hardware.",
+      "summaryZh": "一种针对受限硬件的、从本地教师模型蒸馏而来的轻量级大语言模型，专为狭窄且可验证的任务而设计，并能在有限硬件上高效运行。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/23/datasette-edit/": {
+      "sourceTitle": "Datasette Edit (Datasette Advent Day 23)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Datasette 编辑（Datasette Advent Day 23）",
+      "summaryEn": "Datasette Edit, an extension of Datasette in the browser, enables private file manipulation with AI-powered editing and cleaning via an OpenRouter backend.",
+      "summaryZh": "Datasette Edit 是浏览器中的 Datasette 扩展，可通过 OpenRouter 后端，借助 AI 驱动的编辑与清洗功能，实现私密文件操作。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/": {
+      "sourceTitle": "Can you ask an LLM to fool Pangram?",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "能否让大语言模型欺骗 Pangram？",
+      "summaryEn": "The AI model Astra, given $20 in Pangram API credits, generated a 550-word essay titled \"In Defence of a Bad Stile\" that Pangram 4.2 deemed AI-generated.",
+      "summaryZh": "AI模型Astra获得20美元Pangram API额度后，生成了一篇题为《为一种糟糕文风辩护》的550字文章，Pangram 4.2判定该文章为AI生成。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/minh27ten/hookclamp": {
+      "sourceTitle": "Show HN: Hookclamp – 0-dep hooks and compact test gates for coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Hookclamp——面向编程智能体的零依赖钩子与紧凑测试门",
+      "summaryEn": "Hookclamp provides zero-dependency deterministic guardrails for coding agents, enforcing read/write/git boundaries, compressing verification gate output, and exporting clean MIT open-core repositories.",
+      "summaryZh": "Hookclamp 为编程智能体提供零依赖确定性护栏，强制执行读/写/Git 边界，压缩验证门控输出，并导出干净的 MIT 开源核心仓库。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
