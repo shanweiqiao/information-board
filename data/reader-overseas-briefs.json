@@ -8,33 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits": {
-      "sourceTitle": "Understanding ChatGPT and Codex shared usage limits",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "了解ChatGPT与Codex共享使用限额",
-      "summaryEn": "ChatGPT and Codex share usage allowances on Plus, Pro, and Business plans, with token-based measurement depending on model complexity and tasks, and Instant chats are unlimited.",
-      "summaryZh": "ChatGPT与Codex在Plus、Pro和Business套餐中共享使用额度，采用基于Token的计量方式，具体取决于模型复杂度和任务类型，即时聊天则不限量。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/werk-dev/werk": {
-      "sourceTitle": "How HN: Werk, file-based stages, script checks, and guardrails for coding agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "HN 如何：面向编程智能体的 Werk、基于文件的阶段、脚本检查与护栏",
-      "summaryEn": "Agent workspaces with stages, checks, and a journal, offering structured environments for AI coding agents across multiple platforms.",
-      "summaryZh": "配备阶段、检查和日志的智能体工作区，为跨多个平台的AI编程智能体提供结构化环境。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://openintelligence.foundation/protect-open-models/": {
-      "sourceTitle": "We call upon Congress to protect open source and open-weight A.I.",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我们呼吁国会保护开源与开放权重人工智能。",
-      "summaryEn": "The text provides a link to an archived web page containing an excerpt from a source that discusses various topics, but the specific content of the excerpt is not provided.",
-      "summaryZh": "该文本提供了一个指向存档网页的链接，该网页包含来自某来源的节选内容，该来源涉及多个主题，但并未提供该节选的具体内容。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://atacama.sh/app": {
       "sourceTitle": "Show HN: Atacama 1 – A large language model trained from scratch in Belfast",
       "scope": "excerpt",
@@ -1456,6 +1429,33 @@
       "titleZh": "Hookclamp——面向编程智能体的零依赖钩子与紧凑测试门",
       "summaryEn": "Hookclamp provides zero-dependency deterministic guardrails for coding agents, enforcing read/write/git boundaries, compressing verification gate output, and exporting clean MIT open-core repositories.",
       "summaryZh": "Hookclamp 为编程智能体提供零依赖确定性护栏，强制执行读/写/Git 边界，压缩验证门控输出，并导出干净的 MIT 开源核心仓库。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://jt-home-build.web.app/blog/llm-agent-edits-a-house.html": {
+      "sourceTitle": "Letting an LLM edit a 3D house without breaking the stairs",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "让大语言模型编辑三维房屋且不破坏楼梯",
+      "summaryEn": "Letting an LLM edit a 3D house without breaking the stairs requires a single JSON spec, walls derived from rooms, and rigorous geometry checks.",
+      "summaryZh": "要让大语言模型编辑一座不破坏楼梯的3D房屋，需要一个单一的JSON规范、由房间派生的墙体以及严格的几何检查。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/TysonLabs/lazyide": {
+      "sourceTitle": "Show HN: LazyIDE – A non-modal terminal IDE in Rust built for coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "LazyIDE——专为编程智能体打造的 Rust 非模态终端 IDE",
+      "summaryEn": "LazyIDE is a lightweight terminal IDE built with Rust and ratatui, offering features like file tree, tabbed editing, and LSP support, all in a single binary for use with agentic coding tools.",
+      "summaryZh": "LazyIDE 是一个基于 Rust 和 ratatui 构建的轻量级终端 IDE，具备文件树、标签页编辑和 LSP 支持等功能，全部集成于单个二进制文件中，可供智能体编码工具使用。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/vllm-project/vllm": {
+      "sourceTitle": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "面向大语言模型的高吞吐、内存高效推理与服务引擎",
+      "summaryEn": "A high-throughput and memory-efficient inference and serving engine for LLMs, developed by vLLM, supports 200+ model architectures and is easy to use.",
+      "summaryZh": "由vLLM开发的一款面向大语言模型的高吞吐、内存高效的推理与服务引擎，支持200多种模型架构，且易于使用。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
