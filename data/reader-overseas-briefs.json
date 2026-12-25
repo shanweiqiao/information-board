@@ -8,51 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://hardenedvault.com/articles/training-fixed-point-security-slms-with-sonicboom": {
-      "sourceTitle": "Training Fixed-Point Kernel Security Small Language Model with SonicBoom",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "使用SonicBoom训练定点内核安全小型语言模型",
-      "summaryEn": "HardenedLinux's Animula-Boom-Sec-Blue-0.5B-Community fixed-point security SLM is trained with SonicBoom using cross-OS semantic lifting, real fixed-point hidden state QAT, Pure Static CLO, and blind validation.",
-      "summaryZh": "HardenedLinux 的 Animula-Boom-Sec-Blue-0.5B-Community 固定点安全 SLM 是使用 SonicBoom，结合跨操作系统语义迁移、真实固定点隐藏状态 QAT、Pure Static CLO 以及盲验证进行训练的。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://rex.mindmeld360.com/blog/outbox-and-inbox-pattern-coding-agents": {
-      "sourceTitle": "The Outbox and Inbox Pattern When Coding Agents Write Your Back End",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "编程智能体编写后端时的发件箱与收件箱模式",
-      "summaryEn": "A crash between a PostgreSQL write and a message call can cause alerts or writes to be duplicated, and the outbox and inbox pattern ensures both operations are handled within a single transaction to prevent data inconsistencies.",
-      "summaryZh": "PostgreSQL 写操作与消息调用之间的冲突可能导致告警或写入被重复，而发件箱与收件箱模式可确保这两项操作均在单个事务内处理，从而防止数据不一致。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/18/hang-xu/": {
-      "sourceTitle": "Quoting Hang Xu",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "援引杭旭的话",
-      "summaryEn": "Al design tools start with broad complexity, requiring designers to scale back, shifting from builders to de-constructors.",
-      "summaryZh": "所有设计工具都始于较高的复杂性，要求设计师进行缩减，从构建者转向解构者。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": {
-      "sourceTitle": "llm-openai-via-codex 0.1a1",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "大语言模型-OpenAI-通过Codex 0.1a1版本发布",
-      "summaryEn": "llm-openai-via-codex 0.1a1 improves compatibility with recent LLM releases, utilizing existing OpenAI Codex/ChatGPT sessions for model access and billing.",
-      "summaryZh": "llm-openai-via-codex 0.1a1 提高了与近期大语言模型版本的兼容性，利用现有的 OpenAI Codex/ChatGPT 会话来进行模型访问和计费。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026": {
-      "sourceTitle": "We audited 30 major websites for /llms.txt, robots.txt, and AI bot WAF blocks",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我们审计了30个主要网站，核查其/llms.txt、robots.txt及AI机器人WAF拦截规则。",
-      "summaryEn": "Audit of 30 major sites revealed 51.7% publish /llms.txt, 17.2% block AI bots at WAF despite robots.txt rules, and 48.3% miss root JSON-LD, with average GEO/SEO readiness scoring 60.2/100.",
-      "summaryZh": "对30个主要站点的审计显示，51.7%发布/llms.txt，17.2%尽管有robots.txt规则仍通过WAF拦截AI机器人，48.3%遗漏根JSON-LD，平均GEO/SEO就绪评分达60.2/100。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://llama.app/docs/speculative-decoding": {
       "sourceTitle": "Speculative Decoding",
       "scope": "excerpt",
@@ -1153,6 +1108,50 @@
       "summaryEn": "The text discusses the author's personal experience with AI agents in coding, highlighting their limitations and the prevalence of AI code writing among developers.",
       "summaryZh": "该文本探讨了作者在编码过程中与AI智能体的个人经历，强调了这些智能体的局限性以及AI代码编写在开发者中的普遍性。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://quesma.com/blog/backdooring-open-weight-models/": {
+      "sourceTitle": "We backdoored an open-weight model in a day",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "一天内对一个开放权重模型实施了后门攻击",
+      "summaryEn": "We backdoored an open-weight model in a day by fine-tuning Qwen4 with a LoRA adapter, revealing the risks of hidden backdoors and the challenges of controlling model behavior.",
+      "summaryZh": "我们通过使用LoRA适配器对Qwen4进行微调，在一天内对一个开放权重模型实施了后门攻击，揭示了隐藏后门的风险以及控制模型行为的挑战。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/lukejoconnor/spell": {
+      "sourceTitle": "Spell: A language for self-orchestrating language model agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Spell：一种用于自编排语言模型智能体的语言",
+      "summaryEn": "Spell is a Lisp dialect embedded in Clojure for self-programmed execution of language model agents, enabling self-orchestrating agents through programmatic context management.",
+      "summaryZh": "Spell 是嵌入到 Clojure 中的一种 Lisp 方言，用于语言模型智能体的自编程执行，能够通过程序化上下文管理实现自编排智能体。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/": {
+      "sourceTitle": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我如何构建与发布 Datasette 插件（Datasette 冒险日第 25 天）",
+      "summaryEn": "How I build and release Datasette plugins (Datasette Advent Day 25) - datasette-sparklines converts JSON arrays of numbers into inline charts and is available on PyPI.",
+      "summaryZh": "我如何构建和发布 Datasette 插件（Datasette Advent Day 25）——datasette-sparklines 可将数字 JSON 数组转换为内联图表，并已在 PyPI 上发布。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/ohmywired/omw": {
+      "sourceTitle": "Show HN: Ohmywired helps coding agents talk to each other",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Ohmywired助力编程智能体相互交互",
+      "summaryEn": "Ohmywired helps coding agents communicate and distinguish messages from users and other agents.",
+      "summaryZh": "Ohmywired 帮助编程智能体进行通信，并区分来自用户和其他智能体的消息。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.doit.com/blog/code-graphs-cut-inference-costs": {
+      "sourceTitle": "Do code graphs cut inference costs for AI coding agents?",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "代码图能否降低AI编程智能体的推理成本？",
+      "summaryEn": "Do code graphs cut inference costs for AI coding agents?",
+      "summaryZh": "这条动态的主题是“代码图能否降低AI编程智能体的推理成本？”。"
     }
   }
 }
