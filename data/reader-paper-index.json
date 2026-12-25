@@ -1898,7 +1898,7 @@
   },
   "authors": {
     "A5140174895": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7167612858",
@@ -1909,8 +1909,14 @@
       ]
     },
     "A5012536010": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
+        {
+          "id": "W7252818204",
+          "title": "SOLAR: Neural Operator Training with Solver Online Labeling and Replay",
+          "url": "https://arxiv.org/abs/2612.27738",
+          "date": "2026-12-17"
+        },
         {
           "id": "W7248879519",
           "title": "Physics-Informed Neural Networks for Hybrid Dynamical Systems: Inversion, Surrogate Modeling, and Error Bounds",
@@ -1928,17 +1934,11 @@
           "title": "Matching two-dimensional statistics does not certify three-dimensional transport in battery electrodes",
           "url": "https://arxiv.org/abs/2611.20121",
           "date": "2026-11-15"
-        },
-        {
-          "id": "W7225988620",
-          "title": "Cooperative Learning of Shared Latent Dynamics for Distributed Online Optimization",
-          "url": "https://arxiv.org/abs/2611.15953",
-          "date": "2026-11-11"
         }
       ]
     },
     "A5091771290": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7236649242",
@@ -1949,11 +1949,11 @@
       ]
     },
     "A5004759214": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5100344604": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7225108377",
@@ -1982,25 +1982,25 @@
       ]
     },
     "A5070015743": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7163739381",
           "title": "Multimodal artificial intelligence prediction of abiraterone efficacy in two STAMPEDE phase III trials of nonmetastatic very high-risk prostate cancer",
           "url": "https://doi.org/10.1016/j.annonc.2026.05.708",
           "date": "2026-06-06"
-        },
-        {
-          "id": "W7116671298",
-          "title": "Development and Validation of a Multimodal Artificial Intelligence–derived Digital Pathology–based Biomarker Predicting Metastasis Among Patients with Biochemical Recurrence After Radical Prostatectomy in NRG/RTOG Trials",
-          "url": "https://doi.org/10.1016/j.eururo.2025.12.007",
-          "date": "2025-12-22"
         }
       ]
     },
     "A5058572131": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
+        {
+          "id": "W7253787289",
+          "title": "SpadeTS: Stable Pattern-Guided Delay Estimation for Multivariate Time Series Forecasting",
+          "url": "https://arxiv.org/abs/2612.29960",
+          "date": "2026-12-18"
+        },
         {
           "id": "W7223136115",
           "title": "ORBIT: Autoregressive Time Series Generation via Next Frequency-Band Prediction",
@@ -2018,21 +2018,15 @@
           "title": "DAG: A Dual Correlation Network for Time Series Forecasting with Exogenous Variables",
           "url": "https://arxiv.org/abs/2509.14933",
           "date": "2026-09-29"
-        },
-        {
-          "id": "W7127290096",
-          "title": "SEER: Transformer-based Robust Time Series Forecasting via Automated Patch Enhancement and Replacement",
-          "url": "https://arxiv.org/abs/2602.00589",
-          "date": "2026-09-29"
         }
       ]
     },
     "A5070687203": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W3095138361",
-          "title": "Deep Learning for Individual Heterogeneity*",
+          "title": "Deep Learning for Individual Heterogeneity",
           "url": "https://arxiv.org/abs/2010.14694",
           "date": "2026-11-20"
         },
@@ -2045,7 +2039,7 @@
       ]
     },
     "A5070358274": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W4321648656",
@@ -2068,12 +2062,18 @@
       ]
     },
     "A5078446912": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5008809634": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
+        {
+          "id": "W7254188844",
+          "title": "Noise Conditional Score-based Networks for Anomaly Detection on Tabular Data",
+          "url": "https://doi.org/10.1145/3877522",
+          "date": "2026-12-23"
+        },
         {
           "id": "W7252573690",
           "title": "What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection",
@@ -2091,21 +2091,15 @@
           "title": "Learned but Not Read: A Representation Readout Mismatch in Parallel Scanpath Prediction",
           "url": "https://arxiv.org/abs/2611.40100",
           "date": "2026-11-29"
-        },
-        {
-          "id": "W7241569930",
-          "title": "Generative Video Anonymization: Whole-Body Identity Suppression with Scene and Action Preservation",
-          "url": "https://arxiv.org/abs/2611.37582",
-          "date": "2026-11-27"
         }
       ]
     },
     "A5103230101": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5030935953": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7239746841",
@@ -2134,7 +2128,7 @@
       ]
     },
     "A5101257955": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7125861034",
@@ -2157,7 +2151,7 @@
       ]
     },
     "A5074826581": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7226001501",
@@ -2186,7 +2180,7 @@
       ]
     },
     "A5061339425": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7117266368",
@@ -2215,7 +2209,7 @@
       ]
     },
     "A5055592366": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7161720661",
@@ -2244,7 +2238,7 @@
       ]
     },
     "A5053699306": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7154505894",
@@ -2273,7 +2267,7 @@
       ]
     },
     "A5086198262": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7251787151",
@@ -2302,11 +2296,11 @@
       ]
     },
     "A5043473089": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5049203448": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W4414687708",
@@ -2323,7 +2317,7 @@
       ]
     },
     "A5108267272": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7125931475",
@@ -2346,7 +2340,7 @@
       ]
     },
     "A5054079306": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7221537823",
@@ -2375,8 +2369,14 @@
       ]
     },
     "A5026167547": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
+        {
+          "id": "W7252707948",
+          "title": "CFDiffusion: Toward Consistent and Faithful Human Image Animation with Diffusion Models",
+          "url": "https://doi.org/10.1109/tip.2026.3762969",
+          "date": "2026-12-17"
+        },
         {
           "id": "W7154133354",
           "title": "CT-1: Vision-Language-Camera Models Transfer Spatial Reasoning Knowledge to Camera-Controllable Video Generation",
@@ -2394,17 +2394,11 @@
           "title": "DART: Difficulty-Aware Adaptive Reasoning for Music Information Retrieval",
           "url": "https://doi.org/10.1145/3767308.3836150",
           "date": "2026-11-09"
-        },
-        {
-          "id": "W7166653394",
-          "title": "Seeing Touch from Motion: A Unified Modality-Aware Visuo-Tactile Policy with Tactile Motion Correlation",
-          "url": "https://arxiv.org/abs/2606.29941",
-          "date": "2026-10-03"
         }
       ]
     },
     "A5128261556": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7252432494",
@@ -2433,15 +2427,15 @@
       ]
     },
     "A5021878400": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5007823097": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5083358660": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7242912567",
@@ -2470,7 +2464,7 @@
       ]
     },
     "A5089063294": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7165551488",
@@ -2499,7 +2493,7 @@
       ]
     },
     "A5093670579": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7213595079",
@@ -2522,8 +2516,14 @@
       ]
     },
     "A5019074722": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
+        {
+          "id": "W4417531487",
+          "title": "The World is Your Canvas: Painting Promptable Events with Reference Images, Trajectories, and Text",
+          "url": "https://arxiv.org/abs/2512.16924",
+          "date": "2026-11-30"
+        },
         {
           "id": "W7167854203",
           "title": "Scaling Mixture-of-Experts Video Pretraining for Embodied Intelligence",
@@ -2537,21 +2537,15 @@
           "date": "2026-07-07"
         },
         {
-          "id": "W7126064400",
-          "title": "Advancing Open-source World Models",
-          "url": "https://arxiv.org/abs/2601.20540",
-          "date": "2026-01-28"
-        },
-        {
-          "id": "W7125832496",
-          "title": "A Pragmatic VLA Foundation Model",
-          "url": "https://arxiv.org/abs/2601.18692",
-          "date": "2026-01-26"
+          "id": "W4415885257",
+          "title": "Scaling Instruction-Based Video Editing with a High-Quality Synthetic Dataset",
+          "url": "https://arxiv.org/abs/2510.15742",
+          "date": "2026-06-01"
         }
       ]
     },
     "A5059813206": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7224099781",
@@ -2562,7 +2556,7 @@
       ]
     },
     "A5007976782": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7224751515",
@@ -2591,7 +2585,7 @@
       ]
     },
     "A5031013766": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7235853265",
@@ -2620,7 +2614,7 @@
       ]
     },
     "A5110367147": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7239435703",
@@ -2649,7 +2643,7 @@
       ]
     },
     "A5074508950": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7117140353",
@@ -2678,7 +2672,7 @@
       ]
     },
     "A5114950458": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7224821686",
@@ -2707,7 +2701,7 @@
       ]
     },
     "A5107496335": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7241941275",
@@ -2736,7 +2730,7 @@
       ]
     },
     "A5049130978": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7241949901",
@@ -2765,8 +2759,14 @@
       ]
     },
     "A5144207320": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
+        {
+          "id": "W7242222881",
+          "title": "A Conceptual Framework for Context-Aware Data Curation in Fine-Tuning Pipelines",
+          "url": "https://doi.org/10.56201/ijemt.v10.no11.2024.pg197.228",
+          "date": "2026-12-02"
+        },
         {
           "id": "W7225895956",
           "title": "LLM-As-A-Judge for Automated Model Governance: A Review of Methods, Biases, and Release-Gating Practices",
@@ -2780,26 +2780,32 @@
           "date": "2026-11-12"
         },
         {
-          "id": "W7220415487",
-          "title": "On-Device Multimodal Small Language Models for Privacy- Preserving Edge Intelligence Through Quantization Pruning Distillation and Energy-Efficient Inference",
-          "url": "https://doi.org/10.56201/wjimt.v9.no12.2025.pg271.302",
-          "date": "2026-10-05"
-        },
-        {
-          "id": "W7213538558",
-          "title": "Automated Validation in Embedded IoT Development: A Review of Continuous Integration and Delivery across the Fidelity Ladder",
-          "url": "https://doi.org/10.9734/jerr/2026/v28i92005",
-          "date": "2026-09-18"
+          "id": "W7223027224",
+          "title": "Compressing Recommender and Ranking Models for Edge Deployment: A Survey",
+          "url": "https://doi.org/10.56201/ijemt.vol.11.no12.2025.pg205.237",
+          "date": "2026-10-20"
         }
       ]
     },
     "A5100379388": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5030042334": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
+        {
+          "id": "W7254219232",
+          "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+          "url": "https://arxiv.org/abs/2612.38500",
+          "date": "2026-12-23"
+        },
+        {
+          "id": "W7254013707",
+          "title": "Omni-CoWork: From Collaborative Audio-Visual Discussions to Workspace Edits",
+          "url": "https://arxiv.org/abs/2612.33997",
+          "date": "2026-12-21"
+        },
         {
           "id": "W7248827390",
           "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
@@ -2811,23 +2817,11 @@
           "title": "Where You Put It Matters: Characterizing Positional Sensitivity in Large Audio Language Models",
           "url": "https://arxiv.org/abs/2611.41267",
           "date": "2026-11-30"
-        },
-        {
-          "id": "W7223809010",
-          "title": "Omni-InteractScope: Benchmarking Proactive and Agentic Interaction in Continuous Omnimodal Streams",
-          "url": "https://arxiv.org/abs/2610.35439",
-          "date": "2026-10-26"
-        },
-        {
-          "id": "W7223320658",
-          "title": "Beyond Watching and Searching: Benchmarking Agents for Video-centered Deep Research Reports",
-          "url": "https://arxiv.org/abs/2610.31158",
-          "date": "2026-10-22"
         }
       ]
     },
     "A5017946811": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W4414972757",
@@ -2856,7 +2850,7 @@
       ]
     },
     "A5057885012": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7235764972",
@@ -2873,7 +2867,7 @@
       ]
     },
     "A5042062740": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7216163007",
@@ -2894,15 +2888,15 @@
           "date": "2026-07-06"
         },
         {
-          "id": "W7163380451",
-          "title": "Cosmos 3: Omnimodal World Models for Physical AI",
-          "url": "https://arxiv.org/abs/2606.02800",
+          "id": "W7162755192",
+          "title": "Benchmarking Single-Factor Physical Video-to-Audio Generation",
+          "url": "https://arxiv.org/abs/2605.30339",
           "date": "2026-06-01"
         }
       ]
     },
     "A5102948137": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W4414808792",
@@ -2919,7 +2913,7 @@
       ]
     },
     "A5121253912": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7117261200",
@@ -2930,7 +2924,7 @@
       ]
     },
     "A5104037991": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7154480479",
@@ -2959,12 +2953,24 @@
       ]
     },
     "A5003972879": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5049400969": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
+        {
+          "id": "W7254218559",
+          "title": "Decision Assistants",
+          "url": "https://arxiv.org/abs/2612.37771",
+          "date": "2026-12-22"
+        },
+        {
+          "id": "W7253842961",
+          "title": "Converging Evidence for AI's Role in Reshaping Empirical Research Practices",
+          "url": "https://arxiv.org/abs/2612.31175",
+          "date": "2026-12-18"
+        },
         {
           "id": "W7250141802",
           "title": "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement",
@@ -2976,23 +2982,11 @@
           "title": "Is your batch size the problem? Revisiting the Adam-SGD gap in language modeling",
           "url": "https://arxiv.org/abs/2506.12543",
           "date": "2026-12-01"
-        },
-        {
-          "id": "W7224122670",
-          "title": "Heads of Security: Learned Attention Gates Improve Prompt Injection Robustness",
-          "url": "https://arxiv.org/abs/2610.37657",
-          "date": "2026-10-27"
-        },
-        {
-          "id": "W7221770213",
-          "title": "A Sense of Proprioception in Language Models",
-          "url": "https://arxiv.org/abs/2610.17495",
-          "date": "2026-10-12"
         }
       ]
     },
     "A5100325590": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7234589652",
@@ -3021,11 +3015,11 @@
       ]
     },
     "A5066076737": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5101765987": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7251522996",
@@ -3054,7 +3048,7 @@
       ]
     },
     "A5091199866": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7154180940",
@@ -3065,7 +3059,7 @@
       ]
     },
     "A5149399982": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7206177337",
@@ -3082,7 +3076,7 @@
       ]
     },
     "A5115595174": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7155523974",
@@ -3093,7 +3087,7 @@
       ]
     },
     "A5060036625": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7224090929",
@@ -3122,7 +3116,7 @@
       ]
     },
     "A5128710294": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7134899528",
@@ -3133,7 +3127,7 @@
       ]
     },
     "A5012790743": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7129562100",
@@ -3150,7 +3144,7 @@
       ]
     },
     "A5002196140": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7247696626",
@@ -3179,7 +3173,7 @@
       ]
     },
     "A5090320425": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7138316890",
@@ -3208,7 +3202,7 @@
       ]
     },
     "A5128913995": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7221828453",
@@ -3237,7 +3231,7 @@
       ]
     },
     "A5003826475": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7154235644",
@@ -3248,7 +3242,7 @@
       ]
     },
     "A5133849897": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7154695734",
@@ -3271,7 +3265,7 @@
       ]
     },
     "A5069546450": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7235965132",
@@ -3300,15 +3294,15 @@
       ]
     },
     "A5033866959": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5100688624": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": []
     },
     "A5103220384": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7220693474",
@@ -3337,7 +3331,7 @@
       ]
     },
     "A5125115803": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7128006584",
@@ -3366,7 +3360,7 @@
       ]
     },
     "A5133563910": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7240067783",
@@ -3395,7 +3389,7 @@
       ]
     },
     "A5127830269": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7133220763",
@@ -3412,7 +3406,7 @@
       ]
     },
     "A5083493614": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W7224751515",
@@ -3423,7 +3417,7 @@
       ]
     },
     "A5098979190": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W4415965544",
@@ -3501,7 +3495,7 @@
       ]
     },
     "A5006420137": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "works": [
         {
           "id": "W4414749952",

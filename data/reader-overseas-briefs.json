@@ -8,42 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://simonwillison.net/2026/Dec/18/gilad-edelman/": {
-      "sourceTitle": "Quoting Gilad Edelman",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "援引吉拉德·埃德尔曼的话",
-      "summaryEn": "The victims are writers who write at great emotional cost, readers who trust gatekeepers, and the literary establishment itself, which may lose trust once undermined.",
-      "summaryZh": "受害者是付出巨大情感代价进行创作的作家、信任把关者的读者，以及文学界本身；后者一旦遭到削弱，就可能失去信任。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/": {
-      "sourceTitle": "UK mountains in the Grand Canyon",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "大峡谷中的英国山脉",
-      "summaryEn": "UK mountains in the Grand Canyon: A thought experiment inspired by the Brecon Beacons.",
-      "summaryZh": "大峡谷中的英国山脉：一项受布雷肯比肯斯山脉启发的思想实验。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/bhanuprassad/lifefetch": {
-      "sourceTitle": "Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Lifefetch：面向硬件时代与本地大语言模型适配的 Rust fetch 命令行工具",
-      "summaryEn": "Lifefetch is a Rust CLI tool that reveals hardware era, gaming potential, and local AI model compatibility for Linux and macOS, with memory estimates for model inference.",
-      "summaryZh": "Lifefetch 是一个 Rust 命令行工具，可揭示 Linux 和 macOS 的硬件代际、游戏潜力以及本地 AI 模型兼容性，并提供模型推理所需的内存估算。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/Muxlio/muxlio": {
-      "sourceTitle": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Muxlio：用于混合AI编程智能体与Shell命令的持久化编排",
-      "summaryEn": "Muxlio is a durable workflow coordinator for mixing AI agents and shell commands, enabling multi-step processes with tracking and execution.",
-      "summaryZh": "Muxlio 是一个耐用的工作流协调器，用于混合 AI 智能体和 Shell 命令，支持具备跟踪与执行功能的多步骤流程。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://github.com/momonpya/eggshell": {
       "sourceTitle": "Eggshell – Agent memory as an incremental work cache, zero LLM calls (Lean 4)",
       "scope": "excerpt",
@@ -1179,6 +1143,24 @@
       "titleZh": "Pikachu.sh：小巧、快速且 Token 效率高的编程智能体",
       "summaryEn": "Pikachu.sh is a fast, minimal coding agent for the terminal and Node.js.",
       "summaryZh": "Pikachu.sh 是一个面向终端和 Node.js 的快速、极简的编程智能体。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/hashgrid-labs/kvbits": {
+      "sourceTitle": "Show HN: Compressing LLM KV caches 72x, faster and almost lossless",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型KV缓存压缩72倍，速度更快且几乎无损",
+      "summaryEn": "72x smaller LLM KV caches, faster than bf16, 99.3% lossless, up to 64 concurrent 32k contexts on a single 24GB GPU.",
+      "summaryZh": "体积缩小72倍的大语言模型KV缓存，速度快于bf16，99.3%无损，单张24GB GPU上最多可支持64个并发的32k上下文。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://olivares.ai/blog/coding-agents-under-one-linux-uid": {
+      "sourceTitle": "Several people's coding agents under one Linux UID: what holds, what doesn't",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "同一 Linux UID 下的多个人所拥有的编程智能体：哪些可行，哪些不可行",
+      "summaryEn": "Several people's coding agents under one Linux UID share the same UID, making it difficult to distinguish between sessions and exposing potential security risks due to shared permissions and ownership.",
+      "summaryZh": "多个用户的编程智能体若处于同一个 Linux UID 下，则会共享同一 UID，这使得区分各个会话变得困难，并且由于权限和所有权共享而带来潜在的安全风险。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
