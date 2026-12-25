@@ -8,42 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://github.com/momonpya/eggshell": {
-      "sourceTitle": "Eggshell – Agent memory as an incremental work cache, zero LLM calls (Lean 4)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Eggshell——智能体记忆作为增量工作缓存，零次大语言模型调用（Lean 4）",
-      "summaryEn": "Eggshell provides a local memory cache for coding agents, storing source excerpts and tool outputs without LLM calls, to avoid redundant work and improve efficiency.",
-      "summaryZh": "Eggshell 为编程智能体提供本地记忆缓存，用于存储源代码片段和工具输出而无需调用大语言模型，从而避免重复工作并提升效率。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.impulselabs.ai/": {
-      "sourceTitle": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我们构建了一个机器学习工程智能体，位居OpenAI MLE-bench榜首。",
-      "summaryEn": "We built an ML engineer agent that autonomously handles the entire ML lifecycle, including data preparation, model training, evaluation, deployment, and retraining.",
-      "summaryZh": "我们构建了一个机器学习工程智能体，该智能体可自主处理整个机器学习生命周期，包括数据准备、模型训练、评估、部署和再训练。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/12123124/0prompt": {
-      "sourceTitle": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "0prompt——面向大语言模型端点的全自动红队测试与提示注入",
-      "summaryEn": "0prompt is an early-stage tool for automated red-teaming and security benchmarking of LLM endpoints, generating adversarial test cases and evaluating responses independently.",
-      "summaryZh": "0prompt 是一款用于大语言模型端点自动化红队测试与安全基准测试的早期工具，可独立生成对抗性测试用例并评估响应。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://atfzl.com/coding-agents-need-better-systems/": {
-      "sourceTitle": "Coding agents need better systems, not smarter models",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "编程智能体需要更好的系统，而非更智能的模型",
-      "summaryEn": "Coding agents enhance productivity but require robust systems to ensure quality and efficiency.",
-      "summaryZh": "编程智能体能提升生产力，但需要稳健的系统来确保质量和效率。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://hardenedvault.com/articles/training-fixed-point-security-slms-with-sonicboom": {
       "sourceTitle": "Training Fixed-Point Kernel Security Small Language Model with SonicBoom",
       "scope": "excerpt",
@@ -1161,6 +1125,33 @@
       "titleZh": "同一 Linux UID 下的多个人所拥有的编程智能体：哪些可行，哪些不可行",
       "summaryEn": "Several people's coding agents under one Linux UID share the same UID, making it difficult to distinguish between sessions and exposing potential security risks due to shared permissions and ownership.",
       "summaryZh": "多个用户的编程智能体若处于同一个 Linux UID 下，则会共享同一 UID，这使得区分各个会话变得困难，并且由于权限和所有权共享而带来潜在的安全风险。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/vivekrajanna/talktrace": {
+      "sourceTitle": "TalkTrace – Self-Hosted Voice and DOM Feedback SDK with Coding Agent Fix Prompts",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "TalkTrace——支持编程智能体修复提示的自托管语音与DOM反馈SDK",
+      "summaryEn": "TalkTrace is an open-source, self-hosted SDK that converts spoken bug reports into audio notes, Jira/GitHub tickets, and Coding Agent Fix Prompts, using DuckDB and Gemini or local Ollama for processing.",
+      "summaryZh": "TalkTrace 是一个开源、自托管的 SDK，可将口头缺陷报告转换为音频笔记、Jira/GitHub 工单以及编程智能体修复提示，采用 DuckDB 和 Gemini 或本地 Ollama 进行处理。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://codecut.ai/test-llm-app-vcrpy/": {
+      "sourceTitle": "Replaying recorded LLM calls to make tests cheap",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "回放已录制的大小语言模型调用，以降低测试成本",
+      "summaryEn": "The text discusses how LLM tests that involve the model can be slow and costly, and introduces VCR.py as a tool that records each model response once and replays it to make tests faster and more stable, comparing it to other linters like ty, mypy, Pyright, and Pyrefly.",
+      "summaryZh": "该文本探讨了涉及大语言模型的测试可能为何缓慢且成本高昂，并介绍了 VCR.py 这一工具，它仅录制每个模型响应一次并重放该响应，从而让测试更快、更稳定，同时还将其与其他 lint 工具如 ty、mypy、Pyright 和 Pyrefly 进行了比较。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.gaborkozar.me/2026/12/23/against-agentic-coding.html": {
+      "sourceTitle": "Against Agentic Coding",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "对抗智能体编程",
+      "summaryEn": "The text discusses the author's personal experience with AI agents in coding, highlighting their limitations and the prevalence of AI code writing among developers.",
+      "summaryZh": "该文本探讨了作者在编码过程中与AI智能体的个人经历，强调了这些智能体的局限性以及AI代码编写在开发者中的普遍性。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
