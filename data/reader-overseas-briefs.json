@@ -8,49 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://github.com/dreamiurg/karen-ai": {
-      "sourceTitle": "Karen AI – A plugin marketplace for entitled coding agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Karen AI——面向特权化编程智能体的插件市场",
-      "summaryEn": "Karen AI is a plugin marketplace for entitled coding agents powered by the world's first Large Complaint Model, enabling subagents to escalate grievances to the original prompter.",
-      "summaryZh": "Karen AI 是一个面向特权化编程智能体的插件市场，由全球首个大型投诉模型驱动，使子智能体能够将申诉升级至原始提示者。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/Dmytroportianka/local-ai-toolkit": {
-      "sourceTitle": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "基于 llama.cpp 与 Markdown 知识的本地 AI 终端工具",
-      "summaryEn": "Local AI terminal tools enable interactive setup and tuning of a local llama.cpp-based terminal AI toolkit for specific hardware, OS, and shell, with offline capabilities and no cloud inference.",
-      "summaryZh": "本地 AI 终端工具支持针对特定硬件、操作系统和 Shell，对基于 llama.cpp 的本地终端 AI 工具包进行交互式设置与调优，具备离线能力，且不涉及云端推理。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://lab.connorjdavis.com/posts/snarklens/": {
-      "sourceTitle": "SNARKLens: Proving White-Box Monitoring and Steering for Untrusted LLM Inference",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "SNARKLens：证明不可信大语言模型推理的白盒监控与引导",
-      "summaryEn": "SNARKLens is a technical report on extending FlashProve to enable cryptographically proven white-box monitoring and steering for untrusted LLM inference.",
-      "summaryZh": "SNARKLens 是一份技术报告，内容涉及扩展 FlashProve，以实现针对不可信大语言模型推理的经密码学证明的白盒监控与引导。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://dmnk.co/ferrislm/app/": {
-      "sourceTitle": "FerrisLM – Run a local LLM in the browser (open source)",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "FerrisLM——在浏览器中运行本地大语言模型（开源）",
-      "summaryEn": "FerrisLM – Run a local LLM in the browser (open source)",
-      "summaryZh": "这条动态的主题是“FerrisLM——在浏览器中运行本地大语言模型（开源）”。"
-    },
-    "https://www.perplexity.ai/hub/solutions/engineering": {
-      "sourceTitle": "Perplexity for Engineering – AI Coding Agents for Your Stack",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "面向工程的 Perplexity——适配您技术栈的 AI 编程智能体",
-      "summaryEn": "Perplexity for Engineering – AI Coding Agents for Your Stack",
-      "summaryZh": "这条动态的主题是“面向工程的 Perplexity——适配您技术栈的 AI 编程智能体”。"
-    },
     "https://git.exil.es/chaos/chaOS-sn-mc-blackwell": {
       "sourceTitle": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
       "scope": "excerpt",
@@ -1087,6 +1044,24 @@
       "titleZh": "面向人类与编程智能体的设计参考库",
       "summaryEn": "A design reference library for both humans and coding agents that compares website screenshots, typography, and color palettes across devices and explores original motion studies.",
       "summaryZh": "一个面向人类与编程智能体的设计参考库，用于跨设备比较网站截图、排版和配色方案，并探索原创动态研究。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": {
+      "sourceTitle": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "格鲁格式脑洞大开的AI开发者：大语言模型附录（2025）",
+      "summaryEn": "A survivor's guide to coding when the robots are helping (badly), offering insights into the challenges and complexities of using LLMs in development.",
+      "summaryZh": "当机器人（糟糕地）提供帮助时，面向开发者的编码生存指南，深入剖析在开发中使用大语言模型的挑战与复杂性。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/": {
+      "sourceTitle": "A 2019 I2C Robotics Board, Revisited with AI Coding Agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "2019款I2C机器人开发板，借助AI编程智能体再度审视",
+      "summaryEn": "A 2019 I2C Robotics Board, Revisited with AI Coding Agents, highlights the challenges of building a software-first robotics board with I2C sensors and motors on WiFi, and the potential of AI coding agents like Gorai to simplify the process.",
+      "summaryZh": "2019年I2C机器人开发板，结合AI编程智能体重新审视，凸显了在WiFi环境下打造配备I2C传感器和电机的软件优先机器人开发板的挑战，以及像Gorai这样的AI编程智能体简化该流程的潜力。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
