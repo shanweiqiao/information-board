@@ -4,6 +4,16 @@
       "tags": [
         "官方预告"
       ],
+      "summary": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "id": "2136595292728484104",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "account": "thsottiaux",
+      "at": "2026-12-25T22:49:48.464Z"
+    },
+    {
+      "tags": [
+        "官方预告"
+      ],
       "summary": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
       "id": "2134162240869916889",
       "url": "https://x.com/thsottiaux/status/2134162240869916889",
@@ -19,16 +29,6 @@
       "url": "https://x.com/thsottiaux/status/2131602423676641488",
       "account": "thsottiaux",
       "at": "2026-12-12T04:09:55.719Z"
-    },
-    {
-      "tags": [
-        "已确认刷新"
-      ],
-      "summary": "My dot just confirmed that the reset is done",
-      "id": "2128395632465576043",
-      "url": "https://x.com/thsottiaux/status/2128395632465576043",
-      "account": "thsottiaux",
-      "at": "2026-12-03T07:47:17.115Z"
     }
   ],
   "claude": [
@@ -45,6 +45,17 @@
     }
   ],
   "antigravity": [
+    {
+      "tags": [
+        "已确认刷新",
+        "额度调整"
+      ],
+      "summary": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅 We’ve changed the reset system so your weekly refresh time is…",
+      "id": "2136233307503525904",
+      "url": "https://x.com/_mohansolo/status/2136233307503525904",
+      "account": "_mohansolo",
+      "at": "2026-12-24T22:51:24.461Z"
+    },
     {
       "tags": [
         "额度调整"
@@ -64,17 +75,6 @@
       "url": "https://x.com/_mohansolo/status/2129671417801441444",
       "account": "_mohansolo",
       "at": "2026-12-06T20:16:48.042Z"
-    },
-    {
-      "tags": [
-        "官方刷新公告"
-      ],
-      "summary": "Antigravity 团队负责人 Varun Mohan 宣布，产品达到 500 万周活用户之际，向所有用户重置 Gemini 额度。原帖未承诺 Claude 等第三方模型的额度重置，也未公布下一次统一重置时间。",
-      "summaryEnglish": "Varun Mohan announced a Gemini quota reset for all users as Antigravity reached five million weekly active users. The post did not announce a third-party-model reset or schedule another global reset.",
-      "id": "2129336314948681895",
-      "url": "https://x.com/_mohansolo/status/2129336314948681895",
-      "account": "_mohansolo",
-      "at": "2026-12-05T22:05:13.296Z"
     }
   ]
 }
