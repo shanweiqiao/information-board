@@ -8,32 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference": {
-      "sourceTitle": "Finding communities in a token graph speeds up long-context LLM inference",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "在令牌图中发现社区可加速长上下文大语言模型的推理",
-      "summaryEn": "Finding communities in a token graph speeds up long-context LLM inference by enabling sparse attention without retraining.",
-      "summaryZh": "在令牌图中查找社区能够实现无需重新训练的稀疏注意力，从而加速长上下文大语言模型的推理。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7669918": {
-      "sourceTitle": "The flow, not the headline: point-in-time LLM sentiment and crypto returns",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "关注趋势而非头条：时点大语言模型情绪与加密货币回报",
-      "summaryEn": "The flow, not the headline: point-in-time LLM sentiment and crypto returns",
-      "summaryZh": "这条动态的主题是“关注趋势而非头条：时点大语言模型情绪与加密货币回报”。"
-    },
-    "https://github.com/ktnyt/cclsp": {
-      "sourceTitle": "Claude Code LSP: non-IDE dependent LSP integration for coding agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Claude Code LSP：面向编程智能体的非IDE依赖型LSP集成",
-      "summaryEn": "Claude Code LSP enables non-IDE dependent integration of LLM-based coding agents with LSP servers, resolving symbol conflicts and providing robust code navigation.",
-      "summaryZh": "Claude Code LSP 实现了基于大语言模型的编程智能体与 LSP 服务器的非 IDE 依赖式集成，可解决符号冲突，并提供稳健的代码导航能力。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://guise.nightmode.dev/": {
       "sourceTitle": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
       "scope": "excerpt",
@@ -1071,6 +1045,33 @@
       "titleZh": "借助编程智能体升级你的 JavaScript 工具链的提示词",
       "summaryEn": "Prompts to upgrade your JavaScript tooling with your coding agent, including Vite+ and Oxlint, to enhance performance and reduce dependencies.",
       "summaryZh": "使用你的编程智能体升级你的 JavaScript 工具链的提示，包括 Vite+ 和 Oxlint，以提升性能并减少依赖。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/CyberTofue/Superintelligence-1": {
+      "sourceTitle": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "超级智能1：7290万参数SOTA前沿推理语言模型",
+      "summaryEn": "Superintelligence 1 is a 72.9M-parameter language model that outperforms billion-parameter models on math and science reasoning with just 20B tokens.",
+      "summaryZh": "Superintelligence 1 是一个拥有 7290 万参数的语言模型，仅需 200 亿个 token，就在数学与科学推理方面超越了十亿参数模型。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://taxsnap.v-low.com/notes/deterministic-schedule-c-parser": {
+      "sourceTitle": "I stopped letting LLMs add numbers on IRS Schedule C statements",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我已不再允许大语言模型在IRS C表申报表上添加数字。",
+      "summaryEn": "I stopped letting LLMs add numbers on IRS Schedule C statements due to arithmetic bugs in extracting data from US bank/credit-card PDFs.",
+      "summaryZh": "由于从美国银行/信用卡PDF中提取数据时存在算术错误，我已不再让大语言模型在IRS C表申报表上添加数字。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://rex.mindmeld360.com/blog/the-testing-diamond-when-coding-agents-write-your-tests": {
+      "sourceTitle": "Coding Agents Broke the Test Pyramid",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "编程智能体突破测试金字塔",
+      "summaryEn": "Coding agents can generate large test suites that are slow, untrustworthy, and difficult to maintain, undermining the integrity of the test pyramid.",
+      "summaryZh": "编程智能体能够生成庞大的测试套件，这些套件运行缓慢、可靠性不足且难以维护，从而损害测试金字塔的完整性。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
