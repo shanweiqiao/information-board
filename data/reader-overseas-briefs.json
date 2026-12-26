@@ -8,60 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://stencil.so/blog/joining-fal": {
-      "sourceTitle": "Stencil (creators of Oh-My-Pi coding agent) Is Joining fal",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Stencil（Oh-My-Pi 编程智能体的创建者）即将加入 fal",
-      "summaryEn": "Stencil Labs, creators of the Oh-My-Pi coding agent, is joining fal, expanding their efforts to support creative engineering with tools like omp and Tern.",
-      "summaryZh": "Oh-My-Pi 编程智能体的创建者 Stencil Labs 正加入 fal，进一步扩大其利用 omp 和 Tern 等工具支持创意工程的举措。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/helasaoudi/llm-inspector": {
-      "sourceTitle": "LLM Inspector – htop for LLM inference",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "大语言模型检查器——面向大语言模型推理的htop",
-      "summaryEn": "LLM Inspector provides real-time insights into GPU memory usage, quantization savings, and optimization opportunities for LLM inference.",
-      "summaryZh": "大语言模型检查器可实时洞察GPU内存使用情况、量化节省效果以及大语言模型推理的优化机会。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://chaty2k.com": {
-      "sourceTitle": "ChatY2K: 20B vintage LLM with 31 Dec 1999 knowledge cutoff",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "ChatY2K：参数量200亿的复古大语言模型，知识截止时间为1999年12月31日",
-      "summaryEn": "ChatY2K is a 20B vintage LLM with 31 Dec 1999 knowledge cutoff, best viewed in Netscape Navigator 4.7 at 800x600.",
-      "summaryZh": "ChatY2K 是一个 200 亿参数的老款大语言模型，知识截止时间为 1999 年 12 月 31 日，最佳显示效果为在 Netscape Navigator 4.7 中以 800x600 分辨率查看。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": {
-      "sourceTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "谷歌2026年度回顾：智能体时代的科研突破",
-      "summaryEn": "The excerpt describes a year of progress at Google that transformed how people work, create, and solve problems.",
-      "summaryZh": "这段摘录描述了谷歌一年来的进展，这些进展改变了人们工作、创造和解决问题的方式。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://openai.com/index/human-oversight-of-ai-research": {
-      "sourceTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "随时掌握动态：衡量人类对智能体介导的人工智能研究的监督",
-      "summaryEn": "OpenAI measures human oversight in AI research by tracking Codex's decisions and researchers' ability to identify them.",
-      "summaryZh": "OpenAI通过追踪Codex的决策以及研究人员识别这些决策的能力，来衡量人工智能研究中的人工监督。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://epoch.ai/publications/evidence-of-distillation": {
-      "sourceTitle": "Evidence of distillation in AI models' outputs",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "AI模型输出中存在蒸馏的证据",
-      "summaryEn": "Evidence of distillation in AI models' outputs shows that Kimi K3 and GLM-5.3 closely resemble Claude Fable 5, while ByteDance models are similar only to each other.",
-      "summaryZh": "AI模型输出中蒸馏的证据表明，Kimi K3和GLM-5.3与Claude Fable 5高度相似，而字节跳动模型之间仅彼此相似。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://github.com/dreamiurg/karen-ai": {
       "sourceTitle": "Karen AI – A plugin marketplace for entitled coding agents",
       "scope": "excerpt",
@@ -1105,6 +1051,42 @@
       "titleZh": "Knotlog——面向编程智能体的持久化记忆，采用纯Markdown实现",
       "summaryEn": "Knotlog provides persistent memory for coding agents in plain Markdown, stored in a user-owned folder, and is a POSIX shell script without Python, Node, or a database.",
       "summaryZh": "Knotlog 为编程智能体提供纯 Markdown 格式的持久化内存，存储于用户所属的文件夹中，它是一个不含 Python、Node 或数据库的 POSIX shell 脚本。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://raku-advent.blog/2026/12/25/day-25-raku-2026-review/": {
+      "sourceTitle": "Three new Raku implementations, all built with LLMs",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "三项全新Raku实现，均基于大语言模型构建",
+      "summaryEn": "Three new Raku implementations, developed with LLMs, are in progress, offering executable versions that run at least a significant portion of the Official Raku Test Suite.",
+      "summaryZh": "三个利用大语言模型开发的新版 Raku 实现正在进行中，提供可执行版本，这些版本能够运行官方 Raku 测试套件中的至少相当大一部分。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://representation-personal-site.vercel.app/writing/learned-pruning/": {
+      "sourceTitle": "Letting a language model choose its own shape",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "让语言模型自行决定形态",
+      "summaryEn": "Letting a language model choose its own shape involves deleting parts to achieve faster performance on an H100, with varying quality outcomes depending on the method used.",
+      "summaryZh": "让语言模型自行选择其结构，涉及删除部分内容，以便在 H100 上实现更快的性能；根据所采用的方法不同，最终效果的质量也会有所差异。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/syrax90/mobaide": {
+      "sourceTitle": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Mobaide——无需SSH，即可在所有电脑上使用编程智能体",
+      "summaryEn": "Mobaide is a free, open-source app for running AI coding agents on computers via phone or desktop browser.",
+      "summaryZh": "Mobaide 是一款免费的开源应用，可通过手机或桌面浏览器在电脑上运行 AI 编程智能体。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://dotfizz.design/": {
+      "sourceTitle": "Show HN: A design reference library for both humans and coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "面向人类与编程智能体的设计参考库",
+      "summaryEn": "A design reference library for both humans and coding agents that compares website screenshots, typography, and color palettes across devices and explores original motion studies.",
+      "summaryZh": "一个面向人类与编程智能体的设计参考库，用于跨设备比较网站截图、排版和配色方案，并探索原创动态研究。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
