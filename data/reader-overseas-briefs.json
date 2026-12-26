@@ -8,24 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://guise.nightmode.dev/": {
-      "sourceTitle": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Guise——适用于 Claude Code、Codex 及其他 CLI 工具的配置文件切换器",
-      "summaryEn": "Guise is a profile switcher for Claude Code, Codex, and other CLI tools, enabling seamless account switching and sharing of skills and configuration files.",
-      "summaryZh": "Guise 是一款适用于 Claude Code、Codex 及其他 CLI 工具的配置文件切换器，可实现无缝账户切换以及技能和配置文件的共享。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.youtube.com/watch?v=YGoV73qx12c": {
-      "sourceTitle": "Linux in the Land of LLMs – Greg Kroah-Hartman",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "大语言模型领域的 Linux——Greg Kroah-Hartman",
-      "summaryEn": "Linux in the Land of LLMs – Greg Kroah-Hartman, Linux Kernel Maintainer & Fellow, The Linux Foundation.",
-      "summaryZh": "大语言模型领域的 Linux——Greg Kroah-Hartman，Linux 内核维护者兼研究员，Linux 基金会。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
       "sourceTitle": "Quoting Maciej Cegłowski",
       "scope": "excerpt",
@@ -1072,6 +1054,24 @@
       "titleZh": "编程智能体突破测试金字塔",
       "summaryEn": "Coding agents can generate large test suites that are slow, untrustworthy, and difficult to maintain, undermining the integrity of the test pyramid.",
       "summaryZh": "编程智能体能够生成庞大的测试套件，这些套件运行缓慢、可靠性不足且难以维护，从而损害测试金字塔的完整性。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/Jybzer/can-i-run-llm": {
+      "sourceTitle": "Can-I-Run-This-LLM: Physics-based local LLM VRAM and bandwidth matrix",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Can-I-Run-This-大语言模型：基于物理的本地大语言模型显存与带宽矩阵",
+      "summaryEn": "Can-I-Run-This-LLM: Physics-based VRAM, GQA/MLA KV-Cache, and memory bandwidth calculator for 60 open-weight LLMs across 8 GGUF quantizations, detecting local hardware and providing CLI commands.",
+      "summaryZh": "Can-I-Run-This-LLM：面向 8 种 GGUF 量化格式下 60 个大语言模型的基于物理的显存、GQA/MLA KV 缓存及内存带宽计算器，可检测本地硬件并提供 CLI 命令。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": {
+      "sourceTitle": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Cognition将其AI编程智能体Devin引入iPhone与iPad",
+      "summaryEn": "Cognition's AI coding agent Devin is now available on iPhone and iPad, enabling developers to code, review pull requests, and merge code from their devices.",
+      "summaryZh": "Cognition 的 AI 编程智能体 Devin 现已在 iPhone 和 iPad 上推出，使开发者能够从设备上进行编码、代码审查以及合并代码。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
