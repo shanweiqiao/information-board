@@ -8,51 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820": {
-      "sourceTitle": "Open-weight models as good as frontier LLMs for diagnosing outages",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "开放权重模型在故障诊断方面已媲美前沿大语言模型",
-      "summaryEn": "Open-weight models can match the performance of frontier LLMs in diagnosing outages by leveraging contextual input and tracking metric behavior.",
-      "summaryZh": "开放权重模型能够通过利用上下文输入和追踪指标行为，在故障诊断方面达到前沿大语言模型的性能水平。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://veriline.org": {
-      "sourceTitle": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "VeriLine——面向AI代码的SoC认证与大语言模型网关鉴证",
-      "summaryEn": "VeriLine provides secure attestation for AI code at the LLM Gateway, binding prompt, model, spec, and proof before execution, using SHA-256 hashing and Ed25519 signatures.",
-      "summaryZh": "VeriLine 在大语言模型网关处为 AI 代码提供安全认证，在执行前将提示词、模型、规范和证明绑定在一起，采用 SHA-256 哈希与 Ed25519 签名。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://paolino.me/takt/": {
-      "sourceTitle": "Coding Agents Aren't the Bottleneck. What They Run Is",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "编程智能体并非瓶颈，它们运行的是",
-      "summaryEn": "Coding agents aren't the bottleneck; what they run is resource-intensive testing that scales only on available hardware.",
-      "summaryZh": "编程智能体并不是瓶颈；它们运行的其实是资源密集型测试，且仅能在可用硬件上扩展。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion": {
-      "sourceTitle": "I Am a Wikipedia Administrator, and I Have Used an LLM to Edit and Found It Good",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我是维基百科管理员，曾使用大语言模型进行编辑，效果不错",
-      "summaryEn": "The author presents a self-critical administrator who has violated Wikipedia's guidelines by using an LLM to edit articles, assessing them, and then re-publishing the resulting wikitext, acknowledging the ethical and policy violations.",
-      "summaryZh": "作者刻画了一位自我批判的管理者，该管理者曾使用大语言模型编辑条目、对其进行评估，随后重新发布生成的维基文本，从而违反了维基百科准则，并承认了这些伦理与政策违规行为。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://omher.app/docs/local-models/": {
-      "sourceTitle": "Show HN: Harness bugs breaking local coding agents (348 runs on 12 OSS models)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "利用导致本地编程智能体崩溃的漏洞（在12个开源模型上运行348次）",
-      "summaryEn": "Harness bugs breaking local coding agents (348 runs on 12 OSS models) with OMH local middleware, hardware memory recipes, and measured results across 12 open-weight models.",
-      "summaryZh": "利用 OMH 本地中间件、硬件内存配置方案以及 12 个开放权重模型上的实测结果，排查导致本地编程智能体崩溃的故障（在 12 个开源模型上进行了 348 次运行）。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://vespin.dev/": {
       "sourceTitle": "Show HN: Vespin – a Slack style workspace for coding agents",
       "scope": "excerpt",
@@ -1062,6 +1017,51 @@
       "titleZh": "轻量级编程智能体 Zerostack 支持 OpenAI 订阅",
       "summaryEn": "Zerostack, a lightweight Rust-based coding agent, supports OpenAI subscriptions.",
       "summaryZh": "Zerostack 是一个轻量级的基于 Rust 的编程智能体，支持 OpenAI 订阅。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/TimGasch/stoker": {
+      "sourceTitle": "An open-source LLM inference engine optimized for AMD RDNA3 GPUs",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "一款针对AMD RDNA3 GPU优化的开源大语言模型推理引擎",
+      "summaryEn": "An open-source LLM inference engine optimized for AMD RDNA3 GPUs on Windows, built in C++20 and Vulkan, supports GGUF models and offers an OpenAI-compatible API.",
+      "summaryZh": "一个针对 Windows 平台上的 AMD RDNA3 GPU 优化的开源大语言模型推理引擎，采用 C++20 和 Vulkan 构建，支持 GGUF 模型，并提供兼容 OpenAI 的 API。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://blog.russel.fr/blog/enforcing-guidelines-with-coding-agents/": {
+      "sourceTitle": "Six ways to give a coding agent your API rules",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "赋予编程智能体你的API规则的六种方式",
+      "summaryEn": "Six ways to give a coding agent your API rules include defining conventions, experimenting with rule prioritization, and leveraging database schema access to ensure accurate interpretation.",
+      "summaryZh": "向编程智能体提供你的 API 规则的六种方法包括定义规范、尝试规则优先级排序，以及利用数据库模式访问来确保准确解读。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/": {
+      "sourceTitle": "Endings and Beginnings",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "终结与开端",
+      "summaryEn": "Endings and Beginnings highlights concerns about the voices of those who have opted out, emphasizing the need for guidance from those who have chosen a different path.",
+      "summaryZh": "《终结与开端》突显了对那些选择退出之人的声音的关切，强调需要来自那些选择了不同道路之人的指引。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/27/hn-51072289/": {
+      "sourceTitle": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "不能强迫他人解决问题：专访科林·珀西瓦尔",
+      "summaryEn": "You Can't Force People to Fix Things: An Interview with Colin Percival discusses the decline in tolerance for technical debt as coding agents have influenced development practices.",
+      "summaryZh": "你无法强迫他人修复问题：对科林·珀西瓦尔的访谈探讨了随着编程智能体影响开发实践，人们对技术债务的容忍度有所下降。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/rockpunkgod/coevon": {
+      "sourceTitle": "Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Coevon——面向AI编程智能体的零LLM仓库映射与作用域防护",
+      "summaryEn": "Coevon provides a static analysis platform for AI coding agents, enabling users to visualize and control codebases, limit AI modifications, and receive plain-language reports of changes.",
+      "summaryZh": "Coevon 为 AI 编程智能体提供静态分析平台，使用户能够可视化并管控代码库、限制 AI 修改，并获取变更的通俗语言报告。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
