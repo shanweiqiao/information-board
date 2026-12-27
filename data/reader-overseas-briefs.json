@@ -8,33 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://simonwillison.net/2026/Dec/19/datasette-io/": {
-      "sourceTitle": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "datasette.io（及 Datasette 冬日历）如何基于 Datasette 构建（第19天）",
-      "summaryEn": "How datasette.io and the Datasette advent calendar are built on top of Datasette (Advent Day 19).",
-      "summaryZh": "datasette.io 和 Datasette 冬日历是如何构建在 Datasette 之上的（冬日第 19 天）。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner": {
-      "sourceTitle": "Google releases an open-source tool that reduces coding agent token usage",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "谷歌发布开源工具，可降低编程智能体的Token消耗",
-      "summaryEn": "Google releases an open-source tool, SpannerCG, that reduces coding agent token usage by up to 50% and minimizes tool calls in large codebases.",
-      "summaryZh": "谷歌发布了一个开源工具 SpannerCG，该工具可将编程智能体的 Token 使用量最多降低 50%，并在大型代码库中最大限度减少工具调用。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/sshah03/tasklings": {
-      "sourceTitle": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Tasklings：将一次顺利进行的CC/法典会话转化为可复用的智能体",
-      "summaryEn": "Tasklings allow users to capture and reuse terminal sessions from CC/Codex for efficient LLM task execution.",
-      "summaryZh": "Tasklings 允许用户捕获并复用来自 CC/Codex 的终端会话，从而高效地执行大语言模型任务。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820": {
       "sourceTitle": "Open-weight models as good as frontier LLMs for diagnosing outages",
       "scope": "excerpt",
@@ -1053,6 +1026,24 @@
       "titleZh": "Bash是编程智能体所需的唯一工具",
       "summaryEn": "Bash is the only tool a coding agent needs, as earlier models struggled with file editing tasks, while newer models like GPT-6.3 Astra and Opus 5.6 have improved handling of these tasks.",
       "summaryZh": "Bash是编程智能体唯一需要的工具，因为早期模型在文件编辑任务上表现不佳，而GPT-6.3 Astra和Opus 5.6等较新模型则在这些任务的处理能力上有所提升。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/MuhammadSadiyev/zllm": {
+      "sourceTitle": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "zLLM：面向本地大语言模型的CPU、GPU及NVMe加速原语（Apache-2.0",
+      "summaryEn": "zLLM provides hardware-native CPU, GPU, and NVMe acceleration for local LLMs, achieving 13x–21.5x faster RAG prefill, 6.86x faster lm_head projections, and 12.9x faster FFN kernels.",
+      "summaryZh": "zLLM 为本地大语言模型提供硬件原生的 CPU、GPU 和 NVMe 加速，使 RAG 预填充速度提升 13 倍至 21.5 倍，lm_head 投影速度提升 6.86 倍，FFN 核心速度提升 12.9 倍。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/": {
+      "sourceTitle": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "面向AI编程智能体的6款GUI框架评测",
+      "summaryEn": "Benchmarking 6 GUI Frameworks for AI Coding Agents using three novel desktop apps built by isolated AI coding agents.",
+      "summaryZh": "使用由隔离的编程智能体构建的三个新型桌面应用，对面向AI编程智能体的6个GUI框架进行基准测试。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

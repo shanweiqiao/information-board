@@ -4976,7 +4976,7 @@
       "kind": "paper",
       "comment": "",
       "cutoff": "2026-02-20T11:59:59+00:00",
-      "url": "https://www.conll.org/",
+      "url": "https://www.conll.org/2026",
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml"
     },
     {
@@ -6049,6 +6049,16 @@
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icann.yml"
     },
     {
+      "conference": "CoNLL",
+      "year": 2027,
+      "rank": "C",
+      "kind": "paper",
+      "comment": "",
+      "cutoff": "2027-03-19T11:59:59+00:00",
+      "url": "https://www.conll.org/2027",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/conll.yml"
+    },
+    {
       "conference": "ECAF",
       "year": 2027,
       "rank": "N",
@@ -6057,6 +6067,16 @@
       "cutoff": "2027-03-26T11:59:59+00:00",
       "url": "https://2027.ecafconference.org/",
       "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/ecaf.yml"
+    },
+    {
+      "conference": "EMNLP",
+      "year": 2027,
+      "rank": "B",
+      "kind": "paper",
+      "comment": "ARR Submission",
+      "cutoff": "2027-04-06T11:59:59+00:00",
+      "url": "https://2027.emnlp.org/",
+      "source": "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/emnlp.yml"
     },
     {
       "conference": "IJCB",

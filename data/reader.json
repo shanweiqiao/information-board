@@ -155,6 +155,11 @@
     ],
     "eugene-yan": [
       {
+        "title": "2026 Year in Review",
+        "url": "https://eugeneyan.com/writing/2026-review",
+        "date": "2026-12-26"
+      },
+      {
         "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
         "url": "https://eugeneyan.com/speaking/neurips-2026",
         "date": "2026-12-12"
@@ -163,11 +168,6 @@
         "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
         "url": "https://eugeneyan.com/writing/public-evals",
         "date": "2026-11-22"
-      },
-      {
-        "title": "AI Engineer 2026 - Using LLMs to Secure Source Code",
-        "url": "https://eugeneyan.com/speaking/aie-2026",
-        "date": "2026-06-30"
       }
     ],
     "chip-huyen": [
@@ -288,16 +288,16 @@
       "checkedAt": "2026-12-26T08:49:11Z"
     },
     "cameron-wolfe": {
-      "localDay": "2026-12-25",
-      "checkedAt": "2026-12-25T03:11:57Z"
+      "localDay": "2026-12-27",
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "jay-mody": {
-      "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T01:23:40Z"
+      "localDay": "2026-12-27",
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "desh-raj": {
-      "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T01:23:40Z"
+      "localDay": "2026-12-27",
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "tim-dettmers": {
       "localDay": "2026-12-26",
@@ -308,12 +308,12 @@
       "checkedAt": "2026-12-26T08:49:11Z"
     },
     "eugene-yan": {
-      "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T01:23:40Z"
+      "localDay": "2026-12-27",
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "chip-huyen": {
-      "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T01:23:40Z"
+      "localDay": "2026-12-27",
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "quanta": {
       "localDay": "2026-12-26",
@@ -353,183 +353,183 @@
     },
     "wechat-frontier": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-zhixingxing": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-liucongnlp": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-ai-tech-review": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-paperagent": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-deep-learning-nlp": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-paperweekly": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-giantpandallm": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-qingke-ai": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-ml-nlp": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-msra": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-zhuanzhi": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-xixiaoyao": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-extrememart": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "qwen-audio-jev": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "qwen-audio-agent-releases": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-qbitai": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-aiera": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "wechat-aigc-community": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "qwen-models": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "qwen-audio-models": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "deepseek-models": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "glm-models": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "openai-blog": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "deepmind-blog": {
-      "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "localDay": "2026-12-27",
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "fei-fei-blog": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-25T06:32:16Z"
+      "localDay": "2026-12-26",
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "bengio-blog": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "hf-blog": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "simon-blog": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "raschka-blog": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "clark-blog": {
-      "localDay": "2026-12-24",
-      "checkedAt": "2026-12-25T06:32:16Z"
+      "localDay": "2026-12-26",
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "x-openai": {
       "localDay": "2026-12-17",
@@ -581,11 +581,11 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-26",
-      "checkedAt": "2026-12-26T23:48:22Z"
+      "checkedAt": "2026-12-27T02:38:58Z"
     },
     "cameron-wolfe-blog": {
-      "localDay": "2026-12-25",
-      "checkedAt": "2026-12-25T06:32:16Z"
+      "localDay": "2026-12-27",
+      "checkedAt": "2026-12-27T02:38:58Z"
     }
   },
   "stream": [
@@ -737,7 +737,7 @@
         "source": "https://arxiv.org/abs/2612.41429",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.41397",
@@ -1123,7 +1123,7 @@
         "source": "https://arxiv.org/abs/2612.41272",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.41259",
@@ -1196,7 +1196,7 @@
         "source": "https://arxiv.org/abs/2612.41259",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.41229",
@@ -1580,7 +1580,7 @@
         "source": "https://arxiv.org/abs/2612.41143",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.41131",
@@ -1684,7 +1684,7 @@
         "source": "https://arxiv.org/abs/2612.41123",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.41120",
@@ -1732,7 +1732,7 @@
         "source": "https://arxiv.org/abs/2612.41120",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.41116",
@@ -2034,7 +2034,7 @@
         "source": "https://arxiv.org/abs/2612.41026",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.41004",
@@ -2166,7 +2166,7 @@
         "source": "https://arxiv.org/abs/2612.40956",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.40924",
@@ -2262,7 +2262,7 @@
         "source": "https://arxiv.org/abs/2612.40773",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.40766",
@@ -2304,7 +2304,7 @@
         "source": "https://arxiv.org/abs/2612.40766",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.40677",
@@ -2401,7 +2401,7 @@
         "source": "https://arxiv.org/abs/2612.40640",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.40634",
@@ -2494,7 +2494,7 @@
         "source": "https://arxiv.org/abs/2612.40516",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.40477",
@@ -2539,7 +2539,7 @@
         "source": "https://arxiv.org/abs/2612.40477",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.40380",
@@ -2908,7 +2908,7 @@
         "source": "https://arxiv.org/abs/2612.39960",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.39947",
@@ -2955,7 +2955,7 @@
         "source": "https://arxiv.org/abs/2612.39947",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-26"
+      "authorshipChecked": "2026-12-27"
     },
     {
       "url": "https://arxiv.org/abs/2612.39937",
@@ -5231,6 +5231,135 @@
     }
   ],
   "social": [
+    {
+      "source": "wechat-deep-learning-nlp",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDgzNDg3NQ%3D%3D&mid=2247586730&idx=2&sn=f3eb951fd4db070e7df41150f64e2175",
+      "title": "2027年AI加速10倍，99%人类还活在过去！马斯克李飞飞力转",
+      "publishedAt": "2026-12-26T16:00:00Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "来源 ｜ 新智元今天，一篇关于2027年AI的预言长文，火爆全网！同时押注OpenAI、Anthropic的硅谷顶级投资人Elad Gil，发表了一篇题为「20…",
+      "reading": {},
+      "firstSeenAt": "2026-12-27T02:38:58Z"
+    },
+    {
+      "source": "wechat-qingke-ai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ%3D%3D&mid=2247522411&idx=1&sn=dd29b871d15509dfb8f3363ad1898e84",
+      "title": "直播预告！抛弃中央控制器，让 RL 训练回归 SPMD 范式，聊聊 Meshy 框架的设计思路与工程实践",
+      "publishedAt": "2026-12-26T16:00:00Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "主页：http://qingkeai.online/ 随着大模型强化学习后训练不断走向长上下文、异步生成与多角色协同的的复杂场景，传统以单控制器（Single-…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "主页：http://qingkeai.online/ 随着大模型强化学习后训练不断走向长上下文、异步生成与多角色协同的的复杂场景，传统以单控制器（Single-Controller）为核心的训练框架，"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-27T02:38:58Z"
+    },
+    {
+      "source": "wechat-ml-nlp",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MDYzNzg4Mw%3D%3D&mid=2247583115&idx=3&sn=4c971d838cbcc659836ab0559cec3aab",
+      "title": "北大×南大开源Spark-H3，免训练加速MiniMax-H3视频生成",
+      "publishedAt": "2026-12-26T16:00:00Z",
+      "topics": [
+        "open-model",
+        "multimodal"
+      ],
+      "excerpt": "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。社区的愿景是促进国内外自然语言处理，机器学习学术界…",
+      "reading": {},
+      "firstSeenAt": "2026-12-27T02:38:58Z"
+    },
+    {
+      "source": "wechat-ml-nlp",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MDYzNzg4Mw%3D%3D&mid=2247583115&idx=4&sn=27ddb552da6e9aa27e456454bebe274e",
+      "title": "让 Agentic RL 能无限地运行下去！伯克利 x Meta x 普林斯顿最新开源 ArtRL",
+      "publishedAt": "2026-12-26T16:00:00Z",
+      "topics": [
+        "agents"
+      ],
+      "excerpt": "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。社区的愿景是促进国内外自然语言处理，机器学习学术界…",
+      "reading": {},
+      "firstSeenAt": "2026-12-27T02:38:58Z"
+    },
+    {
+      "source": "wechat-frontier",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619822&idx=1&sn=1563dde857ca60c88997ca99e3b74ad9",
+      "title": "词元出海，中国开始向全世界卖\"算力\"了",
+      "publishedAt": "2026-12-26T15:14:17Z",
+      "topics": [
+        "llm",
+        "learning"
+      ],
+      "excerpt": "凌晨的厦门跨境机房里，一台国产大模型正跨过八千多公里，把写好的直播脚本和翻译字幕送进埃塞俄比亚的直播间。几千公里外的南宁五象云谷，机房灯成片地闪，服务器一天到晚…",
+      "reading": {},
+      "firstSeenAt": "2026-12-27T02:38:58Z"
+    },
+    {
+      "source": "wechat-extrememart",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI5MDUyMDIxNA%3D%3D&mid=2247721031&idx=1&sn=f62c074e10eff48c0cbbe5eecaeab8c9",
+      "title": "ICLR 2027｜OneStreamer：一个模型，贯通流视频感知、记忆与主动交互",
+      "publishedAt": "2026-12-26T14:00:00Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "↑ 点击蓝字 关注极市平台编辑丨极市平台极市导读 南京大学、上海人工智能实验室、京东、上海交通大学等机构联合开源了流式视频模型 OneStreamer。仅用 4…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "仅用 4B 参数，便实现了实时感知、历史记忆与主"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-27T02:38:58Z"
+    },
+    {
+      "source": "wechat-paperweekly",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw%3D%3D&mid=2247724909&idx=1&sn=fe091fbd8ce3fc989c4559ab7fdf69d0",
+      "title": "CNN也能玩Loop？不到一半计算量，反超循环Transformer",
+      "publishedAt": "2026-12-26T13:20:33Z",
+      "topics": [
+        "loop",
+        "learning"
+      ],
+      "excerpt": "Loop 的红利，并不专属于 Transformer。上个月，智谱 GLM-5.4 的发布，让 Loop Transformer 架构再次受到广泛关注。不同于传…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "上个月，智谱 GLM-5.4 的发布，让 Loop Transformer 架构再次受到广泛关注。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-27T02:38:58Z"
+    },
+    {
+      "source": "wechat-paperweekly",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw%3D%3D&mid=2247724909&idx=2&sn=59d7c8b49db702848e6cc3cec3ac7fb2",
+      "title": "近7万下载量！阿里工业级多模态Agent安全基准火了",
+      "publishedAt": "2026-12-26T13:20:33Z",
+      "topics": [
+        "agents",
+        "multimodal"
+      ],
+      "excerpt": "Agent 时代日新月异，安全问题也层出不穷。阿里巴巴安全部扎根阿里内部全域 Agent 业务，深入研究 Agent 安全的原理与体系，构建了多项工业级 Age…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "阿里巴巴安全部扎根阿里内部全域 Agent 业务，深入研究 Agent 安全的原理与体系，构建了多项工业级 Agent 安全评测基准，受到社区广泛关注和复"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-27T02:38:58Z"
+    },
     {
       "source": "qwen-audio-agent-releases",
       "url": "https://github.com/QwenAudio/qwen-audio-agent/releases/tag/v2.3.0",
@@ -7588,174 +7717,22 @@
       "excerpt": "大家好，我是PaperAgent，不是Agent！这两天，OpenAI刚刚发布的Skydive，响应速度最高提升26倍，再次引爆了AI Agent。把 AI 操…",
       "reading": {},
       "firstSeenAt": "2026-12-20T06:38:57Z"
-    },
-    {
-      "source": "wechat-aiera",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652750205&idx=1&sn=36912c094cce58d7806b234c0f2cd04b",
-      "title": "突发！Anthropic全面禁止下一代Claude大模型预训练研发",
-      "publishedAt": "2026-12-19T23:23:40Z",
-      "topics": [
-        "llm",
-        "learning"
-      ],
-      "excerpt": "新智元报道就在12月19日，Anthropic发出重磅禁令。联创Sam McCandlish亲自下场发文：从下一代Claude Opus开始，全面封杀所有人用大…",
-      "reading": {
-        "kind": "公开索引摘编",
-        "points": [
-          "联创Sam McCandlish亲自下场发文：从下一代Claude Opus开始，全面封杀所有人用大模型做预训练研究！"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "wechat-aiera",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652750205&idx=2&sn=1091421e8e36104e9e0402f14e04f625",
-      "title": "2027，超级智能之年：新智元ALL in ASI英雄帖",
-      "publishedAt": "2026-12-19T23:23:40Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "新智元报道 2027，超级智能之年。全球AI竞赛进入决赛圈，AI正以指数级的速度重塑世界。新智元All in ASI，现招募两个核心战位——ASI架构师（年薪7…",
-      "reading": {
-        "kind": "公开索引摘编",
-        "points": [
-          "新智元All in ASI，现招募两个核心战位——ASI架构师（年薪70-100万）与ASI主笔（年薪5"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "wechat-aiera",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652750205&idx=3&sn=9c97007149ea571376371001ffe88e02",
-      "title": "强化学习不靠奖励、不筛选答案！CMU：完整学习曲线能从历史数据中恢复！",
-      "publishedAt": "2026-12-19T23:23:40Z",
-      "topics": [
-        "llm",
-        "learning"
-      ],
-      "excerpt": "新智元报道 在大模型后训练中，强化学习通过持续的探索和奖励反馈提升模型能力。但这些能力是否只能保存在训练完成后的模型权重中？来自CMU、UIUC、Tufa La…",
-      "reading": {
-        "kind": "公开索引摘编",
-        "points": [
-          "新智元报道 在大模型后训练中，强化学习通过持续的探索和奖励反馈提升模型能力。"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "wechat-deep-learning-nlp",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDgzNDg3NQ%3D%3D&mid=2247586462&idx=2&sn=6541a337e46b0d0c92127c1da69f4574",
-      "title": "MiniMax拿下哥德巴赫猜想国模榜首！非公开模型最强性能，刚刚开启内测",
-      "publishedAt": "2026-12-19T16:00:00Z",
-      "topics": [
-        "open-model"
-      ],
-      "excerpt": "来源 ｜ 新智元好消息！就在刚刚，MiniMax内部模型（MIM）开启小范围内测！这个MIM，是什么来头？之前的M4，一经发布就风靡开发者社区，堪称国产/开源权…",
-      "reading": {},
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "wechat-ml-nlp",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MDYzNzg4Mw%3D%3D&mid=2247582941&idx=3&sn=48aa3445772ef6b9cd4b1820c17c4df6",
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片了",
-      "publishedAt": "2026-12-19T16:00:00Z",
-      "topics": [
-        "llm",
-        "learning",
-        "open-model"
-      ],
-      "excerpt": "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。社区的愿景是促进国内外自然语言处理，机器学习学术界…",
-      "reading": {},
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "wechat-ml-nlp",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MDYzNzg4Mw%3D%3D&mid=2247582941&idx=1&sn=3b01d8771f3f5adca1b727abf7bf7032",
-      "title": "GPT-6.3刚掀翻行业，国家队砸30亿重磅定调：不必焦虑！",
-      "publishedAt": "2026-12-19T16:00:00Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "MLNLP社区是国内外知名的机器学习与自然语言处理社区，受众覆盖国内外NLP硕博生、高校老师以及企业研究人员。社区的愿景是促进国内外自然语言处理，机器学习学术界…",
-      "reading": {},
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "wechat-ml-nlp",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI4MDYzNzg4Mw%3D%3D&mid=2247582941&idx=2&sn=44f3035ae64efb683d1b93b5e58661b1",
-      "title": "大模型推理论坛@MLNLP2026",
-      "publishedAt": "2026-12-19T16:00:00Z",
-      "topics": [
-        "llm",
-        "learning"
-      ],
-      "excerpt": "“第五届机器学习算法与自然语言处理大会”（MLNLP 2026）将于2026年12月26日-12月27日线上召开，大会由中国中文信息学会青工委、中国中文信息学会…",
-      "reading": {},
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "wechat-aiera",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652750158&idx=1&sn=cd59142c9d17ca121ff2e331bf1b1a0a",
-      "title": "即梦首发上线Seedance2.6，字节视频AI重回全球巅峰！重建圆明园太惊艳",
-      "publishedAt": "2026-12-19T12:30:58Z",
-      "topics": [
-        "multimodal"
-      ],
-      "excerpt": "新智元报道昨天下午，AI视频圈又震了。即梦首发上线了字节跳动新一代视频生成模型——Seedance 2.6。这次，官方直接亮出定位：全面进阶的「六边形战士」，覆…",
-      "reading": {},
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "wechat-aiera",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652750158&idx=2&sn=d117c8b05c95ab1d101ff5cbfaa38434",
-      "title": "2027，超级智能之年：新智元ALL in ASI英雄帖",
-      "publishedAt": "2026-12-19T12:30:58Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "新智元报道 2027，超级智能之年。全球AI竞赛进入决赛圈，AI正以指数级的速度重塑世界。新智元All in ASI，现招募两个核心战位——ASI架构师（年薪7…",
-      "reading": {
-        "kind": "公开索引摘编",
-        "points": [
-          "新智元All in ASI，现招募两个核心战位——ASI架构师（年薪70-100万）与ASI主笔（年薪5"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "wechat-frontier",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619767&idx=1&sn=99cb026265d0bd78b1dde24d8c7e2b8c",
-      "title": "NeurIPS Oral | 鲑鱼也能启发AI的前沿研究？",
-      "publishedAt": "2026-12-19T11:08:18Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "2009 年，Bennett 等人把一条大西洋鲑鱼放进核磁共振仪。鱼已经死了。他们给它看人在社交场合的照片，假装请它判断照片里的人是什么情绪。当时常用的分析流程…",
-      "reading": {},
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "wechat-ainlp",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ%3D%3D&mid=2650459454&idx=1&sn=979f58ff32a38289a93f85e1e4f0b959",
-      "title": "Kimi赢在智能，DeepSeek赢在效率",
-      "publishedAt": "2026-12-19T09:48:57Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "知名的 LLM 研究工程师，畅销技术书作者Sebastian Raschka对比了Kimi K3.1 Pro与DeepSeek V4.1 Flash 1214在…",
-      "reading": {},
-      "firstSeenAt": "2026-12-20T01:13:45Z"
     }
   ],
   "overseas": [
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "publishedAt": "2026-12-26T20:11:08Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51066020",
+      "firstSeenAt": "2026-12-27T02:38:58Z"
+    },
     {
       "source": "hn-discovery",
       "url": "https://www.att.com/llms.txt",
@@ -7860,6 +7837,21 @@
         ]
       },
       "firstSeenAt": "2026-12-26T08:49:11Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
+      "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+      "publishedAt": "2026-12-26T00:59:14Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51055909",
+      "firstSeenAt": "2026-12-27T02:38:58Z"
     },
     {
       "source": "hn-discovery",
@@ -9701,44 +9693,6 @@
       "firstSeenAt": "2026-12-20T06:38:57Z"
     },
     {
-      "source": "simon-blog",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "publishedAt": "2026-12-19T23:56:01Z",
-      "topics": [
-        "coding-agent"
-      ],
-      "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Dataset…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-          "Tags: youtube , datasette , baked-data",
-          "Tags: youtube , datasette , baked-data"
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://datasette.io/videos/day-19-how-datasette-io-works",
-            "label": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
-          },
-          {
-            "url": "https://datasette.io/",
-            "label": "datasette.io"
-          },
-          {
-            "url": "https://datasette.io/advent",
-            "label": "Advent calendar"
-          },
-          {
-            "url": "https://simonwillison.net/2021/Jul/28/baked-data/",
-            "label": "The Baked Data architectural pattern"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
       "source": "hn-discovery",
       "url": "https://veriline.org",
       "title": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
@@ -9765,45 +9719,6 @@
       "reading": {},
       "discussionId": "50968259",
       "firstSeenAt": "2026-12-20T06:38:57Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "publishedAt": "2026-12-19T16:58:16Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50967147",
-      "firstSeenAt": "2026-12-20T01:13:45Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://github.com/sshah03/tasklings",
-      "title": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
-      "publishedAt": "2026-12-19T16:27:02Z",
-      "topics": [
-        "llm",
-        "coding-agent",
-        "agents"
-      ],
-      "excerpt": "My feeling lately has been that I enjoy using terminal interfaces (Claude Code,…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "My feeling lately has been that I enjoy using terminal interfaces (Claude Code, Codex, Pi, etc...) as my gateway into doing anything with LLMs over all other tooling.",
-          "To this effect I also have been putting together a spreadsheet where each cell can be a terminal session ( https://github.com/sshah03/recalc ).",
-          "In the case of tasklings I really just wanted two things: 1) If I manually steer something like Claude Code in a way that eventually gets me an end result I like, easily capture what it took to get there."
-        ],
-        "images": [],
-        "links": []
-      },
-      "discussionId": "50966742",
-      "firstSeenAt": "2026-12-20T01:13:45Z"
     },
     {
       "source": "hn-discovery",
