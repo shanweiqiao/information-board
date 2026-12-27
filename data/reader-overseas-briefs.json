@@ -1045,6 +1045,24 @@
       "summaryEn": "Benchmarking 6 GUI Frameworks for AI Coding Agents using three novel desktop apps built by isolated AI coding agents.",
       "summaryZh": "使用由隔离的编程智能体构建的三个新型桌面应用，对面向AI编程智能体的6个GUI框架进行基准测试。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://data-processing.club/llmmath/": {
+      "sourceTitle": "LLMs Do Arithmetic",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型进行算术运算",
+      "summaryEn": "LLMs perform arithmetic by evaluating coarse conditions and stacking their effects, as shown by Nikankin+ ICLR 2025.",
+      "summaryZh": "正如 Nikankin+ ICLR 2025 所示，大语言模型通过评估粗略条件并叠加其效果来执行算术运算。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/gi-dellav/zerostack/releases/tag/v1.8.8": {
+      "sourceTitle": "Zerostack, the lightweight coding agent supports OpenAI subscriptions",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "轻量级编程智能体 Zerostack 支持 OpenAI 订阅",
+      "summaryEn": "Zerostack, a lightweight Rust-based coding agent, supports OpenAI subscriptions.",
+      "summaryZh": "Zerostack 是一个轻量级的基于 Rust 的编程智能体，支持 OpenAI 订阅。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
