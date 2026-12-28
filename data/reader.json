@@ -240,6 +240,11 @@
     ],
     "meal-prep-manual": [
       {
+        "title": "How to Meal Prep: A Step-by-Step Beginner’s Guide",
+        "url": "https://mealprepmanual.com/how-to-meal-prep/",
+        "date": "2026-12-27"
+      },
+      {
         "title": "Creamy Sausage and White Bean Pasta",
         "url": "https://mealprepmanual.com/creamy-sausage-white-bean-pasta/",
         "date": "2026-12-12"
@@ -248,11 +253,6 @@
         "title": "Big Boy Korean BBQ Beef Bowls",
         "url": "https://mealprepmanual.com/big-boy-korean-bbq-beef-bowls/",
         "date": "2026-11-14"
-      },
-      {
-        "title": "Mediterranean Spiced Beef",
-        "url": "https://mealprepmanual.com/mediterranean-spiced-beef/",
-        "date": "2026-10-17"
       }
     ],
     "hylee": [
@@ -280,12 +280,12 @@
       "checkedAt": "2026-12-27T13:41:09Z"
     },
     "ahead-of-ai": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-27T06:04:04Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "jay-alammar": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-27T06:04:04Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "cameron-wolfe": {
       "localDay": "2026-12-27",
@@ -316,216 +316,216 @@
       "checkedAt": "2026-12-28T02:53:48Z"
     },
     "quanta": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-27T06:04:04Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "one-universe": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-27T06:04:04Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "stronger-by-science": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-27T06:04:04Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "meal-prep-manual": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-27T06:04:04Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "hylee": {
       "localDay": "2026-12-28",
       "checkedAt": "2026-12-27T18:58:23Z"
     },
     "arxiv-cl": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-27T06:04:04Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "arxiv-lg": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-27T06:04:04Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "arxiv-sd": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-27T06:04:04Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "arxiv-as": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-27T06:04:04Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-frontier": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-zhixingxing": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-liucongnlp": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-ai-tech-review": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-paperagent": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-deep-learning-nlp": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-paperweekly": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-giantpandallm": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-qingke-ai": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-ml-nlp": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-msra": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-zhuanzhi": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-xixiaoyao": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-extrememart": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "qwen-audio-jev": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "qwen-audio-agent-releases": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-qbitai": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-aiera": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "wechat-aigc-community": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "qwen-models": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "qwen-audio-models": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "deepseek-models": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "glm-models": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "openai-blog": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-27",
       "checkedAt": "2026-12-27T18:58:23Z"
     },
     "bengio-blog": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "hf-blog": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "simon-blog": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "raschka-blog": {
-      "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "localDay": "2026-12-28",
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "clark-blog": {
       "localDay": "2026-12-27",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-27",
-      "checkedAt": "2026-12-28T02:53:48Z"
+      "checkedAt": "2026-12-28T06:54:35Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-27",
@@ -3082,7 +3082,7 @@
         "source": "https://arxiv.org/abs/2612.39723",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.39676",
@@ -3275,7 +3275,7 @@
         "source": "https://arxiv.org/abs/2612.39625",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.39608",
@@ -3348,7 +3348,7 @@
         "source": "https://arxiv.org/abs/2612.39608",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.39591",
@@ -3440,7 +3440,7 @@
         "source": "https://arxiv.org/abs/2612.39586",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.39541",
@@ -3498,7 +3498,7 @@
         "source": "https://arxiv.org/abs/2612.39541",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.39523",
@@ -3741,7 +3741,7 @@
         "source": "https://arxiv.org/abs/2612.38938",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.38926",
@@ -3783,7 +3783,7 @@
         "source": "https://arxiv.org/abs/2612.38926",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.38649",
@@ -3835,7 +3835,7 @@
         "source": "https://arxiv.org/abs/2612.38649",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.38583",
@@ -3990,7 +3990,7 @@
         "source": "https://arxiv.org/abs/2612.38485",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.38243",
@@ -4037,7 +4037,7 @@
         "source": "https://arxiv.org/abs/2612.38243",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.38234",
@@ -4214,7 +4214,7 @@
         "source": "https://arxiv.org/abs/2612.37829",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2606.29223",
@@ -4482,7 +4482,7 @@
         "source": "https://arxiv.org/abs/2612.37545",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.36998",
@@ -4529,7 +4529,7 @@
         "source": "https://arxiv.org/abs/2612.36998",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.36890",
@@ -4790,7 +4790,7 @@
         "source": "https://arxiv.org/abs/2612.36453",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.36347",
@@ -4837,7 +4837,7 @@
         "source": "https://arxiv.org/abs/2612.36347",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-27"
+      "authorshipChecked": "2026-12-28"
     },
     {
       "url": "https://arxiv.org/abs/2612.36128",
@@ -4945,308 +4945,120 @@
         "corresponding": []
       },
       "authorshipChecked": "2026-12-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.30797",
-      "title": "DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents",
-      "source": "arxiv-sd",
-      "publishedAt": "2026-12-21T05:00:00Z",
-      "topics": [
-        "voice-agent"
-      ],
-      "abstract": "A voice agent files a booking change, the call pauses, and the caller returns ten minutes later. Nothing said aloud reveals whether the change went through. The agent has to derive it from the action it took, the time that passed, and what the caller now reports. Existing audio benchmarks score the endpoint, where a stale belief paired with a lucky action is indistinguishable from a correct inference. We introduce DUAL-AudioBench, a novel turn-based audio-replay benchmark of 84 scenarios in 42 matched pairs across 14 domains. The two branches of a pair, aligned and misaligned, differ in one early fact that changes the hidden outcome while the post-gap words and the action menus stay fixed. We score both the agent's state probabilities and chosen action. Across 4,368 trajectories with three audio-capable models the failure is asymmetric. On the misaligned clue branch, where the intended process fails under the correct pre-gap action, final-action accuracy is 39.3 to 60.7%. On the aligned clue branch, where it succeeds under that action, and the correct move is simply to close the request, accuracy collapses to 4.8 to 33.3%. These agents notice trouble and cannot conclude that the absence of trouble means the work is done. Two of the three show essentially no positive belief revision toward the state that actually holds after hearing the resumed evidence, and the third moves 0.309. Supplying the realized state in plain language lifts aligned-branch accuracy to 44.0 to 78.6%, showing that mistaken state inference explains much of the failure. However, even with the state provided, two models remain no better than a constant-action baseline, indicating an additional difficulty in mapping state to action. We therefore compare performance against baselines computed from each model's realized trajectories.",
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "A voice agent files a booking change, the call pauses, and the caller returns ten minutes later.",
-          "Nothing said aloud reveals whether the change went through.",
-          "We introduce DUAL-AudioBench, a novel turn-based audio-replay benchmark of 84 scenarios in 42 matched pairs across 14 domains."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2612.30797",
-            "label": "PDF"
-          }
-        ]
-      },
-      "authorNames": [
-        "Seungho Lee",
-        "Aayush Singh",
-        "Arjun Bahuguna"
-      ],
-      "firstSeenAt": "2026-12-21T05:55:50Z",
-      "authorship": {
-        "first": {
-          "name": "Seungho Lee",
-          "institutions": [
-            "Algoverse AI Research"
-          ]
-        },
-        "last": {
-          "name": "Arjun Bahuguna",
-          "institutions": [
-            "Universitat Pompeu Fabra"
-          ]
-        },
-        "source": "https://arxiv.org/html/2612.30797",
-        "corresponding": []
-      },
-      "authorshipChecked": "2026-12-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.30355",
-      "title": "Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging",
-      "source": "arxiv-cl",
-      "publishedAt": "2026-12-21T05:00:00Z",
-      "topics": [
-        "conditional"
-      ],
-      "abstract": "Linear attention compresses sequence history into a fixed-size recurrent state, enabling linear-time processing yet bounding long-context recall. Sparse recurrent memory expands state capacity without increasing per-token computation, but row-wise addressing introduces scattered memory accesses that limit hardware efficiency. We introduce Native Sparse DeltaNet (NSD), a purely recurrent, linear-time architecture that organizes recurrent memory into hardware-aligned 4 KiB matrix pages and shares a learned within-page update direction across selected pages. To mitigate associative interference, NSD separates read-only pretrained memory from zero-decay, copy-on-write session memory and gates session updates with local prediction residuals. We derive an exact block-sparse WY algorithm for parallel training. Our analysis predicts that doubling the number of memory rows or halving the write rate doubles the memory horizon at fixed mean write strength. At 0.13B and 0.4B, NSD achieves the highest mean zero-shot accuracy across ten benchmarks. At 64K, our 1.3B model pretrained on 4K-token sequences raises mean RULER answer-token accuracy from 20.9% to 53.0% and lowers PG19 perplexity from 44.99 to 40.52 relative to 3:1 KDA + Full GQA. In single-needle retrieval, peak GPU memory stays at 10.56 GiB as the sequence grows from 128K to 10M tokens. Finally, 4 KiB-aligned paging accelerates block-sparse WY training by 5.9x and enables host-resident session decoding, cutting GPU memory by up to 85% while retaining over 96% of GPU throughput.",
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "Linear attention compresses sequence history into a fixed-size recurrent state, enabling linear-time processing yet bounding long-context recall.",
-          "Sparse recurrent memory expands state capacity without increasing per-token computation, but row-wise addressing introduces scattered memory accesses that limit hardware efficiency.",
-          "We introduce Native Sparse DeltaNet (NSD), a purely recurrent, linear-time architecture that organizes recurrent memory into hardware-aligned 4 KiB matrix pages and shares a learned within-page update directio…"
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2612.30355",
-            "label": "PDF"
-          }
-        ]
-      },
-      "authorNames": [
-        "Lele Yang",
-        "Muxi Diao",
-        "Zhonghao Yan",
-        "Jiankang Chen",
-        "Bin Wen",
-        "Tingting Gao",
-        "Wentao Zhang",
-        "Kongming Liang",
-        "Zhanyu Ma",
-        "Weiran Xu"
-      ],
-      "firstSeenAt": "2026-12-21T05:55:50Z",
-      "authorship": {
-        "first": {
-          "name": "Lele Yang",
-          "institutions": []
-        },
-        "last": {
-          "name": "Weiran Xu",
-          "institutions": []
-        },
-        "source": "https://arxiv.org/html/2612.30355",
-        "corresponding": []
-      },
-      "authorshipChecked": "2026-12-21"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.30129",
-      "title": "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models",
-      "source": "arxiv-cl",
-      "publishedAt": "2026-12-21T05:00:00Z",
-      "topics": [
-        "loop",
-        "llm",
-        "early-exit",
-        "conditional"
-      ],
-      "abstract": "Looped language models scale test-time compute by iterating a weight-tied core across recurrent steps, with optional early exit on easy tokens. Because every step decodes through the shared output head, early exit can serve intermediate steps directly to users, yet existing privacy tools inspect only the final step. We argue that recurrent depth itself is an exposed privacy surface and introduce a depth resolved framework pairing each step with a matched counterfactual: the pre-fine-tuning model for membership, exact retraining for unlearning, and full depth for refusal. Across five looped models (three families) and three privacy-sensitive domains, our framework uncovers three blind spots. First, our trajectory auditor LOOPTRACE detects fine-tuning membership beyond the strongest single step (up to +0.060 AUROC on ENRON), whereas non-looped controls show at most marginal gains. Second, final-step unlearning leaves shallow residual memorization that early exit partly resurfaces, and even all-step unlearning retains gaps to retraining at matched utility. Third, shallow depth collapses privacy refusal, and adaptive early exit loses up to 37 full-depth refusals across 273 risky prompts while average refusal shifts by only a few points. Our step-1 HALTING FLOOR routes flagged prompts to full depth, cutting these losses to at most 2 while preserving benign compute savings. Privacy in looped models must therefore be evaluated and controlled across all reachable steps. Code is publicly available at this URL.",
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "Looped language models scale test-time compute by iterating a weight-tied core across recurrent steps, with optional early exit on easy tokens.",
-          "Because every step decodes through the shared output head, early exit can serve intermediate steps directly to users, yet existing privacy tools inspect only the final step.",
-          "We argue that recurrent depth itself is an exposed privacy surface and introduce a depth resolved framework pairing each step with a matched counterfactual: the pre-fine-tuning model for membership, exact retr…"
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2612.30129",
-            "label": "PDF"
-          }
-        ]
-      },
-      "authorNames": [
-        "Mingchen Li",
-        "Xufeng Yang. Zifan Peng"
-      ],
-      "firstSeenAt": "2026-12-21T05:55:50Z",
-      "authorship": {
-        "first": {
-          "name": "Mingchen Li",
-          "institutions": [
-            "University of North Texas"
-          ]
-        },
-        "last": {
-          "name": "Zifan Peng",
-          "institutions": [
-            "HKUST (GZ)"
-          ]
-        },
-        "source": "https://arxiv.org/html/2612.30129",
-        "corresponding": []
-      },
-      "authorshipChecked": "2026-12-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.29871",
-      "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
-      "source": "arxiv-cl",
-      "publishedAt": "2026-12-21T05:00:00Z",
-      "topics": [
-        "llm",
-        "early-exit",
-        "conditional"
-      ],
-      "abstract": "Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost. Prior work reduces this cost using explicit mechanisms such as length penalties, early-exit mechanisms, or distilled shorter traces that constrain output length. In this work, we hypothesize that shorter responses can emerge implicitly from the structure of the training environment by grouping multiple questions into a single prompt together under a shared response budget (measured in response tokens) without any explicit length-based objective. We test this hypothesis by post-training language models using reinforcement learning to solve multi-question quizzes. We construct GSM8K-Quiz, Math-Quiz, and SVAMP-Quiz by grouping questions from established datasets into five-question prompts. Crucially, the budget is not uniformly enforced for each question, so the policy is free to spend more reasoning on harder questions and less on easier ones without any explicit difficulty supervision. We train Qwen2.5-Math-1.5B-Instruct with proximal policy optimization (PPO), separately on GSM8K-Quiz and Math-Quiz. In quiz evaluation, under shared response budgets, the quiz-trained PPO policies use about 50% fewer tokens than the base instruct model on GSM8K-Quiz and 35% fewer on Math-Quiz, with comparable accuracy. In standard single-question evaluation, the efficiency gains persist: on the GSM8K test set, quiz-trained policies use 9-10% fewer tokens than PPO policies trained on single questions, again with comparable accuracy. Our results demonstrate that training in an environment with implicit time pressure can be sufficient to induce compute-efficient reasoning strategies. Code is available at https://github.com/Devesh-Maheshwari/quiz-rl.",
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost.",
-          "Prior work reduces this cost using explicit mechanisms such as length penalties, early-exit mechanisms, or distilled shorter traces that constrain output length.",
-          "Our results demonstrate that training in an environment with implicit time pressure can be sufficient to induce compute-efficient reasoning strategies."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2612.29871",
-            "label": "PDF"
-          }
-        ]
-      },
-      "authorNames": [
-        "Devesh Maheshwari",
-        "Nicholas E. Corrado",
-        "Josiah P. Hanna"
-      ],
-      "firstSeenAt": "2026-12-21T05:55:50Z",
-      "authorship": {
-        "first": {
-          "name": "Devesh Maheshwari",
-          "institutions": []
-        },
-        "last": {
-          "name": "Josiah P. Hanna",
-          "institutions": []
-        },
-        "source": "https://arxiv.org/abs/2612.29871",
-        "corresponding": []
-      },
-      "authorshipChecked": "2026-12-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.29798",
-      "title": "Can a Callee Still Detect an AI Caller's Watermark? Speech Watermarks Through Telephony Codecs",
-      "source": "arxiv-lg",
-      "publishedAt": "2026-12-21T05:00:00Z",
-      "topics": [
-        "voice-agent"
-      ],
-      "abstract": "AI voice agents now place ordinary phone calls, and regulators want AI callers to be identifiable. Vendors embed inaudible watermarks in agent speech, so a callee could check for the provider's mark. Phone calls, however, rebuild the voice from a compact codec model, sometimes more than once. In this paper, we ask whether a callee can still detect such a mark. We build an offline channel suite from reference codecs checked against official test vectors and measure released watermarks under negligent, stripping and forging operators. Much of what looks like codec damage is a verifier problem: codec delay desynchronizes detectors, and clean-audio thresholds reject surviving marks. The tandem path through the landline codec, by contrast, removes most marks of acceptable quality. A stripping codec chain leaves only the lowest-quality mark detectable on most utterances. We also evaluate verifier-side repairs and passive deepfake detectors against pre-registered criteria. No configuration passes our detection, false-accept and quality budget on every mobile path. The repairs recover only part of the tandem loss, and passive detectors flag more human speech after the codecs.",
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "AI voice agents now place ordinary phone calls, and regulators want AI callers to be identifiable.",
-          "Vendors embed inaudible watermarks in agent speech, so a callee could check for the provider's mark.",
-          "Phone calls, however, rebuild the voice from a compact codec model, sometimes more than once."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2612.29798",
-            "label": "PDF"
-          }
-        ]
-      },
-      "authorNames": [
-        "Xuechun Luo",
-        "Ray Zhang",
-        "Haoyu Zhou",
-        "Chenchen Ma",
-        "Weicheng Wang"
-      ],
-      "firstSeenAt": "2026-12-21T05:55:50Z",
-      "authorship": {
-        "first": {
-          "name": "Xuechun Luo",
-          "institutions": []
-        },
-        "last": {
-          "name": "Weicheng Wang",
-          "institutions": []
-        },
-        "source": "https://arxiv.org/abs/2612.29798",
-        "corresponding": []
-      },
-      "authorshipChecked": "2026-12-27"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.29567",
-      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
-      "source": "arxiv-cl",
-      "publishedAt": "2026-12-21T05:00:00Z",
-      "topics": [
-        "llm",
-        "learning",
-        "early-exit",
-        "speculative-decoding",
-        "conditional"
-      ],
-      "abstract": "Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput. Diffusion language models predict multiple tokens in parallel, but many AR-to-diffusion conversion methods rely on costly full fine-tuning. We investigate whether low-rank updates can recover diffusion performance on a frozen AR backbone. Approximating the weight updates via truncated singular value decomposition (SVD) preserves most of the benchmark performance of Fast-dLLM v2 and OPDLM but yields poor results on Dream-Base and Efficient-DLM. For the latter two models, refining the low-rank factors and normalization parameters on 300M tokens nearly restores their original diffusion performance. Motivated by these findings, we introduce \\textbf{TriAD}, which supports AR generation, standalone diffusion, and self-speculative decoding on a single frozen AR backbone. Starting from a pretrained AR checkpoint, we train only switchable low-rank adapters and separate normalization parameters. TriAD uses the unmodified AR model for both AR generation and draft verification. Its shallow diffusion drafter combines layer skipping, FFN skipping, and reuse of the AR model's prefix KV cache. Extending adaptation to all decoder layers enables standalone diffusion generation. On Qwen3-8B, TriAD achieves a mean standalone diffusion score of 70.7 across eight benchmarks, versus 69.9 for Nemotron-Labs-Diffusion. Across seven decoding benchmarks on a single NVIDIA H200 at batch size one, TriAD achieves a mean decode-phase speedup of $5.47\\times$ over greedy AR decoding, outperforming EAGLE-3 and DFlash in both mean acceptance length and speedup.",
-      "reading": {
-        "kind": "论文摘要摘编",
-        "points": [
-          "Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput.",
-          "Diffusion language models predict multiple tokens in parallel, but many AR-to-diffusion conversion methods rely on costly full fine-tuning.",
-          "Motivated by these findings, we introduce \\textbf{TriAD}, which supports AR generation, standalone diffusion, and self-speculative decoding on a single frozen AR backbone."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://arxiv.org/pdf/2612.29567",
-            "label": "PDF"
-          }
-        ]
-      },
-      "authorNames": [
-        "Yong Liu",
-        "Yeonjoon Jung",
-        "Xiaoyou Wu",
-        "Yuxuan Lou",
-        "Scott Hoang",
-        "Ajay Jaiswal",
-        "Faith Ilhan",
-        "Han-byul Kim",
-        "Lauren Hannah",
-        "Richa Dixit",
-        "Minsik Cho",
-        "Cho-Jui Hsieh",
-        "Yingyan Celine Lin"
-      ],
-      "firstSeenAt": "2026-12-21T05:55:50Z",
-      "authorship": {
-        "first": {
-          "name": "Yong Liu",
-          "institutions": []
-        },
-        "last": {
-          "name": "Yingyan Celine Lin",
-          "institutions": []
-        },
-        "source": "https://arxiv.org/abs/2612.29567",
-        "corresponding": []
-      },
-      "authorshipChecked": "2026-12-27"
     }
   ],
   "social": [
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651083571&idx=1&sn=1394f152ea9e58c58045111ed8c216d8",
+      "title": "物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？",
+      "publishedAt": "2026-12-28T04:00:00Z",
+      "topics": [
+        "learning"
+      ],
+      "excerpt": "机器之心编辑部过去几年，AI 领域有一个几乎无人质疑的信仰——Scaling。但如果要训练一个能够模拟物理世界的基础模型，我们究竟应该 Scale 什么？物理世…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "但如果要训练一个能够模拟物理世界的基础模型，我们究竟应该 Scale 什么？"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-28T06:54:35Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651083571&idx=2&sn=0212da10d05c090cd16471df3fc5cebf",
+      "title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+      "publishedAt": "2026-12-28T04:00:00Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "编辑｜Neo一个能够识别手写数字的 AI 模型，究竟可以有多小？今天凌晨，剑桥大学助理教授 Miles Cranmer 在 X 上晒出了自己的最新作品。仅仅三行…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "仅仅三行 Python 代码，就实现了一个准确率"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-28T06:54:35Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651083571&idx=3&sn=70ac0fb9ab7fc9fdf0835663a8796053",
+      "title": "Agent越多，写代码反而越差？CoCoder找到更优分工方式",
+      "publishedAt": "2026-12-28T04:00:00Z",
+      "topics": [
+        "agents"
+      ],
+      "excerpt": "本文第一作者为德克萨斯大学奥斯汀分校（UT Austin）硕士生 Xu Yang。共同一作、项目负责人聂麟骁（Lunyiu Nie）是 UT Austin 博士…",
+      "reading": {},
+      "firstSeenAt": "2026-12-28T06:54:35Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247973729&idx=1&sn=11ca1b0841fff15d52e1b66ada2c5e07",
+      "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+      "publishedAt": "2026-12-28T03:34:15Z",
+      "topics": [
+        "learning",
+        "llm"
+      ],
+      "excerpt": "杰西卡 发自 凹非寺量子位 | 公众号 QbitAI上周，科技圈接连迎来几大重磅突破。OpenAI公布GPT-Ada，AI已经能从零设计一颗64位RISC-V处…",
+      "reading": {},
+      "firstSeenAt": "2026-12-28T06:54:35Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247973729&idx=3&sn=e18afe028491f0b8fc977a147a8b9b86",
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "publishedAt": "2026-12-28T03:34:15Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "听雨 发自 凹非寺量子位 | 公众号 QbitAI千禧年难题都挡不住AI，模型厂商这会儿开始猛猛喊踩刹车了。就在刚刚，Google DeepMind发布公告，宣…",
+      "reading": {},
+      "firstSeenAt": "2026-12-28T06:54:35Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247973729&idx=4&sn=58164de6fcb330533876f2ef44258e94",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "publishedAt": "2026-12-28T03:34:15Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "允中 发自 凹非寺 量子位 | 公众号 QbitAI近日，50余家第三方支付机构的银企直连系统遭遇黑客借助AI工具发起的攻击，个别企业账户被盗划数百万元。针对这…",
+      "reading": {},
+      "firstSeenAt": "2026-12-28T06:54:35Z"
+    },
+    {
+      "source": "wechat-aiera",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652752887&idx=1&sn=1c0f23dbca5368b23a56ae24b3212897",
+      "title": "中国AI被美国榜坑惨！换张中国考卷，14万帧级铁证让它现原形",
+      "publishedAt": "2026-12-28T02:30:26Z",
+      "topics": [
+        "multimodal"
+      ],
+      "excerpt": "新智元报道 7款AI视频模型，14万多个评分单元，怎么选出适合你的那一款？假设有两条AI生成的罐装汽水广告，机评总分都是90分。光影细腻的那条没通过机评，另一条…",
+      "reading": {},
+      "firstSeenAt": "2026-12-28T06:54:35Z"
+    },
+    {
+      "source": "wechat-aiera",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652752887&idx=2&sn=338109022fd19990b16f0fc22161e4d9",
+      "title": "Opus 5.6封神之作全网爆火！1.7万行代码，3D人在屏幕里「活」过来了",
+      "publishedAt": "2026-12-28T02:30:26Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "新智元报道不是，Claude写的代码，现在都能上手捏了？？？没有一张图片，没使用任何3D建模，仅靠1.7万行纯代码，一个3D数字人，在你的浏览器里「活」过来了！…",
+      "reading": {},
+      "firstSeenAt": "2026-12-28T06:54:35Z"
+    },
     {
       "source": "wechat-deep-learning-nlp",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDgzNDg3NQ%3D%3D&mid=2247586774&idx=2&sn=230fe2b1dc210398cbd14801eeb4bb56",
@@ -7661,86 +7473,6 @@
         "links": []
       },
       "firstSeenAt": "2026-12-21T15:50:01Z"
-    },
-    {
-      "source": "wechat-jiqizhixin",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651081869&idx=1&sn=7375ef32a47228f62de4af469091b323",
-      "title": "这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了",
-      "publishedAt": "2026-12-21T04:00:33Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "编辑｜山辉、Neo天道好轮回，这下终于封到 Anthropic 自己头上了！过去两天，抵制 Claude 的「DeClaude」运动愈演愈烈。光是退订 Clau…",
-      "reading": {},
-      "firstSeenAt": "2026-12-21T05:55:50Z"
-    },
-    {
-      "source": "wechat-jiqizhixin",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651081869&idx=2&sn=63e983cb87c51447a5ee4aa67144f071",
-      "title": "平均年龄25岁，见证华人AI青年创新力量｜2026云程奖颁奖典礼暨云程After Party",
-      "publishedAt": "2026-12-21T04:00:33Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "Nature、Best Paper、5.9万Stars、亿元融资……这群AI青年，还在校园！",
-      "reading": {},
-      "firstSeenAt": "2026-12-21T05:55:50Z"
-    },
-    {
-      "source": "wechat-qingke-ai",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ%3D%3D&mid=2247522284&idx=1&sn=b9c2d307bb8702cdfb7bbc78aaf3f19e",
-      "title": "浙大开源 ageval：为长程 Agent 构建可组合、持久化的评测基础设施",
-      "publishedAt": "2026-12-21T04:00:00Z",
-      "topics": [
-        "agents"
-      ],
-      "excerpt": "主页：http://qingkeai.online/ 长程 Agent 评测中，单道任务可能持续数小时。如果任务逻辑与特定 Harness 或执行环境耦合，每次…",
-      "reading": {
-        "kind": "公开索引摘编",
-        "points": [
-          "主页：http://qingkeai.online/ 长程 Agent 评测中，单道任务可能持续数小时。"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-21T05:55:50Z"
-    },
-    {
-      "source": "wechat-xixiaoyao",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ%3D%3D&mid=2247624520&idx=1&sn=a77b50123ec23eae964720ecaea9b572",
-      "title": "Claude 犯众怒，开发者开始反向封杀 Anthropic",
-      "publishedAt": "2026-12-21T03:27:01Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "这周末，AI 圈上演了一场少见的「反向封杀」，整个圈子的人都在刷 #DeClaude（退订 Claude）。本以为又是一场常见的口水战，骂两天、退几个订阅也就过…",
-      "reading": {},
-      "firstSeenAt": "2026-12-21T05:55:50Z"
-    },
-    {
-      "source": "wechat-paperagent",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA%3D%3D&mid=2247514679&idx=1&sn=1df669df61ff070590d0e9e5ea64169c",
-      "title": "Anthropic连发2篇内部Cluade Agent最佳实践",
-      "publishedAt": "2026-12-21T03:23:55Z",
-      "topics": [
-        "agents",
-        "llm"
-      ],
-      "excerpt": "大家好，我是PaperAgent，不是Agent！Anthropic最近公开了两篇Claude Code团队内部实践：一篇重构Claude Code工作方式，另…",
-      "reading": {},
-      "firstSeenAt": "2026-12-21T05:55:50Z"
-    },
-    {
-      "source": "wechat-ainlp",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ%3D%3D&mid=2650459358&idx=1&sn=1bfb0629f0cf382e032197298bfd56e6",
-      "title": "这12个skill配上Codex，分分钟完成一篇SCI初稿！",
-      "publishedAt": "2026-12-21T02:10:00Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "之前给大家分享过一些Codex、Claude资料，受到了很多好评，但是前两天看到一个反馈：一个师弟花199找人装了个科研Skill...装完后他还跑来吐槽：“这…",
-      "reading": {},
-      "firstSeenAt": "2026-12-21T05:55:50Z"
     }
   ],
   "overseas": [
@@ -7758,6 +7490,20 @@
       "reading": {},
       "discussionId": "51080491",
       "firstSeenAt": "2026-12-28T02:53:48Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-2617-we-don-t-need-mythos-we-have-mythos-at-home-ablating-frontier-moe-llm-models-for-security-research/",
+      "title": "40C3: Ablating frontier MoE LLM models for security research",
+      "publishedAt": "2026-12-27T22:44:47Z",
+      "topics": [
+        "moe",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51079058",
+      "firstSeenAt": "2026-12-28T06:54:35Z"
     },
     {
       "source": "hn-discovery",
@@ -7838,6 +7584,21 @@
       "reading": {},
       "discussionId": "51073679",
       "firstSeenAt": "2026-12-27T13:41:09Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://reggieescobar.com/posts/ai-agent-definition-of-done/",
+      "title": "AI coding agent isn't done just because it says so",
+      "publishedAt": "2026-12-27T13:33:09Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51073628",
+      "firstSeenAt": "2026-12-28T06:54:35Z"
     },
     {
       "source": "hn-discovery",
@@ -9806,29 +9567,6 @@
       "firstSeenAt": "2026-12-23T01:29:21Z"
     },
     {
-      "source": "hn-discovery",
-      "url": "https://github.com/sigmashakeinc/sigmashake",
-      "title": "Show HN: Open-source guardrails for AI coding agents",
-      "publishedAt": "2026-12-21T03:50:33Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "Spent the last 8 months to solve this problem: - Centralized configurations with…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Spent the last 8 months to solve this problem: - Centralized configurations with all my AI tools (Claude Code, Codex, OpenCode and others) - Examples: domain allowlist, guardrail rules, firewall, tokenomics, e…",
-          "I built this in public, I got a Youtube @WatchSigma and Twitch if you want to support!"
-        ],
-        "images": [],
-        "links": []
-      },
-      "discussionId": "50985318",
-      "firstSeenAt": "2026-12-21T05:55:50Z"
-    },
-    {
       "source": "openai-blog",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -9857,19 +9595,6 @@
       "reading": {},
       "discussionId": "50982834",
       "firstSeenAt": "2026-12-21T15:50:01Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
-      "title": "Researchers develop energy-efficient LLM that cuts energy use 96%",
-      "publishedAt": "2026-12-20T19:16:22Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "50980492",
-      "firstSeenAt": "2026-12-21T05:55:50Z"
     }
   ]
 }

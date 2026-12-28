@@ -8,24 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://github.com/sigmashakeinc/sigmashake": {
-      "sourceTitle": "Show HN: Open-source guardrails for AI coding agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "AI编程智能体的开源规范",
-      "summaryEn": "Open-source guardrails for AI coding agents were developed to centralize configurations and enforce rules across multiple AI tools, with support available on YouTube and Twitch.",
-      "summaryZh": "已开发出面向AI编程智能体的开源管控框架，用于在多个AI工具中集中配置并强制执行规则，相关支持可在YouTube和Twitch上获取。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus": {
-      "sourceTitle": "Researchers develop energy-efficient LLM that cuts energy use 96%",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "研究人员研发出节能大语言模型，能耗降低96%",
-      "summaryEn": "Researchers develop energy-efficient LLM that cuts energy use 96% by replacing matrix multiplication with a simpler approach for inference.",
-      "summaryZh": "研究人员开发出一种能效型大语言模型，通过用更简单的推理方法替代矩阵乘法，将能耗降低了96%。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://vulcanveil.com/blog/open-weight-models": {
       "sourceTitle": "Why Vulcan Veil runs on Chinese open weight models",
       "scope": "excerpt",
@@ -1071,6 +1053,24 @@
       "titleZh": "用于打造无拘无束的雄心勃勃软件的AI编程智能体",
       "summaryEn": "Andika is a coding agent for building ambitious software, enabling efficient task shipping and parallel processing.",
       "summaryZh": "Andika 是一个用于构建宏大软件的编程智能体，可实现高效的任务交付与并行处理。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://events.ccc.de/congress/2026/hub/en/event/40c3-2617-we-don-t-need-mythos-we-have-mythos-at-home-ablating-frontier-moe-llm-models-for-security-research/": {
+      "sourceTitle": "40C3: Ablating frontier MoE LLM models for security research",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "40C3：用于安全研究的逐步消融前沿MoE大语言模型",
+      "summaryEn": "40C3: Ablating frontier MoE LLM models for security research highlights the risks of relying on cloud-hosted AI for cyber defense, as commercial models fail to handle malicious prompts and expose operational vulnerabilities.",
+      "summaryZh": "40C3：为安全研究而逐步剔除前沿MoE大语言模型，凸显了依赖云端托管AI进行网络防御的风险，因为商业模型无法处理恶意提示，并暴露出运行漏洞。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://reggieescobar.com/posts/ai-agent-definition-of-done/": {
+      "sourceTitle": "AI coding agent isn't done just because it says so",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "AI编程智能体不会仅凭宣称就万事大吉",
+      "summaryEn": "AI coding agents require clear definitions of done to ensure their work is verified, as they may generate code and pass initial checks without fully meeting expectations.",
+      "summaryZh": "AI编程智能体需要明确的完成标准，以确保其工作得到验证，因为它们可能会生成代码并通过初步检查，却并未完全达到预期。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
