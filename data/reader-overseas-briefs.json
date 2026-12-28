@@ -8,24 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://github.com/localixai/localix-cli": {
-      "sourceTitle": "I built llx to be the fastest, most efficient coding agent on the market",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我打造了llx，使其成为市场上最快、最高效的编程智能体。",
-      "summaryEn": "I built llx to be the fastest, most efficient coding agent on the market, with a lightweight Rust implementation under 4 MB, 17 ms start, and 24 MB idle.",
-      "summaryZh": "我构建 llx，旨在使其成为市场上最快、最高效的编程智能体，配备小于 4 MB 的轻量级 Rust 实现，启动时间为 17 毫秒，空闲占用为 24 MB。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://oldmanrahul.com/2026/12/18/who-decides-your-agent-is-done/": {
-      "sourceTitle": "Who decides your coding agent is done?",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "谁来判定你的编程智能体已完成？",
-      "summaryEn": "Who decides your coding agent is done? The model controls when it stops by not requesting additional tool calls, similar to hitting EOF in a file read API.",
-      "summaryZh": "谁来决定你的编程智能体已经完成？模型通过不请求额外的工具调用来控制其停止时机，类似于在文件读取 API 中遇到 EOF。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://github.com/sigmashakeinc/sigmashake": {
       "sourceTitle": "Show HN: Open-source guardrails for AI coding agents",
       "scope": "excerpt",
@@ -1062,6 +1044,33 @@
       "titleZh": "Reverhost：你的编程智能体可部署到的迷你托管平台",
       "summaryEn": "Reverhost offers free hosting for Node.js, Bun, Python, Go, Ruby, PHP, Rust, and Zig apps with Postgres, S3 storage, and custom domains, no credit card required.",
       "summaryZh": "Reverhost 为 Node.js、Bun、Python、Go、Ruby、PHP、Rust 和 Zig 应用提供免费托管，配备 Postgres、S3 存储和自定义域名，无需信用卡。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://vxpipe.com/": {
+      "sourceTitle": "VxPipe: Open-source voice agents platform",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "VxPipe：开源语音智能体平台",
+      "summaryEn": "VxPipe is an open-source platform for building and self-hosting voice agents for phone and browser calls, allowing users to choose AI providers and integrate MCP tools.",
+      "summaryZh": "VxPipe 是一个开源平台，用于构建和自托管面向电话及浏览器通话的语音智能体，允许用户选择 AI 提供商并集成 MCP 工具。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://ganjoo.xyz/writings/20-questions-bench/": {
+      "sourceTitle": "Measuring how well LLMs play 20 Questions",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "衡量大语言模型玩“二十问”的表现如何",
+      "summaryEn": "Measuring how well LLMs play 20 Questions involves building a benchmark to assess their knowledge and reasoning skills through a game of deduction and general knowledge.",
+      "summaryZh": "衡量大语言模型玩“二十个问题”游戏的水平，需要构建一个基准，通过一项推理与常识游戏来评估其知识和推理能力。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://joinandika.com": {
+      "sourceTitle": "AI Coding Agent for Building Ambitious Software with No Limits",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "用于打造无拘无束的雄心勃勃软件的AI编程智能体",
+      "summaryEn": "Andika is a coding agent for building ambitious software, enabling efficient task shipping and parallel processing.",
+      "summaryZh": "Andika 是一个用于构建宏大软件的编程智能体，可实现高效的任务交付与并行处理。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
