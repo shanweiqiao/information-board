@@ -22,16 +22,23 @@ const papers = [...initial, ...classics.papers.filter(row => !visibleIds.has(row
 const number = new Intl.NumberFormat('en-US');
 const first = classics.papers[0].year;
 const last = classics.papers.at(-1)!.year;
+const additions = classics.papers.filter(paper => 'addedAt' in paper);
+const latest = additions.map(paper => paper.addedAt).sort().at(-1);
+const periods = ['1986-2012', '2013-2015', '2016-2018', '2019-2021'];
+for (let year = 2022; year <= last; year += 3) periods.push(year + '-' + Math.min(last, year + 2));
 ---
 <section class="classics" data-classics aria-labelledby="reader-classics-heading">
   <header>
     <div>
       <h2 id="reader-classics-heading" tabindex="-1">{t('经典高引论文', 'Highly cited classics')}</h2>
-      <p>{t('深度学习与 NLP', 'Deep learning & NLP')} · {first}–{last} · {classics.papers.length} {t('篇', 'selected papers')}</p>
+      <p>{t('深度学习与 NLP', 'Deep learning & NLP')} · {first}–{last} · {classics.papers.length} {t('篇', 'selected papers')}
+        {latest && <span class="last-added"> {t('最近收录', 'Last added')} <time datetime={latest}>{latest}</time></span>}
+      </p>
     </div>
     <details class="method">
       <summary>{t('收录与引用口径', 'Selection & citations')}</summary>
       <p>{t('按方法贡献和引用影响选取代表作，覆盖深度学习基础、语言表示、机器翻译、注意力和大模型。同期指所选论文发表年份的前后各一年，包含当年。', 'Selected for methodological contributions and citation impact. The era includes the chosen year and one year on either side.')}</p>
+      <p>{t('在精选篇目之外，每天轮换主题检索 OpenAlex，筛选 2010 年以来、发表年份距今至少三年、被引至少 2,000 次的研究。每天最多补入 3 篇，优先保留 Transformer 同期名额。自动摘要依据原文摘要整理，数字和结论请以原文为准。', 'Daily OpenAlex searches rotate across topics. We consider papers from 2010 onward with at least 2,000 citations and a publication year at least three years prior. Up to three join the curated collection daily, with priority for the Transformer era. Check automated notes against the linked paper.')}</p>
       <p>{t('年份按所链接版本标注，arXiv 取首次提交年。每篇仅统计一条 OpenAlex 记录，点击引用数可查看对应版本。预印本与会议版可能分开计数，未合并。', 'Years follow the linked version, using first submission for arXiv. Each count links to one OpenAlex record. Preprint and conference records may differ and are never added together.')}</p>
       <p>OpenAlex · {t('引用数据核验于', 'Citations checked')} <time datetime={classics.checkedAt}>{classics.checkedAt}</time></p>
     </details>
@@ -41,9 +48,10 @@ const last = classics.papers.at(-1)!.year;
       <button type="button" data-classic-range="near" data-classic-near aria-pressed="true">Transformer</button>
       <button type="button" data-classic-range="same" data-classic-same aria-pressed="false">{center.year}</button>
       <button type="button" data-classic-range="all" aria-pressed="false">{t('全部年代', 'All years')}</button>
+      <button type="button" data-classic-range="new" aria-pressed="false">{t('最近收录', 'Recently added')}</button>
       <select data-classic-period aria-label={t('按年代筛选', 'Filter by era')}>
         <option value="" disabled selected>{t('选择年代', 'More years')}</option>
-        {['1986-2012', '2013-2015', '2016-2018', '2019-2021', '2022-2023'].map(value => <option value={value}>{value.replace('-', '–')}</option>)}
+        {periods.map(value => <option value={value}>{value.replace('-', '–')}</option>)}
       </select>
     </div>
     <div class="tools">
@@ -71,7 +79,10 @@ const last = classics.papers.at(-1)!.year;
     {papers.map((paper, index) => {
       const note = t(paper.zh, paper.en);
       const current = paper.id === center.id;
-      return <li class:list={{'is-center': current}} data-id={paper.id} data-year={paper.year} data-topic={paper.topic} data-citations={paper.citations} hidden={index >= pageSize}>
+      const addedAt = 'addedAt' in paper ? paper.addedAt : '';
+      const generated = 'generated' in paper && paper.generated;
+      const { background, contribution, effect } = paper.brief;
+      return <li class:list={{'is-center': current}} data-id={paper.id} data-added-at={addedAt} data-year={paper.year} data-topic={paper.topic} data-citations={paper.citations} hidden={index >= pageSize}>
         <div class="metadata">
           <time datetime={String(paper.year)}>{paper.year}</time>
           <strong>{paper.alias}</strong>
@@ -81,6 +92,21 @@ const last = classics.papers.at(-1)!.year;
         </div>
         <h3><a href={paper.url}>{paper.title}</a></h3>
         <p>{note}</p>
+        <details class="classic-brief" data-classic-brief>
+          <summary>{t('四段摘要', 'Structured summary')}
+            {generated && <span> · {t('自动生成', 'AI-generated')}</span>}
+            {addedAt && <span> · <time datetime={addedAt}>{addedAt}</time> {t('收录', 'added')}</span>}
+          </summary>
+          <dl>
+            <dt>{t('背景', 'Background')}</dt><dd>{t(background.zh, background.en)}</dd>
+            <dt>{t('工作', 'Method')}</dt><dd>{note}</dd>
+            <dt>{t('贡献', 'Contribution')}</dt><dd>{t(contribution.zh, contribution.en)}</dd>
+            <dt>{t('效果', 'Results')}</dt><dd>{t(effect.zh, effect.en)}</dd>
+          </dl>
+          <small>{generated && t('根据论文摘要自动整理，请核对原文。', 'Generated from the abstract. Check against the source. ')}
+            <a href={paper.url}>{t('阅读论文原文', 'Read the paper')} ↗</a>
+          </small>
+        </details>
         <div class="actions">
           <span data-author>{t('第一作者', 'First author')} · {paper.author}</span>
           <button type="button" data-explore hidden={current}>{t('看同期论文', 'Explore this era')}</button>
@@ -101,6 +127,7 @@ const last = classics.papers.at(-1)!.year;
   header { margin-bottom: 1rem; }
   h2 { margin: 0; font: 600 1.52rem var(--font-page-heading); scroll-margin-top: 5rem; outline: none; }
   header p, .result-meta, .method { font-size: .86rem; color: var(--paper-ink-soft); line-height: 1.55; margin: .24rem 0 0; }
+  .last-added { white-space: nowrap; margin-inline-start: .5rem; }
   .method[open] { flex-basis: 100%; }
   summary, button, select { color: var(--paper-accent); cursor: pointer; }
   button, select, input { min-width: 0; max-width: 100%; font: inherit; font-size: .86rem; border: 1px solid var(--paper-line); background: var(--paper-control); color: var(--paper-ink); padding: .38rem .58rem; border-radius: .4rem; }
@@ -125,13 +152,25 @@ const last = classics.papers.at(-1)!.year;
   h3 a { color: inherit; text-decoration: none; }
   h3 a:hover { color: var(--paper-accent); text-decoration: underline; }
   li p { font: .93rem/1.7 var(--font-article); margin: 0 0 .55rem; }
+  li:has(.classic-brief[open]) > p { display: none; }
+  .classic-brief { margin: .25rem 0 .6rem; font-size: .86rem; line-height: 1.6; }
+  .classic-brief summary { width: fit-content; padding-block: .15rem; font-weight: 600; }
+  .classic-brief span, .classic-brief time, .classic-brief small { font-size: .78rem; font-weight: 400; color: var(--paper-ink-soft); }
+  .classic-brief dl { display: grid; grid-template-columns: max-content 1fr; gap: .48rem .9rem; margin: .4rem 0; font: .93rem/1.75 var(--font-article); }
+  .classic-brief dt { color: var(--paper-accent); font-weight: 600; }
+  .classic-brief dd { margin: 0; }
+  .classic-brief a { color: var(--paper-accent); text-underline-offset: .2em; }
   [data-author] { margin-inline-end: auto; font-size: .78rem; }
   .actions { gap: .32rem; }
   .actions button { font-size: .8rem; color: var(--paper-accent); padding: .22rem .52rem; }
   [data-classic-more] { margin-top: .8rem; }
   @media (max-width: 560px) {
+    .last-added { display: block; margin-inline-start: 0; }
     [data-author], .tools input { flex-basis: 100%; }
     .tools select { flex: 1 1 40%; }
+    .classic-brief dl { gap: .38rem .65rem; }
+    .classic-brief:lang(en) dl { display: block; }
+    .classic-brief:lang(en) dt { margin-top: .5rem; }
     .metadata { gap: .3rem .58rem; }
     li.is-center { padding-inline: .72rem; }
     .ranges button, select { font-size: .82rem; padding: .44rem .48rem; }

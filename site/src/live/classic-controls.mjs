@@ -13,11 +13,11 @@ export function initClassics(section) {
   const status = find('status');
   const heading = section.querySelector('h2');
   const paperMap = new Map([...list.children].map(row => {
-    const { id, year, topic, citations } = row.dataset;
+    const { id, year, topic, citations, addedAt } = row.dataset;
     const title = row.querySelector('h3').textContent;
     const alias = row.querySelector('strong').textContent;
     const search = [alias, title, row.querySelector('p').textContent, row.querySelector('[data-author]').textContent, year].join(' ');
-    return [id, { id, year: Number(year), topic, citations: Number(citations), title, alias, search, row }];
+    return [id, { id, addedAt, year: Number(year), topic, citations: Number(citations), title, alias, search, row }];
   }));
   const papers = [...paperMap.values()];
   const tabs = [...section.querySelectorAll('[data-classic-range]')];
@@ -42,7 +42,10 @@ export function initClassics(section) {
     status.textContent = count ? t('显示 ' + first + ' / ' + count + ' 篇', 'Showing ' + first + ' of ' + count)
       : t('当前条件下没有论文。', 'No papers match these filters.');
     if (count && around && sort.value === 'recommended') {
-      status.textContent += t(' · 优先同年与相关方向，再按引用量排列', ' · Same year and related topics first, then citations');
+      status.textContent += t(' · 同年、同方向优先，再按引用量', ' · Same year and related topics first, then citations');
+    }
+    if (count && range === 'new' && sort.value === 'recommended') {
+      status.textContent += t(' · 新收录优先，同日按引用量排序', ' · Latest additions first, then citations');
     }
     for (const paper of papers) paper.row.hidden = true;
     const visible = matches.slice(0, limit);
@@ -81,7 +84,15 @@ export function initClassics(section) {
     heading.scrollIntoView({ block: 'start' });
   }
 
-  for (const tab of tabs) tab.addEventListener('click', () => changeRange(tab.dataset.classicRange));
+  for (const tab of tabs) tab.addEventListener('click', () => {
+    if (tab.dataset.classicRange === 'new') {
+      query.value = '';
+      priorSearch = false;
+      topic.value = 'all';
+      sort.value = 'recommended';
+    }
+    changeRange(tab.dataset.classicRange);
+  });
   period.addEventListener('change', () => changeRange(period.value || 'all'));
   topic.addEventListener('change', () => changeRange(range));
   sort.addEventListener('change', () => changeRange(range));

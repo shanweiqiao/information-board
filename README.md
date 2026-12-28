@@ -10,7 +10,11 @@
 
 [经典高引论文](https://shanweiqiao.github.io/information-board/reading/#reader-classics-heading)与最新 arXiv 论文、动态引用榜分别维护。首次打开以 Transformer 为中心，显示 2016–2018 年的代表作。每篇的「看同期论文」切换中心，可按年代、研究方向、方法、第一作者和引用数浏览。中文和英文共用 [精选目录](data/reader-classics.json)。年份对应原文链接的版本，arXiv 采用首次提交年。每篇选择一个 OpenAlex ID，不累加不同版本的引用。
 
-日常采集会在距上次核验满七天后检查引用数。也可运行 `node scripts/update_classic_citations.mjs --force` 重新核对。只有 ID、标题与计数全部通过检查才会更新快照。选篇与导读由人工维护。
+每篇都有「背景、工作、贡献、效果」四段摘要。首批 64 篇精选和 16 篇检索补充的论文均已核对原文。「最近收录」按入库日期显示后续补充的论文，日期相同时优先显示引用量高的论文。
+
+每天按 UTC 日期轮换方向和年代，从 OpenAlex 检索 2010 年以来、距当年至少三年、被引至少 2,000 次的论文，要求有可读的原文摘要和 arXiv 或 ACL Anthology 原文链接。按记录、链接、标题去重，优先为 2016–2018 年留一个名额。每天最多尝试三篇。Qwen 基于原始摘要撰写英文四段摘要，Hy-MT3 翻译成中文。字段缺失、数字不一致或结果缺乏对应信息时跳过。自动摘要会标明来源与生成方式，具体结论以原论文为准。
+
+日常采集会在距上次核验满七天后检查引用数。也可运行 `node scripts/update_classic_citations.mjs --force` 重新核对。只有 ID、标题与计数全部通过检查才会更新快照。
 
 Codex、Claude Code 和 Google Antigravity 的额度卡片展示已核验的公告和近期记录。X 原帖通过官方嵌入接口核对作者。Claude 还读取[官方帮助中心](https://support.claude.com/en/)的用量活动说明。预告按发帖地日期及 PST、PDT 或 PT 解析，页面统一显示北京时间。没有明确时间就不推算倒计时。统一重置、赠送重置使用截止、双倍用量结束分别计时，个人常规刷新时间请在各自账户中查看。
 

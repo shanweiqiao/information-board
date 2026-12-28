@@ -28,6 +28,8 @@ on:
       - 'scripts/paper_authorship.py'
       - 'scripts/update_paper_index.mjs'
       - 'scripts/update_classic_citations.mjs'
+      - 'scripts/discover_classics.py'
+      - 'scripts/tests/test_discover_classics.py'
       - 'scripts/tests/classic-papers.test.mjs'
       - 'site/**'
 
@@ -41,7 +43,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     permissions:
       contents: write
     steps:
@@ -86,10 +88,17 @@ jobs:
           python -m unittest discover -s scripts/tests -p 'test_quota_translation.py'
           echo "pending=$(python scripts/update_overseas_briefs.py --plan)" >> "$GITHUB_OUTPUT"
           echo "quota=$(python scripts/translate_quota.py --plan)" >> "$GITHUB_OUTPUT"
+          python -m unittest discover -s scripts/tests -p 'test_discover_classics.py'
+          classic=0
+          if ! classic=$(timeout 35s python scripts/discover_classics.py --plan --queue "$RUNNER_TEMP/classics.json"); then
+            echo '::warning::Keeping the last complete classics catalog.'
+            classic=0
+          fi
+          echo "classic=$classic" >> "$GITHUB_OUTPUT"
       # Separate archives keep peak disk use down while restoring/saving the 7B model.
       - name: Cache llama.cpp and Qwen English summarizer
         uses: actions/cache@v4
-        if: steps.briefs.outputs.pending != '0'
+        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.classic != '0'
         with:
           path: |
             ${{ runner.temp }}/overseas-model/llama.tar.gz
@@ -97,7 +106,7 @@ jobs:
           key: overseas-${{ runner.os }}-${{ runner.arch }}-llama-b12774-qwen3-1.7b-q8-v2
       - name: Cache Hy-MT3 Chinese translator
         uses: actions/cache@v4
-        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.quota != '0'
+        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.classic != '0' || steps.briefs.outputs.quota != '0'
         with:
           path: ${{ runner.temp }}/overseas-model/hy-mt3-7b-q4_k_m.gguf
           key: overseas-hy-mt3-7b-q4-k-m-e08a5098918c
@@ -112,6 +121,12 @@ jobs:
         run: |
           if ! timeout 110s python scripts/translate_quota.py --cache "${{ runner.temp }}/overseas-model"; then
             echo '::warning::Retaining quota summaries. Translation will retry next run.'
+          fi
+      - name: Build four-part bilingual digests for newly discovered classics
+        if: steps.briefs.outputs.classic != '0'
+        run: |
+          if ! timeout 220s python scripts/discover_classics.py --queue "$RUNNER_TEMP/classics.json" --cache "$RUNNER_TEMP/overseas-model"; then
+            echo '::warning::Retaining the last catalog. Discovery will retry.'
           fi
       - name: Refresh paper citation index
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 23 * * *'

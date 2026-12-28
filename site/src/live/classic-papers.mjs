@@ -22,7 +22,8 @@ export function selectClassics(papers, { center, range, topic, query, sort }) {
   const [first, last] = range.split('-').map(Number);
   const results = papers.filter(paper => {
     if (near && Math.abs(paper.year - center.year) > (range === 'near' ? 1 : 0)) return false;
-    if (!near && range !== 'all' && (paper.year < first || paper.year > last)) return false;
+    if (range === 'new' && !paper.addedAt) return false;
+    if (Number.isFinite(last) && (paper.year < first || paper.year > last)) return false;
     if (topic === 'nlp') {
       if (!nlpTopics.has(paper.topic) && !nlpArchitectures.has(paper.alias)) return false;
     } else if (topic === 'basics') {
@@ -31,6 +32,9 @@ export function selectClassics(papers, { center, range, topic, query, sort }) {
     return matches(paper.search, search);
   });
   return results.sort((a, b) => {
+    if (sort === 'recommended' && range === 'new' && a.addedAt !== b.addedAt) {
+      return b.addedAt.localeCompare(a.addedAt);
+    }
     if (sort === 'recommended' && near) {
       const focus = Number(b.id === center.id) - Number(a.id === center.id);
       const distance = Math.abs(a.year - center.year) - Math.abs(b.year - center.year);

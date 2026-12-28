@@ -1,4 +1,4 @@
-// Keep the reading list editorial. Refresh only the one reviewed OpenAlex ID per paper.
+// Keep the existing reading notes and refresh only the chosen record for each paper.
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
@@ -24,7 +24,7 @@ export async function refreshClassics(snapshot, fetcher = fetch, now = new Date(
       papers.push({ ...paper, citations: work.cited_by_count });
     }
   }
-  return { checkedAt: now.toISOString().slice(0, 10), papers };
+  return { ...snapshot, checkedAt: now.toISOString().slice(0, 10), papers };
 }
 
 async function main() {

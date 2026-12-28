@@ -11,7 +11,21 @@
       "url": "https://www.cs.toronto.edu/~hinton/absps/naturebp.pdf",
       "citations": 43425,
       "zh": "用链式法则把输出误差逐层传回去，让隐藏层也能学出有用的表示。",
-      "en": "Backpropagation sends error gradients through hidden layers so they can learn useful representations."
+      "en": "Backpropagation sends error gradients through hidden layers so they can learn useful representations.",
+      "brief": {
+        "background": {
+          "zh": "多层网络的输出有误差时，隐藏层没有直接的监督目标。",
+          "en": "Hidden layers lack direct supervision when only the final prediction has a target."
+        },
+        "contribution": {
+          "zh": "给出了计算各层权重梯度的统一方法，隐藏特征可以随任务一起学习。",
+          "en": "One gradient computation trains hidden features alongside the task."
+        },
+        "effect": {
+          "zh": "在亲属关系预测中，隐藏单元学出了反映人物所属家族和代际的内部表示。",
+          "en": "On family relationships, hidden units encoded structure such as family membership and generation."
+        }
+      }
     },
     {
       "id": "W2064675550",
@@ -23,7 +37,21 @@
       "url": "https://web.stanford.edu/class/psych209/Readings/HochreiterSchmidthuber97LSTM.pdf",
       "citations": 142124,
       "zh": "记忆单元通过门控制信息写入与读出，缓解长序列中梯度难以传播的问题。",
-      "en": "Gates control access to memory cells, helping gradients travel across long sequences."
+      "en": "Gates control access to memory cells, helping gradients travel across long sequences.",
+      "brief": {
+        "background": {
+          "zh": "普通循环网络难以把相隔很远的事件联系起来。",
+          "en": "Ordinary recurrent networks struggle to link widely separated events."
+        },
+        "contribution": {
+          "zh": "让信息通过近似恒定的误差通路保存，缓解长时间跨度的信用分配问题。",
+          "en": "An error path through the memory cell preserves learning signals across long delays."
+        },
+        "effect": {
+          "zh": "在受控序列实验中，模型能学习跨越一千多个时间步的依赖关系。",
+          "en": "Controlled sequence experiments demonstrated dependencies spanning more than a thousand time steps."
+        }
+      }
     },
     {
       "id": "W2112796928",
@@ -35,7 +63,21 @@
       "url": "https://vision.stanford.edu/cs598_spring07/papers/Lecun98.pdf",
       "citations": 77367,
       "zh": "用手写数字识别说明局部连接、权重共享和下采样如何协同工作。",
-      "en": "Handwritten digit recognition illustrates how local filters, shared weights and subsampling work together."
+      "en": "Handwritten digit recognition illustrates how local filters, shared weights and subsampling work together.",
+      "brief": {
+        "background": {
+          "zh": "手写数字的位置与形状不断变化，人工设计特征很难覆盖这些差异。",
+          "en": "Handwritten digits vary in shape and position, challenging handcrafted features."
+        },
+        "contribution": {
+          "zh": "将特征提取和分类器放在同一个可训练系统中，并利用图像的空间结构。",
+          "en": "Spatial structure constrains a jointly trained feature extractor and classifier."
+        },
+        "effect": {
+          "zh": "LeNet-5 在 MNIST 测试集上的错误率约为 0.95%，论文也展示了支票识别系统。",
+          "en": "LeNet-5 reached about 0.95% test error on MNIST. The paper also describes check recognition."
+        }
+      }
     },
     {
       "id": "W2998704965",
@@ -47,7 +89,21 @@
       "url": "https://www.jmlr.org/papers/v3/bengio03a.html",
       "citations": 5541,
       "zh": "联合学习词向量和下一个词的概率，让相似上下文共享统计信息。",
-      "en": "Learning word vectors and next-word probabilities jointly lets similar contexts share statistical strength."
+      "en": "Learning word vectors and next-word probabilities jointly lets similar contexts share statistical strength.",
+      "brief": {
+        "background": {
+          "zh": "传统 n-gram 方法很难给训练中没出现过的词序列分配可靠概率。",
+          "en": "Count-based language models generalize poorly to unseen word histories."
+        },
+        "contribution": {
+          "zh": "把离散的词历史映射到连续空间，相似词可以共享预测信息。",
+          "en": "Continuous word representations let similar histories share predictive information."
+        },
+        "effect": {
+          "zh": "在 Brown 和《华尔街日报》语料上，神经模型的困惑度低于论文中的平滑 n-gram 基线。",
+          "en": "The neural models reduced perplexity relative to smoothed n-gram baselines on Brown and Wall Street Journal text."
+        }
+      }
     },
     {
       "id": "W2127141656",
@@ -59,7 +115,21 @@
       "url": "https://www.cs.toronto.edu/~graves/icml_2006.pdf",
       "citations": 8291,
       "zh": "对所有可行对齐路径求和，训练语音识别模型时只需要转录文本，无需逐帧标注。",
-      "en": "Summing over valid alignments allows speech recognition to learn from transcripts without frame labels."
+      "en": "Summing over valid alignments allows speech recognition to learn from transcripts without frame labels.",
+      "brief": {
+        "background": {
+          "zh": "语音转录能告诉模型说了什么，却没有说明每个音素出现在哪一帧。",
+          "en": "Transcripts identify sounds without specifying their frame boundaries."
+        },
+        "contribution": {
+          "zh": "将未对齐的序列标注转化为可以直接优化的条件概率目标。",
+          "en": "A conditional sequence objective supports training on unaligned examples."
+        },
+        "effect": {
+          "zh": "在 TIMIT 音素识别实验中，端到端训练的模型优于论文对比的若干 HMM 和混合系统。",
+          "en": "On TIMIT phoneme recognition, the system outperformed several compared HMM and hybrid models."
+        }
+      }
     },
     {
       "id": "W2136922672",
@@ -71,7 +141,21 @@
       "url": "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf",
       "citations": 19966,
       "zh": "逐层训练受限玻尔兹曼机，再微调整个网络，展示了早期深层网络的预训练方法。",
-      "en": "Layer-wise training of restricted Boltzmann machines gives a deep network a head start before fine-tuning."
+      "en": "Layer-wise training of restricted Boltzmann machines gives a deep network a head start before fine-tuning.",
+      "brief": {
+        "background": {
+          "zh": "深层生成网络中各层变量相互依赖，直接联合训练很困难。",
+          "en": "Interdependent hidden variables complicate joint training of deep generative models."
+        },
+        "contribution": {
+          "zh": "把难以一次完成的优化拆成一系列逐层学习任务，为后续微调提供初始化。",
+          "en": "Greedy layer training provides an initialization for subsequent fine-tuning."
+        },
+        "effect": {
+          "zh": "在 MNIST 上，文中深度置信网络达到约 1.25% 的测试错误率。",
+          "en": "The reported deep belief network achieved roughly 1.25% test error on MNIST."
+        }
+      }
     },
     {
       "id": "W2952230511",
@@ -83,7 +167,21 @@
       "url": "https://arxiv.org/abs/1103.0398",
       "citations": 5534,
       "zh": "用共享词向量和神经网络处理词性标注、命名实体识别等多个任务，减少人工特征。",
-      "en": "Shared word vectors and neural models reduce feature engineering across tagging and other NLP tasks."
+      "en": "Shared word vectors and neural models reduce feature engineering across tagging and other NLP tasks.",
+      "brief": {
+        "background": {
+          "zh": "不同的 NLP 任务通常需要单独设计词典、规则和特征。",
+          "en": "Many NLP pipelines required task-specific dictionaries and feature engineering."
+        },
+        "contribution": {
+          "zh": "表明无标注数据学到的词表示可以复用于多种序列标注任务。",
+          "en": "Word representations learned from unlabeled data can be reused across tagging tasks."
+        },
+        "effect": {
+          "zh": "在词性标注、分块、实体识别等任务上取得有竞争力的结果，并发布了可直接使用的 SENNA 系统。",
+          "en": "The released SENNA system gave competitive results on tagging, chunking and entity recognition."
+        }
+      }
     },
     {
       "id": "W3147600416",
@@ -95,7 +193,21 @@
       "url": "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks",
       "citations": 57985,
       "zh": "在 ImageNet 上结合深层卷积、ReLU 与 GPU 训练，展示大规模监督学习的潜力。",
-      "en": "Deep convolutions, ReLU and GPU training demonstrate the impact of large-scale supervision on ImageNet."
+      "en": "Deep convolutions, ReLU and GPU training demonstrate the impact of large-scale supervision on ImageNet.",
+      "brief": {
+        "background": {
+          "zh": "在大规模图像分类任务上，更深的模型面临训练成本和过拟合问题。",
+          "en": "Large-scale image classification exposed training cost and overfitting in deep models."
+        },
+        "contribution": {
+          "zh": "把并行计算、非饱和激活与正则化组合为可训练的大规模卷积网络。",
+          "en": "Parallel computation, non-saturating activations and regularization made a large CNN trainable."
+        },
+        "effect": {
+          "zh": "论文所报 ILSVRC 2010 测试集的 Top-1 和 Top-5 错误率分别为 39.7% 和 18.9%。",
+          "en": "On the ILSVRC 2010 test set the reported top-1 and top-5 error rates were 39.7% and 18.9%."
+        }
+      }
     },
     {
       "id": "W2153579005",
@@ -107,7 +219,21 @@
       "url": "https://arxiv.org/abs/1310.4546",
       "citations": 39233,
       "zh": "用少量负样本替代昂贵的全词表计算，并把常见短语作为训练单元。",
-      "en": "Negative sampling cuts the cost of word prediction, and frequent phrases become units of representation."
+      "en": "Negative sampling cuts the cost of word prediction, and frequent phrases become units of representation.",
+      "brief": {
+        "background": {
+          "zh": "全词表训练开销很大，组合单词的含义也未必能表达固定短语。",
+          "en": "Full-vocabulary prediction is expensive, and idioms do not always compose from words."
+        },
+        "contribution": {
+          "zh": "把预测词表的任务改写为区分真实上下文和噪声的二分类训练。",
+          "en": "A binary noise discrimination task provides a cheap alternative training signal."
+        },
+        "effect": {
+          "zh": "词类比实验中负采样表现有竞争力，作者还展示了对数百万个短语学习向量的可行性。",
+          "en": "Negative sampling performed well on analogies and scaled to representations for millions of phrases."
+        }
+      }
     },
     {
       "id": "W1959608418",
@@ -119,7 +245,21 @@
       "url": "https://arxiv.org/abs/1312.6114",
       "citations": 50031,
       "zh": "重参数化把随机采样写成可微变换，让神经网络能优化变分下界。",
-      "en": "Reparameterization makes it possible to optimize a variational bound through sampled latent variables."
+      "en": "Reparameterization makes it possible to optimize a variational bound through sampled latent variables.",
+      "brief": {
+        "background": {
+          "zh": "潜变量模型的真实后验往往难以计算，逐样本求解又很慢。",
+          "en": "Exact latent posteriors can be intractable and per-example inference is costly."
+        },
+        "contribution": {
+          "zh": "用一个共享编码器近似后验，使潜变量推断与生成模型可以一起训练。",
+          "en": "A shared encoder amortizes posterior inference and trains with the generative model."
+        },
+        "effect": {
+          "zh": "在 MNIST 等实验中，模型能从连续潜空间生成样本，并学习平滑的数字形态变化。",
+          "en": "Experiments including MNIST showed sample generation and smooth changes in digit shape across latent space."
+        }
+      }
     },
     {
       "id": "W1614298861",
@@ -130,8 +270,22 @@
       "topic": "language",
       "url": "https://arxiv.org/abs/1301.3781",
       "citations": 46534,
-      "zh": "比较 CBOW 和 Skip-gram 两种预测任务，理解高效词向量是怎样训练出来的。",
-      "en": "Compare CBOW and skip-gram to see how simple prediction tasks learn word vectors efficiently."
+      "zh": "提出 CBOW 和 Skip-gram，分别用上下文预测中心词、用中心词预测周围的词。",
+      "en": "CBOW predicts a word from its context, while skip-gram predicts surrounding words from a center word.",
+      "brief": {
+        "background": {
+          "zh": "早期神经语言模型学习词表示的代价较高，难以充分利用大语料。",
+          "en": "Earlier neural models were costly to train on large corpora."
+        },
+        "contribution": {
+          "zh": "简化学习目标，使训练成本和词向量的语义质量能够同时兼顾。",
+          "en": "Simpler prediction objectives retain useful semantic structure at much lower cost."
+        },
+        "effect": {
+          "zh": "作者在不到一天内完成了 16 亿词语料的训练，并在句法与语义类比测试中取得较好结果。",
+          "en": "The authors trained on 1.6 billion words in under a day and obtained strong syntactic and semantic analogy results."
+        }
+      }
     },
     {
       "id": "W2964121744",
@@ -143,7 +297,21 @@
       "url": "https://arxiv.org/abs/1412.6980",
       "citations": 140888,
       "zh": "同时跟踪梯度的一阶矩与二阶矩，为每个参数自适应调整更新幅度。",
-      "en": "First and second moments of gradients adapt the update size for each parameter."
+      "en": "First and second moments of gradients adapt the update size for each parameter.",
+      "brief": {
+        "background": {
+          "zh": "不同参数的梯度尺度和出现频率不同，固定学习率很难同时适应。",
+          "en": "Gradient scales and frequencies vary substantially across parameters."
+        },
+        "contribution": {
+          "zh": "把动量、自适应缩放和初期偏差校正结合在一个一阶优化器中。",
+          "en": "Momentum, adaptive scaling and bias correction are combined in one first-order optimizer."
+        },
+        "effect": {
+          "zh": "在逻辑回归、多层感知机和卷积网络实验中，Adam 展现出较快的初期收敛速度。",
+          "en": "Adam showed fast initial convergence in the reported logistic regression, MLP and convolutional experiments."
+        }
+      }
     },
     {
       "id": "W2133564696",
@@ -155,7 +323,21 @@
       "url": "https://arxiv.org/abs/1409.0473",
       "citations": 34640,
       "zh": "解码每个词时动态选择源句中的相关位置，突破固定长度句向量的瓶颈。",
-      "en": "Each decoding step learns a new alignment over the source sentence, easing the fixed-vector bottleneck."
+      "en": "Each decoding step learns a new alignment over the source sentence, easing the fixed-vector bottleneck.",
+      "brief": {
+        "background": {
+          "zh": "把整句信息压缩到一个向量里，翻译长句时容易遗漏细节。",
+          "en": "Compressing a long source sentence into a single vector can discard details."
+        },
+        "contribution": {
+          "zh": "允许模型在生成译文的同时学习软对齐，无需额外提供词对齐标注。",
+          "en": "Translation and soft alignment are learned jointly without word alignment labels."
+        },
+        "effect": {
+          "zh": "英法翻译质量接近当时较强的短语系统，注意力权重也呈现可解释的对应关系。",
+          "en": "English–French quality approached a strong phrase-based system, with interpretable learned alignments."
+        }
+      }
     },
     {
       "id": "W2095705004",
@@ -167,7 +349,21 @@
       "url": "https://jmlr.org/papers/v15/srivastava14a.html",
       "citations": 53864,
       "zh": "训练时随机停用部分神经元，减少神经元之间的过度依赖。",
-      "en": "Randomly omitting units during training discourages co-adaptation."
+      "en": "Randomly omitting units during training discourages co-adaptation.",
+      "brief": {
+        "background": {
+          "zh": "大网络容易让多个神经元共同记住训练样本中的偶然模式。",
+          "en": "Large networks can memorize accidental patterns through co-adapted features."
+        },
+        "contribution": {
+          "zh": "用一次共享权重训练近似许多子网络的集成，测试时仍能使用单个模型。",
+          "en": "Training shared subnetworks approximates an ensemble while retaining one model at test time."
+        },
+        "effect": {
+          "zh": "在图像、语音和文本任务上，使用 Dropout 的多种模型降低了测试误差。",
+          "en": "Dropout reduced test error in several image, speech and text experiments."
+        }
+      }
     },
     {
       "id": "W4298289240",
@@ -179,7 +375,21 @@
       "url": "https://arxiv.org/abs/1406.2661",
       "citations": 10353,
       "zh": "让生成器和判别器交替学习，借助真假判别信号改进生成结果。",
-      "en": "A generator improves its samples using feedback from a competing discriminator."
+      "en": "A generator improves its samples using feedback from a competing discriminator.",
+      "brief": {
+        "background": {
+          "zh": "显式给复杂数据分布建模通常需要难以计算的似然或采样步骤。",
+          "en": "Explicit likelihoods or sampling procedures can be intractable for complex data."
+        },
+        "contribution": {
+          "zh": "把分布学习转化为两个网络之间的博弈，无需显式求出生成分布的密度。",
+          "en": "A two-network game learns an implicit distribution without evaluating its density."
+        },
+        "effect": {
+          "zh": "作者展示了 MNIST、TFD 与 CIFAR-10 生成样本，并通过密度估计和视觉检查评估质量。",
+          "en": "The paper assessed samples on MNIST, TFD and CIFAR-10 through visual comparisons and density estimates."
+        }
+      }
     },
     {
       "id": "W2157331557",
@@ -191,7 +401,48 @@
       "url": "https://aclanthology.org/D14-1179/",
       "citations": 28969,
       "zh": "把短语编码成向量再解码，观察更新门和重置门如何控制历史信息。",
-      "en": "An encoder–decoder for phrase pairs shows how reset and update gates regulate sequence memory."
+      "en": "An encoder–decoder for phrase pairs shows how reset and update gates regulate sequence memory.",
+      "brief": {
+        "background": {
+          "zh": "短语翻译依赖语料中的共现频率，难以捕捉词序和语义相似性。",
+          "en": "Phrase counts alone capture little about word order and semantic similarity."
+        },
+        "contribution": {
+          "zh": "用带门控的循环单元学习可组合的短语表示，并能接入已有翻译系统。",
+          "en": "Gated recurrent units learn phrase representations that integrate with a statistical translator."
+        },
+        "effect": {
+          "zh": "把编码器–解码器的短语评分加入统计翻译系统后，英法翻译 BLEU 得到提升。",
+          "en": "Adding the neural phrase scores improved English–French BLEU over the statistical system."
+        }
+      }
+    },
+    {
+      "id": "W1924770834",
+      "year": 2014,
+      "title": "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling",
+      "alias": "GRU vs. LSTM",
+      "author": "Junyoung Chung",
+      "topic": "sequence",
+      "url": "https://arxiv.org/abs/1412.3555",
+      "citations": 21263,
+      "zh": "在复调音乐和语音信号建模中，对照普通 tanh 循环单元、GRU 与 LSTM。",
+      "en": "The authors compared tanh recurrent units, GRUs and LSTMs on polyphonic music and speech modeling.",
+      "brief": {
+        "background": {
+          "zh": "门控结构能否优于普通循环单元，以及不同门控结构差异多大，需要直接比较。",
+          "en": "The benefit of gating and the differences between gate designs needed direct comparison."
+        },
+        "contribution": {
+          "zh": "在相同任务下区分使用门控的收益与门控具体结构的影响。",
+          "en": "Shared tasks separate the benefit of gating from the choice of gate design."
+        },
+        "effect": {
+          "zh": "两类门控单元均优于普通循环单元，GRU 与 LSTM 的整体表现相近。",
+          "en": "Both gated units beat conventional tanh units and GRUs performed comparably to LSTMs."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W2250539671",
@@ -203,7 +454,21 @@
       "url": "https://aclanthology.org/D14-1162/",
       "citations": 43938,
       "zh": "从全局词共现统计学习向量，适合和 word2vec 的局部预测目标对照阅读。",
-      "en": "Global co-occurrence statistics provide a useful contrast to the local prediction objective in word2vec."
+      "en": "Global co-occurrence statistics provide a useful contrast to the local prediction objective in word2vec.",
+      "brief": {
+        "background": {
+          "zh": "局部预测模型和全局矩阵分解利用语料统计信息的方式不同。",
+          "en": "Local prediction and global matrix factorization exploit different corpus statistics."
+        },
+        "contribution": {
+          "zh": "让向量点积近似加权的对数共现次数，用几何关系表达词义差异。",
+          "en": "A weighted log co-occurrence objective expresses semantic relations geometrically."
+        },
+        "effect": {
+          "zh": "在词类比、词相似度与实体识别实验中获得较强结果，论文给出了训练规模的影响。",
+          "en": "The vectors performed strongly on analogies, similarity and entity recognition across training scales."
+        }
+      }
     },
     {
       "id": "W2130942839",
@@ -214,8 +479,22 @@
       "topic": "sequence",
       "url": "https://arxiv.org/abs/1409.3215",
       "citations": 21341,
-      "zh": "用两个 LSTM 完成变长序列映射。对照后来的注意力模型，理解固定上下文的局限。",
-      "en": "Two LSTMs map between variable-length sequences. Compare the fixed context with later attention models."
+      "zh": "用一个 LSTM 将输入序列压缩为固定长度的向量，再由另一个 LSTM 逐词生成输出序列。",
+      "en": "One LSTM encodes a sequence into a fixed-length vector and another generates the output one word at a time.",
+      "brief": {
+        "background": {
+          "zh": "翻译的输入和输出长度不同，词序也可能差异很大。",
+          "en": "Translation changes both sequence length and word order."
+        },
+        "contribution": {
+          "zh": "将变长输入编码与逐步生成解耦，不再要求输入输出位置一一对应。",
+          "en": "Separate encoding and generation remove the need for one-to-one positional correspondence."
+        },
+        "effect": {
+          "zh": "在 WMT 2014 英法翻译上达到 34.8 BLEU，短语基线为 33.3，重排后达到 36.5。",
+          "en": "On WMT 2014 English–French, the model scored 34.8 BLEU versus 33.3 for the phrase baseline, reaching 36.5 with reranking."
+        }
+      }
     },
     {
       "id": "W1832693441",
@@ -227,7 +506,48 @@
       "url": "https://aclanthology.org/D14-1181/",
       "citations": 19158,
       "zh": "用不同宽度的卷积核提取局部短语特征，再通过池化完成句子分类。",
-      "en": "Convolutional filters at several widths extract local phrases for sentence classification."
+      "en": "Convolutional filters at several widths extract local phrases for sentence classification.",
+      "brief": {
+        "background": {
+          "zh": "标注数据有限时，文本分类模型难以从头学习有效的短语表示。",
+          "en": "Small labeled datasets make it difficult to learn phrase features from scratch."
+        },
+        "contribution": {
+          "zh": "说明预训练词向量和简单卷积组合也能形成有竞争力的分类基线。",
+          "en": "Pretrained vectors and simple convolutions provide a competitive classification baseline."
+        },
+        "effect": {
+          "zh": "在七项句子分类任务中，论文报告其中四项超过此前最佳结果。",
+          "en": "The paper reported improvements over previous best results on four of seven classification tasks."
+        }
+      }
+    },
+    {
+      "id": "W1686810756",
+      "year": 2014,
+      "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+      "alias": "VGG",
+      "author": "Karen Simonyan",
+      "topic": "architecture",
+      "url": "https://arxiv.org/abs/1409.1556",
+      "citations": 116920,
+      "zh": "使用连续的 3×3 卷积，系统比较不同深度的图像分类网络。",
+      "en": "The authors stacked small 3×3 convolutions and compared models of increasing depth.",
+      "brief": {
+        "background": {
+          "zh": "图像分类精度随网络深度变化的规律，需要排除卷积核尺寸等干扰因素。",
+          "en": "Studying network depth requires controlling other design choices such as filter size."
+        },
+        "contribution": {
+          "zh": "用统一的简单结构研究深度，并提供可迁移的预训练视觉特征。",
+          "en": "A simple controlled design isolated depth and yielded transferable visual features."
+        },
+        "effect": {
+          "zh": "增加到 16–19 个有权重的层后性能明显提升，团队在 2014 年 ImageNet 挑战赛定位和分类项目分别获第一、第二。",
+          "en": "Networks with 16–19 weight layers improved results, placing first in localization and second in classification at ILSVRC 2014."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W1836465849",
@@ -238,8 +558,22 @@
       "topic": "train",
       "url": "https://arxiv.org/abs/1502.03167",
       "citations": 45408,
-      "zh": "借助小批量统计量归一化激活值，和 LayerNorm 对比时留意归一化的维度。",
-      "en": "Batch statistics normalize activations. Compare which axes are used here and in LayerNorm."
+      "zh": "训练时用小批量的均值和方差对激活值进行标准化，再对每个特征做缩放和平移。",
+      "en": "During training, the network standardizes activations using minibatch statistics and applies a learned scale and shift per feature.",
+      "brief": {
+        "background": {
+          "zh": "深层网络对初始化和学习率敏感，训练往往需要大量迭代。",
+          "en": "Deep networks can be sensitive to initialization and step size."
+        },
+        "contribution": {
+          "zh": "将归一化与可学习的尺度、偏移结合，让模型可以采用更大的学习率。",
+          "en": "Learned scale and offset retain flexibility after normalization and enable larger learning rates."
+        },
+        "effect": {
+          "zh": "在文中的图像分类实验中，达到原网络相同准确率所需的训练步数约为原来的十四分之一。",
+          "en": "In the reported image classification setup, matching the baseline accuracy required roughly one fourteenth as many training steps."
+        }
+      }
     },
     {
       "id": "W1821462560",
@@ -251,7 +585,21 @@
       "url": "https://arxiv.org/abs/1503.02531",
       "citations": 33261,
       "zh": "用教师模型的软概率分布训练较小的学生模型，传递类别之间的相似性。",
-      "en": "Soft targets from a teacher transfer similarities between classes to a smaller student."
+      "en": "Soft targets from a teacher transfer similarities between classes to a smaller student.",
+      "brief": {
+        "background": {
+          "zh": "多个模型集成通常更准确，但在线部署的计算和存储代价较高。",
+          "en": "Deploying ensembles is costly even when they improve predictions."
+        },
+        "contribution": {
+          "zh": "用平滑后的预测分布向学生传递错误类别之间也有价值的相对信息。",
+          "en": "Soft targets convey information about relative probabilities among non-target classes."
+        },
+        "effect": {
+          "zh": "在 MNIST 和语音识别实验中，单个学生模型保留了教师模型或集成的大部分性能收益。",
+          "en": "On MNIST and speech recognition, a single student retained much of the teacher or ensemble gain."
+        }
+      }
     },
     {
       "id": "W1902237438",
@@ -263,7 +611,21 @@
       "url": "https://aclanthology.org/D15-1166/",
       "citations": 8907,
       "zh": "系统比较局部和全局注意力，以及不同的对齐打分函数。",
-      "en": "Compare local and global attention along with alternative alignment scores for translation."
+      "en": "Compare local and global attention along with alternative alignment scores for translation.",
+      "brief": {
+        "background": {
+          "zh": "翻译每个目标词都扫描所有源位置，会增加长句的计算成本。",
+          "en": "Scanning every source position adds cost when translating long sentences."
+        },
+        "contribution": {
+          "zh": "统一比较不同打分方法，并展示只关注预测位置附近也能有效翻译。",
+          "en": "A unified comparison shows how a predicted local window can replace global alignment."
+        },
+        "effect": {
+          "zh": "在 WMT 2014 英德翻译中，引入局部注意力的模型比无注意力基线提高了 5.0 BLEU。",
+          "en": "On WMT 2014 English–German, the local attention system improved by 5.0 BLEU over the non-attentional baseline."
+        }
+      }
     },
     {
       "id": "W2194775991",
@@ -274,8 +636,22 @@
       "topic": "architecture",
       "url": "https://arxiv.org/abs/1512.03385",
       "citations": 299419,
-      "zh": "让网络学习输入与目标之间的残差。Transformer 中的跳跃连接也可从这里理解。",
-      "en": "Learning residual functions simplifies deep optimization and helps explain the skip connections in Transformers."
+      "zh": "通过跳跃连接将输入与卷积层的输出相加，让卷积层只需学习目标映射与输入之间的差值。",
+      "en": "A shortcut adds the input to a stack of layers, which learn the residual between the desired mapping and the input.",
+      "brief": {
+        "background": {
+          "zh": "直接增加网络深度有时反而会提高训练误差。",
+          "en": "Simply increasing depth could make training error worse."
+        },
+        "contribution": {
+          "zh": "让额外层可以通过接近零的残差近似恒等映射，减轻优化困难。",
+          "en": "Near-zero residuals let extra layers approximate identity mappings more easily."
+        },
+        "effect": {
+          "zh": "作者训练了 152 层网络，残差网络集成在 ImageNet 测试集上的 Top-5 错误率为 3.57%。",
+          "en": "The authors trained a 152-layer network and reported 3.57% top-5 ImageNet test error with a residual ensemble."
+        }
+      }
     },
     {
       "id": "W1816313093",
@@ -287,7 +663,21 @@
       "url": "https://aclanthology.org/P16-1162/",
       "citations": 11421,
       "zh": "用频繁相邻单元的合并规则把罕见词拆成已知子词，缓解机器翻译的词表限制。",
-      "en": "Byte-pair merges represent rare words as reusable subwords in neural translation."
+      "en": "Byte-pair merges represent rare words as reusable subwords in neural translation.",
+      "brief": {
+        "background": {
+          "zh": "固定词表会把低频词、专有名词和复合词变成未知符号。",
+          "en": "Fixed vocabularies often lose rare names, compounds and inflected forms."
+        },
+        "contribution": {
+          "zh": "用可重复组合的子词表示开放词表，减少对外部回退词典的依赖。",
+          "en": "Reusable subwords support open-vocabulary translation without a separate dictionary fallback."
+        },
+        "effect": {
+          "zh": "在 WMT 2015 英德和英俄翻译中，子词模型改善了罕见词翻译并提高整体 BLEU。",
+          "en": "The WMT 2015 English–German and English–Russian experiments improved rare-word handling and overall BLEU."
+        }
+      }
     },
     {
       "id": "W2296283641",
@@ -299,7 +689,21 @@
       "url": "https://aclanthology.org/N16-1030/",
       "citations": 4683,
       "zh": "结合字符表示、双向上下文和标签转移约束，处理命名实体边界问题。",
-      "en": "Character representations, bidirectional context and tag transitions help identify entity boundaries."
+      "en": "Character representations, bidirectional context and tag transitions help identify entity boundaries.",
+      "brief": {
+        "background": {
+          "zh": "命名实体的边界取决于词形、上下文和相邻标签。",
+          "en": "Entity boundaries depend on word form, surrounding context and neighboring labels."
+        },
+        "contribution": {
+          "zh": "将字符级建模与全局标签序列解码结合，减少人工拼写特征。",
+          "en": "Character modeling and global sequence decoding reduce manual spelling features."
+        },
+        "effect": {
+          "zh": "在英语、德语、荷兰语和西班牙语的实体识别测试中取得有竞争力的 F1。",
+          "en": "The systems delivered competitive F1 on English, German, Dutch and Spanish entity recognition."
+        }
+      }
     },
     {
       "id": "W2963446712",
@@ -311,7 +715,21 @@
       "url": "https://arxiv.org/abs/1608.06993",
       "citations": 60979,
       "zh": "把前面各层的特征拼接给后续层，与 ResNet 的残差相加形成对照。",
-      "en": "Feature concatenation connects each layer to later layers, in contrast to residual addition."
+      "en": "Feature concatenation connects each layer to later layers, in contrast to residual addition.",
+      "brief": {
+        "background": {
+          "zh": "网络加深后，浅层特征和梯度要经过很多层才能传递。",
+          "en": "Depth makes it hard for shallow features and gradients to reach distant layers."
+        },
+        "contribution": {
+          "zh": "特征可以跨层直接复用，减少每一层重新学习相同模式的需要。",
+          "en": "Direct reuse reduces the need to relearn the same features at each stage."
+        },
+        "effect": {
+          "zh": "在 CIFAR、SVHN 和 ImageNet 实验中，模型用较少的参数或计算取得了有竞争力的准确率。",
+          "en": "Experiments on CIFAR, SVHN and ImageNet showed competitive accuracy with favorable parameter or computation costs."
+        }
+      }
     },
     {
       "id": "W2519887557",
@@ -323,7 +741,21 @@
       "url": "https://arxiv.org/abs/1609.02907",
       "citations": 47689,
       "zh": "把邻接关系纳入特征传播，利用少量已标注节点进行半监督学习。",
-      "en": "Graph-based feature propagation enables semi-supervised learning from a few labeled nodes."
+      "en": "Graph-based feature propagation enables semi-supervised learning from a few labeled nodes.",
+      "brief": {
+        "background": {
+          "zh": "节点分类既要利用节点属性，也要借助图中的连接关系。",
+          "en": "Node classification depends on both attributes and network structure."
+        },
+        "contribution": {
+          "zh": "将谱图卷积简化为局部邻居聚合，训练开销随图的边数近似线性增长。",
+          "en": "A local approximation to spectral convolution scales approximately linearly in the edge count."
+        },
+        "effect": {
+          "zh": "在 Cora、Citeseer 和 Pubmed 引文网络上，少量标注即可取得优于论文基线的分类准确率。",
+          "en": "On Cora, Citeseer and Pubmed, the model beat the compared baselines with few labeled nodes."
+        }
+      }
     },
     {
       "id": "W2899663614",
@@ -334,8 +766,22 @@
       "topic": "train",
       "url": "https://arxiv.org/abs/1606.08415",
       "citations": 11509,
-      "zh": "根据输入大小平滑调整激活值，理解 BERT 等模型中的非线性选择。",
-      "en": "A smooth input-dependent gate explains the activation used in models such as BERT."
+      "zh": "将每个输入值乘以它在标准正态分布中的累积概率，平滑地抑制较小的输入。",
+      "en": "GELU multiplies each input by its standard normal cumulative probability, smoothly attenuating small values.",
+      "brief": {
+        "background": {
+          "zh": "ReLU 对负输入一律截断，在零附近存在突变的梯度。",
+          "en": "ReLU clips all negative inputs and has a gradient discontinuity at zero."
+        },
+        "contribution": {
+          "zh": "用标准高斯分布的累积分布函数连续调节输入通过的比例。",
+          "en": "A Gaussian cumulative distribution smoothly weights how much of each input passes through."
+        },
+        "effect": {
+          "zh": "在论文测试的视觉、自然语言和语音任务上，GELU 相对 ReLU、ELU 取得了性能提升。",
+          "en": "The paper reported gains against ReLU and ELU across the vision, language and speech tasks evaluated."
+        }
+      }
     },
     {
       "id": "W2525778437",
@@ -346,8 +792,49 @@
       "topic": "sequence",
       "url": "https://arxiv.org/abs/1609.08144",
       "citations": 9803,
-      "zh": "看深层 LSTM、残差连接、注意力和子词如何组合成大规模翻译系统。",
-      "en": "A large translation system combines deep LSTMs, residual connections, attention and subwords."
+      "zh": "把深层 LSTM、残差连接、注意力和子词建模整合到一个大规模机器翻译系统中。",
+      "en": "A large translation system combines deep LSTMs, residual connections, attention and subword modeling.",
+      "brief": {
+        "background": {
+          "zh": "线上翻译需要兼顾稀有词覆盖、长句质量与推理成本。",
+          "en": "Production translation must balance rare words, long sentences and inference cost."
+        },
+        "contribution": {
+          "zh": "展示了如何把多项神经翻译技术整合到大规模生产系统。",
+          "en": "The work connects multiple neural translation techniques in a production-scale system."
+        },
+        "effect": {
+          "zh": "在人评的孤立简单句样本上，与谷歌原有短语翻译系统相比，翻译错误平均减少约 60%。",
+          "en": "Human evaluation of isolated simple sentences found about 60% fewer errors on average than Google’s phrase-based system."
+        }
+      }
+    },
+    {
+      "id": "W2963970792",
+      "year": 2016,
+      "title": "Language Modeling with Gated Convolutional Networks",
+      "alias": "Gated CNN",
+      "author": "Yann N. Dauphin",
+      "topic": "sequence",
+      "url": "https://arxiv.org/abs/1612.08083",
+      "citations": 3771,
+      "zh": "堆叠带门控线性单元的卷积层，用有限上下文预测下一个词。",
+      "en": "Stacked convolutions with gated linear units predict the next word using bounded context.",
+      "brief": {
+        "background": {
+          "zh": "循环语言模型在句内依次更新状态，句子越长越难并行打分。",
+          "en": "Recurrent language models score positions sequentially, limiting parallelism."
+        },
+        "contribution": {
+          "zh": "说明非循环网络也能有效利用较长的上下文，门控有助于梯度传递。",
+          "en": "Gating enables effective non-recurrent language modeling over long contexts."
+        },
+        "effect": {
+          "zh": "与论文的循环基线相比，句子打分延迟降低约一个数量级，同时语言建模质量有竞争力。",
+          "en": "Sentence scoring latency fell by an order of magnitude against the recurrent baseline with competitive language modeling quality."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W3037932933",
@@ -359,7 +846,21 @@
       "url": "https://arxiv.org/abs/1607.06450",
       "citations": 16102,
       "zh": "在单个样本内归一化隐藏特征，不依赖批量大小，是理解 Transformer 训练的基础。",
-      "en": "Normalizing features within each example avoids reliance on batch statistics in sequence models."
+      "en": "Normalizing features within each example avoids reliance on batch statistics in sequence models.",
+      "brief": {
+        "background": {
+          "zh": "循环模型中的序列长度和批量大小变化频繁，批统计量不易稳定。",
+          "en": "Variable sequences and batch sizes make recurrent batch statistics awkward."
+        },
+        "contribution": {
+          "zh": "训练和推理采用相同的归一化计算，可以逐时间步稳定隐藏状态。",
+          "en": "Identical normalization at training and inference stabilizes each recurrent step."
+        },
+        "effect": {
+          "zh": "在文中多项循环网络实验中，隐藏状态更稳定，达到相近结果所需的训练时间缩短。",
+          "en": "The reported recurrent experiments showed more stable hidden states and shorter training times."
+        }
+      }
     },
     {
       "id": "W2493916176",
@@ -371,7 +872,21 @@
       "url": "https://arxiv.org/abs/1607.04606",
       "citations": 14084,
       "zh": "把词拆成字符 n-gram，使模型也能为未登录词构造向量。",
-      "en": "Character n-grams let a model build vectors even for unseen words."
+      "en": "Character n-grams let a model build vectors even for unseen words.",
+      "brief": {
+        "background": {
+          "zh": "每个词分配独立向量，很难共享词根、词缀和拼写信息。",
+          "en": "Independent word vectors ignore roots, affixes and shared spelling."
+        },
+        "contribution": {
+          "zh": "相似词形可以共享字符片段表示，特别适合形态丰富的语言。",
+          "en": "Character fragments share information among related forms in morphologically rich languages."
+        },
+        "effect": {
+          "zh": "作者在九种语言上测试了词相似度和类比，子词信息改善了多项评测，尤其有利于稀有词。",
+          "en": "Similarity and analogy tests across nine languages showed benefits from subwords, particularly for rare words."
+        }
+      }
     },
     {
       "id": "W2908510526",
@@ -383,7 +898,21 @@
       "url": "https://arxiv.org/abs/1711.05101",
       "citations": 36499,
       "zh": "把权重衰减从自适应梯度更新中拆开，解释为什么 Adam 中的 L2 惩罚并不等价。",
-      "en": "Decoupling weight decay from adaptive updates explains why an L2 penalty behaves differently in Adam."
+      "en": "Decoupling weight decay from adaptive updates explains why an L2 penalty behaves differently in Adam.",
+      "brief": {
+        "background": {
+          "zh": "自适应优化器会按参数调整梯度，连带改变 L2 惩罚的实际强度。",
+          "en": "Adaptive gradient scaling also changes the strength of an L2 penalty."
+        },
+        "contribution": {
+          "zh": "将正则化强度从梯度预条件化中分离，更易分别设置权重衰减和学习率。",
+          "en": "Separating regularization from gradient preconditioning simplifies tuning weight decay and learning rate."
+        },
+        "effect": {
+          "zh": "在 CIFAR 和 ImageNet 子集等图像分类实验中，解耦衰减改善了 Adam 的泛化表现。",
+          "en": "Decoupled decay improved Adam’s generalization in image classification experiments including CIFAR and an ImageNet subset."
+        }
+      }
     },
     {
       "id": "W2613904329",
@@ -394,8 +923,22 @@
       "topic": "sequence",
       "url": "https://arxiv.org/abs/1705.03122",
       "citations": 4236,
-      "zh": "堆叠卷积层并在解码时加入注意力。与 Transformer 对比，看看两种并行方案如何传递远距离信息。",
-      "en": "Stacked convolutions and decoder attention provide a parallel alternative to the Transformer for translation."
+      "zh": "在编码器和解码器中堆叠门控卷积层，并在每层解码器中加入注意力。",
+      "en": "The encoder and decoder stack gated convolutions, with attention to the source at every decoder layer.",
+      "brief": {
+        "background": {
+          "zh": "循环翻译模型必须依次处理输入，限制了训练并行度。",
+          "en": "Recurrent translation processes inputs serially, limiting parallel training."
+        },
+        "contribution": {
+          "zh": "多层卷积逐步扩大上下文范围，每层解码器都可以直接读取源句信息。",
+          "en": "Stacked convolutions expand context while each decoder layer can access the source directly."
+        },
+        "effect": {
+          "zh": "在 WMT 2014 英德和英法翻译上，论文报告精度超过所比较的深层 LSTM 系统，速度快约一个数量级。",
+          "en": "On WMT 2014 English–German and English–French the model beat the compared deep LSTM system at roughly an order of magnitude higher speed."
+        }
+      }
     },
     {
       "id": "W2766453196",
@@ -407,7 +950,48 @@
       "url": "https://arxiv.org/abs/1710.10903",
       "citations": 25633,
       "zh": "把注意力限制在相邻节点之间，学习图中不同邻居对当前节点的重要程度。",
-      "en": "Attention over a node’s neighborhood learns which adjacent nodes should contribute most."
+      "en": "Attention over a node’s neighborhood learns which adjacent nodes should contribute most.",
+      "brief": {
+        "background": {
+          "zh": "普通图卷积通常依据图结构预先决定邻居的聚合权重。",
+          "en": "Conventional graph convolutions often assign weights from graph structure alone."
+        },
+        "contribution": {
+          "zh": "让邻居权重由节点特征动态决定，并可应用于训练时未见的图。",
+          "en": "Feature-dependent neighbor weights can also transfer to graphs unseen at training time."
+        },
+        "effect": {
+          "zh": "在 Cora、Citeseer、Pubmed 和蛋白质相互作用图上，论文报告了较强的节点分类结果。",
+          "en": "The approach achieved strong node classification results on Cora, Citeseer, Pubmed and protein interaction graphs."
+        }
+      }
+    },
+    {
+      "id": "W2612445135",
+      "year": 2017,
+      "title": "MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications",
+      "alias": "MobileNets",
+      "author": "Andrew Howard",
+      "topic": "architecture",
+      "url": "https://arxiv.org/abs/1704.04861",
+      "citations": 36779,
+      "zh": "把空间卷积和通道混合拆成逐通道卷积与逐点卷积，再调节宽度和输入分辨率。",
+      "en": "Depthwise and pointwise convolutions separate spatial filtering from channel mixing, with width and resolution controls.",
+      "brief": {
+        "background": {
+          "zh": "移动设备可用的算力和内存有限，完整卷积网络的部署成本较高。",
+          "en": "Mobile deployment limits available compute and memory."
+        },
+        "contribution": {
+          "zh": "提供两个直接控制延迟、模型大小与精度取舍的调节参数。",
+          "en": "Two simple controls expose the trade-off between inference cost and accuracy."
+        },
+        "effect": {
+          "zh": "ImageNet 实验显示可用较低计算量保留较强分类精度，作者也验证了目标检测等应用。",
+          "en": "ImageNet tests showed competitive accuracy at lower computational cost and the paper also demonstrated object detection."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W2606974598",
@@ -419,7 +1003,21 @@
       "url": "https://aclanthology.org/P17-1099/",
       "citations": 4573,
       "zh": "生成摘要时在词表预测与复制原文之间切换，并用覆盖机制减少重复。",
-      "en": "A summarizer switches between generating words and copying source tokens, using coverage to discourage repetition."
+      "en": "A summarizer switches between generating words and copying source tokens, using coverage to discourage repetition.",
+      "brief": {
+        "background": {
+          "zh": "生成式摘要经常写错专有名词，也容易反复生成相同内容。",
+          "en": "Abstractive summarizers often misreport names or repeat content."
+        },
+        "contribution": {
+          "zh": "让复制和生成共享一个概率分布，并记录已经关注过的原文位置。",
+          "en": "A shared distribution combines copying and generation, while coverage records previously attended positions."
+        },
+        "effect": {
+          "zh": "在 CNN/Daily Mail 上，相对文中此前最佳的生成式系统，ROUGE 至少提高 2 分。",
+          "en": "On CNN/Daily Mail, the system improved by at least two ROUGE points over the prior abstractive results compared."
+        }
+      }
     },
     {
       "id": "W2597655663",
@@ -431,7 +1029,21 @@
       "url": "https://arxiv.org/abs/1703.03130",
       "citations": 2807,
       "zh": "在双向 LSTM 上学习多组注意力权重，让一个句子的不同侧面分别形成向量。",
-      "en": "Multiple attention distributions over a bidirectional LSTM capture different aspects of a sentence."
+      "en": "Multiple attention distributions over a bidirectional LSTM capture different aspects of a sentence.",
+      "brief": {
+        "background": {
+          "zh": "把整句压缩为一个向量时，多个语义重点容易混在一起。",
+          "en": "A single sentence vector can blend several distinct semantic aspects."
+        },
+        "contribution": {
+          "zh": "将句子编码成矩阵，并用多样性约束鼓励不同注意力分布关注不同内容。",
+          "en": "A matrix representation and a diversity penalty encourage multiple attention patterns."
+        },
+        "effect": {
+          "zh": "在作者画像、情感分类和文本蕴含三类任务上，均优于论文对比的句向量方法。",
+          "en": "The method improved over compared sentence encoders on author profiling, sentiment classification and textual entailment."
+        }
+      }
     },
     {
       "id": "W2581624817",
@@ -443,7 +1055,48 @@
       "url": "https://arxiv.org/abs/1701.06538",
       "citations": 8288,
       "zh": "门控网络为每个输入只选择少数专家，展示如何让模型容量增长快于计算量。",
-      "en": "A learned gate routes each input to a few experts so model capacity can grow faster than compute."
+      "en": "A learned gate routes each input to a few experts so model capacity can grow faster than compute.",
+      "brief": {
+        "background": {
+          "zh": "增加稠密网络的参数通常会同步提高每次前向计算的成本。",
+          "en": "In dense networks more parameters usually mean more work per example."
+        },
+        "contribution": {
+          "zh": "引入带噪声的稀疏门控和负载均衡约束，让条件计算可以扩展到大规模。",
+          "en": "Noisy sparse routing and load balancing make conditional computation practical at scale."
+        },
+        "effect": {
+          "zh": "文中模型扩展到最高约 1370 亿参数，在语言建模和翻译基准上以较低计算成本取得改进。",
+          "en": "Models reached up to 137 billion parameters and improved language modeling and translation at lower computational cost in the reported comparisons."
+        }
+      }
+    },
+    {
+      "id": "W2626967530",
+      "year": 2017,
+      "title": "On Calibration of Modern Neural Networks",
+      "alias": "Temperature Scaling",
+      "author": "Chuan Guo",
+      "topic": "train",
+      "url": "https://arxiv.org/abs/1706.04599",
+      "citations": 17596,
+      "zh": "分析深度、宽度和正则化等因素对校准的影响，再在验证集上拟合单个温度参数。",
+      "en": "The authors analyze calibration across architectures and fit one temperature on held-out data.",
+      "brief": {
+        "background": {
+          "zh": "分类准确率高不代表预测概率能反映真实正确率。",
+          "en": "High classification accuracy does not ensure well-calibrated probabilities."
+        },
+        "contribution": {
+          "zh": "给出无需重训分类器的后处理办法，修正模型输出的置信度。",
+          "en": "A post-processing step corrects confidence without retraining the classifier."
+        },
+        "effect": {
+          "zh": "在多数所测数据集上，温度缩放能有效降低校准误差，同时不改变最高分预测的类别。",
+          "en": "Temperature scaling improved calibration on most tested datasets while preserving the top prediction."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W2626778328",
@@ -454,8 +1107,22 @@
       "topic": "attention",
       "url": "https://arxiv.org/abs/1706.03762",
       "citations": 137789,
-      "zh": "用多头自注意力替代循环层，让不同位置直接交换信息。可与同年的卷积翻译模型 ConvS2S 对读。",
-      "en": "Multi-head self-attention connects positions without recurrence. Compare it with ConvS2S from the same year."
+      "zh": "用多头自注意力让不同位置直接交换信息，再用逐位置前馈网络处理每个词元。解码时屏蔽未来位置。",
+      "en": "Multi-head self-attention connects positions, followed by a feed-forward network at each position. The decoder masks future tokens.",
+      "brief": {
+        "background": {
+          "zh": "循环模型难以并行处理整句，卷积模型需要堆叠多层才能连接远距离词元。",
+          "en": "Recurrence limits parallelism and convolutions need several layers to connect distant tokens."
+        },
+        "contribution": {
+          "zh": "将注意力作为编码器和解码器的主要序列交互机制，用位置编码补充词序信息。",
+          "en": "Attention becomes the main sequence interaction mechanism in both encoder and decoder, with positional signals supplying order."
+        },
+        "effect": {
+          "zh": "在 WMT 2014 英德翻译上达到 28.4 BLEU，英法翻译单模型达到 41.8 BLEU，后者在 8 张 GPU 上训练了 3.5 天。",
+          "en": "WMT 2014 scores reached 28.4 BLEU for English–German and 41.8 for a single English–French model trained on eight GPUs for 3.5 days."
+        }
+      }
     },
     {
       "id": "W2739748921",
@@ -467,7 +1134,21 @@
       "url": "https://arxiv.org/abs/1701.07875",
       "citations": 12614,
       "zh": "用 Wasserstein 距离构造生成模型的训练目标，改善训练信号和稳定性。",
-      "en": "A Wasserstein objective provides a more informative signal for adversarial training."
+      "en": "A Wasserstein objective provides a more informative signal for adversarial training.",
+      "brief": {
+        "background": {
+          "zh": "当生成分布和真实分布缺少重叠时，传统对抗训练的梯度可能很弱。",
+          "en": "Disjoint real and generated distributions can leave a conventional adversarial model with weak gradients."
+        },
+        "contribution": {
+          "zh": "用受 Lipschitz 条件约束的评分函数近似分布距离，让损失能反映生成进展。",
+          "en": "A Lipschitz-constrained critic estimates a distance that can track progress."
+        },
+        "effect": {
+          "zh": "实验中训练更稳定，评分变化与生成样本的视觉质量较为一致。",
+          "en": "The reported experiments showed more stable training and a closer relationship between critic scores and visual quality."
+        }
+      }
     },
     {
       "id": "W2468328197",
@@ -479,7 +1160,48 @@
       "url": "https://aclanthology.org/E17-2068/",
       "citations": 7007,
       "zh": "用词和短语表示的简单平均构建高效分类器，适合作为复杂文本模型的基线。",
-      "en": "Averaging word and phrase features produces an efficient baseline for text classification."
+      "en": "Averaging word and phrase features produces an efficient baseline for text classification.",
+      "brief": {
+        "background": {
+          "zh": "大规模文本分类既要处理海量语料，还可能面对几十万个类别。",
+          "en": "Text classifiers may need to handle billions of words and hundreds of thousands of labels."
+        },
+        "contribution": {
+          "zh": "用词组特征补充词序，并借助分层 softmax 降低大类别集的预测成本。",
+          "en": "Word-group features retain some order and hierarchical softmax reduces large-label prediction cost."
+        },
+        "effect": {
+          "zh": "作者在多核 CPU 上用不到 10 分钟训练了超过 10 亿词的语料。",
+          "en": "The authors trained on over one billion words in under ten minutes on a multicore CPU."
+        }
+      }
+    },
+    {
+      "id": "W2794325560",
+      "year": 2018,
+      "title": "Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge",
+      "alias": "ARC",
+      "author": "Peter Edward Clark",
+      "topic": "pretrain",
+      "url": "https://arxiv.org/abs/1803.05457",
+      "citations": 7349,
+      "zh": "收集科学选择题，将检索和词共现两种算法均答错的题划入挑战集。",
+      "en": "Science questions missed by both a retrieval method and a word overlap method form the challenge set.",
+      "brief": {
+        "background": {
+          "zh": "简单词语共现和检索就可能答对一部分科学题，很难据此评估推理能力。",
+          "en": "Word overlap and retrieval can solve some science questions without much reasoning."
+        },
+        "contribution": {
+          "zh": "同时提供科学语料、题目和基线，专门暴露浅层匹配无法解决的问题。",
+          "en": "A shared corpus, questions and baselines expose cases where surface matching fails."
+        },
+        "effect": {
+          "zh": "在最初的挑战集评估中，论文测试的系统均未显著超过随机选择基线。",
+          "en": "None of the original systems significantly beat random guessing on the challenge set."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W2963341956",
@@ -491,7 +1213,21 @@
       "url": "https://arxiv.org/abs/1810.04805",
       "citations": 162643,
       "zh": "用掩码语言建模训练双向 Transformer 编码器，再针对下游任务微调。",
-      "en": "Masked language modeling pretrains a bidirectional Transformer encoder for downstream fine-tuning."
+      "en": "Masked language modeling pretrains a bidirectional Transformer encoder for downstream fine-tuning.",
+      "brief": {
+        "background": {
+          "zh": "单向语言模型在编码一个词时无法同时使用左右两侧的语境。",
+          "en": "A one-way language model cannot use both sides of a token during encoding."
+        },
+        "contribution": {
+          "zh": "同一套深层双向表示可以通过较小的任务层适配分类、推断和问答。",
+          "en": "One deep bidirectional representation supports classification, inference and QA through small task heads."
+        },
+        "effect": {
+          "zh": "论文报告 GLUE 得分 80.5，MultiNLI 准确率 86.7%，SQuAD 1.1 测试 F1 为 93.2。",
+          "en": "The paper reported 80.5 on GLUE, 86.7% MultiNLI accuracy and 93.2 test F1 on SQuAD 1.1."
+        }
+      }
     },
     {
       "id": "W2787560479",
@@ -503,7 +1239,21 @@
       "url": "https://aclanthology.org/N18-1202/",
       "citations": 16339,
       "zh": "对双向语言模型的多层隐藏状态加权，让同一个词在不同上下文中获得不同表示。",
-      "en": "Mixing layers of a bidirectional language model gives each word a context-dependent representation."
+      "en": "Mixing layers of a bidirectional language model gives each word a context-dependent representation.",
+      "brief": {
+        "background": {
+          "zh": "静态词向量为每个词保存同一个表示，难以处理一词多义。",
+          "en": "Static embeddings give a word the same representation in every context."
+        },
+        "contribution": {
+          "zh": "下游任务能自行学习如何组合语言模型不同层的句法和语义信息。",
+          "en": "Downstream models learn how to combine syntax and semantics from different layers."
+        },
+        "effect": {
+          "zh": "在问答、文本蕴含、情感分析等六项任务上，加入 ELMo 后的系统均取得了改进。",
+          "en": "Adding ELMo improved results on six tasks including question answering, entailment and sentiment analysis."
+        }
+      }
     },
     {
       "id": "W2923014074",
@@ -514,8 +1264,22 @@
       "topic": "pretrain",
       "url": "https://aclanthology.org/W18-5446/",
       "citations": 10502,
-      "zh": "在多项语言理解任务上统一评估迁移效果，理解 BERT 等模型当年的比较依据。",
-      "en": "A suite of language understanding tasks makes transfer results comparable across models such as BERT."
+      "zh": "汇集九个英语理解任务，评测模型在句子分类、语义相似度和自然语言推理等任务上的迁移能力。",
+      "en": "Nine English tasks test transfer across sentence classification, semantic similarity and natural language inference.",
+      "brief": {
+        "background": {
+          "zh": "不同语言理解任务使用独立的测试集和指标，很难比较模型的跨任务泛化。",
+          "en": "Separate datasets and metrics complicate comparisons of cross-task generalization."
+        },
+        "contribution": {
+          "zh": "将多项任务、统一的评分流程和语言现象诊断集放在一起。",
+          "en": "A common evaluation suite combines multiple tasks with diagnostic linguistic examples."
+        },
+        "effect": {
+          "zh": "基线在各任务间表现差异较大，诊断集暴露了模型对多种语言现象的理解不足。",
+          "en": "Baseline scores varied across tasks and exposed weaknesses on many diagnostic linguistic phenomena."
+        }
+      }
     },
     {
       "id": "W2789541106",
@@ -527,7 +1291,48 @@
       "url": "https://aclanthology.org/N18-2074/",
       "citations": 4022,
       "zh": "将词元之间的相对距离直接加入自注意力，补充序列的顺序信息。",
-      "en": "Relative distances between tokens enter the self-attention calculation directly."
+      "en": "Relative distances between tokens enter the self-attention calculation directly.",
+      "brief": {
+        "background": {
+          "zh": "绝对位置编码不直接表达两个词元之间的距离和方向。",
+          "en": "Absolute position encodings do not directly represent distance and direction between tokens."
+        },
+        "contribution": {
+          "zh": "在注意力打分与信息聚合中加入相对位置表示，并给出高效实现。",
+          "en": "Relative offsets enter attention scoring and aggregation through an efficient implementation."
+        },
+        "effect": {
+          "zh": "在 WMT 2014 英德和英法任务中，比绝对位置表示分别提高 1.3 和 0.3 BLEU。",
+          "en": "Compared with absolute positions, WMT 2014 English–German and English–French improved by 1.3 and 0.3 BLEU respectively."
+        }
+      }
+    },
+    {
+      "id": "W2792764867",
+      "year": 2018,
+      "title": "An Empirical Evaluation of Generic Convolutional and Recurrent Networks for Sequence Modeling",
+      "alias": "TCN",
+      "author": "Shaojie Bai",
+      "topic": "sequence",
+      "url": "https://arxiv.org/abs/1803.01271",
+      "citations": 11688,
+      "zh": "构建带因果卷积、扩张卷积和残差连接的时间卷积网络，在多项序列任务上对比循环网络。",
+      "en": "A temporal convolutional network uses causal dilated convolutions and residual blocks across sequence tasks.",
+      "brief": {
+        "background": {
+          "zh": "循环网络曾是序列任务的常用默认架构，但与卷积网络的系统对照有限。",
+          "en": "Recurrent models were standard for sequences, with few systematic comparisons against convolutions."
+        },
+        "contribution": {
+          "zh": "提供了评估卷积与循环模型有效记忆长度的统一基线。",
+          "en": "The work provides a common baseline for testing effective memory in recurrent and convolutional models."
+        },
+        "effect": {
+          "zh": "在多项基准上，TCN 超过所比较的 LSTM 等模型，并表现出更长的有效记忆。",
+          "en": "TCNs beat recurrent baselines including LSTMs across a range of datasets and exhibited longer effective memory."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W2798812533",
@@ -539,7 +1344,21 @@
       "url": "https://aclanthology.org/P18-1031/",
       "citations": 6966,
       "zh": "通过分层学习率、逐步解冻等技巧，把通用语言模型迁移到文本分类任务。",
-      "en": "Discriminative learning rates and gradual unfreezing transfer a language model to text classification."
+      "en": "Discriminative learning rates and gradual unfreezing transfer a language model to text classification.",
+      "brief": {
+        "background": {
+          "zh": "小规模标注数据很难支持从头训练文本分类模型，直接微调又容易遗忘。",
+          "en": "Small labeled datasets hinder training from scratch and direct fine-tuning risks forgetting."
+        },
+        "contribution": {
+          "zh": "把通用预训练、目标语料适配和分类器微调组合为可复用的迁移流程。",
+          "en": "A reusable transfer recipe separates general pretraining, domain adaptation and classifier tuning."
+        },
+        "effect": {
+          "zh": "在大多数测试数据集上，分类错误率相对降低 18%–24%，少样本实验也显示出明显优势。",
+          "en": "Classification error fell by 18–24% on most tested datasets, with strong low-label results."
+        }
+      }
     },
     {
       "id": "W2982399380",
@@ -551,7 +1370,48 @@
       "url": "https://arxiv.org/abs/1910.13461",
       "citations": 16057,
       "zh": "先破坏文本，再让编码器和解码器联合重建原文，用去噪任务预训练生成模型。",
-      "en": "An encoder–decoder reconstructs corrupted text to pretrain for generation."
+      "en": "An encoder–decoder reconstructs corrupted text to pretrain for generation.",
+      "brief": {
+        "background": {
+          "zh": "双向编码器擅长理解文本，自回归解码器擅长生成，单一预训练方式很难兼顾两者。",
+          "en": "Bidirectional encoders excel at comprehension while autoregressive decoders support generation."
+        },
+        "contribution": {
+          "zh": "给出一个统一的去噪框架，可在同一架构下比较多种文本破坏方式。",
+          "en": "One denoising framework permits controlled comparisons of text corruption strategies."
+        },
+        "effect": {
+          "zh": "在摘要、对话和问答生成任务上，BART 超过了论文比较的多个系统，并在理解任务上接近 RoBERTa。",
+          "en": "BART improved summarization, dialogue and generative QA over several baselines while approaching RoBERTa on comprehension."
+        }
+      }
+    },
+    {
+      "id": "W2946948417",
+      "year": 2019,
+      "title": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+      "alias": "EfficientNet",
+      "author": "Mingxing Tan",
+      "topic": "architecture",
+      "url": "https://arxiv.org/abs/1905.11946",
+      "citations": 35980,
+      "zh": "从一个基准网络出发，用复合系数协调放大深度、宽度和分辨率。",
+      "en": "Compound coefficients increase depth, width and resolution together from a baseline network.",
+      "brief": {
+        "background": {
+          "zh": "增加卷积网络的深度、宽度或输入分辨率，各自的边际收益不同。",
+          "en": "Depth, width and resolution yield different returns when scaled independently."
+        },
+        "contribution": {
+          "zh": "把扩展网络的多维搜索简化为一套按计算预算调节的缩放规则。",
+          "en": "A budget-based rule simplifies multidimensional model scaling."
+        },
+        "effect": {
+          "zh": "EfficientNet-B7 在 ImageNet 上达到 84.3% Top-1 准确率，并在多个迁移数据集上取得较好结果。",
+          "en": "EfficientNet-B7 reached 84.3% ImageNet top-1 accuracy and transferred well to several other datasets."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W2965373594",
@@ -563,7 +1423,21 @@
       "url": "https://arxiv.org/abs/1907.11692",
       "citations": 44740,
       "zh": "重新检验 BERT 的训练配置，分辨更多数据、动态掩码和训练时长各自的作用。",
-      "en": "Revisit BERT to separate the effects of data volume, dynamic masking and training duration."
+      "en": "Revisit BERT to separate the effects of data volume, dynamic masking and training duration.",
+      "brief": {
+        "background": {
+          "zh": "预训练数据量和优化配置不同，容易把训练差异误认为架构进步。",
+          "en": "Differences in training scale and optimization can obscure architectural gains."
+        },
+        "contribution": {
+          "zh": "通过受控实验分离训练配方与模型结构的影响，说明原始 BERT 尚未充分训练。",
+          "en": "Controlled experiments showed that the original BERT was undertrained."
+        },
+        "effect": {
+          "zh": "调整配方后，在 GLUE、RACE 和 SQuAD 上超过了当时多个更复杂的方法。",
+          "en": "The revised recipe surpassed several contemporary alternatives on GLUE, RACE and SQuAD."
+        }
+      }
     },
     {
       "id": "W2970641574",
@@ -575,7 +1449,21 @@
       "url": "https://aclanthology.org/D19-1410/",
       "citations": 27008,
       "zh": "用孪生网络单独编码每个句子，避免语义搜索时对所有句子对逐一运行 BERT。",
-      "en": "Siamese encoders make sentence vectors reusable for efficient semantic search."
+      "en": "Siamese encoders make sentence vectors reusable for efficient semantic search.",
+      "brief": {
+        "background": {
+          "zh": "标准 BERT 对每一对句子联合编码，候选数量增大时计算量呈平方增长。",
+          "en": "Joint BERT encoding incurs quadratic work over all sentence pairs."
+        },
+        "contribution": {
+          "zh": "让句向量可以提前计算和缓存，再用余弦相似度直接检索。",
+          "en": "Cached embeddings permit direct similarity search with cosine scores."
+        },
+        "effect": {
+          "zh": "在 1 万句话中寻找最相似的一对，文中耗时从约 65 小时降到约 5 秒，同时保持相近准确率。",
+          "en": "Finding the closest pair among 10,000 sentences took about 5 seconds instead of roughly 65 hours at similar accuracy."
+        }
+      }
     },
     {
       "id": "W2981852735",
@@ -587,7 +1475,21 @@
       "url": "https://arxiv.org/abs/1910.10683",
       "citations": 34047,
       "zh": "把分类、翻译和摘要统一写成文本到文本任务，系统比较迁移学习的设计选择。",
-      "en": "A shared text-to-text format makes it possible to compare transfer recipes across classification, translation and summarization."
+      "en": "A shared text-to-text format makes it possible to compare transfer recipes across classification, translation and summarization.",
+      "brief": {
+        "background": {
+          "zh": "任务格式、训练语料和模型结构同时变化，给迁移学习方法的比较带来困难。",
+          "en": "Variable task formats, datasets and architectures complicate transfer comparisons."
+        },
+        "contribution": {
+          "zh": "统一输入输出接口并引入 C4 语料，系统评估架构、目标和训练规模。",
+          "en": "A shared interface and the C4 corpus enable controlled comparisons of objectives, architectures and scale."
+        },
+        "effect": {
+          "zh": "综合实验中较有效的设置后，在摘要、问答、文本分类等多项基准上取得当时领先的成绩。",
+          "en": "Combining the strongest settings produced leading results on summarization, QA and classification benchmarks at publication."
+        }
+      }
     },
     {
       "id": "W2964110616",
@@ -599,7 +1501,48 @@
       "url": "https://aclanthology.org/P19-1285/",
       "citations": 4228,
       "zh": "复用上一段的隐藏状态并引入相对位置编码，让注意力跨越固定分段。",
-      "en": "Cached segment states and relative positions extend attention beyond a fixed context."
+      "en": "Cached segment states and relative positions extend attention beyond a fixed context.",
+      "brief": {
+        "background": {
+          "zh": "固定长度切片使每段开头丢失上文，也会重复计算相同内容。",
+          "en": "Fixed segments lose preceding context and repeat computation."
+        },
+        "contribution": {
+          "zh": "让分段之间保持上下文连续，同时解决复用记忆时的位置歧义。",
+          "en": "Segment recurrence preserves context while relative positions disambiguate reused states."
+        },
+        "effect": {
+          "zh": "论文在 WikiText-103 上报告 18.3 的困惑度，并展示了长上下文推理的效率提升。",
+          "en": "The paper reported 18.3 perplexity on WikiText-103 and faster long-context evaluation."
+        }
+      }
+    },
+    {
+      "id": "W2950813464",
+      "year": 2019,
+      "title": "XLNet: Generalized Autoregressive Pretraining for Language Understanding",
+      "alias": "XLNet",
+      "author": "Zhilin Yang",
+      "topic": "pretrain",
+      "url": "https://arxiv.org/abs/1906.08237",
+      "citations": 9315,
+      "zh": "在不同的词元预测顺序上优化自回归目标，配合双流注意力和 Transformer-XL 的记忆机制。",
+      "en": "Permutation language modeling combines two-stream attention with Transformer-XL memory.",
+      "brief": {
+        "background": {
+          "zh": "掩码预训练会引入微调时不存在的特殊符号，还会简化多个预测目标之间的依赖。",
+          "en": "Masked pretraining introduces special tokens and simplifies dependencies among prediction targets."
+        },
+        "contribution": {
+          "zh": "让自回归模型在训练时利用双向上下文，同时建模预测目标之间的依赖。",
+          "en": "Autoregressive training can use bidirectional context while modeling dependencies among targets."
+        },
+        "effect": {
+          "zh": "在论文的可比实验条件下，XLNet 在问答、文本推断、情感分析等 20 项任务上超过 BERT。",
+          "en": "Under the authors’ comparable settings XLNet surpassed BERT on 20 tasks including QA, inference and sentiment analysis."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W3036167779",
@@ -611,7 +1554,48 @@
       "url": "https://arxiv.org/abs/2006.11239",
       "citations": 22691,
       "zh": "学习逐步反转加噪过程，从随机噪声中生成样本。",
-      "en": "A learned reverse process transforms noise into samples through successive denoising steps."
+      "en": "A learned reverse process transforms noise into samples through successive denoising steps.",
+      "brief": {
+        "background": {
+          "zh": "扩散模型可以分步生成图像，但早期实现与高质量生成模型仍有差距。",
+          "en": "Early diffusion models lagged other image generators in quality."
+        },
+        "contribution": {
+          "zh": "将扩散目标和去噪分数匹配联系起来，得到易于训练的噪声预测目标。",
+          "en": "Connecting diffusion with denoising score matching yields a practical noise prediction objective."
+        },
+        "effect": {
+          "zh": "在无条件 CIFAR-10 图像生成上，论文报告 FID 为 3.17，Inception Score 为 9.46。",
+          "en": "Unconditional CIFAR-10 generation reached an FID of 3.17 and an Inception Score of 9.46."
+        }
+      }
+    },
+    {
+      "id": "W3015883388",
+      "year": 2020,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "alias": "DPR",
+      "author": "Vladimir Karpukhin",
+      "topic": "pretrain",
+      "url": "https://aclanthology.org/2020.emnlp-main.550/",
+      "citations": 10557,
+      "zh": "分别编码问题与段落，用向量内积检索候选段落，并以正负样本训练双编码器。",
+      "en": "Separate question and passage encoders learn from positive and negative pairs for inner-product search.",
+      "brief": {
+        "background": {
+          "zh": "词项匹配可能漏掉与问题语义相关但措辞不同的段落。",
+          "en": "Lexical matching can miss relevant passages phrased differently from the question."
+        },
+        "contribution": {
+          "zh": "展示了只用稠密向量也能在大规模开放域问答中完成有效检索。",
+          "en": "Dense vectors alone support effective large-scale retrieval for open-domain QA."
+        },
+        "effect": {
+          "zh": "在论文的开放域问答评测中，前 20 个候选的段落检索准确率比 Lucene-BM25 高 9–19 个百分点。",
+          "en": "Top-20 passage retrieval accuracy exceeded Lucene-BM25 by 9–19 percentage points across the reported evaluations."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W2996035354",
@@ -623,7 +1607,21 @@
       "url": "https://arxiv.org/abs/2003.10555",
       "citations": 5766,
       "zh": "让判别器识别被替换的词元，使每个位置都能贡献预训练信号。",
-      "en": "Replaced-token detection supplies a learning signal at every position."
+      "en": "Replaced-token detection supplies a learning signal at every position.",
+      "brief": {
+        "background": {
+          "zh": "掩码语言模型通常只在少数被遮盖的位置计算损失，训练信号稀疏。",
+          "en": "Masked language modeling typically supervises only a small fraction of positions."
+        },
+        "contribution": {
+          "zh": "小生成器构造具有迷惑性的替换词，大判别器在全序列上学习。",
+          "en": "A small generator provides plausible substitutions for a discriminator trained across the sequence."
+        },
+        "effect": {
+          "zh": "在论文的大模型实验中，用不到四分之一的计算量就能达到与 RoBERTa、XLNet 相近的表现。",
+          "en": "Large-scale experiments matched RoBERTa and XLNet with less than one quarter of the compared compute."
+        }
+      }
     },
     {
       "id": "W3030163527",
@@ -635,7 +1633,48 @@
       "url": "https://arxiv.org/abs/2005.14165",
       "citations": 67155,
       "zh": "通过在输入中给出少量示例，测试大模型无需更新参数就能完成哪些任务。",
-      "en": "Few-shot demonstrations probe what a large language model can do without updating its parameters."
+      "en": "Few-shot demonstrations probe what a large language model can do without updating its parameters.",
+      "brief": {
+        "background": {
+          "zh": "每遇到一个新任务都收集标注并微调，适配成本很高。",
+          "en": "Collecting labels and fine-tuning separately for each task is costly."
+        },
+        "contribution": {
+          "zh": "系统比较同一语言模型在零样本、单样本和少样本提示下的任务迁移能力。",
+          "en": "One model is evaluated systematically with zero, one or several in-context examples."
+        },
+        "effect": {
+          "zh": "翻译、问答和填空等任务显示出少样本迁移能力，但部分自然语言推断任务依然困难。",
+          "en": "Translation, QA and cloze tasks benefited from in-context examples, while some inference tasks remained difficult."
+        }
+      }
+    },
+    {
+      "id": "W3015468748",
+      "year": 2020,
+      "title": "Longformer: The Long-Document Transformer",
+      "alias": "Longformer",
+      "author": "Iz Beltagy",
+      "topic": "attention",
+      "url": "https://arxiv.org/abs/2004.05150",
+      "citations": 8349,
+      "zh": "用局部滑动窗口处理邻近词元，为少量任务相关位置保留全局注意力。",
+      "en": "Local sliding windows are combined with global attention at selected task-specific positions.",
+      "brief": {
+        "background": {
+          "zh": "全连接自注意力的计算量随文本长度平方增长，长文档很容易超出显存。",
+          "en": "Full self-attention has quadratic cost on long documents."
+        },
+        "contribution": {
+          "zh": "在固定窗口和有限全局位置下，使注意力计算随文档长度近似线性增长。",
+          "en": "A bounded window and a few global tokens allow near-linear scaling with document length."
+        },
+        "effect": {
+          "zh": "在多个长文档任务上优于 RoBERTa，扩展出的编码器–解码器还用于 arXiv 长文摘要。",
+          "en": "Longformer improved over RoBERTa on long-document tasks and its encoder–decoder extension supported arXiv summarization."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W3098425262",
@@ -647,7 +1686,21 @@
       "url": "https://arxiv.org/abs/2005.11401",
       "citations": 35162,
       "zh": "先检索相关文档，再用这些证据生成答案，让模型能利用外部知识。",
-      "en": "A retriever supplies relevant documents as external knowledge to a sequence generator."
+      "en": "A retriever supplies relevant documents as external knowledge to a sequence generator.",
+      "brief": {
+        "background": {
+          "zh": "只靠模型参数记忆事实，知识更新和证据追溯都很困难。",
+          "en": "Updating and tracing facts stored only in model weights is difficult."
+        },
+        "contribution": {
+          "zh": "让可替换的文档索引参与生成，并联合学习检索与回答。",
+          "en": "A replaceable document index participates in a jointly trained retrieval and generation system."
+        },
+        "effect": {
+          "zh": "论文在三个开放域问答任务上取得当时领先的结果，生成文本也比纯参数基线更具体、更符合事实。",
+          "en": "The system led three open-domain QA tasks at publication and generated more specific, factual text than a parametric baseline."
+        }
+      }
     },
     {
       "id": "W3001279689",
@@ -659,7 +1712,21 @@
       "url": "https://arxiv.org/abs/2001.08361",
       "citations": 14511,
       "zh": "刻画语言模型损失随参数量、数据量和计算预算变化的幂律关系。",
-      "en": "Power laws relate language modeling loss to parameter count, data volume and compute."
+      "en": "Power laws relate language modeling loss to parameter count, data volume and compute.",
+      "brief": {
+        "background": {
+          "zh": "固定算力下，增大参数量、增加数据和延长训练之间存在取舍。",
+          "en": "A fixed compute budget forces trade-offs among model size, data and training duration."
+        },
+        "contribution": {
+          "zh": "把不同训练规模下的损失曲线转化为可检验的预算分配预测。",
+          "en": "Fitted scaling curves provide testable predictions for allocating training compute."
+        },
+        "effect": {
+          "zh": "在论文覆盖的实验范围内，测试损失随模型、数据和计算规模呈近似幂律变化。",
+          "en": "Within the studied range, test loss followed approximate power laws in model size, data volume and compute."
+        }
+      }
     },
     {
       "id": "W3094502228",
@@ -671,7 +1738,21 @@
       "url": "https://arxiv.org/abs/2010.11929",
       "citations": 74882,
       "zh": "将图像切成小块并排成序列，研究标准 Transformer 在视觉任务上的迁移。",
-      "en": "Turning image patches into tokens transfers a standard Transformer to vision."
+      "en": "Turning image patches into tokens transfers a standard Transformer to vision.",
+      "brief": {
+        "background": {
+          "zh": "卷积带有很强的局部先验，直接用标准 Transformer 做图像识别能否奏效尚不清楚。",
+          "en": "It was unclear whether standard Transformers could work without strong convolutional locality assumptions."
+        },
+        "contribution": {
+          "zh": "展示在大规模预训练下，图像块序列可以沿用接近原始的 Transformer 架构。",
+          "en": "Image patches enable a largely standard Transformer architecture at pretraining scale."
+        },
+        "effect": {
+          "zh": "大规模预训练后，在 ImageNet、CIFAR-100 和 VTAB 等基准上达到有竞争力的迁移效果。",
+          "en": "Large-scale pretraining yielded competitive transfer results on ImageNet, CIFAR-100 and VTAB."
+        }
+      }
     },
     {
       "id": "W3168867926",
@@ -683,7 +1764,21 @@
       "url": "https://arxiv.org/abs/2106.09685",
       "citations": 44511,
       "zh": "冻结原模型，只训练低秩更新矩阵，显著减少适配下游任务需要训练的参数。",
-      "en": "Low-rank updates adapt frozen weights with far fewer trainable parameters."
+      "en": "Low-rank updates adapt frozen weights with far fewer trainable parameters.",
+      "brief": {
+        "background": {
+          "zh": "为每个下游任务保存并更新一份完整大模型，显存和存储开销很高。",
+          "en": "Full model copies for each task impose substantial storage and memory costs."
+        },
+        "contribution": {
+          "zh": "用少量可合并的低秩参数表示权重变化，部署时可以折叠进原权重。",
+          "en": "Low-rank updates can be merged into the original weights for deployment."
+        },
+        "effect": {
+          "zh": "在 GPT-3 175B 的 Adam 微调对比中，可训练参数约为原来的万分之一，GPU 显存需求约为三分之一。",
+          "en": "Relative to Adam fine-tuning of GPT-3 175B, trainable parameters fell about 10,000-fold and GPU memory requirements about threefold."
+        }
+      }
     },
     {
       "id": "W3119866685",
@@ -695,7 +1790,48 @@
       "url": "https://arxiv.org/abs/2101.03961",
       "citations": 5898,
       "zh": "每个词元只路由到一个专家，简化稀疏模型的训练与通信。",
-      "en": "Routing each token to one expert simplifies sparse training and communication."
+      "en": "Routing each token to one expert simplifies sparse training and communication.",
+      "brief": {
+        "background": {
+          "zh": "多专家路由会增加设备通信、负载不均和训练不稳定的风险。",
+          "en": "Routing to multiple experts increases communication, imbalance and instability."
+        },
+        "contribution": {
+          "zh": "用单专家路由配合负载均衡和精度控制，将稀疏训练扩展到更大模型。",
+          "en": "Single-expert routing, load balancing and precision controls support larger sparse models."
+        },
+        "effect": {
+          "zh": "论文展示了万亿参数级模型，并报告相对 T5-XXL 的预训练速度提高约 4 倍。",
+          "en": "The paper demonstrated trillion-parameter scale and reported a fourfold pretraining speedup against T5-XXL."
+        }
+      }
+    },
+    {
+      "id": "W4226182655",
+      "year": 2022,
+      "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+      "alias": "BLIP",
+      "author": "Junnan Li",
+      "topic": "pretrain",
+      "url": "https://arxiv.org/abs/2201.12086",
+      "citations": 10061,
+      "zh": "用图像描述生成器补写文本，再通过过滤器剔除不匹配的描述，联合训练理解和生成任务。",
+      "en": "A captioner supplies synthetic descriptions and a filter removes mismatches during vision-language pretraining.",
+      "brief": {
+        "background": {
+          "zh": "网络图文对噪声很大，理解与生成任务还常使用不同的模型结构。",
+          "en": "Web image captions are noisy and understanding and generation often use different architectures."
+        },
+        "contribution": {
+          "zh": "将改进训练数据和统一视觉语言模型结合在一起。",
+          "en": "The approach couples training-data refinement with a unified model for understanding and generation."
+        },
+        "effect": {
+          "zh": "论文报告图文检索的平均 Recall@1 提升 2.7 个百分点，视觉问答分数也有提高。",
+          "en": "The paper reported a 2.7-point gain in mean retrieval Recall@1 and an improvement in visual QA."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W7133225605",
@@ -707,7 +1843,21 @@
       "url": "https://arxiv.org/abs/2203.15556",
       "citations": 8333,
       "zh": "在固定训练预算下共同选择模型大小和训练词元数，重新审视只增大参数量的做法。",
-      "en": "Jointly choosing model size and token count changes how a fixed training budget is allocated."
+      "en": "Jointly choosing model size and token count changes how a fixed training budget is allocated.",
+      "brief": {
+        "background": {
+          "zh": "不少大模型在固定算力下增加参数，却没有同步增加训练数据。",
+          "en": "Large models often gained parameters without a corresponding increase in training tokens."
+        },
+        "contribution": {
+          "zh": "用不同模型与数据规模的组合估计预算最优点，提出参数量与词元数应同步扩展。",
+          "en": "Experiments estimate a compute-optimal balance in which parameters and tokens grow together."
+        },
+        "effect": {
+          "zh": "在与 Gopher 相近的训练计算量下，70B 的 Chinchilla 超过了 280B 的 Gopher，MMLU 平均准确率为 67.5%。",
+          "en": "At comparable training compute, 70B Chinchilla outperformed 280B Gopher and averaged 67.5% accuracy on MMLU."
+        }
+      }
     },
     {
       "id": "W7133224126",
@@ -719,7 +1869,21 @@
       "url": "https://arxiv.org/abs/2201.11903",
       "citations": 43387,
       "zh": "在少样本提示中提供中间推理步骤，观察模型在多步问题上的表现变化。",
-      "en": "Worked examples with intermediate reasoning steps improve performance on some multi-step tasks."
+      "en": "Worked examples with intermediate reasoning steps improve performance on some multi-step tasks.",
+      "brief": {
+        "background": {
+          "zh": "只展示问题和最终答案，难以让模型在新问题中复用多步解题过程。",
+          "en": "Question–answer examples alone may not convey a multi-step solution procedure."
+        },
+        "contribution": {
+          "zh": "把示例的中间步骤作为提示的一部分，研究其对不同模型规模和任务的影响。",
+          "en": "Worked demonstrations enable comparisons across reasoning tasks and model scales."
+        },
+        "effect": {
+          "zh": "在 GSM8K 上，540B 模型使用 8 个示例便超过了论文对比的带验证器微调 GPT-3 系统。",
+          "en": "On GSM8K, a 540B model with eight examples exceeded the compared fine-tuned GPT-3 system with a verifier."
+        }
+      }
     },
     {
       "id": "W7133227460",
@@ -731,7 +1895,21 @@
       "url": "https://arxiv.org/abs/2205.14135",
       "citations": 7390,
       "zh": "用分块和在线归一化减少显存读写，在保持精确注意力计算的同时提高速度。",
-      "en": "Tiling and online normalization cut memory transfers while preserving exact attention."
+      "en": "Tiling and online normalization cut memory transfers while preserving exact attention.",
+      "brief": {
+        "background": {
+          "zh": "标准注意力需要反复读写大型中间矩阵，显存带宽成为长序列训练的瓶颈。",
+          "en": "Repeated transfers of large intermediate matrices constrain long-sequence training."
+        },
+        "contribution": {
+          "zh": "以显存访问成本指导算法设计，无需近似或显式保存完整注意力矩阵。",
+          "en": "Accounting for memory traffic avoids materializing the full attention matrix without approximating attention."
+        },
+        "effect": {
+          "zh": "在论文的 GPT-2 实验中，序列长度为 1K 时获得约 3 倍端到端训练加速。",
+          "en": "The reported GPT-2 experiment achieved about threefold end-to-end training speedup at sequence length 1K."
+        }
+      }
     },
     {
       "id": "W7133211372",
@@ -743,7 +1921,102 @@
       "url": "https://arxiv.org/abs/2203.02155",
       "citations": 33923,
       "zh": "把人工示范、偏好排序和强化学习串联起来，让语言模型更好地遵循指令。",
-      "en": "Human demonstrations, preference rankings and reinforcement learning improve instruction following."
+      "en": "Human demonstrations, preference rankings and reinforcement learning improve instruction following.",
+      "brief": {
+        "background": {
+          "zh": "预测下一个词的目标与用户希望得到的回答并不总是一致。",
+          "en": "Next-token prediction does not always match user preferences."
+        },
+        "contribution": {
+          "zh": "把人类对回答的相对偏好转化为模型训练信号，并与单纯扩大模型规模比较。",
+          "en": "Human rankings become a training signal whose effects can be compared with scaling alone."
+        },
+        "effect": {
+          "zh": "在作者使用的提示分布上，人类评审更偏好 1.3B InstructGPT 的回答，胜过 175B GPT-3 的回答。",
+          "en": "On the authors’ prompt distribution, evaluators preferred responses from 1.3B InstructGPT over those from 175B GPT-3."
+        }
+      }
+    },
+    {
+      "id": "W4304195432",
+      "year": 2022,
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "alias": "ReAct",
+      "author": "Shunyu Yao",
+      "topic": "llm",
+      "url": "https://arxiv.org/abs/2210.03629",
+      "citations": 17722,
+      "zh": "让语言模型交替生成推理记录和任务动作，根据外部检索或环境反馈更新计划。",
+      "en": "The model alternates reasoning and actions, updating its plan from retrieved information or environmental feedback.",
+      "brief": {
+        "background": {
+          "zh": "单靠模型内部知识作答容易积累错误，单靠行动又难以修正计划。",
+          "en": "Reasoning without feedback can compound errors, while acting alone makes plan revision difficult."
+        },
+        "contribution": {
+          "zh": "将推理与工具交互放入同一循环，使模型可以边执行边修正判断。",
+          "en": "A single feedback loop connects reasoning with tool use and interactive decisions."
+        },
+        "effect": {
+          "zh": "在 ALFWorld 和 WebShop 上，相比论文对照方法，任务成功率分别提高 34 和 10 个百分点。",
+          "en": "Success rates rose by 34 and 10 percentage points on ALFWorld and WebShop respectively against the reported baselines."
+        }
+      },
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "W4221161695",
+      "year": 2022,
+      "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+      "alias": "Self-Consistency",
+      "author": "Xuezhi Wang",
+      "topic": "llm",
+      "url": "https://arxiv.org/abs/2203.11171",
+      "citations": 11222,
+      "zh": "独立采样多条解题路径，对得到的答案进行汇总，选择得到最多支持的答案。",
+      "en": "The decoder samples multiple solutions and aggregates support for their answers.",
+      "brief": {
+        "background": {
+          "zh": "贪心解码只保留一条推理路径，前面的错误可能直接改变最终答案。",
+          "en": "Greedy decoding commits to one path, so early errors can change the final answer."
+        },
+        "contribution": {
+          "zh": "只改变推理时的解码策略，就能利用不同解法之间的一致性。",
+          "en": "Agreement between paths becomes useful without further model training."
+        },
+        "effect": {
+          "zh": "相对论文的思维链提示基线，GSM8K 和 SVAMP 的准确率分别提升 17.9 和 11.0 个百分点。",
+          "en": "Compared with the reported chain-of-thought baseline, GSM8K and SVAMP accuracy rose by 17.9 and 11.0 points."
+        }
+      },
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "W4318718936",
+      "year": 2023,
+      "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+      "alias": "BLIP-2",
+      "author": "Junnan Li",
+      "topic": "pretrain",
+      "url": "https://arxiv.org/abs/2301.12597",
+      "citations": 13942,
+      "zh": "冻结两个预训练模型，用轻量查询 Transformer 分阶段对齐图像特征和文本生成。",
+      "en": "A lightweight querying Transformer aligns frozen vision and language models in two training stages.",
+      "brief": {
+        "background": {
+          "zh": "同时训练大型图像编码器和语言模型，视觉语言预训练成本很高。",
+          "en": "Jointly training large vision and language models is costly."
+        },
+        "contribution": {
+          "zh": "只训练跨模态连接模块即可复用现有视觉和语言模型。",
+          "en": "A small trainable bridge reuses existing unimodal models."
+        },
+        "effect": {
+          "zh": "零样本 VQAv2 得分比 Flamingo80B 高 8.7 个百分点，可训练参数约为其 1/54。",
+          "en": "On zero-shot VQAv2, BLIP-2 beat Flamingo80B by 8.7 points with about one fifty-fourth as many trainable parameters."
+        }
+      },
+      "addedAt": "2026-12-28"
     },
     {
       "id": "W7133208539",
@@ -755,7 +2028,21 @@
       "url": "https://arxiv.org/abs/2305.18290",
       "citations": 13895,
       "zh": "把偏好学习写成对成对回答的分类目标，无需单独训练奖励模型。",
-      "en": "A pairwise preference objective allows direct policy training without fitting a separate reward model."
+      "en": "A pairwise preference objective allows direct policy training without fitting a separate reward model.",
+      "brief": {
+        "background": {
+          "zh": "传统 RLHF 需要分别训练奖励模型和策略，训练流程较复杂。",
+          "en": "Standard RLHF requires separate reward modeling and policy optimization."
+        },
+        "contribution": {
+          "zh": "利用最优策略与奖励之间的关系，直接用偏好对优化语言模型。",
+          "en": "The relationship between rewards and optimal policies yields a direct objective for preference pairs."
+        },
+        "effect": {
+          "zh": "情感控制实验优于对比的 PPO 方法，在摘要和单轮对话上取得相近或更好的偏好结果。",
+          "en": "DPO improved sentiment control over the compared PPO setup and matched or improved summarization and single-turn dialogue preferences."
+        }
+      }
     },
     {
       "id": "W4322718191",
@@ -767,7 +2054,49 @@
       "url": "https://arxiv.org/abs/2302.13971",
       "citations": 31290,
       "zh": "研究公开数据和更长训练如何让较小的语言模型具备竞争力。",
-      "en": "Training on more tokens from public sources can make smaller language models competitive."
+      "en": "Training on more tokens from public sources can make smaller language models competitive.",
+      "brief": {
+        "background": {
+          "zh": "模型越大，推理部署越昂贵。较小模型能否通过更充分训练获得竞争力值得验证。",
+          "en": "Large models are costly to deploy, motivating longer training of smaller alternatives."
+        },
+        "contribution": {
+          "zh": "在多个规模上验证以公开来源语料进行充分预训练的路线。",
+          "en": "A family of model sizes tests extended pretraining on publicly available data."
+        },
+        "effect": {
+          "zh": "论文中的 LLaMA-13B 在多数所测基准上超过 GPT-3 175B，结果限于论文的评测配置。",
+          "en": "LLaMA-13B outperformed GPT-3 175B on most benchmarks under the paper’s evaluation protocols."
+        }
+      }
+    },
+    {
+      "id": "W4389326242",
+      "year": 2023,
+      "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+      "alias": "Mamba",
+      "author": "Albert Gu",
+      "topic": "sequence",
+      "url": "https://arxiv.org/abs/2312.00752",
+      "citations": 14925,
+      "zh": "让状态空间模型的参数依赖输入，并用硬件友好的并行扫描实现选择性状态更新。",
+      "en": "Input-dependent state space parameters and a hardware-aware scan selectively update memory.",
+      "brief": {
+        "background": {
+          "zh": "自注意力在长序列上代价高，固定状态转移又难以根据内容筛选信息。",
+          "en": "Attention is costly on long inputs and fixed state transitions limit content selection."
+        },
+        "contribution": {
+          "zh": "将内容选择机制和随序列长度线性扩展的计算结合。",
+          "en": "The model combines content selection with linear scaling in sequence length."
+        },
+        "effect": {
+          "zh": "在论文语言建模实验中，Mamba-3B 优于同规模 Transformer，并接近参数量约两倍的 Transformer。",
+          "en": "In the reported language experiments Mamba-3B beat similarly sized Transformers and matched ones about twice its size."
+        }
+      },
+      "addedAt": "2026-12-28"
     }
-  ]
+  ],
+  "lastDiscovery": "2026-12-28"
 }
