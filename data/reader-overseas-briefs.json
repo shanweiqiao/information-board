@@ -1072,6 +1072,24 @@
       "summaryEn": "AI coding agents require clear definitions of done to ensure their work is verified, as they may generate code and pass initial checks without fully meeting expectations.",
       "summaryZh": "AI编程智能体需要明确的完成标准，以确保其工作得到验证，因为它们可能会生成代码并通过初步检查，却并未完全达到预期。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.vexov.app/": {
+      "sourceTitle": "VeXov – Zero-login chip-to-130kW-rack, photonics, and local LLM sizer",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "VeXov——零登录芯片至130kW机架、光子技术及本地大语言模型规模适配器",
+      "summaryEn": "VeXov offers a zero-login chip-to-130kW-rack solution integrating photonics, quantum, and local LLM sizer across 9 live domains with a live gauge for evidence agreement.",
+      "summaryZh": "VeXov 提供一种零登录的芯片至 130kW 机架解决方案，集成光子学、量子技术与本地大语言模型缩放器，覆盖 9 个实时域，并配有用于证据一致性的实时量规。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/Dodaios/Dodaios": {
+      "sourceTitle": "Stop managing your coding agents by hand",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "停止手动管理你的编程智能体",
+      "summaryEn": "Stop managing your coding agents by hand with Dodaios, a local open-source desktop assistant that handles task execution, parallel processing, and result aggregation for multiple AI tools.",
+      "summaryZh": "使用 Dodaios，无需再手动管理你的编程智能体；它是一款本地开源桌面助手，可负责多个 AI 工具的任务执行、并行处理和结果汇总。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
