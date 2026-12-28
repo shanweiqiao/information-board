@@ -8,42 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://vulcanveil.com/blog/open-weight-models": {
-      "sourceTitle": "Why Vulcan Veil runs on Chinese open weight models",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Vulcan Veil 为何基于中国开源权重模型运行",
-      "summaryEn": "Vulcan Veil uses Chinese open weight models hosted in the US with zero data retention due to cost, as these models offer commodity pricing and US hosting without data retention, contrasting with more expensive closed models.",
-      "summaryZh": "Vulcan Veil 使用托管于美国的中文开放权重模型，出于成本考虑实行零数据留存，因为这些模型提供通用定价和无需数据留存的美式托管，这与更昂贵的闭源模型形成对比。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://rex.mindmeld360.com/blog/should-you-run-another-ai-review-round-after-clean": {
-      "sourceTitle": "The Coding Agent Said No More Reviews Needed, Then a Fresh Judge Caught a Bug",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "编程智能体称无需再进行代码审查，随后另一位新评审员发现了一个漏洞",
-      "summaryEn": "The author describes how even after a coding agent recommends skipping a review round, a fresh review can still uncover real bugs, highlighting the importance of thorough testing even when initial tests pass.",
-      "summaryZh": "作者阐述了即使编程智能体建议跳过一轮代码审查，全新的代码审查仍可能发现真实缺陷，从而突显了即便初始测试通过，进行彻底测试的重要性。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://openai.com/index/gpt-ada-physics": {
-      "sourceTitle": "GPT-Ada helps physicists make progress on decades-old problems",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "GPT-Ada助力物理学家攻克数十年难题取得进展",
-      "summaryEn": "GPT-Ada assists physicists in modeling an accelerating universe and advancing research toward simulating the Standard Model in real time.",
-      "summaryZh": "GPT-Ada协助物理学家对加速膨胀的宇宙进行建模，并推动研究朝着实时模拟标准模型的方向发展。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/tidert/anytok": {
-      "sourceTitle": "Anytok – Offline LLM token counter and context X-Ray in Rust",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Anytok——基于Rust的离线大语言模型令牌计数器与上下文X-Ray",
-      "summaryEn": "Anytok is a 100% local, zero-latency, and self-contained Rust-based LLM token counter and context X-Ray tool with support for 810 model specifications and 6.57 million rules across 20 pre-tokenization grammars.",
-      "summaryZh": "Anytok 是一款 100% 本地化、零延迟且自包含的基于 Rust 的大语言模型令牌计数器与上下文 X-Ray 工具，支持 20 种预分词语法的 810 种模型规范以及 657 万条规则。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://www.vals.ai/research/hand-built-language-model": {
       "sourceTitle": "A Language Model Built by Hand",
       "scope": "excerpt",
@@ -1089,6 +1053,33 @@
       "titleZh": "停止手动管理你的编程智能体",
       "summaryEn": "Stop managing your coding agents by hand with Dodaios, a local open-source desktop assistant that handles task execution, parallel processing, and result aggregation for multiple AI tools.",
       "summaryZh": "使用 Dodaios，无需再手动管理你的编程智能体；它是一款本地开源桌面助手，可负责多个 AI 工具的任务执行、并行处理和结果汇总。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html": {
+      "sourceTitle": "Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "2026年开放权重大语言模型采用哪些注意力机制？",
+      "summaryEn": "Of the 110 open-weight LLMs examined in 2026, 88% below 100B parameters use GQA, and 68% at 500B or above use MLA.",
+      "summaryZh": "在2026年考察的110个大语言模型中，参数低于1000亿的开放权重大语言模型中有88%采用GQA，而参数达到5000亿及以上的大语言模型中有68%采用MLA。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/arora-raghav/ai-council": {
+      "sourceTitle": "AI Council: Counter LLM sycophancy with blind peer critique and Devil's Advocate",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "AI委员会：以盲审同行评议与魔鬼代言人机制，抵制大语言模型的阿谀奉承",
+      "summaryEn": "AI Council employs blind peer critique and Devil's Advocate review to stress-test decisions, propositions, and code with SHA-256 citations, using three specialist models and a Coordinator.",
+      "summaryZh": "AI Council 采用盲审同行评审与魔鬼代言人审查，借助 SHA-256 引用对决策、提案和代码进行压力测试，并使用三个专用模型及一名协调员。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL": {
+      "sourceTitle": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "BurnGuard——针对失控AI编程智能体支出的本地熔断机制",
+      "summaryEn": "BurnGuard blocks runaway subagents, cache-miss storms, and budget blowouts by analyzing Claude Code/Codex session logs locally.",
+      "summaryZh": "BurnGuard 通过在本地分析 Claude Code/Codex 会话日志，来阻止失控子代理、缓存未命中风暴以及预算超支。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
