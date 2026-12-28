@@ -10,6 +10,9 @@ on:
     paths:
       - '.github/workflows/conference-deadlines.yml'
       - 'scripts/update_conference_deadlines.py'
+      - 'scripts/update_academic_events.py'
+      - 'scripts/tests/academic-events.test.mjs'
+      - 'data/academic-event*.json'
       - 'scripts/ai_prices.py'
       - 'scripts/update_ai_briefing.py'
       - 'scripts/update_ai_news.py'
@@ -68,7 +71,16 @@ jobs:
       - name: Test model prices and official releases
         run: |
           python -m unittest discover -s scripts/tests -p 'test_ai_watch.py'
-          node --test scripts/tests/official-news.test.mjs scripts/tests/classic-papers.test.mjs
+          node --test scripts/tests/official-news.test.mjs scripts/tests/classic-papers.test.mjs scripts/tests/academic-events.test.mjs
+      - name: Refresh academic calendars on each organizer's local day
+        run: |
+          args=()
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            args+=(--force)
+          fi
+          if ! timeout 120s python scripts/update_academic_events.py "${args[@]}"; then
+            echo '::warning::Academic calendar refresh incomplete. Keeping the last snapshot.'
+          fi
       - name: Check news filters and collection windows
         run: python -m unittest discover -s scripts/tests -p 'test_reader_news.py'
       # A site push can catch up after a delayed hourly run. Only dispatch forces all sources.
@@ -151,7 +163,7 @@ jobs:
           fi
       - name: Save refreshed snapshots
         run: |
-          git add -- data/ai-quota-translations.json data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json data/reader-classics.json
+          git add -- data/academic-events.json data/ai-quota-translations.json data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json data/reader-classics.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
