@@ -1,4 +1,5 @@
-import { getPublic, isQuotaNotice, ordered, quotaCountdown, quotaTiming, quotaTimingLabel, refreshQuota } from './quota-sources.mjs';
+import { getPublic, isQuotaNotice, ordered, quotaCountdown, quotaTimingLabel, refreshQuota } from './quota-sources.mjs';
+import { quotaView } from './quota-view.mjs';
 import { favoriteButton } from './favorites.mjs';
 import { newsTitle, officialNews } from './official-news.mjs';
 import { t } from './language.mjs';
@@ -7,7 +8,7 @@ const remote = 'https://raw.githubusercontent.com/shanweiqiao/information-board/
 
 function watch(root) {
   const filters = root.querySelector('[data-filter-group]');
-  const { quota, tags, summaries, kindLabel, english } = JSON.parse(document.querySelector('#quota-seed').textContent);
+  const { quota, tags, translations, kindLabel, english } = JSON.parse(document.querySelector('#quota-seed').textContent);
   const timeFormat = new Intl.DateTimeFormat(t('zh-CN', 'en'), {
     timeZone: 'Asia/Shanghai', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
   });
@@ -56,67 +57,65 @@ function watch(root) {
   });
   applyFilter();
 
-  const summaryOf = (notice) => (english ? summaries[notice.id] ?? notice.summaryEnglish : undefined) ?? notice.summary;
   const productNames = { codex: ['Codex', 'OpenAI'], claude: ['Claude Code', 'Anthropic'], antigravity: ['Antigravity', 'Google'] };
+  const changes = new Map();
+  const tag = label => tags[label] ?? label;
+  const link = (url, label) => {
+    const a = node('a', label);
+    a.href = url;
+    return a;
+  };
+  const dateNode = (at, prefix = '') => {
+    const time = node('time', prefix + formatTime(at));
+    time.dateTime = at;
+    return time;
+  };
 
-  function renderHistory(provider, notices) {
-    const details = root.querySelector(`[data-quota="${provider}"] [data-quota-history]`);
-    if (!details) return;
-    const recent = notices.slice(1);
-    const key = recent.map((notice) => notice.id).join(',');
-    if (details.dataset.noticeIds === key) return;
-    details.dataset.noticeIds = key;
-    details.hidden = !recent.length;
-    details.querySelector('[data-quota-history-list]').replaceChildren(...recent.map((notice) => {
-      const row = node('li', '');
-      const time = node('time', formatTime(notice.at));
-      time.dateTime = notice.at;
-      const link = node('a', tags[notice.tags[0]] ?? notice.tags[0]);
-      link.href = notice.url;
-      row.append(time, link, node('p', summaryOf(notice)));
-      return row;
-    }));
-  }
-
-  function renderQuota(provider, notices) {
-    renderHistory(provider, notices);
-    const notice = notices[0];
-    if (!isQuotaNotice(provider, notice)) return;
-    const body = root.querySelector(`[data-quota="${provider}"] [data-quota-content]`);
-    const expired = notice.tags[0] === '赠送重置次数' && notice.expiresAt && Date.parse(notice.expiresAt) <= Date.now();
-    const label = expired ? '赠送重置已过期' : notice.tags[0];
-    const status = tags[label] ?? label;
-    const target = quotaTiming(notice);
-    if (body.firstElementChild?.dataset.id === notice.id && body.querySelector('.pill')?.textContent === status
-      && body.querySelector('[data-quota-target]')?.dataset.quotaTarget === target?.at) return;
+  function renderQuota(provider, now) {
+    const notice = quotaView(quota[provider], now, t, translations);
+    if (!notice) return;
+    changes.set(provider, notice.nextChange);
+    const card = root.querySelector('[data-quota="' + provider + '"]');
+    const body = card.querySelector('[data-quota-content]');
     const wrapper = node('div', '', 'notice');
     wrapper.dataset.id = notice.id;
     const meta = node('div', '', 'quota-meta');
-    meta.append(node('span', status, 'pill'), ...notice.tags.slice(1).map((tag) => node('span', tags[tag] ?? tag, 'pill')));
-    const time = node('time', formatTime(notice.at));
-    time.dateTime = notice.at;
-    const source = node('a', t('查看官方 X 原帖', 'Official post on X'));
-    source.href = notice.url;
-    meta.append(time);
-    const summary = summaryOf(notice);
-    const [name, publisher] = productNames[provider];
+    meta.append(...notice.labels.map(label => node('span', tag(label), 'pill')), dateNode(notice.at, notice.prefix + ' '));
     wrapper.append(meta);
-    if (target) {
+    for (const target of notice.timings) {
       const timing = node('div', '', 'quota-timing');
       timing.dataset.quotaTarget = target.at;
       timing.dataset.quotaKind = target.kind;
-      const date = node('time', formatTime(target.at));
-      date.dateTime = target.at;
-      const countdown = node('b', '');
+      timing.dataset.ended = String(target.ended);
+      const countdown = node('b', quotaCountdown(target, now, t));
       countdown.dataset.quotaCountdown = '';
-      timing.append(node('span', quotaTimingLabel(target.kind, t)), date, countdown);
+      timing.append(link(target.url, quotaTimingLabel(target.kind, t)), dateNode(target.at), countdown);
       wrapper.append(timing);
     }
-    wrapper.append(node('p', summary), source, favoriteButton({
-      url: notice.url, title: `${name} · ${status}`, source: publisher, date: notice.at, summary,
+    if (!notice.timings.some(row => !row.ended)) {
+      wrapper.append(node('div', t('暂无下一次统一重置时间', 'No upcoming reset time announced'), 'quota-unannounced'));
+    }
+    wrapper.append(node('p', notice.text));
+    if (notice.original && notice.original !== notice.text) {
+      const original = node('details', '', 'quota-original');
+      original.open = Boolean(body.querySelector('.quota-original[open]'));
+      const copy = node('p', notice.original);
+      copy.lang = 'en';
+      original.append(node('summary', t('英文原文', 'Original wording')), copy);
+      wrapper.append(original);
+    }
+    const [name, publisher] = productNames[provider];
+    wrapper.append(link(notice.url, notice.source), favoriteButton({
+      url: notice.url, title: name + ' · ' + tag(notice.labels[0]), source: publisher, date: notice.at, summary: notice.text,
     }));
     body.replaceChildren(wrapper);
-    updateTimers();
+    const details = card.querySelector('[data-quota-history]');
+    details.hidden = !notice.history.length;
+    details.querySelector('[data-quota-history-list]').replaceChildren(...notice.history.map(item => {
+      const row = node('li', '');
+      row.append(dateNode(item.at), link(item.url, item.labels.map(tag).join(' · ')), node('p', item.text));
+      return row;
+    }));
   }
 
   async function checkQuota() {
@@ -124,19 +123,21 @@ function watch(root) {
     updatingQuota = true;
     lastQuota = Date.now();
     try {
-      const cached = getPublic(`${remote}/ai-quota.json`).catch(() => ({}));
-      await Promise.allSettled(Object.keys(quota).map(async (provider) => {
-        // Antigravity's discovery indexes do not provide cross-origin browser
-        // access. Its next verified snapshot is fetched from the same public
-        // repository as the other tools and is refreshed by GitHub Actions.
-        const latest = provider === 'antigravity' ? Promise.resolve([]) : refreshQuota(provider, quota[provider]);
-        const saved = await cached;
-        if (Array.isArray(saved[provider])) {
-          quota[provider] = ordered([...quota[provider], ...saved[provider].filter((notice) => isQuotaNotice(provider, notice))]);
-          renderQuota(provider, quota[provider]);
-        }
-        quota[provider] = ordered([...quota[provider], ...await latest]);
-        renderQuota(provider, quota[provider]);
+      const cached = getPublic(remote + '/ai-quota.json').catch(() => ({}));
+      await Promise.allSettled(Object.keys(quota).map(async provider => {
+        const latest = provider === 'antigravity' ? [] : refreshQuota(provider, quota[provider]);
+        const saved = (await cached)[provider];
+        const merge = items => {
+          if (!Array.isArray(items)) return;
+          const next = ordered([...quota[provider], ...items.filter(item => isQuotaNotice(provider, item))]);
+          if (JSON.stringify(next) === JSON.stringify(quota[provider])) return;
+          quota[provider] = next;
+          renderQuota(provider, Date.now());
+        };
+        merge(saved);
+        // Never replace newly verified information with a stale copy from the local cache.
+        const ids = new Set(quota[provider].map(item => item.id));
+        merge((await latest).filter(item => !ids.has(item.id)));
       }));
     } finally {
       updatingQuota = false;
@@ -189,17 +190,14 @@ function watch(root) {
 
   function updateTimers() {
     const now = Date.now();
+    for (const provider of Object.keys(quota)) {
+      if (!changes.has(provider) || changes.get(provider) <= now) renderQuota(provider, now);
+    }
     for (const target of root.querySelectorAll('[data-quota-target]')) {
       const { quotaTarget: at, quotaKind: kind } = target.dataset;
       const countdown = target.querySelector('[data-quota-countdown]');
       const label = quotaCountdown({ at, kind }, now, t);
       if (countdown.textContent !== label) countdown.textContent = label;
-      countdown.hidden = false;
-      if (kind === 'deadline' && Date.parse(at) <= now) {
-        const pill = target.closest('.notice').querySelector('.pill');
-        const expired = tags['赠送重置已过期'] ?? '赠送重置已过期';
-        if (pill.textContent !== expired) pill.textContent = expired;
-      }
     }
   }
 

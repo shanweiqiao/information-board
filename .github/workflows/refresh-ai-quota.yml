@@ -9,6 +9,9 @@ on:
     paths:
       - '.github/workflows/refresh-ai-quota.yml'
       - 'scripts/update_ai_quota.mjs'
+      - 'scripts/claude-promotions.mjs'
+      - 'site/src/live/quota-time.mjs'
+      - 'site/src/live/quota-view.mjs'
       - 'scripts/tests/ai-quota.test.mjs'
       - 'site/src/live/quota-sources.mjs'
 

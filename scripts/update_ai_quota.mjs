@@ -3,6 +3,7 @@ import { promisify } from 'node:util';
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { refreshQuota, seedQuota, quotaProviders } from '../site/src/live/quota-sources.mjs';
+import { refreshOffers } from './claude-promotions.mjs';
 
 const output = fileURLToPath(new URL('../data/ai-quota.json', import.meta.url));
 const previous = await readFile(output, 'utf8').then(JSON.parse).catch((error) => {
@@ -11,7 +12,8 @@ const previous = await readFile(output, 'utf8').then(JSON.parse).catch((error) =
 });
 const quota = Object.fromEntries(await Promise.all(quotaProviders.map(async (provider) => {
   const cached = previous[provider]?.length ? previous[provider] : await seedQuota(provider);
-  const records = await refreshQuota(provider, cached);
+  const posts = await refreshQuota(provider, cached);
+  const records = provider === 'claude' ? await refreshOffers(posts) : posts;
   console.log(`${provider}: ${records.length} verified items`);
   return [provider, records];
 })));

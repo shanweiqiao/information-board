@@ -1,3 +1,6 @@
+import { resetSchedule, quotaTimings, pacificTime } from './quota-time.mjs';
+export { quotaTimingLabel, quotaCountdown } from './quota-time.mjs';
+
 const PROFILES = {
   codex: new Set(['thsottiaux', 'openaidevs', 'openai']),
   claude: new Set(['claudedevs', 'claudeai', 'anthropicai']),
@@ -7,6 +10,35 @@ const PROFILES = {
 export const quotaProviders = Object.keys(PROFILES);
 
 const KNOWN = {
+  '2137338978378641753': {
+    tags: ['疑似已触发'],
+    summary: 'Tibo 暗示已在北京时间 12 月 28 日 08:00 执行操作，预计 10–15 分钟后可见。原帖未明确提到重置，也未说明覆盖哪些套餐。',
+    summaryEnglish: 'Tibo hinted at an action at 08:00 Beijing time on Dec 28, with a 10–15 minute rollout. He did not explicitly confirm a reset or specify eligible plans.',
+  },
+  '2136995950824673692': {
+    tags: ['已确认刷新', '下一轮预告'],
+    summary: 'Plus 上一轮重置稍有延迟，现已完成。节日加赠的一轮预计最晚于北京时间 12 月 28 日 08:00 生效，适用套餐未说明。',
+  },
+  '2136595292728484104': {
+    tags: ['官方预告'],
+    summary: '上一轮重置已基本生效。第二轮预计最迟于北京时间 12 月 27 日 08:00 生效。',
+  },
+  '2134162240869916889': {
+    tags: ['官方预告'],
+    summary: 'Tibo 预告最晚于北京时间 12 月 20 日 08:00 重置额度。',
+  },
+  '2136233307503525904': {
+    tags: ['官方刷新公告', '额度调整'],
+    summary: 'Antigravity 为 Gemini 赠送节日额度重置。原定的每周刷新时间保持不变。',
+  },
+  '2133981701261189459': {
+    tags: ['额度调整'],
+    summary: 'Antigravity 各套餐均可使用 Gemini Helium。与 Hydrogen 相比，单个任务的额度消耗最多减少 30%。',
+  },
+  '2129671417801441444': {
+    tags: ['额度显示'],
+    summary: '可在 Antigravity 设置中开启上下文用量和额度显示。',
+  },
   '2129336314948681895': {
     tags: ['官方刷新公告'],
     summary: 'Antigravity 团队负责人 Varun Mohan 宣布，产品达到 500 万周活用户之际，向所有用户重置 Gemini 额度。原帖未承诺 Claude 等第三方模型的额度重置，也未公布下一次统一重置时间。',
@@ -40,7 +72,8 @@ const KNOWN = {
 };
 
 const fallback = {
-  codex: ['https://x.com/thsottiaux/status/2127987172976529572', 'https://x.com/thsottiaux/status/2127647342405054646'],
+  codex: ['2137338978378641753', '2136995950824673692', '2136595292728484104']
+    .map(id => 'https://x.com/thsottiaux/status/' + id),
   claude: ['https://x.com/ClaudeDevs/status/2120275296637321476'],
   antigravity: [
     'https://x.com/_mohansolo/status/2129336314948681895',
@@ -80,20 +113,19 @@ function textOfEmbed(html) {
     .replace(/\s+/g, ' ').trim();
 }
 
-function describe(text) {
+function describe(text, schedule) {
   if (!/\b(?:reset|resets|resetting|refreshed)\b/i.test(text)) return null;
   const tags = [];
-  if (/banked reset|(?:free|saved|one) (?:full )?reset|reset (?:credit|card)|granted (?:a|one) reset/i.test(text)) {
+  if (schedule.expiresAt || /banked reset|(?:free|saved|one) (?:full )?reset|reset (?:credit|card)|granted (?:a|one) reset/i.test(text)) {
     tags.push('赠送重置次数');
   } else if (/we(?:['’]ve| have) reset|(?:global |usage |rate.limit )reset (?:is (?:now )?(?:live|complete|done)|(?:has|have) (?:landed|rolled out|completed))|(?:all done|completed).{0,50}reset|reset.{0,55}\b(?:complete|done|landed|has been applied)\b/i.test(text)) {
     tags.push('已确认刷新');
   }
-  if (/\b(?:reset|resetting)\b.{0,50}\b(?:tomorrow|later today|around \d|by end of day|by eod|next week)\b|\b(?:tomorrow|later today)\b.{0,35}\breset\b|we(?:['’]ll| will) (?:now )?reset/i.test(text)) {
+  if (!schedule.expiresAt && (schedule.nextResetBy || schedule.estimatedResetAt || /\b(?:reset|resetting)\b.{0,50}\b(?:tomorrow|later today|around \d|by end of day|by eod|next week)\b|\b(?:tomorrow|later today)\b.{0,35}\breset\b|we(?:['’]ll| will) (?:now )?reset/i.test(text))) {
     tags.push(tags.length ? '下一轮预告' : '官方预告');
   }
   if (!tags.length) return null;
-  const words = text.split(/\s+/);
-  return { tags, summary: words.slice(0, 24).join(' ') + (words.length > 24 ? '…' : '') };
+  return { tags };
 }
 
 // Discovery indexes are not authoritative. Classify only the text returned by
@@ -116,19 +148,52 @@ function describeAntigravity(text, account) {
   if (bonus.test(text)) tags.push('赠送额度');
   if (adjustment.test(text)) tags.push('额度调整');
   if (!tags.length) return null;
-  // Keep the excerpt short. A timestamp is the post time, not an inferred reset or expiry time.
-  const words = text.split(/\s+/);
-  return { tags, summary: words.slice(0, 22).join(' ') + (words.length > 22 ? '…' : '') };
+  return { tags };
+}
+
+const shortSummary = {
+  '赠送重置次数': '官方发布了赠送重置的使用说明。',
+  '已确认刷新': '官方确认已完成一轮额度重置。',
+  '下一轮预告': '另有一轮重置预告。',
+  '官方预告': '官方预告将重置额度。',
+  '官方刷新公告': '官方发布了额度重置公告。',
+  '额度调整': '官方调整了额度规则。',
+  '赠送额度': '官方公布了赠送额度活动。',
+};
+
+export function isOffer(item) {
+  if (typeof item?.url !== 'string') return false;
+  const id = item.url.match(/^https:\/\/support\.claude\.com\/en\/articles\/(\d+)-[a-z0-9-]+$/)?.[1];
+  return Boolean(id && item.id === 'claude-help-' + id && item.account === 'support.claude.com'
+    && Date.parse(item.promotionEndsAt) > Date.parse(item.at));
 }
 
 export function isQuotaNotice(provider, notice) {
   const source = officialStatus(notice?.url, provider);
-  return Boolean(source && source.id === notice.id && source.account === notice.account &&
+  return Boolean(((source && source.id === notice.id && source.account === notice.account)
+    || (provider === 'claude' && isOffer(notice))) &&
     Array.isArray(notice.tags) && notice.tags.length && notice.tags.every((tag) => typeof tag === 'string') &&
     typeof notice.summary === 'string' && Number.isFinite(Date.parse(notice.at)));
 }
 
-export async function verify(provider, link, fetcher = fetch) {
+// A vague button reference alone is not evidence of a reset. Only surface
+// matching rollout hints when Tibo previously gave this precise time.
+function rolloutHint(text, author, at, previous) {
+  if (author !== 'thsottiaux' || !/\b(?:something|(?:the|a) button) was pressed\b/i.test(text)
+    || !/\bminutes?\b/i.test(text)) return null;
+  const action = pacificTime(text, at);
+  const elapsed = Date.parse(at) - Date.parse(action);
+  if (!(elapsed >= 0 && elapsed <= 60 * 60_000)) return null;
+  const forecast = previous.find(row => row.account === author &&
+    row.tags.some(label => ['官方预告', '下一轮预告', '已确认刷新', '疑似已触发'].includes(label)));
+  if (Date.parse(forecast?.nextResetBy || forecast?.estimatedResetAt) !== Date.parse(action)) return null;
+  return {
+    tags: ['疑似已触发'],
+    summary: 'Tibo 提到在此前预告的时刻执行了操作，但未明确确认重置或适用范围。',
+  };
+}
+
+export async function verify(provider, link, fetcher = fetch, previous = []) {
   const candidate = officialStatus(link, provider);
   if (!candidate) return null;
   const api = new URL('https://publish.x.com/oembed');
@@ -140,53 +205,37 @@ export async function verify(provider, link, fetcher = fetch) {
   if (!verified || verified.id !== candidate.id || verified.account !== candidate.account || author.hostname !== 'x.com' || author.pathname.toLowerCase().replace(/\/$/, '') !== `/${candidate.account}`) return null;
   const text = textOfEmbed(embed.html);
   if (!text) return null;
-  const details = KNOWN[verified.id] || (provider === 'antigravity' ? describeAntigravity(text, candidate.account) : describe(text));
+  if (/\b(?:password|credentials?|passcode|api key)\b/i.test(text)) return null;
+  const at = statusDate(verified.id);
+  const schedule = resetSchedule(text, at);
+  const details = KNOWN[verified.id] || (provider === 'antigravity'
+    ? describeAntigravity(text, candidate.account)
+    : describe(text, schedule) || rolloutHint(text, verified.account, at, previous));
   if (!details) return null;
-  return { ...details, id: verified.id, url: verified.url, account: verified.account, at: statusDate(verified.id) };
+  const original = text.slice(0, 500);
+  const summary = details.summary || details.tags.map(tag => shortSummary[tag]).join('');
+  return { ...verified, at, ...schedule, ...details, summary, original,
+    ...(!details.summary ? { autoSummary: true } : {}) };
 }
 
 export function quotaTiming(notice) {
-  const known = KNOWN[notice.id] || {};
-  const times = [
-    ['deadline', notice.expiresAt ?? known.expiresAt],
-    ['latest', notice.nextResetBy ?? known.nextResetBy],
-    ['estimate', notice.estimatedResetAt ?? known.estimatedResetAt],
-  ];
-  const match = times.find(([, at]) => Number.isFinite(Date.parse(at)));
-  return match ? { kind: match[0], at: match[1] } : null;
-}
-
-export function quotaTimingLabel(kind, t) {
-  if (kind === 'deadline') return t('使用截止', 'Redemption deadline');
-  if (kind === 'latest') return t('官方预告最晚时间', 'Latest announced reset time');
-  return t('预估刷新时间', 'Estimated reset time');
-}
-
-export function quotaCountdown(target, now, t) {
-  const seconds = Math.ceil((Date.parse(target.at) - now) / 1000);
-  if (seconds <= 0) {
-    return target.kind === 'deadline'
-      ? t('使用已截止', 'Redemption closed')
-      : t('已到预告时间，等待官方确认', 'Announced time reached. Awaiting confirmation.');
-  }
-  const days = Math.floor(seconds / 86400);
-  const clock = [Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60]
-    .map((value) => String(value).padStart(2, '0')).join(':');
-  const duration = days ? t(`${days} 天 ${clock}`, `${days}d ${clock}`) : clock;
-  return target.kind === 'deadline'
-    ? t(`距截止 ${duration}`, `Closes in ${duration}`)
-    : t(`距预告时间 ${duration}`, `Announced time in ${duration}`);
+  return quotaTimings({ ...KNOWN[notice.id], ...notice })[0] || null;
 }
 
 export function ordered(entries) {
-  return [...new Map(entries.map((item) => [item.id, item])).values()]
-    .sort((a,b) => b.at.localeCompare(a.at)).slice(0, 3);
+  const sorted = [...new Map(entries.map(item => [item.id, item])).values()]
+    .sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
+  // A newer X post must not remove a still-redeemable gift or an ongoing offer.
+  return sorted.filter((item, index) => index < 3 ||
+    Date.parse(item.promotionEndsAt) > Date.now() || Date.parse(item.expiresAt) > Date.now());
 }
 
 async function candidates(provider, fetcher) {
   if (provider === 'codex') {
     const feed = await getPublic('https://codex-reset.com/api/feed', 'json', fetcher);
-    return (feed.tweets || []).filter((item) => /\breset(?:s|ting)?\b/i.test(item.text || '')).map((post) => post.url);
+    return [...(feed.tweets || []), ...(feed.radar_context || [])]
+      .filter(post => /\b(?:reset(?:s|ting)?|was pressed)\b/i.test(post.text || ''))
+      .map(post => post.url);
   }
   if (provider === 'antigravity') {
     // Two independent public discovery indexes; neither supplies the published text.
@@ -214,11 +263,12 @@ export async function refreshQuota(provider, cached = [], fetcher = fetch) {
     const item = officialStatus(link, provider);
     if (item) records.set(item.id, item);
   }
-  const prior = new Set(cached.map((item) => item.id));
-  const cutoff = cached[0]?.at || '';
+  const posts = cached.filter(item => !isOffer(item));
+  const prior = new Set(posts.map(item => item.id));
+  const cutoff = posts[0]?.at || '';
   const pending = [...records.values()].sort((a,b) => b.id.localeCompare(a.id))
     .filter((item) => !prior.has(item.id) && (!cutoff || statusDate(item.id) > cutoff)).slice(0, 5);
-  const verified = await Promise.allSettled(pending.map((item) => verify(provider, item.url, fetcher)));
+  const verified = await Promise.allSettled(pending.map((item) => verify(provider, item.url, fetcher, posts)));
   const next = verified.flatMap((result) => result.status === 'fulfilled' && result.value ? [result.value] : []);
   return ordered([...cached, ...next]);
 }

@@ -13,6 +13,8 @@ on:
       - 'scripts/ai_prices.py'
       - 'scripts/update_ai_briefing.py'
       - 'scripts/update_ai_news.py'
+      - 'scripts/translate_quota.py'
+      - 'scripts/tests/test_quota_translation.py'
       - 'scripts/tests/test_ai_watch.py'
       - 'scripts/tests/official-news.test.mjs'
       - 'data/ai-briefing.json'
@@ -79,7 +81,9 @@ jobs:
         id: briefs
         run: |
           python -m unittest discover -s scripts/tests -p 'test_overseas_briefs.py'
+          python -m unittest discover -s scripts/tests -p 'test_quota_translation.py'
           echo "pending=$(python scripts/update_overseas_briefs.py --plan)" >> "$GITHUB_OUTPUT"
+          echo "quota=$(python scripts/translate_quota.py --plan)" >> "$GITHUB_OUTPUT"
       # Separate archives keep peak disk use down while restoring/saving the 7B model.
       - name: Cache llama.cpp and Qwen English summarizer
         uses: actions/cache@v4
@@ -91,7 +95,7 @@ jobs:
           key: overseas-${{ runner.os }}-${{ runner.arch }}-llama-b12774-qwen3-1.7b-q8-v2
       - name: Cache Hy-MT3 Chinese translator
         uses: actions/cache@v4
-        if: steps.briefs.outputs.pending != '0'
+        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.quota != '0'
         with:
           path: ${{ runner.temp }}/overseas-model/hy-mt3-7b-q4_k_m.gguf
           key: overseas-hy-mt3-7b-q4-k-m-e08a5098918c
@@ -100,6 +104,12 @@ jobs:
           # Save successful work even when a new item still needs a retry.
           if ! timeout 690s python scripts/update_overseas_briefs.py --cache "$RUNNER_TEMP/overseas-model"; then
             echo '::warning::Overseas generation incomplete. Saving progress for the next refresh.'
+          fi
+      - name: Translate verified usage notices
+        if: steps.briefs.outputs.quota != '0'
+        run: |
+          if ! timeout 110s python scripts/translate_quota.py --cache "${{ runner.temp }}/overseas-model"; then
+            echo '::warning::Retaining quota summaries. Translation will retry next run.'
           fi
       - name: Refresh paper citation index
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 23 * * *'
@@ -121,7 +131,7 @@ jobs:
           fi
       - name: Save refreshed snapshots
         run: |
-          git add -- data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json
+          git add -- data/ai-quota-translations.json data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

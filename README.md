@@ -8,9 +8,9 @@
 - [大模型接入](https://shanweiqiao.github.io/information-board/model-access/)
 - [爱好](https://shanweiqiao.github.io/information-board/bookshelf/)
 
-Codex、Claude Code 和 Google Antigravity 的额度卡片收录经 X 官方嵌入接口核验的公告（公开重置、预告、赠送额度和额度调整），页面首屏使用已核验快照，打开后约每分钟检查更新。Antigravity 的候选原帖由 Antigravity Reset 与 AGY Hub 公开索引发现，只接受官方账号和团队负责人原帖；公告时间不是个人账户刷新时间。常规计划规则与公开重置公告分开显示。 [Antigravity 额度规则](https://antigravity.google/docs/plans/)
+Codex、Claude Code 和 Google Antigravity 的额度卡片展示已核验的公告和近期记录。X 原帖通过官方嵌入接口核对作者。Claude 还读取[官方帮助中心](https://support.claude.com/en/)的用量活动说明。预告按发帖地日期及 PST、PDT 或 PT 解析，页面统一显示北京时间。没有明确时间就不推算倒计时。统一重置、赠送重置使用截止、双倍用量结束分别计时，个人常规刷新时间请在各自账户中查看。
 
-[额度 Actions 工作流](.github/workflows/refresh-ai-quota.yml) 每五分钟检查一次三个工具的额度公告，只有快照变化时提交。网页可读取最新公开快照，日常 Pages 构建也会纳入该快照。GitHub 可能延迟调度。账号私有额度在服务商的账户页面查看。
+[额度采集](.github/workflows/refresh-ai-quota.yml)每 5 分钟安排检查，页面打开时约每分钟检查快照。公开索引仅用于发现原帖，来源异常时保留之前的核验结果。新英文公告先提供中文概要和原文，后续由[定时构建](.github/workflows/conference-deadlines.yml)复用 Hy-MT3 翻译并按原文缓存。计时只使用原始公告的时间信息。GitHub 调度可能延迟。
 
 GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署，无需个人访问令牌。失败的来源保留上次收录记录。页面上的研究列表链接到两家公司的官网。
 

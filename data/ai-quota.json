@@ -1,81 +1,104 @@
 {
   "codex": [
     {
+      "url": "https://x.com/thsottiaux/status/2137338978378641753",
+      "account": "thsottiaux",
+      "id": "2137338978378641753",
+      "at": "2026-12-28T00:04:56.940Z",
+      "tags": [
+        "疑似已触发"
+      ],
+      "summary": "Tibo 暗示已在北京时间 12 月 28 日 08:00 执行操作，预计 10–15 分钟后可见。原帖未明确提到重置，也未说明覆盖哪些套餐。",
+      "summaryEnglish": "Tibo hinted at an action at 08:00 Beijing time on Dec 28, with a 10–15 minute rollout. He did not explicitly confirm a reset or specify eligible plans.",
+      "original": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice."
+    },
+    {
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "account": "thsottiaux",
+      "id": "2136995950824673692",
+      "at": "2026-12-27T01:21:52.798Z",
+      "nextResetBy": "2026-12-28T00:00:00.000Z",
       "tags": [
         "已确认刷新",
         "下一轮预告"
       ],
-      "summary": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
-      "id": "2136995950824673692",
-      "url": "https://x.com/thsottiaux/status/2136995950824673692",
-      "account": "thsottiaux",
-      "at": "2026-12-27T01:21:52.798Z"
+      "summary": "Plus 上一轮重置稍有延迟，现已完成。节日加赠的一轮预计最晚于北京时间 12 月 28 日 08:00 生效，适用套餐未说明。",
+      "original": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST."
     },
     {
-      "tags": [
-        "官方预告"
-      ],
-      "summary": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
-      "id": "2136595292728484104",
       "url": "https://x.com/thsottiaux/status/2136595292728484104",
       "account": "thsottiaux",
-      "at": "2026-12-25T22:49:48.464Z"
-    },
-    {
+      "id": "2136595292728484104",
+      "at": "2026-12-25T22:49:48.464Z",
+      "nextResetBy": "2026-12-27T00:00:00.000Z",
       "tags": [
         "官方预告"
       ],
-      "summary": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
-      "id": "2134162240869916889",
-      "url": "https://x.com/thsottiaux/status/2134162240869916889",
-      "account": "thsottiaux",
-      "at": "2026-12-19T05:41:43.697Z"
+      "summary": "上一轮重置已基本生效。第二轮预计最迟于北京时间 12 月 27 日 08:00 生效。",
+      "original": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays."
     }
   ],
   "claude": [
     {
+      "id": "claude-help-19096155",
+      "account": "support.claude.com",
+      "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "at": "2026-12-21T19:00:00.000Z",
+      "tags": [
+        "双倍用量"
+      ],
+      "promotionEndsAt": "2027-01-04T00:00:00.000Z",
+      "expiresAt": "2026-12-25T07:59:00.000Z",
+      "summary": "符合条件的订阅用户可享双倍用量，适用于 Claude Code。部分用户另获一次手动重置，需在截止前使用。",
+      "summaryEnglish": "Eligible plans get double usage, including Claude Code. Some subscribers also receive a one-time reset to redeem separately."
+    },
+    {
+      "url": "https://x.com/claudedevs/status/2120275296637321476",
+      "account": "claudedevs",
+      "id": "2120275296637321476",
+      "at": "2026-11-10T21:59:58.185Z",
+      "expiresAt": "2026-12-10T22:00:00Z",
       "tags": [
         "赠送重置次数"
       ],
       "summary": "Claude Developers 赠送 Pro、Max、Ultra 和 Team 用户一次完整重置，覆盖模型和用量限制。可在美西时间 12 月 10 日 14:00 前使用，对应北京时间 12 月 11 日 06:00 前。",
-      "expiresAt": "2026-12-10T22:00:00Z",
-      "id": "2120275296637321476",
-      "url": "https://x.com/claudedevs/status/2120275296637321476",
-      "account": "claudedevs",
-      "at": "2026-11-10T21:59:58.185Z"
+      "original": "We've given all Pro, Max, Ultra, and Team users one free full reset, across all models and limits. Use it anytime before December 10 at 2:00PM PT. We recently fixed a few small issues that used more limits than intended, and the Fable resets didn't do much for those of you who'd…"
     }
   ],
   "antigravity": [
     {
-      "tags": [
-        "已确认刷新",
-        "额度调整"
-      ],
-      "summary": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅 We’ve changed the reset system so your weekly refresh time is…",
-      "id": "2136233307503525904",
       "url": "https://x.com/_mohansolo/status/2136233307503525904",
       "account": "_mohansolo",
-      "at": "2026-12-24T22:51:24.461Z"
-    },
-    {
+      "id": "2136233307503525904",
+      "at": "2026-12-24T22:51:24.461Z",
       "tags": [
+        "官方刷新公告",
         "额度调整"
       ],
-      "summary": "Gemini Helium is now available in Antigravity across all tiers. It performs well on evals for its model class. More importantly, in…",
-      "id": "2133981701261189459",
+      "summary": "Antigravity 为 Gemini 赠送节日额度重置。原定的每周刷新时间保持不变。",
+      "original": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅 We’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. Resets should only be positive 🙂 Happy holidays everyone ❤️"
+    },
+    {
       "url": "https://x.com/_mohansolo/status/2133981701261189459",
       "account": "_mohansolo",
-      "at": "2026-12-18T17:44:19.700Z"
-    },
-    {
+      "id": "2133981701261189459",
+      "at": "2026-12-18T17:44:19.700Z",
       "tags": [
         "额度调整"
       ],
-      "summary": "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity!…",
-      "id": "2129671417801441444",
+      "summary": "Antigravity 各套餐均可使用 Gemini Helium。与 Hydrogen 相比，单个任务的额度消耗最多减少 30%。",
+      "original": "Gemini Helium is now available in Antigravity across all tiers. It performs well on evals for its model class. More importantly, in AGY, the model consumes up to 30% less quota per task and has a 40% lower cancellation rate than Hydrogen. This is a big update, you should see a…"
+    },
+    {
       "url": "https://x.com/_mohansolo/status/2129671417801441444",
       "account": "_mohansolo",
-      "at": "2026-12-06T20:16:48.042Z"
+      "id": "2129671417801441444",
+      "at": "2026-12-06T20:16:48.042Z",
+      "tags": [
+        "额度显示"
+      ],
+      "summary": "可在 Antigravity 设置中开启上下文用量和额度显示。",
+      "original": "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity! Larger context window doesn't mean better quality and can purely increase quota usage but we wanted to increase transparency in the app."
     }
   ]
 }
