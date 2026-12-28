@@ -5,6 +5,7 @@ import overseasTopics from '../../../data/reader-overseas-topics.json';
 import topicPatterns from '../../../data/reader-topics.json';
 import citationTopics from '../../../data/reader-citation-topics.json';
 import technicalBriefs from '../../../data/reader-technical-briefs.json';
+import ClassicPapers from './ClassicPapers.astro';
 import ReadingDetails from './ReadingDetails.astro';
 import type { Brief } from './TechnicalBrief.astro';
 import FavoriteButton from './FavoriteButton.astro';
@@ -109,8 +110,8 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
   <header class="archive-header-shared reader-header">
     <div class="archive-header-main"><h1 class="archive-title">{t('阅读与订阅', 'Reading')}</h1></div>
     <div class="archive-copy">
-      <p class="archive-subtitle">{t('公众号、小红书、海外研究动态与最新 arXiv 论文。', 'WeChat, Xiaohongshu, overseas research, and recent arXiv papers.')}</p>
-      <p class="archive-note"><a href="#reader-overseas-heading">{t('跳到海外研究动态', 'Jump to overseas research')}</a> · <a href="#reader-papers-heading">{t('跳到最新论文', 'Jump to recent papers')}</a> · <a href={siteLink('/model-access/#codex', english)}>{t('Codex 使用说明', 'Codex setup')}</a></p>
+      <p class="archive-subtitle">{t('公众号、小红书、海外研究动态、最新论文与经典高引论文。', 'WeChat, Xiaohongshu, overseas research, recent papers, and highly cited classics.')}</p>
+      <p class="archive-note"><a href="#reader-overseas-heading">{t('跳到海外研究动态', 'Jump to overseas research')}</a> · <a href="#reader-papers-heading">{t('跳到最新论文', 'Jump to recent papers')}</a> · <a href="#reader-classics-heading">{t('经典高引论文', 'Highly cited classics')}</a> · <a href={siteLink('/model-access/#codex', english)}>{t('Codex 使用说明', 'Codex setup')}</a></p>
     </div>
   </header>
 
@@ -299,7 +300,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
     <div class="section-heading">
       <div>
         <h2 id="reader-papers-heading">{t('最新论文', 'Recent papers')}</h2>
-        <p>{t('近 7 天的 arXiv 论文。多选时，论文需同时符合所有词条。', 'Papers from the past seven days. Results must match every selected term.')}</p>
+        <p>{t('近 7 天的 arXiv 论文。多选时，论文需同时符合所有词条。', 'Papers from the past seven days. Results must match every selected term.')} <a href="#reader-classics-heading">{t('按年代看经典论文', 'Explore classics by year')}</a></p>
       </div>
       {lastCheck && <span class="muted">{t('最近检查', 'Last checked')} <time datetime={lastCheck}>{dateLabel(lastCheck, 'Asia/Shanghai')}</time></span>}
     </div>
@@ -388,6 +389,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
       </ul>
     </details>
   </section>
+  <ClassicPapers />
   <template data-article-actions>
     <div class="article-actions">
       <button type="button" data-codex-export disabled>{t('导出给 Codex', 'Export to Codex')}</button>

@@ -27,6 +27,8 @@ on:
       - 'scripts/tests/test_reader_news.py'
       - 'scripts/paper_authorship.py'
       - 'scripts/update_paper_index.mjs'
+      - 'scripts/update_classic_citations.mjs'
+      - 'scripts/tests/classic-papers.test.mjs'
       - 'site/**'
 
 concurrency:
@@ -64,7 +66,7 @@ jobs:
       - name: Test model prices and official releases
         run: |
           python -m unittest discover -s scripts/tests -p 'test_ai_watch.py'
-          node --test scripts/tests/official-news.test.mjs
+          node --test scripts/tests/official-news.test.mjs scripts/tests/classic-papers.test.mjs
       - name: Check news filters and collection windows
         run: python -m unittest discover -s scripts/tests -p 'test_reader_news.py'
       # A site push can catch up after a delayed hourly run. Only dispatch forces all sources.
@@ -117,6 +119,9 @@ jobs:
           if ! timeout 125s node scripts/update_paper_index.mjs; then
             echo '::warning::Citation refresh did not complete. Keeping the last index.'
           fi
+          if ! timeout 30s node scripts/update_classic_citations.mjs; then
+            echo '::warning::Keeping the last complete classic paper counts.'
+          fi
       - name: Refresh vendor news, prices and benchmarks
         run: |
           args=()
@@ -131,7 +136,7 @@ jobs:
           fi
       - name: Save refreshed snapshots
         run: |
-          git add -- data/ai-quota-translations.json data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json
+          git add -- data/ai-quota-translations.json data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json data/reader-classics.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

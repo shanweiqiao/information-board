@@ -1,3 +1,4 @@
+import { initClassics } from './classic-controls.mjs';
 import { initPaperSearch } from './papers.mjs';
 import { initArticleDetails } from './article-details.mjs';
 import { initArticleChat } from './article-chat.mjs';
@@ -93,6 +94,7 @@ function initReader() {
   initialized.add(root);
   initArticleDetails(root);
   initArticleChat(root);
+  initClassics(root.querySelector('[data-classics]'));
   const paperList = root.querySelector('[data-paper-list]');
   const socialList = root.querySelector('[data-social-list]');
   const papers = paperList?.matches('[data-topic-patterns]') ? initPaperSearch(paperList) : null;

@@ -8,6 +8,10 @@
 - [大模型接入](https://shanweiqiao.github.io/information-board/model-access/)
 - [爱好](https://shanweiqiao.github.io/information-board/bookshelf/)
 
+[经典高引论文](https://shanweiqiao.github.io/information-board/reading/#reader-classics-heading)与最新 arXiv 论文、动态引用榜分别维护。首次打开以 Transformer 为中心，显示 2016–2018 年的代表作。每篇的「看同期论文」切换中心，可按年代、研究方向、方法、第一作者和引用数浏览。中文和英文共用 [精选目录](data/reader-classics.json)。年份对应原文链接的版本，arXiv 采用首次提交年。每篇选择一个 OpenAlex ID，不累加不同版本的引用。
+
+日常采集会在距上次核验满七天后检查引用数。也可运行 `node scripts/update_classic_citations.mjs --force` 重新核对。只有 ID、标题与计数全部通过检查才会更新快照。选篇与导读由人工维护。
+
 Codex、Claude Code 和 Google Antigravity 的额度卡片展示已核验的公告和近期记录。X 原帖通过官方嵌入接口核对作者。Claude 还读取[官方帮助中心](https://support.claude.com/en/)的用量活动说明。预告按发帖地日期及 PST、PDT 或 PT 解析，页面统一显示北京时间。没有明确时间就不推算倒计时。统一重置、赠送重置使用截止、双倍用量结束分别计时，个人常规刷新时间请在各自账户中查看。
 
 [额度采集](.github/workflows/refresh-ai-quota.yml)每 5 分钟安排检查，页面打开时约每分钟检查快照。公开索引仅用于发现原帖，来源异常时保留之前的核验结果。新英文公告先提供中文概要和原文，后续由[定时构建](.github/workflows/conference-deadlines.yml)复用 Hy-MT3 翻译并按原文缓存。计时只使用原始公告的时间信息。GitHub 调度可能延迟。
