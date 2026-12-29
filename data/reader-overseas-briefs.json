@@ -8,33 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026": {
-      "sourceTitle": "PRC introduces export controls for open-weight models",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "中国对开放权重模型实施出口管制",
-      "summaryEn": "China introduces export controls on 23 AI technologies, including model weights, affecting open-weight models and future releases.",
-      "summaryZh": "中国对包括模型权重在内的23项人工智能技术实施出口管制，影响开放权重模型及未来发布版本。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://commontraces.org/": {
-      "sourceTitle": "Upload your agent logs to accelerate open-source LLM research",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "上传您的智能体日志，加速开源大语言模型研究",
-      "summaryEn": "The excerpt provides information about sharing traces, as mentioned in the linked resource.",
-      "summaryZh": "该摘录提供了有关共享轨迹的信息，如所链接资源中所提及。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://playback.dev/": {
-      "sourceTitle": "Show HN: Playback – Shake your iOS app to send a bug your coding agent can fix",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "回放——摇晃你的 iOS 应用，提交一个可让编程智能体修复的漏洞",
-      "summaryEn": "Playback allows iOS app testers to send bug reports via shaking the phone, capturing screenshots, the last 30 seconds of activity, and steps to reproduce, with no forms or screenshots to attach.",
-      "summaryZh": "回放功能允许 iOS 应用测试人员通过摇晃手机、截取截图、捕获最近 30 秒的活动记录以及复现步骤来提交缺陷报告，无需附加表单或截图。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/": {
       "sourceTitle": "Bringing real-time security oversight to AI agents",
       "scope": "excerpt",
@@ -1009,6 +982,24 @@
       "titleZh": "Truearrow 编程智能体的代码验证架构图",
       "summaryEn": "Truearrow provides a code-verified architecture diagram harness that checks every arrow against the code, ensuring accuracy and reliability in visualizing codebases.",
       "summaryZh": "Truearrow 提供一个经代码验证的架构图工具框架，它会对照代码检查每一条箭头，从而确保代码库可视化的准确性与可靠性。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/SOCRAMbt/AI-OFFICE": {
+      "sourceTitle": "AI-OFFICE, a test gate and subagent limit for Claude Code",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "AI-OFFICE：Claude Code 的测试门限与子代理限制",
+      "summaryEn": "AI-OFFICE provides a test gate and hard limits for Claude Code, OpenCode, and Codex, with ongoing issues and beta status for Codex and Antigravity.",
+      "summaryZh": "AI-OFFICE 为 Claude Code、OpenCode 和 Codex 提供测试关卡与硬性限制，Codex 和 Antigravity 则处于持续迭代阶段及测试版状态。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/gonnafaraway/pi-go": {
+      "sourceTitle": "Pi-go – Ported the Pi coding agent to Go",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Pi-go——已将Pi编程智能体移植至Go语言",
+      "summaryEn": "Pi-go is a Go port of the Pi coding agent, enabling code inspection, editing, and testing from the terminal or via RPC, with support for local models and Go 1.26+ and Node.js 22+.",
+      "summaryZh": "Pi-go 是 Pi 编程智能体的 Go 版本，支持从终端或通过 RPC 进行代码检查、编辑和测试，并兼容本地模型以及 Go 1.26+ 和 Node.js 22+。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
