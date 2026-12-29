@@ -42,7 +42,11 @@ const syncEnabled = /^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(memoSync.url)
             <label for="memo-sync-email">{t('邮箱', 'Email')}</label>
             <input id="memo-sync-email" type="email" autocomplete="off" required />
             <p class="panel-status">{t('备忘、收藏、阅读偏好、摘要、城市和草稿随账号同步。旧数据可在登录后导入。', 'Sync notes, favorites, reading preferences, summaries, cities and drafts. You can import older data after sign-in.')}</p>
-            <div class="panel-actions"><button type="submit" disabled>{t('发送登录链接', 'Send sign-in link')}</button></div>
+            <div class="panel-actions">
+              <button type="submit" disabled>{t('发送登录链接', 'Send sign-in link')}</button>
+              <button class="text-button" type="button" data-login-check>{t('检查连接', 'Check connection')}</button>
+            </div>
+            <p class="panel-status" data-login-check-result role="status"></p>
           </form>
           <div class="panel-actions" data-memo-account hidden>
             <button type="button" data-memo-signout>{t('退出登录', 'Sign out')}</button>
@@ -189,6 +193,8 @@ const syncEnabled = /^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(memoSync.url)
     font-size: .72rem;
     line-height: 1.55;
   }
+  .workspace-panel [data-memo-sync-feedback], .workspace-panel [data-login-check-result] { overflow-wrap: anywhere; }
+  .workspace-panel [data-login-check-result]:empty { display: none; }
   .workspace-panel .memo-list { display: grid; gap: .35rem; list-style: none; padding: 0; margin: 0 0 .45rem; }
   .workspace-panel .memo-list:empty { margin: 0; }
   .workspace-panel .memo-entry {

@@ -1,4 +1,4 @@
-import { bindEmailLogin, sessionKey } from './email-login.mjs';
+import { bindEmailLogin, loginProblem, sessionKey } from './email-login.mjs';
 import { setProfile, requireAccount } from './personal.mjs';
 import { priorities } from './memo-state.mjs';
 
@@ -192,8 +192,8 @@ function mount(panel) {
 
   if (settings) {
     settings.addEventListener('toggle', () => {
-      if (settings.open) initialize().catch(() => {
-        feedback.textContent = t('暂时无法打开备忘同步', 'Note sync is unavailable.');
+      if (settings.open) initialize().catch(error => {
+        feedback.textContent = loginProblem(error, t, 'load').text;
       });
     }, { signal });
     bindEmailLogin(login, {

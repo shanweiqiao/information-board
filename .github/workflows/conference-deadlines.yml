@@ -13,6 +13,7 @@ on:
       - 'scripts/update_academic_events.py'
       - 'scripts/tests/academic-events.test.mjs'
       - 'scripts/tests/profile-sync.test.mjs'
+      - 'scripts/tests/email-login.test.mjs'
       - 'data/academic-event*.json'
       - 'scripts/ai_prices.py'
       - 'scripts/update_ai_briefing.py'
@@ -72,7 +73,7 @@ jobs:
       - name: Test model prices and official releases
         run: |
           python -m unittest discover -s scripts/tests -p 'test_ai_watch.py'
-          node --test scripts/tests/official-news.test.mjs scripts/tests/classic-papers.test.mjs scripts/tests/academic-events.test.mjs scripts/tests/profile-sync.test.mjs
+          node --test scripts/tests/official-news.test.mjs scripts/tests/classic-papers.test.mjs scripts/tests/academic-events.test.mjs scripts/tests/profile-sync.test.mjs scripts/tests/email-login.test.mjs
       - name: Refresh academic calendars on each organizer's local day
         run: |
           args=()
