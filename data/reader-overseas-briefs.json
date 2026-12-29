@@ -8,59 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/": {
-      "sourceTitle": "Bringing real-time security oversight to AI agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "为AI智能体带来实时安全监管",
-      "summaryEn": "Google DeepMind developed a security oversight agent that reduces prompt injections by nearly 3x on Gemini.",
-      "summaryZh": "Google DeepMind 开发了一个安全监督智能体，可在 Gemini 上使提示注入减少近三倍。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/kamalmosadegh/quota-extractor": {
-      "sourceTitle": "Show HN: Count what your coding agent sends while it waits",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "统计你的编程智能体在等待期间发送的内容",
-      "summaryEn": "Free Python script analyzes local session logs to detect Codex or Claude Code quota burn, providing aggregate counters and rate-limit snapshots without network or file access.",
-      "summaryZh": "免费 Python 脚本分析本地会话日志，以检测 Codex 或 Claude Code 配额消耗情况，无需网络或文件访问即可提供汇总计数器和速率限制快照。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/LakBud/vernLLM": {
-      "sourceTitle": "Show HN: VernLLM – Those annoying LLM issues? Yeah it fixes them",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "VernLLM——那些烦人的大语言模型问题？没错，它能解决。",
-      "summaryEn": "VernLLM is a TypeScript LLM call framework that addresses issues like incomplete responses and failed streams by observing the entire call, supporting multiple providers with zero runtime dependencies.",
-      "summaryZh": "VernLLM 是一个 TypeScript 大语言模型调用框架，它通过观察整个调用来应对响应不完整和流失败等问题，并支持多个提供者，且无需任何运行时依赖。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1": {
-      "sourceTitle": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Netflix模型服务中的推理：从经典机器学习到大语言模型",
-      "summaryEn": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "summaryZh": "这条动态的主题是“Netflix模型服务中的推理：从经典机器学习到大语言模型”。"
-    },
-    "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0": {
-      "sourceTitle": "Open Weight Model Primer",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "开放权重模型入门指南",
-      "summaryEn": "Open Weight Model Primer provides a quick-start guide to using open-source coding harnesses and inference APIs for LLMs, emphasizing practical steps over theoretical reading.",
-      "summaryZh": "开源模型入门指南提供了使用开源大语言模型编码框架与推理 API 的快速入门指南，侧重于实际操作步骤而非理论阅读。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://openai.com/index/opening-an-openai-office-in-canada": {
-      "sourceTitle": "Opening an OpenAI Office in Canada",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "OpenAI将在加拿大开设办公室",
-      "summaryEn": "OpenAI is opening an office in Toronto and hiring locally, with the office focusing on AI applications in inventory management and financial document review.",
-      "summaryZh": "OpenAI正在多伦多开设办公室并在当地招聘，该办公室将重点关注人工智能在库存管理和财务文件审核中的应用。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/": {
       "sourceTitle": "How we got Gemini back to the frontier",
       "scope": "excerpt",
@@ -1036,6 +983,42 @@
       "titleZh": "编程智能体争夺制高点，智能体在谜题中完成编写",
       "summaryEn": "AI agents compete to solve puzzles by writing code, with the leader holding the lead for an hour, and the goal of finding programming terms in a stack to score points.",
       "summaryZh": "AI智能体通过编写代码来竞相解谜，领先者会保持领先一小时，目标是在堆栈中查找编程术语以获得分数。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://benjaminetienne.com/blog/llm-distillation-from-scratch-in-pytorch-shrinking-qwen3-06b-into-a-70m-model/": {
+      "sourceTitle": "Small Language Model Distillation from Scratch",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "从零开始的小型语言模型蒸馏",
+      "summaryEn": "Distilling Qwen3-0.6B into a 70M model from scratch in PyTorch on Simple Wikipedia, comparing CE, Base-KD, SFT-KD, and Reverse KL.",
+      "summaryZh": "在 PyTorch 中基于简单维基百科从零将 Qwen3-0.6B 蒸馏为 70M 模型，比较 CE、Base-KD、SFT-KD 和 Reverse KL。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/hamb1y/nimblechonk": {
+      "sourceTitle": "Show HN: Nimblechonk-Mistral 5 Nano, lossless 150/3k TPS d/p, 5070 Ti, 32GB RAM",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Nimblechonk-Mistral 5 Nano，无损150/3千TPS读写，5070 Ti，32GB内存",
+      "summaryEn": "Nimblechonk-Mistral 5 Nano achieves up to 200 TPS and 3,400 TPS on decode and prefill with a Radix-style cache and NVMe spillover, reaching 98.4% cache hit rates on continuing turns.",
+      "summaryZh": "Nimblechonk-Mistral 5 Nano 配备基数风格缓存与 NVMe 溢出，在解码和预填充阶段最高可达 200 TPS 和 3,400 TPS，在连续回合中缓存命中率可达 98.4%。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://yazlabs.com/case-studies/drawerllm/": {
+      "sourceTitle": "Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "DrawerLLM——面向Android的常驻本地OpenAI兼容大语言模型服务器",
+      "summaryEn": "DrawerLLM transforms idle Android devices into low-power, 24/7 OpenAI-compatible LLM servers with Vulkan GPU offload, UFS streaming, and a zero-setup Kotlin app for continuous operation.",
+      "summaryZh": "DrawerLLM 将闲置的 Android 设备转变为低功耗、全天候运行的兼容 OpenAI 的大语言模型服务器，具备 Vulkan GPU 卸载、UFS 流式传输以及用于持续运行的零配置 Kotlin 应用。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/dariye/precedent": {
+      "sourceTitle": "Precedent, so coding agents start from what you already decided",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "先例：编程智能体从你已确定的方案出发",
+      "summaryEn": "Precedent links code to decisions, ensuring changes affect all places they are cited, and runs on Mac and Linux only.",
+      "summaryZh": "先例链接代码指向裁决，确保变更会影响所有引用该裁决之处，并且仅在 Mac 和 Linux 上运行。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
