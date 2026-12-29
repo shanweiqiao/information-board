@@ -10,6 +10,16 @@ const PROFILES = {
 export const quotaProviders = Object.keys(PROFILES);
 
 const KNOWN = {
+  '2137714741552595054': {
+    tags: ['官方预告'],
+    summary: 'Tibo 表示美西时间 12 月 29 日还会再重置一次，适用套餐待确认。',
+    summaryEnglish: 'Tibo announced another reset for Dec 29 Pacific time. Eligible plans were not specified.',
+  },
+  '2137685978311720999': {
+    tags: ['官方预告'],
+    summary: 'Tibo 预告本轮额度最晚于北京时间 12 月 29 日 08:00 重置。',
+    summaryEnglish: 'Tibo announced a reset by Dec 29 at 08:00 Beijing time.',
+  },
   '2137338978378641753': {
     tags: ['疑似已触发'],
     summary: 'Tibo 暗示已在北京时间 12 月 28 日 08:00 执行操作，预计 10–15 分钟后可见。原帖未明确提到重置，也未说明覆盖哪些套餐。',
@@ -72,7 +82,7 @@ const KNOWN = {
 };
 
 const fallback = {
-  codex: ['2137338978378641753', '2136995950824673692', '2136595292728484104']
+  codex: ['2137714741552595054', '2137685978311720999', '2137338978378641753', '2136995950824673692', '2136595292728484104']
     .map(id => 'https://x.com/thsottiaux/status/' + id),
   claude: ['https://x.com/ClaudeDevs/status/2120275296637321476'],
   antigravity: [
@@ -222,19 +232,40 @@ export function quotaTiming(notice) {
   return quotaTimings({ ...KNOWN[notice.id], ...notice })[0] || null;
 }
 
+// Retain enough independent Codex windows for a data-based estimate.
+const codexHistory = 10;
 export function ordered(entries) {
-  const sorted = [...new Map(entries.map(item => [item.id, item])).values()]
+  const unique = new Map();
+  for (const entry of entries) {
+    const prior = unique.get(entry.id);
+    unique.set(entry.id, prior?.communityObserved && !entry.communityObserved
+      ? { ...entry, communityObserved: true } : entry);
+  }
+  const sorted = [...unique.values()]
     .sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
   // A newer X post must not remove a still-redeemable gift or an ongoing offer.
-  return sorted.filter((item, index) => index < 3 ||
+  return sorted.filter((item, index) => index < (PROFILES.codex.has(item.account) ? codexHistory : 3) ||
     Date.parse(item.promotionEndsAt) > Date.now() || Date.parse(item.expiresAt) > Date.now());
 }
 
-async function candidates(provider, fetcher) {
+async function candidates(provider, fetcher, observed) {
   if (provider === 'codex') {
-    const feed = await getPublic('https://codex-reset.com/api/feed', 'json', fetcher);
-    return [...(feed.tweets || []), ...(feed.radar_context || [])]
-      .filter(post => /\b(?:reset(?:s|ting)?|was pressed)\b/i.test(post.text || ''))
+    let feed;
+    try {
+      feed = await getPublic('https://codex-reset.com/api/feed', 'json', fetcher);
+    } catch {
+      // Alternate index for the server-side job. Every link still goes through verify().
+      return statusLinks(await getPublic('https://codex-reset.com.cn/', 'text', fetcher));
+    }
+    // Keep community observations separate from official confirmations.
+    const events = Array.isArray(feed.events) ? feed.events : [];
+    for (const event of events) {
+      const post = officialStatus(event?.url, 'codex');
+      if (post && post.id === event.id && event.observation_result === 'reset_observed'
+        && event.source === 'operator-observed') observed.add(post.id);
+    }
+    return [...(feed.tweets || []), ...(feed.radar_context || []), ...events.slice(0, 12)]
+      .filter(post => /\b(?:reset(?:s|ting)?|was pressed)\b/i.test(post.text || post.summary || ''))
       .map(post => post.url);
   }
   if (provider === 'antigravity') {
@@ -257,7 +288,13 @@ function statusLinks(html) {
 
 export async function refreshQuota(provider, cached = [], fetcher = fetch) {
   let urls;
-  try { urls = await candidates(provider, fetcher); } catch { return cached.length ? cached : seedQuota(provider, fetcher); }
+  const observed = new Set();
+  try {
+    urls = await candidates(provider, fetcher, observed);
+  } catch {
+    if (provider !== 'codex') return cached.length ? cached : seedQuota(provider, fetcher);
+    urls = [];
+  }
   const records = new Map();
   for (const link of [...urls, ...fallback[provider]]) {
     const item = officialStatus(link, provider);
@@ -265,12 +302,16 @@ export async function refreshQuota(provider, cached = [], fetcher = fetch) {
   }
   const posts = cached.filter(item => !isOffer(item));
   const prior = new Set(posts.map(item => item.id));
-  const cutoff = posts[0]?.at || '';
+  // A later reply can arrive before the original. Retry gaps inside the
+  // retained history instead of using the newest reply as the cutoff.
+  const cutoff = provider === 'codex' ? posts[codexHistory - 1]?.at : posts[0]?.at;
   const pending = [...records.values()].sort((a,b) => b.id.localeCompare(a.id))
     .filter((item) => !prior.has(item.id) && (!cutoff || statusDate(item.id) > cutoff)).slice(0, 5);
   const verified = await Promise.allSettled(pending.map((item) => verify(provider, item.url, fetcher, posts)));
   const next = verified.flatMap((result) => result.status === 'fulfilled' && result.value ? [result.value] : []);
-  return ordered([...cached, ...next]);
+  return ordered([...cached, ...next]).map(item =>
+    observed.has(item.id) && (item.nextResetBy || item.estimatedResetAt)
+      ? { ...item, communityObserved: true } : item);
 }
 
 export async function seedQuota(provider, fetcher = fetch) {

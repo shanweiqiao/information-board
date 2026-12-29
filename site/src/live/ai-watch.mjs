@@ -72,7 +72,7 @@ function watch(root) {
   };
 
   function renderQuota(provider, now) {
-    const notice = quotaView(quota[provider], now, t, translations);
+    const notice = quotaView(quota[provider], now, t, translations, provider);
     if (!notice) return;
     changes.set(provider, notice.nextChange);
     const card = root.querySelector('[data-quota="' + provider + '"]');
@@ -89,13 +89,22 @@ function watch(root) {
       timing.dataset.ended = String(target.ended);
       const countdown = node('b', quotaCountdown(target, now, t));
       countdown.dataset.quotaCountdown = '';
-      timing.append(link(target.url, quotaTimingLabel(target.kind, t)), dateNode(target.at), countdown);
+      const label = quotaTimingLabel(target.kind, t);
+      timing.append(target.kind === 'forecast' ? node('span', label) : link(target.url, label), dateNode(target.at), countdown);
+      if (target.basis) timing.append(node('small', target.basis));
       wrapper.append(timing);
     }
-    if (!notice.timings.some(row => !row.ended)) {
+    if (!notice.timings.some(row => !row.ended || row.kind === 'forecast')) {
       wrapper.append(node('div', t('暂无下一次统一重置时间', 'No upcoming reset time announced'), 'quota-unannounced'));
     }
     wrapper.append(node('p', notice.text));
+    if (notice.report) {
+      const { url, label, at, feedback, source } = notice.report;
+      const report = node('div', '', 'quota-report');
+      report.append(link(url, label), dateNode(at));
+      if (feedback) report.append(link(source, feedback));
+      wrapper.append(report);
+    }
     if (notice.original && notice.original !== notice.text) {
       const original = node('details', '', 'quota-original');
       original.open = Boolean(body.querySelector('.quota-original[open]'));
@@ -137,7 +146,8 @@ function watch(root) {
         merge(saved);
         // Never replace newly verified information with a stale copy from the local cache.
         const ids = new Set(quota[provider].map(item => item.id));
-        merge((await latest).filter(item => !ids.has(item.id)));
+        merge((await latest).filter(item => !ids.has(item.id) || (item.communityObserved &&
+          !quota[provider].find(old => old.id === item.id)?.communityObserved)));
       }));
     } finally {
       updatingQuota = false;

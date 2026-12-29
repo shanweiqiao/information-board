@@ -61,7 +61,7 @@ const checkedAt = allSources.map((source) => source.checkedAt).filter(Boolean).s
 
   <section class="quota-grid" aria-label={t('官方额度消息', 'Official usage notices')}>
     {products.map((product) => {
-      const item = quotaView(quota[product.id], now, t, translations);
+      const item = quotaView(quota[product.id], now, t, translations, product.id);
       return (
         <article class="quota-card" data-quota={product.id} data-antigravity-quota={product.id === 'antigravity' ? '' : undefined}>
           <div class="quota-title"><h2>{product.name}</h2><span class="issuer">{product.publisher}</span></div>
@@ -73,13 +73,20 @@ const checkedAt = allSources.map((source) => source.checkedAt).filter(Boolean).s
               </div>
               {item.timings.map(target => (
                 <div class="quota-timing" data-quota-target={target.at} data-quota-kind={target.kind} data-ended={String(target.ended)}>
-                  <a href={target.url}>{quotaTimingLabel(target.kind, t)}</a>
+                  {target.kind === 'forecast' ? <span>{quotaTimingLabel(target.kind, t)}</span>
+                    : <a href={target.url}>{quotaTimingLabel(target.kind, t)}</a>}
                   <time datetime={target.at}>{mark.format(new Date(target.at))}</time>
                   <b data-quota-countdown>{quotaCountdown(target, now, t)}</b>
+                  {target.basis && <small>{target.basis}</small>}
                 </div>
               ))}
-              {!item.timings.some(row => !row.ended) && <div class="quota-unannounced">{t('暂无下一次统一重置时间', 'No upcoming reset time announced')}</div>}
+              {!item.timings.some(row => !row.ended || row.kind === 'forecast') && <div class="quota-unannounced">{t('暂无下一次统一重置时间', 'No upcoming reset time announced')}</div>}
               <p>{item.text}</p>
+              {item.report && <div class="quota-report">
+                <a href={item.report.url}>{item.report.label}</a>
+                <time datetime={item.report.at}>{mark.format(new Date(item.report.at))}</time>
+                {item.report.feedback && <a href={item.report.source}>{item.report.feedback}</a>}
+              </div>}
               {item.original && item.original !== item.text && <details class="quota-original">
                 <summary>{t('英文原文', 'Original wording')}</summary><p lang="en">{item.original}</p>
               </details>}
@@ -114,7 +121,7 @@ const checkedAt = allSources.map((source) => source.checkedAt).filter(Boolean).s
       );
     })}
   </section>
-  <p class="quiet quota-note">{t('以上均为北京时间。倒计时按公开公告计算，个人额度及常规刷新时间请在账户中查看。', 'All times are Beijing time (UTC+8). Timers track public notices. Check your account for personal limits and regular refresh times.')}</p>
+  <p class="quiet quota-note">{t('以上均为北京时间。「本站估算」参考历史预告，实际时间可能提前或推迟。个人额度及常规刷新时间请在账户中查看。', 'All times are Beijing time (UTC+8). Site estimates use prior announcements. Actual timing may vary. Check your account for personal limits and regular refresh times.')}</p>
 
   <AiBriefing />
 
@@ -233,6 +240,12 @@ const checkedAt = allSources.map((source) => source.checkedAt).filter(Boolean).s
   }
   .quota-timing a { color: inherit; }
   .quota-timing b { flex-basis: 100%; font-weight: 600; font-size: 1rem; }
+  .quota-timing[data-quota-kind="forecast"] { border-color: var(--paper-accent); }
+  .quota-timing[data-quota-kind="forecast"][data-ended="false"] :is(b, time) { color: var(--paper-accent); }
+  .quota-timing small, .quota-report { color: var(--paper-ink-soft); font-size: .8rem; line-height: 1.55; }
+  .quota-timing small { flex-basis: 100%; }
+  .quota-report { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .5rem; margin: .6rem 0; }
+  .quota-report a { color: var(--paper-accent); }
   .quota-timing[data-ended="true"] { border-color: var(--paper-line); color: var(--paper-ink-soft); }
   .quota-timing[data-ended="true"] :is(b, time) { color: inherit; font-weight: 400; font-size: .82rem; }
   .quota-timing[data-ended="true"] b { flex-basis: auto; }

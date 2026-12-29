@@ -3,6 +3,11 @@ name: Refresh AI usage notices
 on:
   schedule:
     - cron: '*/5 * * * *'
+  # A separate opportunity to catch up when scheduled quota runs are delayed.
+  workflow_run:
+    workflows: ['Refresh and publish information board']
+    branches: [main]
+    types: [completed]
   workflow_dispatch:
   push:
     branches: [main]

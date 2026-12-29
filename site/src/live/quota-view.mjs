@@ -1,5 +1,5 @@
 import { isOffer } from './quota-sources.mjs';
-import { quotaTimings } from './quota-time.mjs';
+import { codexForecast, quotaTimings } from './quota-time.mjs';
 
 export function noticeLabels(item, now) {
   return item.tags.map(label => {
@@ -14,7 +14,7 @@ export function noticeLabels(item, now) {
   });
 }
 
-export function quotaView(notices, now, t, translations = {}) {
+export function quotaView(notices, now, t, translations = {}, provider) {
   const [latest, ...history] = notices;
   if (!latest) return null;
   const describe = item => {
@@ -43,7 +43,41 @@ export function quotaView(notices, now, t, translations = {}) {
     }
     if (item.tags.some(tag => ['已确认刷新', '疑似已触发', '官方预告', '下一轮预告'].includes(tag))) seenReset = true;
   }
-  const nextChange = Math.min(...notices.flatMap(item => [item.at, ...quotaTimings(item).map(entry => entry.at)])
-    .map(Date.parse).filter(value => value > now));
-  return { ...describe(latest), timings, nextChange, history: history.map(describe) };
+  let report = null;
+  if (provider === 'codex') {
+    const forecast = codexForecast(notices, t);
+    if (forecast) {
+      const at = Date.parse(forecast.at);
+      // A less specific follow-up about the same round should not erase
+      // an explicit time announced earlier.
+      const previousTime = latest.tags.includes('官方预告') && history.find(item => {
+        const target = Date.parse(item.nextResetBy || item.estimatedResetAt);
+        return target > Date.parse(latest.at) && Math.abs(target - at) < 12 * 3_600_000;
+      });
+      if (previousTime) {
+        const exact = quotaTimings(previousTime)[0];
+        timings.push({ ...exact, ended: Date.parse(exact.at) <= now, url: previousTime.url });
+      } else {
+        timings.push({ ...forecast, ended: at <= now });
+      }
+    }
+    // Show the latest elapsed deadline even after the next announcement
+    // arrives. A user report is not a confirmation for every account.
+    const previous = notices.find(item => Date.parse(item.nextResetBy || item.estimatedResetAt) <= now);
+    if (previous) {
+      const at = previous.nextResetBy || previous.estimatedResetAt;
+      const observed = previous.communityObserved;
+      const reviewed = previous.id === '2137685978311720999';
+      report = {
+        at, url: previous.url,
+        label: t('上一轮预告', 'Previous target'),
+        feedback: !observed ? '' : reviewed ? t('部分用户反馈已到账', 'Some users reported a reset')
+          : t('第三方已观测到重置', 'Reset observed by a third party'),
+        source: reviewed ? 'https://codex-reset.com.cn/announcements/aa87d6af-a3f1-4fa5-8497-0f5eb7bf6932'
+          : 'https://codex-reset.com/',
+      };
+    }
+  }
+  const nextChange = Math.min(...[...notices, ...timings].map(item => Date.parse(item.at)).filter(value => value > now));
+  return { ...describe(latest), timings, nextChange, report, history: history.map(describe) };
 }

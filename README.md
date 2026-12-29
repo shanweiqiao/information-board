@@ -16,7 +16,7 @@
 
 日常采集会在距上次核验满七天后检查引用数。也可运行 `node scripts/update_classic_citations.mjs --force` 重新核对。只有 ID、标题与计数全部通过检查才会更新快照。
 
-Codex、Claude Code 和 Google Antigravity 的额度卡片展示已核验的公告和近期记录。X 原帖通过官方嵌入接口核对作者。Claude 还读取[官方帮助中心](https://support.claude.com/en/)的用量活动说明。预告按发帖地日期及 PST、PDT 或 PT 解析，页面统一显示北京时间。没有明确时间就不推算倒计时。统一重置、赠送重置使用截止、双倍用量结束分别计时，个人常规刷新时间请在各自账户中查看。
+Codex、Claude Code 和 Google Antigravity 的额度卡片展示已核验的公告和近期记录。X 原帖通过官方嵌入接口核对作者。Claude 还读取[官方帮助中心](https://support.claude.com/en/)的用量活动说明。预告按发帖地日期及 PST、PDT 或 PT 解析，页面统一显示北京时间。Codex 预告只给日期时，页面按美西当地日期和最近三轮预告时刻的中位数显示「本站估算」倒计时。缺少历史样本时以美西 16 时为参考。没有日期时，若有至少三个历史日期，就按近期预告间隔估算。估算到点后等待新消息，不会自动标为重置成功。用户到账反馈单独标注，具体额度以账户为准。统一重置、赠送重置使用截止、双倍用量结束分别计时，个人常规刷新时间请在各自账户中查看。
 
 [额度采集](.github/workflows/refresh-ai-quota.yml)每 5 分钟安排检查，页面打开时约每分钟检查快照。公开索引仅用于发现原帖，来源异常时保留之前的核验结果。新英文公告先提供中文概要和原文，后续由[定时构建](.github/workflows/conference-deadlines.yml)复用 Hy-MT3 翻译并按原文缓存。计时只使用原始公告的时间信息。GitHub 调度可能延迟。
 

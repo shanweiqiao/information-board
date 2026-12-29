@@ -161,3 +161,106 @@ test('only matching translations appear and translation cannot change the countd
   translations[id].original = 'Old text';
   assert.equal(quotaView([entry], Date.parse(posted), zh, translations).text, entry.summary);
 });
+
+const morning = '2026-12-28T23:03:48.171Z'; // 15:03 PST
+const later = '2026-12-29T00:58:05.862Z'; // 16:58 PST
+const reply = { id: '2137714741552595054', at: later, account: 'thsottiaux', tags: ['官方预告'],
+  original: 'We will reset again tomorrow', summary: '明天还会重置。', url: link('thsottiaux', '2137714741552595054') };
+const pastDeadlines = [29, 28, 27].map(day => ({
+  id: String(day), tags: ['官方预告'], at: '2026-12-' + (day - 1) + 'T23:00:00Z',
+  nextResetBy: '2026-12-' + day + 'T00:00:00Z', summary: '重置预告',
+}));
+const codexView = (items, now = Date.parse(later)) => quotaView(items, now, zh, {}, 'codex');
+
+test('a bare deadline uses the same Pacific date and never rolls into tomorrow', async () => {
+  const text = 'We are going to ship a reset by 4pm PST. Enjoy.';
+  const target = {nextResetBy: '2026-12-29T00:00:00.000Z'};
+  assert.deepEqual(resetSchedule(text, morning), target);
+  const url = link('thsottiaux', '2137685978311721000');
+  const verified = await verify('codex', url, fakeEmbed(text, 'thsottiaux', url));
+  assert.equal(verified.nextResetBy, target.nextResetBy);
+  assert.deepEqual(verified.tags, ['官方预告']);
+  assert.deepEqual(resetSchedule(text, later), {});
+  assert.deepEqual(resetSchedule('Reset by 4pm PT next Friday.', morning), {});
+  assert.deepEqual(resetSchedule('Reset by 4pm PST or 5pm PST', morning), {});
+  assert.deepEqual(resetSchedule('Reset by 4pm', morning), {});
+});
+
+test('Codex estimates use the Pacific posting date, are visibly distinct and do not confirm on expiry', () => {
+  const entries = [reply, ...pastDeadlines];
+  const initial = codexView(entries);
+  const [timer] = initial.timings;
+  assert.equal(timer.kind, 'forecast');
+  assert.equal(timer.at, '2026-12-30T00:00:00.000Z');
+  assert.match(timer.basis, /最近 3 轮.*16:00/);
+  assert.equal(initial.nextChange, Date.parse(timer.at));
+  assert.equal(quotaCountdown(timer, initial.nextChange - 1000, zh), '预计还需 00:00:01');
+  const after = codexView(entries, initial.nextChange);
+  assert.equal(after.timings[0].ended, true);
+  assert.match(quotaCountdown(timer, initial.nextChange, zh), /等待确认/);
+  assert.deepEqual(after.labels, ['官方预告']);
+  assert.equal(codexView(entries, initial.nextChange + 86400000).timings[0].at, timer.at);
+  assert.equal(quotaTiming(reply), null);
+  assert.deepEqual(quotaView(entries, Date.parse(later), zh, {}, 'claude').timings, []);
+});
+
+test('forecast is a local-time median, stable across duplicates, outliers, DST and year changes', () => {
+  const outlier = {...pastDeadlines[2], nextResetBy:'2026-12-27T04:00:00Z'};
+  const earlier = {...pastDeadlines[1], nextResetBy:'2026-12-27T22:00:00Z'};
+  const view = codexView([reply, pastDeadlines[0], earlier, earlier, outlier]);
+  assert.equal(view.timings[0].at,'2026-12-30T00:00:00.000Z');
+  for (const [at, expected] of [
+    ['2026-03-08T01:00:00Z','2026-03-08T23:00:00.000Z'],
+    ['2027-01-01T01:00:00Z','2027-01-02T00:00:00.000Z'],
+  ]) {
+    assert.equal(codexView([{...reply, at}], Date.parse(at)).timings[0].at, expected);
+  }
+});
+
+test('history-only estimates stay separate from explicit times, gifts and confirmations', () => {
+  const done = {...reply, tags:['已确认刷新'], original:'We have reset usage.'};
+  const next = codexView([done, ...pastDeadlines]);
+  assert.equal(next.timings[0].kind, 'forecast');
+  assert.match(next.timings[0].basis, /间隔/);
+  assert.equal(codexView([done]).timings.length, 0);
+  const explicit = {...reply, id:'other', at:'2026-12-29T02:00:00Z', nextResetBy:'2026-12-29T22:00:00Z'};
+  assert.deepEqual(codexView([explicit, reply, ...pastDeadlines]).timings.map(t=>t.kind), ['latest']);
+  assert.deepEqual(codexView([reply,{...explicit,at:morning},...pastDeadlines]).timings.map(t=>t.kind), ['latest']);
+  const gift = {...reply, tags:['赠送重置次数'], expiresAt:explicit.nextResetBy};
+  assert.deepEqual(codexView([gift, ...pastDeadlines]).timings.map(t=>t.kind), ['deadline']);
+});
+
+test('late arrival of the earlier deadline is backfilled and community evidence never sets an official confirmation', async () => {
+  const url = link('thsottiaux', '2137685978311720999');
+  const report = {url, id:'2137685978311720999', source:'operator-observed', observation_result:'reset_observed'};
+  const fetcher = async value => {
+    if (String(value).includes('/api/feed')) return Response.json({
+      tweets:[{url, text:'Ship a reset by 4pm PST.'}],events:[report],
+    });
+    if (new URL(value).searchParams.get('url') === url)
+      return Response.json(embed(url,'We are going to ship a reset by 4pm PST.'));
+    throw Error('unavailable');
+  };
+  const notices = await refreshQuota('codex', [reply], fetcher);
+  assert.equal(notices.length, 2);
+  assert.equal(notices[1].nextResetBy, '2026-12-29T00:00:00.000Z');
+  assert.deepEqual(notices[1].tags,['官方预告']);
+  assert.match(codexView(notices).report.feedback, /部分用户/);
+  report.id = 'unrelated';
+  const mismatch = await refreshQuota('codex', [reply], fetcher);
+  assert.equal(codexView(mismatch).report.feedback, '');
+  const unverified = await refreshQuota('codex', [reply], async value =>
+    String(value).includes('/api/feed') ? fetcher(value) : Response.json(embed(url, 'Reset tomorrow.', 'rumor')));
+  assert.deepEqual(unverified, [reply]);
+});
+
+test('a fallback discovery index still requires a verified author and post', async () => {
+  const url = link('thsottiaux', '2137714741552595055');
+  const notices = await refreshQuota('codex', [], async value => {
+    if (String(value).includes('/api/feed')) throw Error('offline');
+    if (String(value) === 'https://codex-reset.com.cn/') return new Response('<a href="' + url + '">');
+    if (new URL(value).searchParams.get('url') === url) return Response.json(embed(url,'We will reset tomorrow.'));
+    throw Error('unavailable');
+  });
+  assert.deepEqual(notices.map(n=>n.url), [url]);
+});
