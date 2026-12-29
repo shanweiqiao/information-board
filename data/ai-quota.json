@@ -1,6 +1,18 @@
 {
   "codex": [
     {
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "account": "thsottiaux",
+      "id": "2137714741552595054",
+      "at": "2026-12-29T00:58:05.862Z",
+      "tags": [
+        "官方预告"
+      ],
+      "summary": "官方预告将重置额度。",
+      "original": "We will reset again tomorrow",
+      "autoSummary": true
+    },
+    {
       "url": "https://x.com/thsottiaux/status/2137338978378641753",
       "account": "thsottiaux",
       "id": "2137338978378641753",
@@ -24,18 +36,6 @@
       ],
       "summary": "Plus 上一轮重置稍有延迟，现已完成。节日加赠的一轮预计最晚于北京时间 12 月 28 日 08:00 生效，适用套餐未说明。",
       "original": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST."
-    },
-    {
-      "url": "https://x.com/thsottiaux/status/2136595292728484104",
-      "account": "thsottiaux",
-      "id": "2136595292728484104",
-      "at": "2026-12-25T22:49:48.464Z",
-      "nextResetBy": "2026-12-27T00:00:00.000Z",
-      "tags": [
-        "官方预告"
-      ],
-      "summary": "上一轮重置已基本生效。第二轮预计最迟于北京时间 12 月 27 日 08:00 生效。",
-      "original": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays."
     }
   ],
   "claude": [
@@ -67,6 +67,19 @@
   ],
   "antigravity": [
     {
+      "url": "https://x.com/_mohansolo/status/2137657618319728735",
+      "account": "_mohansolo",
+      "id": "2137657618319728735",
+      "at": "2026-12-28T21:11:06.622Z",
+      "tags": [
+        "官方刷新公告",
+        "额度调整"
+      ],
+      "summary": "官方发布了额度重置公告。官方调整了额度规则。",
+      "original": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time! Want to give you all one final push with Neon and Helium for the end of the year! Once again, very thankful to all our users for building with us and trusting us 🙂",
+      "autoSummary": true
+    },
+    {
       "url": "https://x.com/_mohansolo/status/2136233307503525904",
       "account": "_mohansolo",
       "id": "2136233307503525904",
@@ -88,17 +101,6 @@
       ],
       "summary": "Antigravity 各套餐均可使用 Gemini Helium。与 Hydrogen 相比，单个任务的额度消耗最多减少 30%。",
       "original": "Gemini Helium is now available in Antigravity across all tiers. It performs well on evals for its model class. More importantly, in AGY, the model consumes up to 30% less quota per task and has a 40% lower cancellation rate than Hydrogen. This is a big update, you should see a…"
-    },
-    {
-      "url": "https://x.com/_mohansolo/status/2129671417801441444",
-      "account": "_mohansolo",
-      "id": "2129671417801441444",
-      "at": "2026-12-06T20:16:48.042Z",
-      "tags": [
-        "额度显示"
-      ],
-      "summary": "可在 Antigravity 设置中开启上下文用量和额度显示。",
-      "original": "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity! Larger context window doesn't mean better quality and can purely increase quota usage but we wanted to increase transparency in the app."
     }
   ]
 }
