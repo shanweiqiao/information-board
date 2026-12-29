@@ -240,11 +240,6 @@
     ],
     "meal-prep-manual": [
       {
-        "title": "How to Meal Prep: A Step-by-Step Beginner’s Guide",
-        "url": "https://mealprepmanual.com/how-to-meal-prep/",
-        "date": "2026-12-27"
-      },
-      {
         "title": "Creamy Sausage and White Bean Pasta",
         "url": "https://mealprepmanual.com/creamy-sausage-white-bean-pasta/",
         "date": "2026-12-12"
@@ -253,6 +248,11 @@
         "title": "Big Boy Korean BBQ Beef Bowls",
         "url": "https://mealprepmanual.com/big-boy-korean-bbq-beef-bowls/",
         "date": "2026-11-14"
+      },
+      {
+        "title": "Mediterranean Spiced Beef",
+        "url": "https://mealprepmanual.com/mediterranean-spiced-beef/",
+        "date": "2026-10-17"
       }
     ],
     "hylee": [
@@ -280,12 +280,12 @@
       "checkedAt": "2026-12-28T17:57:34Z"
     },
     "ahead-of-ai": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T06:54:35Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "jay-alammar": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T06:54:35Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "cameron-wolfe": {
       "localDay": "2026-12-29",
@@ -316,216 +316,216 @@
       "checkedAt": "2026-12-29T02:00:42Z"
     },
     "quanta": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T06:54:35Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "one-universe": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T06:54:35Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "stronger-by-science": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T06:54:35Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "meal-prep-manual": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T06:54:35Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "hylee": {
       "localDay": "2026-12-29",
       "checkedAt": "2026-12-28T17:57:34Z"
     },
     "arxiv-cl": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T06:54:35Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "arxiv-lg": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T06:54:35Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "arxiv-sd": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T06:54:35Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "arxiv-as": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-28T06:54:35Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-frontier": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-zhixingxing": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-liucongnlp": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-ai-tech-review": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-paperagent": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-deep-learning-nlp": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-paperweekly": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-giantpandallm": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-qingke-ai": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-ml-nlp": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-msra": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-zhuanzhi": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-xixiaoyao": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-extrememart": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "qwen-audio-jev": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "qwen-audio-agent-releases": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-qbitai": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-aiera": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "wechat-aigc-community": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "qwen-models": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "qwen-audio-models": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "deepseek-models": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "glm-models": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "openai-blog": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-28",
       "checkedAt": "2026-12-29T02:00:42Z"
     },
     "bengio-blog": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "hf-blog": {
       "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "simon-blog": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "raschka-blog": {
-      "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "localDay": "2026-12-29",
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "clark-blog": {
       "localDay": "2026-12-28",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-28",
-      "checkedAt": "2026-12-29T04:40:19Z"
+      "checkedAt": "2026-12-29T06:18:10Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-29",
@@ -7601,6 +7601,19 @@
     },
     {
       "source": "hn-discovery",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "publishedAt": "2026-12-28T20:15:36Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51093486",
+      "firstSeenAt": "2026-12-29T06:18:10Z"
+    },
+    {
+      "source": "hn-discovery",
       "url": "https://healeycodes.com/running-an-llm-on-the-apollo-guidance-computer",
       "title": "Running an LLM on the Apollo Guidance Computer",
       "publishedAt": "2026-12-28T18:41:09Z",
@@ -7659,6 +7672,21 @@
       "reading": {},
       "discussionId": "51087738",
       "firstSeenAt": "2026-12-28T17:57:34Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/NeuralNoble/truearrow",
+      "title": "Show HN: Truearrow Code-verified architecture diagrams for coding agents",
+      "publishedAt": "2026-12-28T10:02:54Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51084849",
+      "firstSeenAt": "2026-12-29T06:18:10Z"
     },
     {
       "source": "hn-discovery",

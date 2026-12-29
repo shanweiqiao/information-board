@@ -992,6 +992,24 @@
       "summaryEn": "Ailearn, a coding agent, generates lessons for users to pass, utilizing local models and a terminal toolkit for custom hardware and OS configurations.",
       "summaryZh": "Ailearn 是一个编程智能体，它利用本地模型以及面向自定义硬件和操作系统配置的终端工具包，为用户生成用于通过的课程。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist": {
+      "sourceTitle": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "OWASP 大语言模型 v2.0 及 NIST AI 600-1 供应商采购套件与 CLI",
+      "summaryEn": "Open-source OWASP LLM Top 10 v2.0, NIST AI 600-1, and Cyber Insurance AI vendor security procurement kit with Python CLI scorer for enterprise CISOs and AI vendor assessments.",
+      "summaryZh": "开源 OWASP 大语言模型 Top 10 v2.0、NIST AI 600-1 以及网络保险 AI 供应商安全采购套件，配备 Python 命令行评分器，适用于企业首席信息安全官及 AI 供应商评估。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/NeuralNoble/truearrow": {
+      "sourceTitle": "Show HN: Truearrow Code-verified architecture diagrams for coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Truearrow 编程智能体的代码验证架构图",
+      "summaryEn": "Truearrow provides a code-verified architecture diagram harness that checks every arrow against the code, ensuring accuracy and reliability in visualizing codebases.",
+      "summaryZh": "Truearrow 提供一个经代码验证的架构图工具框架，它会对照代码检查每一条箭头，从而确保代码库可视化的准确性与可靠性。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
