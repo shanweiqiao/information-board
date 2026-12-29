@@ -1,6 +1,6 @@
 const parameter = 'weather-places';
 
-function transferableCities(places) {
+export function transferableCities(places) {
   return [...new Map(places.filter((place) => place && /^\d+$/.test(place.id)
     && typeof place.name === 'string' && place.name.trim()
     && Number.isFinite(place.latitude) && Math.abs(place.latitude) <= 90

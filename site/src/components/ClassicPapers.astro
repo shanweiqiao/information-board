@@ -75,7 +75,7 @@ for (let year = 2022; year <= last; year += 3) periods.push(year + '-' + Math.mi
       <button type="button" data-classic-reset hidden>{t('回到 Transformer', 'Back to Transformer')}</button>
     </div>
   </div>
-  <ul data-classic-list>
+  <ul data-classic-list data-defer="classics">
     {papers.map((paper, index) => {
       const note = t(paper.zh, paper.en);
       const current = paper.id === center.id;
@@ -92,7 +92,7 @@ for (let year = 2022; year <= last; year += 3) periods.push(year + '-' + Math.mi
         </div>
         <h3><a href={paper.url}>{paper.title}</a></h3>
         <p>{note}</p>
-        <details class="classic-brief" data-classic-brief>
+        <details class="classic-brief" data-classic-brief data-defer="brief">
           <summary>{t('四段摘要', 'Structured summary')}
             {generated && <span> · {t('自动生成', 'AI-generated')}</span>}
             {addedAt && <span> · <time datetime={addedAt}>{addedAt}</time> {t('收录', 'added')}</span>}
@@ -110,8 +110,8 @@ for (let year = 2022; year <= last; year += 3) periods.push(year + '-' + Math.mi
         <div class="actions">
           <span data-author>{t('第一作者', 'First author')} · {paper.author}</span>
           <button type="button" data-explore hidden={current}>{t('看同期论文', 'Explore this era')}</button>
-          <button class="article-chat" type="button" data-article-chat data-chat-title={paper.title} data-chat-url={paper.url}>{t('聊这篇', 'Discuss')}</button>
-          <FavoriteButton url={paper.url} title={paper.title} source={paper.alias + ' · ' + paper.year} summary={note} />
+          <button class="article-chat" type="button" data-article-chat>{t('聊这篇', 'Discuss')}</button>
+          <FavoriteButton url={paper.url} title={paper.title} source={paper.alias + ' · ' + paper.year} />
         </div>
       </li>;
     })}

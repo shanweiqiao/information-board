@@ -18,7 +18,7 @@ function json(value) {
   }
 }
 
-function isMemo(value) {
+export function isMemo(value) {
   return value && typeof value.id === 'string' && typeof value.text === 'string'
     && typeof value.deadline === 'string' && priorities.includes(value.priority);
 }
@@ -39,10 +39,13 @@ export function sameContent(first, second) {
   return first?.text === second?.text && first?.priority === second?.priority && first?.deadline === second?.deadline;
 }
 
+export function unclaimedMemos(namespace) {
+  return localMemos().filter(note => !sameContent(json(read(namespace + ':migrated:' + note.id)), note));
+}
+
 export function queueLocalMemos(namespace, journal) {
-  for (const note of localMemos()) {
+  for (const note of unclaimedMemos(namespace)) {
     const key = `${namespace}:migrated:${note.id}`;
-    if (sameContent(json(read(key)), note)) continue;
     journal.add(null, note, true);
     // Record the copy only after its upload has been queued durably.
     localStorage.setItem(key, JSON.stringify(note));
@@ -79,7 +82,7 @@ export function memoJournal(namespace, storage = localStorage) {
   const cache = () => {
     const value = json(read(cacheKey, storage));
     return Number.isInteger(value?.revision) && value.revision >= 0
-      ? { revision: value.revision, notes: validateMemos(value.notes) } : { revision: 0, notes: [] };
+      ? { revision: value.revision, notes: validateMemos(value.notes), profile: value.profile } : { revision: 0, notes: [] };
   };
   const pending = () => Object.keys(storage).filter((key) => key.startsWith(prefix))
     .map((key) => json(read(key, storage)))

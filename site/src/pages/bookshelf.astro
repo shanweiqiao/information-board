@@ -145,9 +145,9 @@ const categories = [
           <p class="video-credit-preview" data-credit-preview aria-live="polite"></p>
           <p class="video-credit-status" data-credit-id></p>
           <div class="video-editor-actions">
-            <button type="submit">{t('保存本机草稿', 'Save local draft')}</button>
+            <button type="submit">{t('保存草稿', 'Save draft')}</button>
             <button type="button" data-credit-copy>{t('复制此条 JSON', 'Copy entry JSON')}</button>
-            <button type="button" data-credit-reset>{t('清除本机草稿', 'Clear local draft')}</button>
+            <button type="button" data-credit-reset>{t('清除草稿', 'Clear draft')}</button>
             <a href={creditsEditor} target="_blank" rel="noopener noreferrer">{t('在 GitHub 发布', 'Publish on GitHub')}</a>
           </div>
           <p data-credit-status role="status" class="video-credit-status"></p>
@@ -158,6 +158,8 @@ const categories = [
 </BaseLayout>
 
 <script>
+  import { requireAccount, watchPersonal } from '../utils/personal.mjs';
+  import { draftPrefix } from '../utils/personal-state.mjs';
   import { readVideoDraft, writeVideoDraft, type Credit, type Credits } from '../utils/video-credit-store';
   import { videoCreditTitle } from '../utils/video-credit-title.mjs';
 
@@ -241,9 +243,9 @@ const categories = [
         writeVideoDraft(id, credit);
         reset.disabled = false;
         paintCredit(card, credit, english);
-        status.textContent = t('草稿已保存在本浏览器。', 'Draft saved in this browser.');
+        status.textContent = t('草稿已加入同步队列。', 'Draft queued for sync.');
       } catch {
-        status.textContent = t('浏览器未能保存草稿。', 'Could not save the draft in this browser.');
+        status.textContent = t('未能保存草稿。', 'Could not save the draft.');
       }
     }, { signal });
     reset.addEventListener('click', () => {
@@ -254,7 +256,7 @@ const categories = [
         paintCredit(card, baseline, english);
         status.textContent = t('已恢复公开版本。', 'Restored the published version.');
       } catch {
-        status.textContent = t('浏览器未能清除草稿。', 'Could not clear the draft.');
+        status.textContent = t('未能清除草稿。', 'Could not clear the draft.');
       }
     }, { signal });
     copy.addEventListener('click', async () => {
@@ -262,17 +264,19 @@ const categories = [
         await navigator.clipboard.writeText(JSON.stringify(readEdit(), null, 2));
         status.textContent = t(`已复制。可在 GitHub 替换视频 ${id} 对应的资料。`, `Copied. Replace the data for video ${id} on GitHub.`);
       } catch {
-        status.textContent = t('浏览器未能复制。', 'Could not access the clipboard.');
+        status.textContent = t('未能复制。', 'Could not access the clipboard.');
       }
     }, { signal });
   }
 
   function restoreDrafts() {
     document.querySelectorAll<HTMLElement>('[data-video-editor]').forEach((editor) => {
+      if (!editor.hasAttribute('data-profile-view')) watchPersonal(editor, draftPrefix, restoreDrafts);
+      const original: Credits = JSON.parse(editor.dataset.original!);
       const english = editor.dataset.english === 'true';
       editor.closest('section')?.querySelectorAll<HTMLElement>('[data-video-edit]').forEach((button) => {
         const draft = readVideoDraft(button.dataset.videoEdit!);
-        if (draft) paintCredit(button.closest('article')!, draft, english);
+        paintCredit(button.closest('article')!, draft ?? original[button.dataset.videoEdit!] ?? {}, english);
       });
     });
   }
@@ -283,7 +287,7 @@ const categories = [
   document.addEventListener('click', (event) => {
     if (!(event.target instanceof Element)) return;
     const edit = event.target.closest<HTMLElement>('[data-video-edit]');
-    if (edit) return editVideo(edit);
+    if (edit) { if (requireAccount()) editVideo(edit); return; }
     const preview = event.target.closest('[data-video-play]')?.parentElement;
     const player = preview?.querySelector<HTMLTemplateElement>('template[data-video-player]')?.content.querySelector('iframe');
     if (!preview || !player) return;

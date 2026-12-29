@@ -33,8 +33,9 @@ export function initArticleChat(root) {
     const button = event.target.closest('[data-article-chat]');
     if (!button) return;
     const article = button.closest('li')?.querySelector('[data-article-details]')?.dataset;
-    const chatTitle = button.dataset.chatTitle ?? article?.articleTitle;
-    const chatUrl = button.dataset.chatUrl ?? article?.articleUrl;
+    const classic = button.closest('[data-id]')?.querySelector('h3 a');
+    const chatTitle = button.dataset.chatTitle ?? article?.articleTitle ?? classic?.textContent;
+    const chatUrl = button.dataset.chatUrl ?? article?.articleUrl ?? classic?.href;
     if (!chatTitle || !chatUrl) return;
     title.textContent = chatTitle;
     prompt.value = readingPrompt({ chatTitle, chatUrl, chatPaper: button.dataset.chatPaper });

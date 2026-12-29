@@ -34,13 +34,14 @@ const syncEnabled = /^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(memoSync.url)
             <button class="text-button memo-remove" type="button" data-remove-memo hidden>{t('删除', 'Delete')}</button>
           </div>
         </form>
-        <p class="panel-status" data-memo-status role="status">{t('保存在当前浏览器', 'Stored in this browser')}</p>
+        <p class="panel-status" data-memo-status role="status" data-phase="signed-out">{t('登录后可跨设备同步个人内容', 'Sign in to sync personal data across devices')}</p>
+        <button type="button" data-import-legacy hidden>{t('导入此浏览器的旧数据', 'Import previous browser data')}</button>
         {syncEnabled && <details class="memo-sync" data-memo-sync data-base={base} data-url={memoSync.url} data-key={memoSync.publishableKey}>
-          <summary>{t('实时同步', 'Real-time sync')}</summary>
+          <summary>{t('账号与同步', 'Account and sync')}</summary>
           <form class="memo-form" data-memo-login data-astro-reload>
             <label for="memo-sync-email">{t('邮箱', 'Email')}</label>
             <input id="memo-sync-email" type="email" autocomplete="off" required />
-            <p class="panel-status">{t('登录后，此浏览器的备忘会自动加入同步。', 'Signing in automatically syncs notes from this browser.')}</p>
+            <p class="panel-status">{t('备忘、收藏、阅读偏好、摘要、城市和草稿随账号同步。旧数据可在登录后导入。', 'Sync notes, favorites, reading preferences, summaries, cities and drafts. You can import older data after sign-in.')}</p>
             <div class="panel-actions"><button type="submit" disabled>{t('发送登录链接', 'Send sign-in link')}</button></div>
           </form>
           <div class="panel-actions" data-memo-account hidden>
@@ -78,7 +79,7 @@ const syncEnabled = /^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(memoSync.url)
         </div>
         <input class="weather-share-link" type="url" data-weather-share-link aria-label={t('地点链接', 'Locations link')} readonly hidden />
         <div class="weather-import" data-weather-import hidden>
-          <p class="panel-status">{t('将这些城市添加到此设备？', 'Add these cities on this device?')} <span data-weather-import-names></span></p>
+          <p class="panel-status">{t('将这些城市添加到账号？', 'Add these cities to your account?')} <span data-weather-import-names></span></p>
           <div class="panel-actions">
             <button type="button" data-weather-import-submit>{t('导入地点', 'Import locations')}</button>
             <button type="button" class="text-button" data-weather-import-cancel>{t('取消', 'Cancel')}</button>

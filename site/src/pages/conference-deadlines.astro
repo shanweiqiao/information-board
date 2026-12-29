@@ -102,7 +102,7 @@ const filters = [
         return (
           <details class="history-year" data-deadline-group hidden={entries.length === 0}>
             <summary>{year}</summary>
-            <ol data-past-year={year}><DeadlineRows {entries} {formatter} {stageLabels} {english} /></ol>
+            <ol data-past-year={year} data-defer="past"><DeadlineRows {entries} {formatter} {stageLabels} {english} /></ol>
           </details>
         );
       })}
@@ -111,12 +111,13 @@ const filters = [
 
     <section id="paper-awards" data-conference-panel="paper-awards" aria-labelledby="paper-awards-heading">
       <h2 id="paper-awards-heading" class="sr-only">{t('获奖论文', 'Paper Awards')}</h2>
-      <ConferenceAwards />
+      <div data-defer="awards"><ConferenceAwards /></div>
     </section>
   </main>
 </BaseLayout>
 
 <script>
+  import { loadWithRetry } from '../live/deferred.mjs';
   import { daySeconds, deadlinePeriod, roundCutoff } from '../utils/conference-deadlines';
 
   let dispose: (() => void) | undefined;
@@ -132,7 +133,7 @@ const filters = [
     const selects = [...deadlineFilters.querySelectorAll<HTMLSelectElement>('select')];
     const lists = [...root.querySelectorAll<HTMLOListElement>('[data-period], [data-past-year]')];
     const listsByKey = new Map(lists.map((list) => [list.dataset.period ?? list.dataset.pastYear!, list]));
-    const cards = [...root.querySelectorAll<HTMLElement>('[data-deadline-card]')].map((card) => {
+    function readCard(card: HTMLElement) {
       const stages = [...card.querySelectorAll<HTMLElement>('[data-cutoff]')].map((row) => ({
         row,
         cutoff: Date.parse(row.dataset.cutoff!),
@@ -145,29 +146,54 @@ const filters = [
         sortTime: Number(card.dataset.sortTime),
         nextTime: Number(card.dataset.sortTime),
       };
-    });
+    }
+    const cards = [...root.querySelectorAll<HTMLElement>('[data-deadline-card]')].map(readCard);
     const cardByElement = new Map(cards.map((entry) => [entry.card, entry]));
 
-    const awardFilters = root.querySelector<HTMLElement>('[data-award-filters]')!;
-    const awardYear = awardFilters.querySelector<HTMLSelectElement>('[data-award-select="year"]')!;
-    const awardConference = awardFilters.querySelector<HTMLSelectElement>('[data-award-select="conference"]')!;
-    const awardYears = [...root.querySelectorAll<HTMLElement>('[data-award-year]')];
-    const awardEditions = [...root.querySelectorAll<HTMLDetailsElement>('[data-award-conference]')];
+    const awards = root.querySelector<HTMLElement>('[data-defer="awards"]')!;
+    function initAwards() {
+      if (awards.dataset.ready) return;
+      awards.dataset.ready = 'true';
+      const awardFilters = awards.querySelector<HTMLElement>('[data-award-filters]')!;
+      const awardYear = awardFilters.querySelector<HTMLSelectElement>('[data-award-select="year"]')!;
+      const awardConference = awardFilters.querySelector<HTMLSelectElement>('[data-award-select="conference"]')!;
+      const awardYears = [...awards.querySelectorAll<HTMLElement>('[data-award-year]')];
+      const awardEditions = [...awards.querySelectorAll<HTMLDetailsElement>('[data-award-conference]')];
 
-    function showMatchingAwards() {
-      for (const year of awardYears) year.hidden = year.dataset.awardYear !== awardYear.value;
-      for (const edition of awardEditions) {
-        edition.hidden = !!awardConference.value && edition.dataset.awardConference !== awardConference.value;
-        if (awardConference.value && !edition.hidden && !edition.closest('[data-award-year]')?.hasAttribute('hidden')) {
-          edition.open = true;
+      function showMatchingAwards() {
+        for (const year of awardYears) year.hidden = year.dataset.awardYear !== awardYear.value;
+        for (const edition of awardEditions) {
+          edition.hidden = !!awardConference.value && edition.dataset.awardConference !== awardConference.value;
+          if (awardConference.value && !edition.hidden && !edition.closest('[data-award-year]')?.hasAttribute('hidden')) {
+            edition.open = true;
+          }
         }
+      }
+
+      awardFilters.hidden = false;
+      awardFilters.addEventListener('change', showMatchingAwards);
+      showMatchingAwards();
+    }
+
+    function initHistory() {
+      for (const list of lists) {
+        if (!list.dataset.part || list.hasAttribute('aria-busy')) continue;
+        loadWithRetry(list, () => {
+          for (const card of list.querySelectorAll<HTMLElement>('[data-deadline-card]')) {
+            if (cardByElement.has(card)) continue;
+            const entry = readCard(card);
+            cards.push(entry);
+            cardByElement.set(card, entry);
+          }
+          filterDeadlines();
+        });
       }
     }
 
     function showMatchingGroups(openHistory = false) {
       for (const list of lists) {
         const group = list.closest<HTMLElement>('[data-deadline-group]')!;
-        group.hidden = !Array.from(list.children).some((row) => !row.hasAttribute('hidden'));
+        group.hidden = !list.dataset.part && !Array.from(list.children).some((row) => !row.hasAttribute('hidden'));
         if (openHistory && !group.hidden && group instanceof HTMLDetailsElement) group.open = true;
       }
       for (const panel of panels) {
@@ -217,7 +243,7 @@ const filters = [
           if (card.parentElement !== list) list.append(card);
           entry.sortTime = nextTime;
         }
-        if (!card.hidden && !controls.hidden) {
+        if (!card.hidden && !controls.hidden && (!past || changedLists.has(list))) {
           for (const stage of stages) updateClock(stage, now, past);
         }
       }
@@ -251,15 +277,14 @@ const filters = [
         else link.removeAttribute('aria-current');
       }
       controls.hidden = view === 'paper-awards';
+      if (view === 'paper-awards' && !awards.hasAttribute('aria-busy')) loadWithRetry(awards, initAwards);
+      if (view === 'past') initHistory();
       tick();
     }
 
     deadlineFilters.hidden = false;
-    awardFilters.hidden = false;
     deadlineFilters.addEventListener('change', filterDeadlines);
-    awardFilters.addEventListener('change', showMatchingAwards);
     window.addEventListener('hashchange', showView);
-    showMatchingAwards();
     showView();
     const timer = window.setInterval(tick, 1000);
     dispose = () => {

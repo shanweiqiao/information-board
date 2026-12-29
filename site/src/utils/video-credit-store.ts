@@ -1,3 +1,5 @@
+import { personalValue, savePersonal } from './personal.mjs';
+import { draftPrefix } from './personal-state.mjs';
 export type Credit = {
   choreographer?: string;
   song?: { title: string; artist?: string };
@@ -6,17 +8,10 @@ export type Credit = {
 
 export type Credits = Record<string, Credit>;
 
-const draftPrefix = 'information-board:video-credit-draft:';
-
 export function readVideoDraft(id: string): Credit | null {
-  try {
-    return JSON.parse(localStorage.getItem(draftPrefix + id) ?? 'null');
-  } catch {
-    return null;
-  }
+  return personalValue(draftPrefix + id) ?? null;
 }
 
 export function writeVideoDraft(id: string, credit: Credit | null) {
-  if (credit) localStorage.setItem(draftPrefix + id, JSON.stringify(credit));
-  else localStorage.removeItem(draftPrefix + id);
+  if (!savePersonal(draftPrefix + id, credit)) throw new Error('Draft write failed');
 }

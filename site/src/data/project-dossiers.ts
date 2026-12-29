@@ -124,7 +124,7 @@ export const projectDossiers: Record<string, ProjectDossier> = {
       ['读取订阅数据时按来源当地日期检查，页面保留近一周收录。额度动态可在打开页面后异步检查。', 'Reading sources are checked by local calendar date, and the feed retains a week of entries. Usage notices can refresh asynchronously after page load.'],
     ],
     results: [
-      ['首屏使用静态快照，点开文章才请求部分配图。备忘录、地点和收藏保存在浏览器。', 'The initial view uses static snapshots, while some article images load only when expanded. Notes, locations, and favorites are stored in the browser.'],
+      ['首屏使用静态快照，点开文章才请求部分配图。备忘录、城市和收藏登录后随账号同步。', 'The initial view uses static snapshots, while some article images load only when expanded. Notes, cities and favorites sync after sign-in.'],
     ],
     flow: [['公开订阅、模型目录与 arXiv', 'Public feeds, model indexes, and arXiv'], ['GitHub Actions 采集与核验', 'GitHub Actions collection and checks'], ['JSON 快照与 Astro 构建', 'JSON snapshots and Astro build'], ['GitHub Pages 静态发布', 'GitHub Pages publishing']],
     sources: [{ label: ['代码、定时任务及数据快照', 'Code, schedules, and snapshots'], url: 'https://github.com/shanweiqiao/information-board' }],

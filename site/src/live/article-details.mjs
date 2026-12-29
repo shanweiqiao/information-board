@@ -1,3 +1,5 @@
+import { personalValue, requireAccount, savePersonal, watchPersonal } from '../utils/personal.mjs';
+import { summaryPrefix } from '../utils/personal-state.mjs';
 import { t } from './language.mjs';
 
 const MAX_RESULT_BYTES = 16_384;
@@ -39,6 +41,20 @@ export function initArticleDetails(root) {
     const points = panel.querySelector('[data-reading-points]');
     controls.querySelector('[data-codex-export]').disabled = !points.textContent.trim();
     panel.querySelector('.article-body').append(controls);
+    const key = summaryPrefix + panel.dataset.articleUrl;
+    const result = panel.querySelector('[data-codex-result]');
+    const status = panel.querySelector('[data-codex-status]');
+    const clear = panel.querySelector('[data-codex-clear]');
+    function restore() {
+      const summary = personalValue(key);
+      result.textContent = summary ?? '';
+      result.hidden = clear.hidden = !summary;
+      status.textContent = '';
+      status.hidden = true;
+    }
+    watchPersonal(panel, key, restore);
+    clear.addEventListener('click', () => savePersonal(key, null));
+    restore();
   }
   root.addEventListener('toggle', (event) => {
     if (event.target.matches(OPEN_ARTICLE)) onOpen(event.target);
@@ -74,9 +90,9 @@ export function initArticleDetails(root) {
     const file = input?.files[0];
     if (!file) return;
     input.value = '';
+    if (!requireAccount()) return;
     const panel = input.closest('[data-article-details]');
     const status = panel.querySelector('[data-codex-status]');
-    const result = panel.querySelector('[data-codex-result]');
     status.hidden = false;
     try {
       if (file.size > MAX_RESULT_BYTES) throw new Error('size');
@@ -85,9 +101,9 @@ export function initArticleDetails(root) {
           || typeof data.summary !== 'string' || !data.summary.trim() || data.summary.length > 6000) {
         throw new Error('result');
       }
-      result.textContent = data.summary.trim();
-      result.hidden = false;
-      status.textContent = t('Codex 摘要 · 已在当前页面导入', 'Codex summary · imported on this page');
+      if (!savePersonal(summaryPrefix + data.url, data.summary.trim())) {
+        status.textContent = t('未能保存摘要。', 'Could not save summary.');
+      }
     } catch {
       status.textContent = t('无法导入。请选择为这篇文章生成的 Codex 摘要文件。', 'Import failed. Choose the Codex summary file generated for this article.');
     }

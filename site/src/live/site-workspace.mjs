@@ -1,7 +1,8 @@
 import { isEnglish, t } from './language.mjs';
 import { sharedWeatherPlaces, weatherPlacesLink } from './weather-places.mjs';
 
-const WEATHER_KEY = 'information-board:weather-places:v1';
+import { personalValue, requireAccount, savePersonal, watchPersonal } from '../utils/personal.mjs';
+import { cities as WEATHER_KEY } from '../utils/personal-state.mjs';
 const weatherLifetime = 15 * 60 * 1000;
 const desktop = matchMedia('(min-width: 72rem)');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -15,23 +16,6 @@ const englishCities = {
   2034937: ['Shenyang', 'Liaoning'],
   1808926: ['Hangzhou', 'Zhejiang'],
 };
-
-function readLocal(key) {
-  try {
-    return localStorage.getItem(key);
-  } catch {
-    return null;
-  }
-}
-
-function saveLocal(key, value) {
-  try {
-    localStorage.setItem(key, value);
-    return true;
-  } catch {
-    return false;
-  }
-}
 
 function node(tag, value, className) {
   const element = document.createElement(tag);
@@ -50,7 +34,7 @@ function button(text, label, key, value) {
 
 function savedPlaces() {
   try {
-    const places = JSON.parse(readLocal(WEATHER_KEY));
+    const places = personalValue(WEATHER_KEY);
     if (Array.isArray(places)) {
       return places.filter((place) => place && typeof place.id === 'string' && typeof place.name === 'string'
         && Number.isFinite(place.latitude) && Math.abs(place.latitude) <= 90
@@ -176,10 +160,26 @@ function mountWeather(panel) {
     }
   }
 
-  function commitPlaces() {
+  watchPersonal(panel, WEATHER_KEY, reset => {
+    const device = reset ? [] : places.filter(place => place.id === 'device');
+    places = [...savedPlaces(), ...device];
+    if (reset) {
+      closeSearch();
+      shareInput.hidden = true;
+      shareInput.value = '';
+      input.value = '';
+      report('');
+    }
     version++;
-    const saved = saveLocal(WEATHER_KEY, JSON.stringify(places));
-    report(saved ? '' : t('地点修改仅保留在本页，浏览器未能保存。', 'The browser could not save locations. Changes apply to this page.'));
+    render();
+    updateWeather();
+  });
+
+  function commitPlaces(deviceOnly = false) {
+    version++;
+    const saved = deviceOnly || savePersonal(WEATHER_KEY, places);
+    if (!saved) places = savedPlaces();
+    report(saved ? '' : t('地点修改未保存。', 'Could not save locations.'));
     render();
     updateWeather();
   }
@@ -229,7 +229,7 @@ function mountWeather(panel) {
     }
   }
   importBox.querySelector('[data-weather-import-submit]').addEventListener('click', () => {
-    if (!imported) return;
+    if (!imported || !requireAccount()) return;
     places = [...new Map([...places, ...imported].map((place) => [place.id, place])).values()];
     dismissImport();
     commitPlaces();
@@ -245,6 +245,7 @@ function mountWeather(panel) {
   }
 
   function openSearch(replace = null) {
+    if (!requireAccount()) return;
     currentSearch?.abort();
     replacing = replace;
     label.textContent = replace ? t('更换地点', 'Change location') : t('搜索城市', 'Search cities');
@@ -264,9 +265,10 @@ function mountWeather(panel) {
     if (!control) return;
     if (control.dataset.editPlace) openSearch(control.dataset.editPlace);
     if (control.dataset.removePlace) {
+      if (control.dataset.removePlace !== 'device' && !requireAccount()) return;
       if (replacing === control.dataset.removePlace) closeSearch();
       places = places.filter((place) => place.id !== control.dataset.removePlace);
-      commitPlaces();
+      commitPlaces(control.dataset.removePlace === 'device');
       add.focus();
     }
   });
@@ -329,7 +331,7 @@ function mountWeather(panel) {
       };
       places = places.some((entry) => entry.id === place.id)
         ? places.map((entry) => entry.id === place.id ? place : entry) : [...places, place];
-      commitPlaces();
+      commitPlaces(true);
     }, () => {
       locate.disabled = false;
       report(t('未获取到当前位置，可以搜索城市。', 'Could not find your location. You can search for a city.'));

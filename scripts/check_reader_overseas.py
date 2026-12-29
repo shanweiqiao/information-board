@@ -17,6 +17,11 @@ def normalized(text):
 def check(page, items, pending, briefs, english):
     soup = BeautifulSoup(page.read_text(), "html.parser")
     rows = soup.select("[data-overseas-id]")
+    part = soup.select_one('[data-defer="overseas"][data-part]')
+    if part:
+        file = ROOT / "site/dist/data/parts" / Path(part["data-part"]).name
+        more = BeautifulSoup(json.loads(file.read_text())["html"], "html.parser")
+        rows.extend(more.select("[data-overseas-id]"))
     visible = {row["data-overseas-id"] for row in rows}
     links = {a["href"] for a in soup.select("[data-overseas-pending] a[href]")}
     if not items.keys() <= visible or not pending <= links or visible & links:

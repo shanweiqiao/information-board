@@ -1,17 +1,10 @@
 import { t } from './language.mjs';
 
-const STORAGE_KEY = 'information-board:paper-filters:v1';
+import { hasAccount, personalValue, requireAccount, savePersonal, watchPersonal } from '../utils/personal.mjs';
+import { topics as STORAGE_KEY } from '../utils/personal-state.mjs';
 const normalize = (text) => text.normalize('NFKC').trim().replace(/\s+/g, ' ');
 export const fold = (text) => normalize(text.toLowerCase().replace(/[‐‑‒–—−_-]+/g, ' '));
 const termKey = (text) => `custom:${fold(text)}`;
-
-function readPreferences() {
-  try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY)) ?? {};
-  } catch {
-    return {};
-  }
-}
 
 const arrayOrEmpty = (value) => Array.isArray(value) ? value : [];
 
@@ -35,37 +28,52 @@ export function initPaperTopics(section, onChange) {
   for (const alias of ['语音智能体', '语音 Agent', 'voice agents']) aliases.set(fold(alias), 'voice-agent');
   for (const alias of ['投机解码', '推测解码', '推测式解码', '投机式解码']) aliases.set(fold(alias), 'speculative-decoding');
 
-  const preferences = readPreferences();
-  const hidden = new Set(arrayOrEmpty(preferences.hidden).filter((key) => labels.has(key)));
+  const hidden = new Set();
   const terms = new Map();
-  const migratedKeys = new Map();
-  for (const value of arrayOrEmpty(preferences.terms)) {
-    if (typeof value !== 'string') continue;
-    const label = normalize(value);
-    if (!fold(label)) continue;
-    const key = termKey(label);
-    const builtIn = aliases.get(fold(label));
-    if (builtIn) migratedKeys.set(key, builtIn);
-    else terms.set(key, label);
-  }
+  const selected = new Set();
+  const placements = new Map();
   const hasTopic = (key) => terms.has(key) || (labels.has(key) && !hidden.has(key));
-  const selected = new Set(arrayOrEmpty(preferences.selected)
-    .map((key) => migratedKeys.get(key) ?? key).filter(hasTopic));
-  const placements = new Map(Object.entries(preferences.placements ?? {}).filter(([key, value]) =>
-    hasTopic(key) && (value === 'default' || value === 'custom')));
+
+  function restore() {
+    const preferences = personalValue(STORAGE_KEY) ?? {};
+    hidden.clear();
+    terms.clear();
+    selected.clear();
+    placements.clear();
+    for (const key of arrayOrEmpty(preferences.hidden)) if (labels.has(key)) hidden.add(key);
+    const migratedKeys = new Map();
+    for (const value of arrayOrEmpty(preferences.terms)) {
+      if (typeof value !== 'string') continue;
+      const label = normalize(value);
+      if (!fold(label)) continue;
+      const key = termKey(label);
+      const builtIn = aliases.get(fold(label));
+      if (builtIn) migratedKeys.set(key, builtIn);
+      else terms.set(key, label);
+    }
+    for (const id of arrayOrEmpty(preferences.selected)) {
+      const key = migratedKeys.get(id) ?? id;
+      if (hasTopic(key)) selected.add(key);
+    }
+    for (const [key, value] of Object.entries(preferences.placements ?? {})) {
+      if (hasTopic(key) && ['default', 'custom'].includes(value)) placements.set(key, value);
+    }
+  }
+  restore();
   const placementOf = (key) => placements.get(key) ?? (labels.has(key) ? 'default' : 'custom');
   const topicEntries = () => [...labels, ...terms].filter(([key]) => hasTopic(key));
   let removed;
 
+  let writing = false;
   function save() {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({
-        terms: [...terms.values()], selected: [...selected], hidden: [...hidden],
-        placements: Object.fromEntries(placements),
-      }));
-    } catch {
-      // The current selection works even if browser storage is unavailable.
-    }
+    if (!hasAccount()) return;
+    writing = true;
+    const saved = savePersonal(STORAGE_KEY, {
+      terms: [...terms.values()], selected: [...selected], hidden: [...hidden],
+      placements: Object.fromEntries(placements),
+    });
+    writing = false;
+    if (!saved) restore();
   }
 
   function syncSelection() {
@@ -118,10 +126,21 @@ export function initPaperTopics(section, onChange) {
   }
 
   controls.hidden = false;
-  save();
+  watchPersonal(section, STORAGE_KEY, () => {
+    if (writing) return;
+    removed = undefined;
+    feedback.hidden = true;
+    feedbackText.textContent = '';
+    form.reset();
+    restore();
+    rebuildChips();
+    rebuildManager();
+    onChange();
+  });
   rebuildChips();
 
   openDialog.addEventListener('click', () => {
+    if (!requireAccount()) return;
     rebuildManager();
     dialog.showModal();
   });

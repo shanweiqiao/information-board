@@ -1,5 +1,6 @@
 const day = 86_400_000;
-const storagePrefix = 'information-board:overseas-feedback:v1:';
+import { personalEntries, savePersonal, watchPersonal } from '../utils/personal.mjs';
+import { votePrefix as storagePrefix } from '../utils/personal-state.mjs';
 const broadTopics = new Set(['llm', 'learning', 'agents']);
 
 function topicWeight(topic) {
@@ -8,18 +9,11 @@ function topicWeight(topic) {
 
 function readFeedback() {
   const feedback = new Map();
-  try {
-    const now = Date.now();
-    for (const key of Object.keys(localStorage)) {
-      if (!key.startsWith(storagePrefix)) continue;
-      const entry = JSON.parse(localStorage.getItem(key));
-      if (!entry || Math.abs(entry.vote) !== 1 || !Number.isFinite(entry.at)
-          || !Array.isArray(entry.topics) || typeof entry.publisher !== 'string') continue;
-      if (now - entry.at < 90 * day) feedback.set(key.slice(storagePrefix.length), entry);
-      else localStorage.removeItem(key);
+  for (const [key, entry] of personalEntries(storagePrefix)) {
+    if (Math.abs(entry.vote) === 1 && Number.isFinite(entry.at) && Array.isArray(entry.topics)
+      && typeof entry.publisher === 'string' && Date.now() - entry.at < 90 * day) {
+      feedback.set(key.slice(storagePrefix.length), entry);
     }
-  } catch {
-    // A browser can disable local storage.
   }
   return feedback;
 }
@@ -80,7 +74,7 @@ export function rankOverseas(candidates, feedback, now) {
 }
 
 export function initOverseasRecommendations(section) {
-  const feedback = readFeedback();
+  let feedback = readFeedback();
   const topic = section.querySelector('[data-overseas-topic]');
   const stories = new Map([...section.querySelectorAll('[data-overseas-id]')].map((item) => {
     const data = item.dataset;
@@ -107,6 +101,11 @@ export function initOverseasRecommendations(section) {
     },
     start(render) {
       section.dataset.overseasReady = '';
+      watchPersonal(section, storagePrefix, () => {
+        feedback = readFeedback();
+        for (const story of stories.values()) syncVotes(story);
+        render();
+      });
       section.addEventListener('click', (event) => {
         const button = event.target.closest('button[data-overseas-vote]');
         if (!button) return;
@@ -115,17 +114,7 @@ export function initOverseasRecommendations(section) {
         const entry = feedback.get(story.url)?.vote === vote ? null : {
           vote, at: Date.now(), topics: story.topics, publisher: story.publisher,
         };
-        if (entry) feedback.set(story.url, entry);
-        else feedback.delete(story.url);
-        try {
-          const key = storagePrefix + story.url;
-          if (entry) localStorage.setItem(key, JSON.stringify(entry));
-          else localStorage.removeItem(key);
-        } catch {
-          // Keep the current page usable when browser storage is unavailable.
-        }
-        syncVotes(story);
-        render();
+        savePersonal(storagePrefix + story.url, entry);
       });
     },
   };

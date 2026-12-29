@@ -30,17 +30,19 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 ## 共享边栏
 
-备忘录和天气地点默认保存在当前浏览器，并在各页面共用。通过「复制地点链接」可以把已选城市带到另一台设备，打开链接后确认导入。允许设备定位后，天气查询会把保留两位小数的经纬度发给 Open-Meteo。右侧显示设备时间和所选地点的当地时间与天气。天气默认展示沈阳和杭州，地点可通过城市搜索或主动定位修改。 [Open-Meteo](https://open-meteo.com/)
+登录后，备忘录、收藏和文件夹、论文词条、推荐反馈、导入的文章摘要、天气城市、主题和视频资料草稿随账号同步。匿名访客可临时切换主题、查看公开信息和筛选文章。通过「复制地点链接」可以把已选城市带到另一台设备，打开链接后确认导入。允许设备定位后，天气查询会把保留两位小数的经纬度发给 Open-Meteo。设备定位仅在当前页面会话使用，不写入账号。右侧显示设备时间和所选地点的当地时间与天气。天气默认展示沈阳和杭州，地点可通过城市搜索或主动定位修改。 [Open-Meteo](https://open-meteo.com/)
 
-### 备忘录实时同步
+### 账号与同步
 
-可选用 Supabase 同步备忘录。在项目中运行 [数据库配置](supabase/memo-sync.sql)，并在 Authentication 中创建自己的邮箱用户、关闭开放注册。在项目的 URL Configuration 中添加 `https://shanweiqiao.github.io/information-board/auth/confirm/` 到 Redirect URLs。Magic Link 邮件使用 Supabase 的 `{{ .ConfirmationURL }}`。网页配置只填写项目 URL 和 Publishable Key。[Supabase 免密码登录](https://supabase.com/docs/guides/auth/auth-email-passwordless)
+个人数据由 Supabase 按账号保存。在项目中运行 [数据库配置](supabase/memo-sync.sql)，并在 Authentication 中创建自己的邮箱用户、关闭开放注册。在项目的 URL Configuration 中添加 `https://shanweiqiao.github.io/information-board/auth/confirm/` 到 Redirect URLs。Magic Link 邮件使用 Supabase 的 `{{ .ConfirmationURL }}`。网页配置只填写项目 URL 和 Publishable Key。[Supabase 免密码登录](https://supabase.com/docs/guides/auth/auth-email-passwordless)
 
-在「实时同步」填写已开通的邮箱，把邮件里的登录链接在发起请求的浏览器中打开。后续自动同步沿用同一用户与当前浏览器会话。旧备忘会自动加入同步，离线修改留在本机队列，恢复连接后上传。两台设备并发编辑同一条时保留两份内容。
+在「备忘录 → 账号与同步」填写已开通的邮箱，在发起请求的浏览器中打开邮件里的登录链接。升级后请刷新已打开的旧标签页。在每个存有旧数据的浏览器里确认「导入此浏览器的旧数据」，仅导入自己的资料。已有收藏按链接合并。旧资料中与账号冲突的同一份草稿优先采用账号版本。未同步的修改进入当前账号的离线队列，恢复连接后上传。在显示「已同步」前请保留该设备上的浏览器数据。
+
+网站源码与静态内容公开。账号数据使用 [行级权限](supabase/memo-sync.sql) 隔离，使用原来的每用户一行的表和版本检查。JSONB 数组内的普通条目是备忘录，带有 `information-board:profile:1` 标记的条目独立保存偏好等内容。客户端在同一次版本检查下更新两者，备忘录编辑发生冲突时保留两个版本。账号同步没有端到端加密。浏览器保存登录会话、账号缓存和待同步队列，请只在可信设备使用。
 
 ## 爱好页视频
 
-点击视频卡片的「编辑标题与说明」可编辑和预览。草稿保存在当前浏览器。要公开发布，可以复制此条 JSON，在 GitHub 修改同一视频的资料并提交。视频说明使用作者填写的内容，英文说明留空时显示中文原文。 [作品资料](site/src/data/hobby-video-credits.json)
+点击视频卡片的「编辑标题与说明」可编辑和预览。草稿随账号同步，保存草稿不会修改公开作品。要公开发布，可以复制此条 JSON，在 GitHub 修改同一视频的资料并提交。视频说明使用作者填写的内容，英文说明留空时显示中文原文。 [作品资料](site/src/data/hobby-video-credits.json)
 
 ## 阅读与订阅
 

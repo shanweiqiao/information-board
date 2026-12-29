@@ -1,4 +1,5 @@
-const KEY = 'information-board:favorites:v1';
+import { personalValue, requireAccount, savePersonal, watchPersonal } from '../utils/personal.mjs';
+import { favorites as KEY } from '../utils/personal-state.mjs';
 const DEFAULT_FOLDER = 'default';
 const NEW_FOLDER = 'new';
 const english = () => document.documentElement.lang.startsWith('en');
@@ -25,7 +26,7 @@ function safeItem(value) {
 
 function getState() {
   try {
-    const data = JSON.parse(localStorage.getItem(KEY));
+    const data = personalValue(KEY);
     if (Array.isArray(data?.folders) && Array.isArray(data?.items)) {
       const folders = data.folders.filter((folder) => typeof folder?.id === 'string' && typeof folder?.name === 'string');
       const items = data.items.flatMap((item) => {
@@ -41,13 +42,7 @@ function getState() {
 }
 
 function save(state) {
-  try {
-    localStorage.setItem(KEY, JSON.stringify(state));
-    refresh();
-    return true;
-  } catch {
-    return false;
-  }
+  return savePersonal(KEY, state);
 }
 
 function make(tag, text = '', className = '') {
@@ -121,10 +116,10 @@ function renderPage(page, state) {
   page.querySelector('[data-favorites-empty]').hidden = items.length > 0;
 }
 
-function refresh() {
+function refresh(root = document) {
   const state = getState();
   const savedUrls = new Set(state.items.map((item) => item.url));
-  for (const button of document.querySelectorAll('[data-favorite]')) updateButton(button, savedUrls);
+  for (const button of root.querySelectorAll('[data-favorite]')) updateButton(button, savedUrls);
   const page = document.querySelector('[data-favorites-page]');
   if (page) renderPage(page, state);
 }
@@ -165,10 +160,10 @@ function openDialog(dialog, item, opener) {
     }
     if (save(next)) {
       dialog.close();
-      report(t('已收藏。', 'Saved.'));
+      report(t('已加入收藏，进度见账号同步状态。', 'Added. Check account sync status for progress.'));
     } else {
       error.hidden = false;
-      error.textContent = t('浏览器未能保存收藏。', 'The browser could not save this favorite.');
+      error.textContent = t('未能保存收藏。', 'The browser could not save this favorite.');
     }
   };
   dialog.showModal();
@@ -176,21 +171,39 @@ function openDialog(dialog, item, opener) {
 
 document.addEventListener('click', (event) => {
   const button = event.target.closest?.('[data-favorite]');
-  if (!button) return;
+  if (!button || !requireAccount()) return;
   const item = itemOf(button);
   if (!item) return;
+  if (!item.summary) {
+    const row = button.closest('li');
+    const points = row?.querySelector('[data-reading-points]');
+    const summary = row?.querySelector('[data-overseas-summary], :scope[data-id] > p')?.textContent
+      || (points?.matches('ul') ? [...points.children].map(node => node.textContent).join(' ') : points?.textContent);
+    item.summary = summary?.trim().slice(0, 1100) ?? '';
+  }
   const state = getState();
   const index = state.items.findIndex(({ url }) => url === item.url);
   if (index !== -1) {
     state.items.splice(index, 1);
-    report(save(state) ? t('已取消收藏。', 'Favorite removed.') : t('浏览器未能更新收藏。', 'The browser could not update favorites.'));
+    report(save(state) ? t('已取消收藏。', 'Favorite removed.') : t('未能更新收藏。', 'The browser could not update favorites.'));
     return;
   }
   const dialog = document.querySelector('[data-favorite-dialog]');
   if (dialog && !dialog.open) openDialog(dialog, item, button);
 });
 
+function showSync() {
+  const target = document.querySelector('[data-favorites-sync]');
+  const status = document.querySelector('[data-memo-status]');
+  if (target && status) target.textContent = status.textContent;
+}
+
 function mount() {
+  showSync();
+  if (!mounted.has(document.body)) {
+    mounted.add(document.body);
+    watchPersonal(document.body, KEY, () => refresh());
+  }
   const page = document.querySelector('[data-favorites-page]');
   if (page && !mounted.has(page)) {
     mounted.add(page);
@@ -198,8 +211,7 @@ function mount() {
   }
   refresh();
 }
-window.addEventListener('storage', (event) => {
-  if (event.key === KEY || event.key === null) refresh();
-});
+document.addEventListener('board:sync-status', showSync);
+document.addEventListener('board:rows', event => refresh(event.detail));
 document.addEventListener('astro:page-load', mount);
 mount();

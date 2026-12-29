@@ -93,22 +93,15 @@ html:root{--font-config-en:${enFamily};--font-config-code:${codeFamily};--font-c
 <ClientRouter />
 <script is:inline>
   (() => {
-    const storageKey = 'navfolio-theme';
+
     const root = document.documentElement;
     const themeMeta = () => document.querySelector('meta[name="theme-color"]');
     const systemTheme = () =>
       window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-    const storedTheme = () => {
-      try {
-        return localStorage.getItem(storageKey);
-      } catch {
-        return null;
-      }
-    };
+    const storedTheme = () => window.__boardTheme;
     const setStoredTheme = (theme) => {
-      try {
-        localStorage.setItem(storageKey, theme);
-      } catch {}
+      window.__boardTheme = theme;
+      document.dispatchEvent(new CustomEvent('board:save-theme', { detail: theme }));
     };
     const applyTheme = (theme, persist = true) => {
       const nextTheme = theme === 'dark' ? 'dark' : 'light';
@@ -148,6 +141,10 @@ html:root{--font-config-en:${enFamily};--font-config-code:${codeFamily};--font-c
     }
 
     window.__navfolioThemeInitialized = true;
+    document.addEventListener('board:theme', ({ detail }) => {
+      window.__boardTheme = detail;
+      applyTheme(detail || systemTheme(), false);
+    });
 
     document.addEventListener('click', (event) => {
       const toggle = event.target.closest?.('[data-theme-toggle]');

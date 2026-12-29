@@ -95,7 +95,8 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
             {link.label}
           </span>
         ) : (
-          <a class:list={['nav-link', { active: isActive(link.href) }]} href={withBase(link.href)}>
+          <a class:list={['nav-link', { active: isActive(link.href) }]} href={withBase(link.href)}
+            data-astro-prefetch={['/', '/en'].includes(currentPath) && /\/(reading|conference-deadlines)\/?$/.test(link.href) ? 'viewport' : undefined}>
             {link.label}
           </a>
         ),

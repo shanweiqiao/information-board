@@ -1,5 +1,6 @@
 import { bindEmailLogin, sessionKey } from './email-login.mjs';
-import { localMemoKey, localMemos, priorities } from './memo-state.mjs';
+import { setProfile, requireAccount } from './personal.mjs';
+import { priorities } from './memo-state.mjs';
 
 let currentPanel;
 let disposePanel;
@@ -29,7 +30,9 @@ function mount(panel) {
   const signal = controller.signal;
   const namespace = settings && 'information-board:memo-sync:' + new URL(settings.dataset.url).hostname;
   const authKey = namespace ? sessionKey(settings.dataset.url) : '';
-  let notes = localMemos();
+  const importButton = panel.querySelector('[data-import-legacy]');
+  const signedOut = t('登录后可跨设备同步个人内容', 'Sign in to sync personal data across devices');
+  let notes = [];
   let editing = null;
   let cloud;
   let user;
@@ -91,19 +94,8 @@ function mount(panel) {
 
   function save(after) {
     try {
-      if (user) {
-        cloud.add(editing, after);
-      } else {
-        const current = localMemos();
-        const next = after
-          ? current.some((note) => note.id === after.id)
-            ? current.map((note) => note.id === after.id ? after : note) : [...current, after]
-          : current.filter((note) => note.id !== editing.id);
-        localStorage.setItem(localMemoKey, JSON.stringify(next));
-        notes = next;
-        status.textContent = t('已保存在当前浏览器', 'Saved in this browser');
-        render();
-      }
+      if (!cloud) return;
+      cloud.add(editing, after);
       close();
     } catch {
       status.textContent = t('浏览器未能保存备忘录', 'The browser could not save your notes');
@@ -111,7 +103,7 @@ function mount(panel) {
   }
 
   add.disabled = false;
-  add.addEventListener('click', () => open(), { signal });
+  add.addEventListener('click', () => { if (requireAccount()) open(); }, { signal });
   form.querySelector('[data-cancel-memo]').addEventListener('click', () => close(), { signal });
   list.addEventListener('click', (event) => {
     const control = event.target.closest('[data-memo-id]');
@@ -128,23 +120,33 @@ function mount(panel) {
     }
     save({ id: editing?.id ?? crypto.randomUUID(), text: text.value, priority: priority.value, deadline: deadline.value });
   }, { signal });
-  window.addEventListener('storage', ({ key }) => {
-    if (key !== localMemoKey || user) return;
-    notes = localMemos();
-    render();
+  document.addEventListener('board:save-error', () => {
+    status.textContent = t('未能保存修改，请检查剩余存储空间。', 'Save failed. Check available storage.');
+  }, { signal });
+  importButton?.addEventListener('click', () => {
+    if (!cloud || !confirm(t('将这台设备的旧备忘、收藏、偏好和草稿合并到当前账号？仅在本人设备上导入。', 'Merge older notes, favorites, preferences and drafts into this account? Only import your own data.'))) return;
+    try {
+      cloud.importLegacy();
+    } catch {
+      status.textContent = t('旧数据导入未完成，请重试。', 'Import incomplete. Please retry.');
+    }
   }, { signal });
   render();
 
-  function report(memos, phase, conflict) {
+  function report(memos, phase, conflict, legacy, count) {
+    if (importButton) importButton.hidden = !legacy;
     const messages = {
-      connecting: t('正在连接备忘同步…', 'Connecting to note sync…'),
+      connecting: t('正在连接账号…', 'Connecting…'),
       syncing: t('正在同步…', 'Syncing…'),
       synced: conflict ? t('已同步，冲突的修改已分别保留', 'Synced. Conflicting edits were preserved.') : t('已同步', 'Synced'),
       offline: t('离线，恢复网络后自动同步', 'Offline. Changes will sync when connected.'),
       retry: t('同步暂不可用，本机修改已保留', 'Sync is unavailable. Local changes are saved.'),
     };
     notes = memos;
-    status.textContent = messages[phase];
+    status.dataset.phase = phase;
+    status.textContent = count ? t('待同步 · ', 'Pending · ') + messages[phase] : messages[phase];
+    if (legacy) status.textContent += t(' · 有旧数据待导入', ' · Local data available to import');
+    document.dispatchEvent(new Event('board:sync-status'));
     render();
   }
 
@@ -167,6 +169,7 @@ function mount(panel) {
         cloud = undefined;
         user = owner;
         if (!form.hidden) close(false);
+        form.reset();
         login.hidden = !!owner;
         account.hidden = !owner;
         feedback.textContent = '';
@@ -174,8 +177,12 @@ function mount(panel) {
           document.dispatchEvent(new Event('board:session'));
           cloud = module.startMemoSync(client, namespace, owner, report);
         } else {
-          notes = localMemos();
-          status.textContent = t('保存在当前浏览器', 'Stored in this browser');
+          setProfile(undefined);
+          notes = [];
+          importButton.hidden = true;
+          status.dataset.phase = 'signed-out';
+          status.textContent = signedOut;
+          document.dispatchEvent(new Event('board:sync-status'));
           render();
         }
       }, 0);
@@ -196,17 +203,25 @@ function mount(panel) {
     document.addEventListener('board:session', () => void initialize().catch(() => {}), { signal });
     account.querySelector('[data-memo-signout]').addEventListener('click', async () => {
       try {
+        if (cloud?.pending() && !confirm(t(
+          '仍有未同步的修改。退出后需在此浏览器用同一账号登录才能继续上传。仍要退出？',
+          'Changes are pending. You will need this browser and account to finish uploading. Sign out anyway?',
+        ))) return;
+        const previous = cloud;
         const client = await initialize();
         const { error } = await client.auth.signOut({ scope: 'local' });
         if (error) throw error;
+        previous?.clearCache();
       } catch {
         feedback.textContent = t('暂时无法退出登录', 'Could not sign out.');
       }
     }, { signal });
     try {
-      if (localStorage.getItem(authKey)) void initialize().catch(() => {});
+      if (localStorage.getItem(authKey)) void initialize().catch(() => {
+        status.textContent = t('无法连接账号，请联网重试。', 'Cannot connect. Reconnect to retry.');
+      });
     } catch {
-      // The local editor can still report storage errors without opening the sync client.
+      status.textContent = t('浏览器未允许保存会话', 'Session storage unavailable');
     }
   }
 
@@ -214,6 +229,7 @@ function mount(panel) {
     controller.abort();
     authSubscription?.unsubscribe();
     cloud?.dispose();
+    setProfile(undefined);
   };
 }
 

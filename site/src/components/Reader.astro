@@ -138,7 +138,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
       <button type="button" data-value="publisher" aria-pressed="false">{t('官方发布', 'Official releases')}</button>
       <button type="button" data-social-topic="open-model" aria-pressed="false">{t('开源模型', 'Open models')}</button>
     </div>
-    <ul class="updates">
+    <ul class="updates" data-defer="social">
       {social.map((item, index) => {
         const source = socialSources.get(item.source)!;
         const technical = technicalFor(item);
@@ -164,8 +164,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
             reading={technical ? technicalReading(technical, reading) : reading} />
           <a class="original-link" href={item.url}>{t('查看原文', 'Original post')}</a>
           <button class="article-chat" type="button" data-article-chat data-chat-paper={technical?.paperUrl}>{t('聊这篇', 'Discuss')}</button>
-          <FavoriteButton url={item.url} title={title} source={source.name} date={item.publishedDay ?? item.publishedAt}
-            summary={reading?.points.join(' ')} />
+          <FavoriteButton url={item.url} title={title} source={source.name} date={item.publishedDay ?? item.publishedAt} />
           <div class="update-tags" aria-label={t('主题', 'Topics')}>
             {item.topics.map((id) => <span>{id === 'ai-news' ? t('AI 动态', 'AI news') : topicLabel.get(id)}</span>)}
           </div>
@@ -223,10 +222,10 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
             {[...topicLabel].map(([id, label]) => <option value={id}>{label}</option>)}
           </select>
         </label>
-        <p>{t('综合发布时间和兴趣排序。赞与不赞只保存在当前浏览器。', 'Ranked by recency and your interests. Votes stay in this browser.')}</p>
+        <p>{t('综合发布时间和兴趣排序。登录后可同步赞与不赞。', 'Ranked by recency and your interests. Sign in to sync votes.')}</p>
       </div>
     </div>
-    <ul class="updates">
+    <ul class="updates" data-defer="overseas">
       {overseas.map((item, index) => {
         const source = overseasSources.get(item.source)!;
         const isX = 'account' in source;
@@ -268,8 +267,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
           <a class="original-link" href={item.url}>{isX ? t('查看 X 原帖', 'Original X post') : t('查看原文', 'Original post')}</a>
           <button class="article-chat" type="button" data-article-chat data-chat-paper={technical?.paperUrl}>{t('聊这篇', 'Discuss')}</button>
           {discovery && item.discussionId && <a class="original-link" href={`https://news.ycombinator.com/item?id=${item.discussionId}`}>{t('HN 讨论', 'HN discussion')}</a>}
-          <FavoriteButton url={item.url} title={title} source={publisher} date={item.publishedDay ?? item.publishedAt}
-            summary={reading?.points.join(' ') || item.excerpt} />
+          <FavoriteButton url={item.url} title={title} source={publisher} date={item.publishedDay ?? item.publishedAt} />
           <span class="recommendation-votes" role="group" aria-label={t('推荐反馈', 'Recommendation feedback')}>
             <button type="button" data-overseas-vote="1" aria-pressed="false" aria-label={t('赞', 'Like')}>
               <Icon name="thumbs-up" size={16} />
@@ -344,7 +342,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
       </form>
     </dialog>
     <p class="muted search-status" data-paper-status role="status" hidden></p>
-    <ul class="updates" data-paper-results>
+    <ul class="updates" data-paper-results data-defer="papers">
       {papers.map((item, index) => {
         const source = sourceById.get(item.source)!;
         const abstract = paperAbstract(item);
@@ -362,8 +360,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
           </div>
           <a class="update-title" href={item.url}>{titleZh ?? item.title}{titleZh && <span class="title-original" data-original-title>{item.title}</span>}</a>
           <button class="article-chat" type="button" data-article-chat>{t('聊这篇', 'Discuss')}</button>
-          <FavoriteButton url={item.url} title={titleZh ?? item.title} source="arXiv" date={calendarDay(item.publishedAt, source.zone)}
-            summary={reading.points.join(' ')} />
+          <FavoriteButton url={item.url} title={titleZh ?? item.title} source="arXiv" date={calendarDay(item.publishedAt, source.zone)} />
           <ReadingDetails title={item.title} url={item.url} reading={reading} paragraph
             originalAbstract={!english && abstract.translation ? abstract.original : undefined} />
           <div class="update-tags" aria-label={t('主题', 'Topics')}>
@@ -383,7 +380,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
     </div>
     <details class="source-notes">
       <summary>{t('来源与收录方式', 'Sources and collection')}</summary>
-      <p>{t('日常收录显示 arXiv 美东公告日期。自定义检索查询近 7 天创建的 DataCite DOI 记录。署名机构来自论文原文或 DOI 记录。通讯作者须在论文中明确标注。词条设置保存在当前浏览器。', 'Scheduled results use the arXiv announcement date in US Eastern time. Custom searches use DataCite DOI records created in the past seven days. Affiliations come from the paper or DOI record. Corresponding authors must be explicitly identified in the paper. Topic settings are stored in this browser.')}</p>
+      <p>{t('日常收录显示 arXiv 美东公告日期。自定义检索查询近 7 天创建的 DataCite DOI 记录。署名机构来自论文原文或 DOI 记录。通讯作者须在论文中明确标注。登录后词条设置随账号同步。', 'Scheduled results use the arXiv announcement date in US Eastern time. Custom searches use DataCite DOI records created in the past seven days. Affiliations come from the paper or DOI record. Corresponding authors must be explicitly identified in the paper. Sign in to sync topic settings.')}</p>
       <ul>
         {sources.map((source) => <li><a href={source.url}>{source.name}</a><span>{source.subject}</span></li>)}
       </ul>
@@ -397,6 +394,7 @@ function technicalReading(brief: Brief, reading?: Reading): Reading {
     </div>
     <p class="article-origin" data-codex-status role="status" hidden></p>
     <p class="article-codex" data-codex-result hidden></p>
+    <button type="button" data-codex-clear hidden>{t('清除导入的摘要', 'Remove imported summary')}</button>
   </template>
   <dialog class="topic-dialog article-chat-dialog" data-chat-dialog aria-labelledby="reader-chat-heading">
     <form class="topic-dialog-header" method="dialog">

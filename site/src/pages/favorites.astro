@@ -15,7 +15,7 @@ const description = t('浏览已收藏的文章、论文和动态。', 'Browse y
     <label class="folder-picker">{t('收藏夹', 'Folder')}
       <select data-favorites-filter><option value="all">{t('全部收藏', 'All favorites')}</option></select>
     </label>
-    <p class="muted">{t('收藏保存在当前浏览器。', 'Favorites are stored in this browser.')}</p>
+    <p class="muted" data-favorites-sync>{t('登录后同步收藏和收藏夹。', 'Sign in to sync favorites and folders.')}</p>
     <p data-favorites-empty role="status">{t('这里还没有收藏。', 'There are no favorites here yet.')}</p>
     <ul class="saved-items" data-favorites-list></ul>
   </main>

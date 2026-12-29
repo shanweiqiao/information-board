@@ -1,5 +1,7 @@
+import { profileJournal, unpackProfile, packProfile, applyProfileChanges, oldSettings } from './personal-state.mjs';
+import { setProfile } from './personal.mjs';
 import { createClient } from '@supabase/supabase-js';
-import { applyMemoChanges, localMemoKey, memoJournal, queueLocalMemos, validateMemos } from './memo-state.mjs';
+import { applyMemoChanges, memoJournal, queueLocalMemos, validateMemos, unclaimedMemos } from './memo-state.mjs';
 
 const table = 'information_board_memos';
 let client;
@@ -47,6 +49,11 @@ export function connectMemos(url, publishableKey, storageKey) {
 
 export function startMemoSync(client, namespace, owner, report) {
   const journal = memoJournal(`${namespace}:${owner}`);
+  const settings = profileJournal(namespace + ':' + owner);
+  const migrationKey = namespace + ':legacy-import';
+  const hasLegacy = () => !localStorage.getItem(migrationKey)
+    && (unclaimedMemos(namespace).length > 0 || Object.keys(oldSettings(localStorage)).length > 0);
+  const pending = () => journal.pending().length + settings.pending().length;
   const controller = new AbortController();
   const signal = controller.signal;
   let active = false;
@@ -54,20 +61,36 @@ export function startMemoSync(client, namespace, owner, report) {
   let conflict = false;
 
   const publish = (phase) => {
-    if (!signal.aborted) report(journal.preview(), phase, conflict);
+    if (signal.aborted) return;
+    const { values } = applyProfileChanges(journal.cache().profile, settings.pending());
+    setProfile(owner, values, (key, before, after) => {
+      settings.add(key, before, after);
+      publish('syncing');
+      sync();
+    });
+    report(journal.preview(), phase, conflict, hasLegacy(), pending());
   };
 
   async function refresh() {
     for (let attempt = 0; attempt < 3; attempt += 1) {
       const changes = journal.pending();
+      const edits = settings.pending();
       const { data, error } = await client.from(table).select('revision,notes')
         .eq('owner_id', owner).abortSignal(signal).maybeSingle();
       if (signal.aborted) return;
       if (error) throw error;
-      const remote = { revision: data?.revision ?? 0, notes: validateMemos(data?.notes) };
+      const cached = journal.cache();
+      const revision = data?.revision ?? 0;
+      if (revision < cached.revision) continue;
+      const current = unpackProfile(data?.notes);
+      // A tab running the old notes-only client may have omitted the profile.
+      // An intentional empty profile is always serialized as an explicit {}.
+      const restore = !current && !!cached.profile && revision > cached.revision;
+      const { values, changed } = applyProfileChanges(current ?? cached.profile, edits);
+      const remote = { revision, notes: validateMemos(data?.notes), profile: current };
       const merged = applyMemoChanges(remote.notes, changes);
-      if (merged.changed) {
-        const next = { revision: remote.revision + 1, notes: merged.notes };
+      if (merged.changed || changed || restore) {
+        const next = { revision: remote.revision + 1, notes: packProfile(data?.notes, merged.notes, values) };
         const query = remote.revision
           ? client.from(table).update(next).eq('owner_id', owner).eq('revision', remote.revision)
           : client.from(table).insert({ owner_id: owner, ...next });
@@ -75,12 +98,13 @@ export function startMemoSync(client, namespace, owner, report) {
         if (signal.aborted) return;
         if (saved.error?.code === '23505' || (!saved.error && !saved.data)) continue;
         if (saved.error) throw saved.error;
-        journal.acknowledge(next, changes);
+        journal.acknowledge({ revision: next.revision, notes: merged.notes, profile: values }, changes);
       } else {
         journal.acknowledge(remote, changes);
       }
+      settings.acknowledge(edits);
       conflict ||= merged.conflicts > 0;
-      publish(journal.pending().length ? 'syncing' : 'synced');
+      publish(pending() ? 'syncing' : 'synced');
       return;
     }
     throw new Error('Memo revision changed repeatedly');
@@ -92,18 +116,12 @@ export function startMemoSync(client, namespace, owner, report) {
       requested = true;
       return;
     }
-    try {
-      queueLocalMemos(namespace, journal);
-    } catch {
-      publish('retry');
-      return;
-    }
     if (!navigator.onLine) {
       publish('offline');
       return;
     }
     active = true;
-    if (journal.pending().length) publish('syncing');
+    if (pending()) publish('syncing');
     refresh().catch(() => publish(navigator.onLine ? 'retry' : 'offline')).finally(() => {
       active = false;
       if (!requested) return;
@@ -122,11 +140,7 @@ export function startMemoSync(client, namespace, owner, report) {
   window.addEventListener('offline', sync, { signal });
   document.addEventListener('visibilitychange', refreshVisible, { signal });
   window.addEventListener('storage', ({ key }) => {
-    if (key === localMemoKey) {
-      sync();
-      return;
-    }
-    if (!journal.contains(key)) return;
+    if (!settings.contains(key) && !journal.contains(key)) return;
     publish('syncing');
     sync();
   }, { signal });
@@ -134,6 +148,21 @@ export function startMemoSync(client, namespace, owner, report) {
   sync();
 
   return {
+    importLegacy() {
+      if (!hasLegacy()) return;
+      const legacy = oldSettings(localStorage);
+      for (const [key, value] of Object.entries(legacy)) settings.add(key, null, value, true);
+      queueLocalMemos(namespace, journal);
+      // The legacy data has no owner. Claim it only after durable, scoped
+      // queue writes. Never import it again into another account on this device.
+      localStorage.setItem(migrationKey, owner);
+      publish('syncing');
+      sync();
+    },
+    pending,
+    clearCache() {
+      if (!pending()) localStorage.removeItem(namespace + ':' + owner + ':cache');
+    },
     add(before, after) {
       journal.add(before, after);
       conflict = false;

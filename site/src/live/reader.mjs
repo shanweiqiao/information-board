@@ -1,3 +1,4 @@
+import { loadWithRetry, whenNear } from './deferred.mjs';
 import { initClassics } from './classic-controls.mjs';
 import { initPaperSearch } from './papers.mjs';
 import { initArticleDetails } from './article-details.mjs';
@@ -8,7 +9,8 @@ const week = 7 * 24 * 60 * 60 * 1000;
 const initialized = new WeakSet();
 
 function initSocialList(section, pageSize = 20, platformParam = 'platform', recommendations) {
-  const items = [...section.querySelectorAll('[data-social-item]')];
+  const list = section.querySelector('ul.updates');
+  let items = [...section.querySelectorAll('[data-social-item]')];
   const filters = section.querySelector('[data-social-filters]');
   const platforms = [...filters.querySelectorAll('button[data-value]')];
   const topics = [...filters.querySelectorAll('button[data-social-topic]')];
@@ -54,7 +56,13 @@ function initSocialList(section, pageSize = 20, platformParam = 'platform', reco
     const count = matches.length;
     empty.hidden = count > 0;
     if (!count) empty.textContent = selection === 'xiaohongshu' && !selectedTopics.size ? empty.dataset.xhsEmpty : defaultEmpty;
-    more.hidden = count <= limit;
+    more.hidden = count <= limit && !list?.dataset.part;
+    if (list?.dataset.part && (count < limit || selection !== 'all' || selectedTopics.size) && !list.hasAttribute('aria-busy')) {
+      loadWithRetry(list, () => {
+        items = [...section.querySelectorAll('[data-social-item]')];
+        render();
+      });
+    }
   }
 
   function syncFilters() {
@@ -94,13 +102,38 @@ function initReader() {
   initialized.add(root);
   initArticleDetails(root);
   initArticleChat(root);
-  initClassics(root.querySelector('[data-classics]'));
+  // Jump directly to a section. A smooth scroll across intervening lazy lists
+  // would load those lists and move the target while the jump is in progress.
+  root.querySelector('.reader-header')?.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#reader-"]');
+    if (!link || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const heading = document.getElementById(link.hash.slice(1));
+    if (!heading) return;
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(history.state, '', link.hash);
+    heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+    heading.scrollIntoView({ behavior: 'instant', block: 'start' });
+  });
+  const params = new URLSearchParams(location.search);
+  const classics = root.querySelector('[data-classics]');
+  root.addEventListener('toggle', event => {
+    if (event.target.matches('[data-classic-brief][open][data-part]')) loadWithRetry(event.target, () => {});
+  }, true);
+  whenNear(classics, () => loadWithRetry(classics.querySelector('[data-classic-list]'),
+    () => initClassics(classics)), params.has('classic'));
   const paperList = root.querySelector('[data-paper-list]');
   const socialList = root.querySelector('[data-social-list]');
-  const papers = paperList?.matches('[data-topic-patterns]') ? initPaperSearch(paperList) : null;
+  let papers;
+  if (paperList?.matches('[data-topic-patterns]')) whenNear(paperList, () => {
+    loadWithRetry(paperList.querySelector('[data-paper-results]'), () => { papers = initPaperSearch(paperList); });
+  });
   const renderSocial = socialList && initSocialList(socialList);
   const overseas = root.querySelector('[data-overseas-list]');
-  const renderOverseas = overseas && initSocialList(overseas, 12, 'overseas', initOverseasRecommendations(overseas));
+  let renderOverseas;
+  whenNear(overseas, () => loadWithRetry(overseas.querySelector('ul.updates'), () => {
+    renderOverseas = initSocialList(overseas, 12, 'overseas', initOverseasRecommendations(overseas));
+  }), params.has('overseas') || params.has('overseas-topic'));
   const timer = setInterval(() => {
     papers?.render();
     renderSocial?.();

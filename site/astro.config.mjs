@@ -1,4 +1,5 @@
 // @ts-check
+import { splitBoard } from './scripts/split-board.mjs';
 
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -84,7 +85,7 @@ export default defineConfig({
     remarkPlugins: astroPluginConfig.remarkPlugins,
     rehypePlugins: astroPluginConfig.rehypePlugins,
   },
-  integrations: [...astroPluginConfig.integrations, mdx(), sitemap()],
+  integrations: [...astroPluginConfig.integrations, mdx(), sitemap(), splitBoard(resolvedBase)],
 
   vite: {
     plugins: [tailwindcss()],
