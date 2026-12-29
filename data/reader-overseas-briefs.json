@@ -8,86 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/": {
-      "sourceTitle": "How we got Gemini back to the frontier",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我们如何让Gemini重返前沿",
-      "summaryEn": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
-      "summaryZh": "梅尔文·约翰逊分享了其团队如何在后训练阶段重构Gemini、构建安全智能体，以及如何与10万名谷歌工程师进行每日测试。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/HarnessRouter/RealtimeHarness": {
-      "sourceTitle": "Show HN: A harness running on realtime models to build voice agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "基于实时模型的框架，用于构建语音智能体",
-      "summaryEn": "An open-source harness for real-time speech models enables voice calls with tools, using Unified Harness Protocol to route calls between devices and models like Azure OpenAI gpt-realtime-2.1 or Gemini Live gemini-3.8-live, with each call step streamed in real time.",
-      "summaryZh": "一个用于实时语音模型的开源框架，支持借助工具进行语音通话，采用统一框架协议在设备与诸如 Azure OpenAI gpt-realtime-2.1 或 Gemini Live gemini-3.8-live 等模型之间路由通话，且每个通话步骤均以实时流式方式传输。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://openai.com/index/chatgpt-financial-services-updates": {
-      "sourceTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "面向金融服务的新一代ChatGPT搭载GPT-6.3 Astra，变得更智能",
-      "summaryEn": "The new ChatGPT for Financial Services with GPT-6.3 Astra enhances financial reasoning, search, company screening, and data.",
-      "summaryZh": "搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT 可增强金融推理、搜索、公司筛选及数据处理能力。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://mlq.ai/news/anthropic-will-block-llm-pretraining-research-on-its-next-claude-opus/": {
-      "sourceTitle": "Mistral's Mensch joins Musk and LeCun against Anthropic's research block",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Mistral旗下Mensch加入马斯克与勒昆，共同反对Anthropic的研究禁令",
-      "summaryEn": "Mistral's Mensch joins Musk and LeCun against Anthropic's research block",
-      "summaryZh": "这条动态的主题是“Mistral旗下Mensch加入马斯克与勒昆，共同反对Anthropic的研究禁令”。"
-    },
-    "https://mkagenius.com/writing/learnings-after-43b-tokens-use/": {
-      "sourceTitle": "What I learned after analyzing my 5 months and 43B tokens of using coding agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "分析自己使用编程智能体的5个月与430亿个token后所得到的启示",
-      "summaryEn": "After analyzing 5 months of 43B tokens with coding agents, compaction thresholds and context settings significantly impacted performance, with Codex's default ceiling at 272k and the chosen threshold at 150k, leading to nearly 5 times more compaction than with Claude Code.",
-      "summaryZh": "在使用编程智能体分析5个月、共计430亿个token的数据后，压缩阈值和上下文设置对性能产生了显著影响，其中Codex的默认上限为272k，所选阈值为150k，这使得压缩量几乎是Claude Code的5倍。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.unsupervised.com/resources/what-agent-work-costs": {
-      "sourceTitle": "Structure makes frontier models more expensive and open-weights models cheaper",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "架构使前沿模型成本更高，开放权重模型成本更低",
-      "summaryEn": "Structure increases frontier model costs and reduces open-weights model costs by tripling the frontier cost per task and cutting the open-weights cost by 70%.",
-      "summaryZh": "该结构通过使每项任务的前沿成本增至三倍，并将开放权重成本降低70%，从而提高前沿模型的成本、降低开放权重模型的成本。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://sebastianraschka.com/blog/2026/ahead-of-ai-to-go.html": {
-      "sourceTitle": "Ahead of AI to Go: A Little Podcast for Your Commute",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "围棋AI登场前：适合通勤的小型播客",
-      "summaryEn": "Ahead of AI to Go is a podcast covering looped transformers, Qwen4 on DGX Spark, and coding worthiness.",
-      "summaryZh": "《Ahead of AI to Go》是一档播客，涵盖循环 Transformer、DGX Spark 上的 Qwen4 以及具备编码资格的条件。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://mistral.ai/news/mistral-discovery/": {
-      "sourceTitle": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Mistral Discovery：前沿AI落入科学家手中",
-      "summaryEn": "Mistral Discovery is a research team for science, offering open models, datasets, and tools developed by scientists in physics, chemistry, and mathematics.",
-      "summaryZh": "Mistral Discovery 是一个科学研究团队，提供由物理、化学和数学领域的科学家开发的开放模型、数据集和工具。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
-      "sourceTitle": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Frontier AI性能于约11个月后登陆笔记本级开放模型",
-      "summaryEn": "The author presents that open-weight models with fewer than 40 billion parameters can achieve frontier capabilities on average 11.2 months after being developed, as measured by the Epoch Capabilities Index.",
-      "summaryZh": "作者指出，参数少于400亿的开放权重模型，在开发后平均11.2个月时，可依据Epoch能力指数达到前沿能力。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://research.nvidia.com/labs/nemotron/dory2.0/": {
       "sourceTitle": "Dory2.0 4B: A Looped Language Model That Teaches Itself – Nvidia Nemotron",
       "scope": "excerpt",
@@ -1019,6 +939,51 @@
       "titleZh": "先例：编程智能体从你已确定的方案出发",
       "summaryEn": "Precedent links code to decisions, ensuring changes affect all places they are cited, and runs on Mac and Linux only.",
       "summaryZh": "先例链接代码指向裁决，确保变更会影响所有引用该裁决之处，并且仅在 Mac 和 Linux 上运行。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/": {
+      "sourceTitle": "Datasette video advent calendar retrospective",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Video Datasette 冬日历回顾",
+      "summaryEn": "Datasette video advent calendar retrospective from December 1st to 25th, featuring 22 videos showcasing ecosystem features added in 2026.",
+      "summaryZh": "这段视频降临节日历回顾数据集涵盖12月1日至25日，包含22个视频，展示2026年新增的生态系统功能。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/Ixway-Labs/ixway": {
+      "sourceTitle": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Ixway——面向Elixir中编程智能体、应用与团队的OSS AI网关",
+      "summaryEn": "Ixway is an open-source AI gateway for coding agents, apps, and teams in Elixir, addressing AI visibility, governance, and cost control in homelabs with limited compute resources.",
+      "summaryZh": "Ixway 是一个面向 Elixir 中的编程智能体、应用和团队的开源 AI 网关，旨在解决计算资源有限的家庭实验室中的 AI 可见性、治理与成本控制问题。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://toucantalks.com/the-truth-about-the-thrush": {
+      "sourceTitle": "Brazilian Birds Bench: Benchmarking LLMs on 1,836 Brazilian bird names",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "巴西鸟类基准：在1836个巴西鸟类名称上对大语言模型进行评测",
+      "summaryEn": "Brazilian Birds Bench compares LLMs' ability to identify Brazilian bird names using Portuguese terms as file names.",
+      "summaryZh": "巴西鸟类基准测试比较了大语言模型使用葡萄牙语术语作为文件名来识别巴西鸟类名称的能力。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch": {
+      "sourceTitle": "Small, quirky, needy: building language models from scratch [video]",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "小巧、古怪、爱撒娇：从零构建语言模型 [视频]",
+      "summaryEn": "Small, quirky, and needy language models built from scratch reflect individual culture and finitude, contrasting with corporate LLMs that aggregate data to create monolithic human-like verbal behavior.",
+      "summaryZh": "从零构建的小型、古怪且依赖性强的语言模型体现了个体文化与有限性，这与通过聚合数据来生成单一整体式类人言语行为的企业级大语言模型形成对比。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/thebuilderspatch/session-handoff-kit": {
+      "sourceTitle": "Show HN: Session Handoff Kit – Markdown templates so coding agents resume work",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "会话交接套件——供编程智能体恢复工作的 Markdown 模板",
+      "summaryEn": "Session Handoff Kit provides free markdown templates to help coding agents resume work seamlessly, with a full kit available at thebuilderspatch.com.",
+      "summaryZh": "会话交接套件提供免费的 Markdown 模板，帮助编程智能体无缝恢复工作，完整套件可在 thebuilderspatch.com 获取。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
