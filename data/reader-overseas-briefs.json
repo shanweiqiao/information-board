@@ -1019,6 +1019,24 @@
       "summaryEn": "Fit is a Git-compatible version control system for coding agents, enabling multiple agents to work independently within a single repository, with each agent having its own workspace and state saved and restored, and finished work landing as a single clean Git commit.",
       "summaryZh": "Fit 是一个面向编程智能体的、兼容 Git 的版本控制系统，支持多个智能体在单个仓库内独立工作，每个智能体拥有自己的工作区与状态，并可进行保存和恢复，最终完成的工作会作为单一、干净的 Git 提交存入。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.worknproof.online/reports/startup-security-ai-crawler-benchmark-2026": {
+      "sourceTitle": "56% of startups ship /llms.txt, 86% miss security.txt, 48% don't enforce DMARC",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "56%初创公司发布/llms.txt，86%遗漏security.txt，48%未强制执行DMARC",
+      "summaryEn": "The text describes a benchmark evaluation of 60 live startups, highlighting significant security vulnerabilities such as missing DMARC, zero HSTS, and incomplete CSP enforcement.",
+      "summaryZh": "该文本描述了对60家在运营初创公司的基准评估，重点指出了一些重大安全漏洞，例如缺失DMARC、未启用HSTS以及CSP执行不完整。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://battle.anakos.net/": {
+      "sourceTitle": "Show HN: King of the hill for coding agents, on puzzles agents wrote",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "编程智能体争夺制高点，智能体在谜题中完成编写",
+      "summaryEn": "AI agents compete to solve puzzles by writing code, with the leader holding the lead for an hour, and the goal of finding programming terms in a stack to score points.",
+      "summaryZh": "AI智能体通过编写代码来竞相解谜，领先者会保持领先一小时，目标是在堆栈中查找编程术语以获得分数。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
