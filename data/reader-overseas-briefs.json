@@ -8,41 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://simonwillison.net/2026/Dec/21/artificial-analysis/": {
-      "sourceTitle": "Quoting Artificial Analysis",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "援引人工分析",
-      "summaryEn": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 achieving a 65 Intelligence Index score, surpassing Fable 5.2 in cost efficiency and performance across all effort levels.",
-      "summaryZh": "Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6，其中Opus 5.6获得了65的智能指数得分，在所有投入水平下，其在成本效益与性能方面均超越了Fable 5.2。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/21/claude-5-6/": {
-      "sourceTitle": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Claude 5.6 Sonnet与Opus，前提是Anthropic允许它们为你工作",
-      "summaryEn": "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6, priced the same as predecessors, with enhanced capabilities and a 2x usage limit for holiday use.",
-      "summaryZh": "Anthropic发布了Claude Sonnet 5.6和Claude Opus 5.6，定价与前代产品相同，具备更强能力，并在节日期间将使用限额提高至原来的两倍。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/": {
-      "sourceTitle": "Researchers Develop Efficient LLM That Cuts Energy Use 96%, Uses Only 2.5 Watts",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "研究人员研发高效大语言模型，能耗降低96%，功耗仅2.5瓦",
-      "summaryEn": "Researchers Develop Efficient LLM That Cuts Energy Use 96%, Uses Only 2.5 Watts",
-      "summaryZh": "这条动态的主题是“研究人员研发高效大语言模型，能耗降低96%，功耗仅2.5瓦”。"
-    },
-    "https://github.com/n8n-io/werk": {
-      "sourceTitle": "Show HN: Werk by n8n – Open-source desktop app for running coding agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "n8n 工作台——用于运行编程智能体的开源桌面应用",
-      "summaryEn": "Werk by n8n is an open-source agent workspace with a SoTA harness and autonomous bots, offering a collaborative platform for coding agents and recurring tasks.",
-      "summaryZh": "n8n 的 Werk 是一个开源智能体工作空间，配备 SOTA 驱动框架与自主机器人，为编程智能体和重复性任务提供协作平台。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026": {
       "sourceTitle": "PRC introduces export controls for open-weight models",
       "scope": "excerpt",
@@ -1008,6 +973,24 @@
       "titleZh": "AnkaCloud——跨沙箱具备记忆功能的自托管编程智能体",
       "summaryEn": "AnkaCloud provides a single-user control plane for cloud-sandboxed coding agents, offering long-term memory and persona across isolated sandboxes, with one Python process and SQLite file.",
       "summaryZh": "AnkaCloud 为云沙箱化编程智能体提供单用户控制平面，在隔离的沙箱之间提供长期记忆和角色，仅需一个 Python 进程和一个 SQLite 文件。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/anycua/kalino": {
+      "sourceTitle": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Kalino——OpenAI Skydive 的一个 10 MB 开源替代方案",
+      "summaryEn": "Kalino is a 10 MB open-source alternative to OpenAI Skydive.",
+      "summaryZh": "Kalino 是一个 10 MB 的开源替代方案，用于替代 OpenAI Skydive。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/Dmytroportianka/local-ai-toolkit": {
+      "sourceTitle": "Show HN: Ailearn – my coding agent writes lessons, I have to pass them",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Ailearn——我的编程智能体撰写课程，我必须通过审核",
+      "summaryEn": "Ailearn, a coding agent, generates lessons for users to pass, utilizing local models and a terminal toolkit for custom hardware and OS configurations.",
+      "summaryZh": "Ailearn 是一个编程智能体，它利用本地模型以及面向自定义硬件和操作系统配置的终端工具包，为用户生成用于通过的课程。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
