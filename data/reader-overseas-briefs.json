@@ -1001,6 +1001,24 @@
       "summaryEn": "Pi-go is a Go port of the Pi coding agent, enabling code inspection, editing, and testing from the terminal or via RPC, with support for local models and Go 1.26+ and Node.js 22+.",
       "summaryZh": "Pi-go 是 Pi 编程智能体的 Go 版本，支持从终端或通过 RPC 进行代码检查、编辑和测试，并兼容本地模型以及 Go 1.26+ 和 Node.js 22+。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://surfingcomplexity.blog/2026/12/28/software-was-plenty-stochastic-before-llms-came-around/": {
+      "sourceTitle": "Software was plenty stochastic before LLMs came around",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "在大语言模型出现之前，软件具有很强的随机性。",
+      "summaryEn": "Software was previously deterministic, but LLMs introduce stochasticity in code generation.",
+      "summaryZh": "软件此前是确定性的，但大语言模型在代码生成中引入了随机性。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/akacolf/fit": {
+      "sourceTitle": "Show HN: Fit – Git-compatible version control for coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Fit——面向编程智能体的Git兼容版本控制",
+      "summaryEn": "Fit is a Git-compatible version control system for coding agents, enabling multiple agents to work independently within a single repository, with each agent having its own workspace and state saved and restored, and finished work landing as a single clean Git commit.",
+      "summaryZh": "Fit 是一个面向编程智能体的、兼容 Git 的版本控制系统，支持多个智能体在单个仓库内独立工作，每个智能体拥有自己的工作区与状态，并可进行保存和恢复，最终完成的工作会作为单一、干净的 Git 提交存入。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
