@@ -1605,7 +1605,24 @@
         "Eric Granger",
         "Mohamad Forouzanfar"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Boshra Khajehpiri",
+          "institutions": [
+            "LIVIA, ILLS, Dept. of Systems Engineering, École de technologie supérieure ÉTS, Université du Québec, Montreal, QC, Canada"
+          ]
+        },
+        "last": {
+          "name": "Mohamad Forouzanfar",
+          "institutions": [
+            "LIVIA, ILLS, Dept. of Systems Engineering, École de technologie supérieure ÉTS, Université du Québec, Montreal, QC, Canada"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.46860",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46852",
@@ -1637,7 +1654,24 @@
         "Kevin Roitero",
         "Gianluca Demartini"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Riccardo Lunardi",
+          "institutions": [
+            "University of Udine, Italy"
+          ]
+        },
+        "last": {
+          "name": "Gianluca Demartini",
+          "institutions": [
+            "The University of Queensland, Australia"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.46852",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46746",
@@ -1672,7 +1706,20 @@
         "Mingqing Yuan",
         "Juntao Li"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Zhiyi Hong",
+          "institutions": []
+        },
+        "last": {
+          "name": "Juntao Li",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.46746",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46670",
@@ -1708,7 +1755,25 @@
         "Rijie Zeng",
         "Jing Zhang"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Jiayuan Zhang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Jing Zhang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.46670",
+        "corresponding": [
+          {
+            "name": "Jing Zhang",
+            "institutions": []
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46652",
@@ -1740,7 +1805,20 @@
         "Marco Romito",
         "Giuseppe Bruno"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Matteo Scardala",
+          "institutions": []
+        },
+        "last": {
+          "name": "Giuseppe Bruno",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.46652",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46607",
@@ -1773,7 +1851,20 @@
         "Maria-Cruz Villa-Uriol",
         "Venet Osmani"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Nazia Nafis",
+          "institutions": []
+        },
+        "last": {
+          "name": "Venet Osmani",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.46607",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46599",
@@ -1809,7 +1900,20 @@
         "Qing Gu",
         "Xiangxiang Chu"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Jinwei Gan",
+          "institutions": []
+        },
+        "last": {
+          "name": "Xiangxiang Chu",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.46599",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46551",
@@ -1838,7 +1942,24 @@
       "authorNames": [
         "Wei Zhang"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Wei Zhang",
+          "institutions": [
+            "Independent Researcher"
+          ]
+        },
+        "last": {
+          "name": "Wei Zhang",
+          "institutions": [
+            "Independent Researcher"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.46551",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46503",
@@ -1874,7 +1995,29 @@
         "Honglong Chen",
         "Peng Sun"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Zhenzhen Shen",
+          "institutions": []
+        },
+        "last": {
+          "name": "Peng Sun",
+          "institutions": [
+            "College of Cyber Science and Technology, Hunan University, Changsha 410082, China Shenzhen Loop Area Institute, Shenzhen, China Shenzhen Institute of Artificial Intelligence and Robotics for Society, Shenzhen, China School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen, China College of Computer Science and Electronic Engineering, Hunan University, Changsha 410082, China Yuelushan Center for Industrial Innovation, Changsha 410082, China College of Control Science and Engineering, China University of Petroleum (East China), Qingdao, China Shanghai Key Laboratory of Trustworthy Computing, Software Engineering Institute, East China Normal University, Shanghai, China State Key Laboratory of Internet Architecture, Tsinghua University, Beijing 100084, China The State Key Laboratory of Blockchain and Data Security, Zhejiang University, Hangzhou 310027, China"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.46503",
+        "corresponding": [
+          {
+            "name": "Peng Sun",
+            "institutions": [
+              "College of Cyber Science and Technology, Hunan University, Changsha 410082, China Shenzhen Loop Area Institute, Shenzhen, China Shenzhen Institute of Artificial Intelligence and Robotics for Society, Shenzhen, China School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen, China College of Computer Science and Electronic Engineering, Hunan University, Changsha 410082, China Yuelushan Center for Industrial Innovation, Changsha 410082, China College of Control Science and Engineering, China University of Petroleum (East China), Qingdao, China Shanghai Key Laboratory of Trustworthy Computing, Software Engineering Institute, East China Normal University, Shanghai, China State Key Laboratory of Internet Architecture, Tsinghua University, Beijing 100084, China The State Key Laboratory of Blockchain and Data Security, Zhejiang University, Hangzhou 310027, China"
+            ]
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46444",
@@ -1907,7 +2050,24 @@
         "Maneesh Kumar Singh",
         "Priyesh Shukla"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Aryama V Murthy",
+          "institutions": [
+            "International Institute of Information Technology, Hyderabad"
+          ]
+        },
+        "last": {
+          "name": "Priyesh Shukla",
+          "institutions": [
+            "International Institute of Information Technology, Hyderabad"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.46444",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46404",
@@ -1938,7 +2098,24 @@
       "authorNames": [
         "Xinpei Gao"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Xinpei Gao",
+          "institutions": [
+            "University of Science and Technology of China (USTC)"
+          ]
+        },
+        "last": {
+          "name": "Xinpei Gao",
+          "institutions": [
+            "University of Science and Technology of China (USTC)"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.46404",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46332",
@@ -1972,7 +2149,20 @@
         "Ibrahim Aldailami",
         "Ahmad Shabana"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Jumana Alsubhi",
+          "institutions": []
+        },
+        "last": {
+          "name": "Ahmad Shabana",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.46332",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46307",
@@ -2005,7 +2195,22 @@
         "Tapan Gandhi",
         "Sandeep Kumar"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Siddhant Ujjain",
+          "institutions": [
+            "Indian Institute of Technology Delhi, New Delhi, India"
+          ]
+        },
+        "last": {
+          "name": "Sandeep Kumar",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.46307",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46221",
@@ -2039,7 +2244,20 @@
         "Jeih-weih Hung",
         "Berlin Chen"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Jhih-Rong Guo",
+          "institutions": []
+        },
+        "last": {
+          "name": "Berlin Chen",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.46221",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46198",
@@ -2069,7 +2287,24 @@
         "Yuta Endo",
         "Michikazu Kobayashi"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Yuta Endo",
+          "institutions": [
+            "Graduate School of Engineering, Kochi University of Technology, 185 Miyanokuchi, Tosayamada, Kami, Kochi, 782-8502, Japan"
+          ]
+        },
+        "last": {
+          "name": "Michikazu Kobayashi",
+          "institutions": [
+            "School of Engineering Science, Kochi University of Technology, 185 Miyanokuchi, Tosayamada, Kami, Kochi, 782-8502, Japan"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.46198",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46192",
@@ -2099,7 +2334,25 @@
         "Charalampos Vossos",
         "Petros Maragos"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Charalampos Vossos",
+          "institutions": [
+            "National Technical University of Athens, Greece"
+          ]
+        },
+        "last": {
+          "name": "Petros Maragos",
+          "institutions": [
+            "National Technical University of Athens, Greece",
+            "HERON – Hellenic Robotics Center of Excellence, Greece"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.46192",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46180",
