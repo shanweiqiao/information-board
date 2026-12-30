@@ -2385,7 +2385,23 @@
         "Yan Teng",
         "Xia Hu"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Boxuan Jiang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Xia Hu",
+          "institutions": [
+            "Shanghai Artificial Intelligence Laboratory",
+            "Code & Data"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.46180",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46094",
@@ -2414,7 +2430,24 @@
       "authorNames": [
         "Ahmed Bahloul"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Ahmed Bahloul",
+          "institutions": [
+            "Technical University of Munich"
+          ]
+        },
+        "last": {
+          "name": "Ahmed Bahloul",
+          "institutions": [
+            "Technical University of Munich"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.46094",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.46042",
@@ -2444,7 +2477,27 @@
         "Taehyun An",
         "Dongkun Shin"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Taehyun An",
+          "institutions": [
+            "Department of Electrical and Computer Engineering, Sungkyunkwan University"
+          ]
+        },
+        "last": {
+          "name": "Dongkun Shin",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.46042",
+        "corresponding": [
+          {
+            "name": "Dongkun Shin",
+            "institutions": []
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.45988",
@@ -2479,7 +2532,20 @@
         "Jiaqi Liu",
         "Xiaoxiao Li"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Xuanqi Zhang",
+          "institutions": []
+        },
+        "last": {
+          "name": "Xiaoxiao Li",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.45988",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.45939",
@@ -2519,7 +2585,25 @@
         "Yun Luo",
         "Yu Cheng"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Xiaoyang Chen",
+          "institutions": [
+            "University of Science and Technology of China",
+            "Shanghai Artificial Intelligence Laboratory"
+          ]
+        },
+        "last": {
+          "name": "Yu Cheng",
+          "institutions": [
+            "Nanyang Technological University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.45939",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.45839",
@@ -2555,7 +2639,22 @@
         "Jianfei Chen",
         "Yixuan Wei"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Yuxiang Chen",
+          "institutions": [
+            "Tsinghua University"
+          ]
+        },
+        "last": {
+          "name": "Yixuan Wei",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.45839",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.45785",
@@ -2590,7 +2689,20 @@
         "Isura Manchanayake",
         "Lukas Wesemann"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Fabian Waschkowski",
+          "institutions": []
+        },
+        "last": {
+          "name": "Lukas Wesemann",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.45785",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.45637",
@@ -2620,7 +2732,20 @@
       "authorNames": [
         "Athanasios Zeris"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Athanasios Zeris",
+          "institutions": []
+        },
+        "last": {
+          "name": "Athanasios Zeris",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.45637",
+        "corresponding": []
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.45524",
@@ -2653,7 +2778,31 @@
         "Woosung Kang",
         "Noseong Park"
       ],
-      "firstSeenAt": "2026-12-30T06:45:35Z"
+      "firstSeenAt": "2026-12-30T06:45:35Z",
+      "authorship": {
+        "first": {
+          "name": "Jeongwhan Choi",
+          "institutions": [
+            "Information & Electronics Research Institute, KAIST"
+          ]
+        },
+        "last": {
+          "name": "Noseong Park",
+          "institutions": [
+            "School of Computing, KAIST"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.45524",
+        "corresponding": [
+          {
+            "name": "Noseong Park",
+            "institutions": [
+              "School of Computing, KAIST"
+            ]
+          }
+        ]
+      },
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.41432",
@@ -3774,7 +3923,7 @@
         "source": "https://arxiv.org/abs/2612.39723",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-29"
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.39676",
@@ -3886,7 +4035,7 @@
         "source": "https://arxiv.org/abs/2612.39586",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-29"
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.39541",
@@ -3944,7 +4093,7 @@
         "source": "https://arxiv.org/abs/2612.39541",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-29"
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.39523",
@@ -4187,7 +4336,7 @@
         "source": "https://arxiv.org/abs/2612.38926",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-29"
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.38649",
@@ -4239,7 +4388,7 @@
         "source": "https://arxiv.org/abs/2612.38649",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-29"
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.38485",
@@ -4285,7 +4434,7 @@
         "source": "https://arxiv.org/abs/2612.38485",
         "corresponding": []
       },
-      "authorshipChecked": "2026-12-29"
+      "authorshipChecked": "2026-12-30"
     },
     {
       "url": "https://arxiv.org/abs/2612.37880",
