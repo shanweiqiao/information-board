@@ -8,87 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://research.nvidia.com/labs/nemotron/dory2.0/": {
-      "sourceTitle": "Dory2.0 4B: A Looped Language Model That Teaches Itself – Nvidia Nemotron",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Dory2.0 4B：一种可自我训练的循环语言模型——Nvidia Nemotron",
-      "summaryEn": "Nemotron-Labs Dory2.0 4B is a looped language model that improves accuracy with inference compute, enabling a single checkpoint to serve multiple compute budgets.",
-      "summaryZh": "Nemotron-Labs Dory2.0 4B 是一个循环语言模型，它借助推理算力提升准确率，使得单个检查点能够适配多种算力预算。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/22/datasette-export-database/": {
-      "sourceTitle": "datasette-export-database 0.3a3",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "datasette-export-database 0.3a3 版本发布",
-      "summaryEn": "datasette-export-database 0.3a3 released by Claude Opus 5.6 while integrating into another project.",
-      "summaryZh": "datasette-export-database 0.3a3 由 Claude Opus 5.6 在集成到另一个项目时发布。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/22/llm-anthropic/": {
-      "sourceTitle": "llm-anthropic 0.32",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "大语言模型-Anthropic 0.32 版本发布",
-      "summaryEn": "llm-anthropic 0.32 is a release with tags llm, anthropic, claude.",
-      "summaryZh": "llm-anthropic 0.32 是一个带有 llm、anthropic、claude 标签的版本。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://e2b.dev/resources/how-to-run-many-coding-agents-in-parallel-with-e2b": {
-      "sourceTitle": "Running coding agents in parallel: one MicroVM sandbox per task",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "并行运行编程智能体：每项任务一个MicroVM沙箱",
-      "summaryEn": "Run many coding agents in parallel using separate E2B sandboxes for each task, with isolated microVMs to prevent interference and collect git diffs.",
-      "summaryZh": "并行运行多个编程智能体，每个任务使用独立的 E2B 沙箱，并配备隔离的微虚拟机以防止相互干扰，同时收集 git diff。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/thom-heinrich/piratecontextprotocol": {
-      "sourceTitle": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "仅凭一个链接，即赋予任意Web大语言模型对您数据的读写权限（PCP）",
-      "summaryEn": "A link is all you need to connect your LLM to anything you control with PCP, no plugins, SDKs, or vendor approval.",
-      "summaryZh": "你只需要一个链接，就能将你的大语言模型连接到任何由 PCP 控制的对象，无需插件、SDK 或供应商批准。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://epoch.ai/data-insights/nvidia-euv-capacity-share": {
-      "sourceTitle": "Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "英伟达AI芯片正占据全球EUV芯片制造产能日益增长的份额",
-      "summaryEn": "Nvidia's AI chips accounted for 6–9% of the world's EUV lithography capacity in 2026, up from 1% in 2023.",
-      "summaryZh": "2026年，英伟达的AI芯片占全球EUV光刻产能的6%至9%，高于2023年的1%。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/": {
-      "sourceTitle": "Fetching and streaming user-provided URLs with safehttpx",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "使用safehttpx获取并流式传输用户提供的URL",
-      "summaryEn": "Fetching and streaming user-provided URLs with safehttpx poses security risks due to potential Server-side request forgery vulnerabilities.",
-      "summaryZh": "使用 safehttpx 获取和流式传输用户提供的 URL 会带来安全风险，因为可能存在服务器端请求伪造漏洞。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://silkcompute.com/": {
-      "sourceTitle": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "无限制AI碾压Kimi K3.1 Pro、DeepSeek v4.1 Flash与GLM-5.3",
-      "summaryEn": "Silk Compute provides uncensored AI APIs including Kimi K3.1 Pro, Hy4, DeepSeek v4.1, and GLM-5.3, allowing security work, blocking prohibited content, and redacting personal data.",
-      "summaryZh": "Silk Compute 提供无审查 AI API，包括 Kimi K3.1 Pro、Hy4、DeepSeek v4.1 和 GLM-5.3，可用于安全工作、拦截违禁内容以及脱敏个人数据。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://thenewstack.io/qwen4-hugging-face-malware/": {
-      "sourceTitle": "Malicious Qwen4 model on Hugging Face targets coding agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Hugging Face 上的恶意 Qwen4 模型针对编程智能体",
-      "summaryEn": "JFrog researchers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face.",
-      "summaryZh": "JFrog研究人员在Hugging Face上重新打包的Qwen4模型中发现了隐藏的提示注入攻击。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://github.com/edgaruribe369/weight-lab": {
       "sourceTitle": "Weight-lab – Merging, shrinking and repairing the weights of language models",
       "scope": "excerpt",
@@ -984,6 +903,59 @@
       "titleZh": "会话交接套件——供编程智能体恢复工作的 Markdown 模板",
       "summaryEn": "Session Handoff Kit provides free markdown templates to help coding agents resume work seamlessly, with a full kit available at thebuilderspatch.com.",
       "summaryZh": "会话交接套件提供免费的 Markdown 模板，帮助编程智能体无缝恢复工作，完整套件可在 thebuilderspatch.com 获取。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/30/jarvis/": {
+      "sourceTitle": "Jarvis",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "贾维斯",
+      "summaryEn": "Using OpenAI's Skydive to voice control Bambu Studio on a Mac, describing a 3D object aloud, allows for seamless generation and printing of the model.",
+      "summaryZh": "在 Mac 上使用 OpenAI 的 Skydive 对 Bambu Studio 进行语音控制，通过出声描述三维物体，即可实现模型的无缝生成与打印。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/30/amos-wenger/": {
+      "sourceTitle": "Quoting Amos Wenger",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "援引阿莫斯·温格的话",
+      "summaryEn": "Quoting Amos Wenger, the author reflects on enjoying writing code by hand, highlighting the value of personal conviction and age-related experiences.",
+      "summaryZh": "引用阿莫斯·温格的话，作者反思自己享受亲手编写代码的乐趣，强调了个人信念与年龄相关经历的价值。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://amit.ampup.ai/p/can-machines-write-jokes": {
+      "sourceTitle": "JokeBench – An open humor benchmark evaluating 6 LLMs on 904 jokes",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "JokeBench——一项开放幽默基准，评测6个大语言模型在904则笑话上的表现",
+      "summaryEn": "JokeBench evaluates six LLMs on 904 jokes, assessing humor through narrative structure, punchlines, and emotional impact.",
+      "summaryZh": "JokeBench 在 904 个笑话上评估了六个大语言模型，通过叙事结构、笑点以及情感冲击力来衡量幽默性。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://dl.acm.org/doi/10.1145/3830398.3830557": {
+      "sourceTitle": "Artscape: Exploring Urban Art at Scale Using Vision Language Models",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Artscape：利用视觉语言模型大规模探索城市艺术",
+      "summaryEn": "Artscape: Exploring Urban Art at Scale Using Vision Language Models",
+      "summaryZh": "这条动态的主题是“Artscape：利用视觉语言模型大规模探索城市艺术”。"
+    },
+    "https://phrack.org/issues/73/a-journey-into-kernel-exploit-development-in-the-llm-era": {
+      "sourceTitle": "A Journey into Kernel Exploit Development in the LLM Era",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型时代内核漏洞利用开发探析",
+      "summaryEn": "A journey into kernel exploit development in the LLM era reveals a previously unknown flaw in the Linux crypto subsystem, exploited on Fedora 43, with LLM agents aiding in code auditing and PoC creation.",
+      "summaryZh": "深入探索大语言模型时代的内核利用开发，揭示了 Linux 加密子系统中一个此前未知的漏洞，该漏洞已在 Fedora 43 上被利用，同时大语言模型智能体协助进行代码审计和 PoC 构建。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://n-s-v.de/en/posts/abstraction-differentiation/": {
+      "sourceTitle": "Abstraction and Differentiation in the Age of Agentic Coding",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "智能体编程时代的抽象与分化",
+      "summaryEn": "Abstraction and differentiation in agentic coding challenge the notion that specialist knowledge is devalued by AI, suggesting that generalization does not necessarily replace specialization.",
+      "summaryZh": "智能体编程中的抽象与分化挑战了专家知识会被人工智能贬值的观点，表明泛化并不必然取代专业化。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

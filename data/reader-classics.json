@@ -706,6 +706,34 @@
       }
     },
     {
+      "id": "W2483215953",
+      "year": 2016,
+      "title": "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings",
+      "alias": "Bolukbasi et al.",
+      "author": "Tolga Bolukbasi",
+      "topic": "language",
+      "url": "https://arxiv.org/abs/1607.06520",
+      "citations": 3593,
+      "zh": "该论文表明性别刻板印象已体现在词嵌入中，并提出了一种在保留有用特性的同时消除其偏差的方法。",
+      "en": "The paper demonstrates that gender stereotypes are captured in word embeddings and proposes a methodology to debias them while preserving useful properties.",
+      "brief": {
+        "background": {
+          "zh": "盲目应用机器学习有可能放大数据中的偏差，尤其是在用于文本表示和自然语言处理任务的词嵌入中。",
+          "en": "The blind application of machine learning risks amplifying biases in data, particularly in word embeddings used for text representation and NLP tasks."
+        },
+        "contribution": {
+          "zh": "本文介绍了用于量化与减少嵌入中性别偏见的指标与算法，证明了其在保留有用属性方面的有效性。",
+          "en": "The paper introduces metrics and algorithms to quantify and reduce gender bias in embeddings, demonstrating their effectiveness in preserving useful properties."
+        },
+        "effect": {
+          "zh": "所提出的算法显著降低了嵌入中的性别偏差，同时保持了其概念聚类和类比任务求解的能力。",
+          "en": "The proposed algorithms significantly reduce gender bias in embeddings while maintaining their ability to cluster concepts and solve analogy tasks."
+        }
+      },
+      "addedAt": "2026-12-30",
+      "generated": true
+    },
+    {
       "id": "W2963446712",
       "year": 2016,
       "title": "Densely Connected Convolutional Networks",
@@ -2098,5 +2126,5 @@
       "addedAt": "2026-12-28"
     }
   ],
-  "lastDiscovery": "2026-12-28"
+  "lastDiscovery": "2026-12-30"
 }
