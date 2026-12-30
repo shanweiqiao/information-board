@@ -1,0 +1,570 @@
+{
+  "people": {
+    "nlpnoah": {
+      "name": "Noah A. Smith",
+      "role": "自然语言处理研究",
+      "roleEn": "NLP researcher",
+      "did": "did:plc:dhqszy3hprssxqammaylxidj"
+    },
+    "vikramsaraph": {
+      "name": "Vikram Saraph",
+      "role": "机器学习工程师",
+      "roleEn": "ML researcher & engineer",
+      "did": "did:plc:25twcc54z5fpxg2kpxahdjrc"
+    },
+    "david-p-reichert": {
+      "name": "David P. Reichert",
+      "role": "AI 与认知研究",
+      "roleEn": "AI & cognition",
+      "did": "did:plc:h6v6qj7yz22kpasxlfqklo55"
+    },
+    "pless": {
+      "name": "Robert Pless",
+      "role": "计算机视觉研究",
+      "roleEn": "Computer vision researcher",
+      "did": "did:plc:ek7awcu7sncaf2tha5f7midz"
+    },
+    "blankabalogh": {
+      "name": "Blanka Balogh",
+      "role": "AI 与气候建模",
+      "roleEn": "AI & climate modeling",
+      "did": "did:plc:lxcxgguekqjw3m3imfrjk4jk"
+    },
+    "stochasticdoggo": {
+      "name": "Katrina Drozdov",
+      "role": "AI 研究员",
+      "roleEn": "AI researcher",
+      "did": "did:plc:6dbdrqvb5nskkir5l7q2dwpx"
+    },
+    "davideaversa": {
+      "name": "Davide Aversa",
+      "role": "游戏 AI 研究出身，写科幻",
+      "roleEn": "Former game AI researcher & sci-fi writer",
+      "did": "did:plc:w2wvugwwbehm7v774fkgagfl"
+    },
+    "mmitchell": {
+      "name": "Margaret Mitchell",
+      "role": "机器学习与伦理",
+      "roleEn": "Machine learning & ethics",
+      "did": "did:plc:3tmaleaxipegsectvamyrkyi"
+    },
+    "arig23498": {
+      "name": "Aritra Roy Gosthipaty",
+      "role": "机器学习工程师",
+      "roleEn": "ML engineer",
+      "did": "did:plc:eughsiqr73fp5o3jgqjuca6d"
+    },
+    "danieldk": {
+      "name": "Daniël de Kok",
+      "role": "自然语言处理研究",
+      "roleEn": "NLP researcher",
+      "did": "did:plc:xbq7pvqlraojw25b27syamzp"
+    },
+    "yjernite": {
+      "name": "Yacine Jernite",
+      "role": "机器学习与社会研究",
+      "roleEn": "ML & society",
+      "did": "did:plc:y6cuvtd3xwayuvu5my34vcvp"
+    },
+    "pcuenq": {
+      "name": "Pedro Cuenca",
+      "role": "机器学习工程师",
+      "roleEn": "ML engineer",
+      "did": "did:plc:ajwv6x462sa2xx5oet2ddtly"
+    },
+    "nsaphra": {
+      "name": "Naomi Saphra",
+      "role": "自然语言处理研究",
+      "roleEn": "NLP researcher",
+      "did": "did:plc:l3vbx3e2lqnlja7q64wfrrzq"
+    },
+    "jessyjli": {
+      "name": "Jessy Li",
+      "role": "计算语言学研究",
+      "roleEn": "Computational linguist",
+      "did": "did:plc:mncmdjjmwqn6eptiaa2wuzdn"
+    },
+    "rtommccoy": {
+      "name": "Tom McCoy",
+      "role": "计算语言学研究",
+      "roleEn": "Computational linguist",
+      "did": "did:plc:bcsvlv7ubeagj5virdvatadd"
+    },
+    "jeffdean": {
+      "name": "Jeff Dean",
+      "role": "机器学习系统研究",
+      "roleEn": "Machine learning systems",
+      "did": "did:plc:uinkqqbeiydzfm7v7pi4e5mi"
+    },
+    "ctrlalttim": {
+      "name": "Timothée Poisot",
+      "role": "机器学习与生态学",
+      "roleEn": "Ecology & machine learning",
+      "did": "did:plc:tqxyroysdr3gc253u6j2k4vh"
+    },
+    "markriedl": {
+      "name": "Mark Riedl",
+      "role": "游戏与叙事 AI 研究",
+      "roleEn": "AI for games and storytelling",
+      "did": "did:plc:3igkkqe5nkm66olc4y2syzpy"
+    },
+    "arnicas": {
+      "name": "Lynn Cherny",
+      "role": "创意 AI 与数字人文",
+      "roleEn": "Creative ML & digital humanities",
+      "did": "did:plc:ayoll3ww3v3zgh6m6damfaaf"
+    },
+    "devdevcharlie": {
+      "name": "Charlie Gerard",
+      "role": "研究工程师、机器学习作者",
+      "roleEn": "Research engineer & ML author",
+      "did": "did:plc:3syn2dxlzlmu7hwc7hthkfge"
+    },
+    "eugeneyan": {
+      "name": "Eugene Yan",
+      "role": "推荐系统工程师",
+      "roleEn": "Recommender systems engineer",
+      "did": "did:plc:ilhs5ksfpze2l5rqgig4ycl6"
+    },
+    "domoritz": {
+      "name": "Dominik Moritz",
+      "role": "机器学习与可视化",
+      "roleEn": "ML & visualization",
+      "did": "did:plc:ljjtywe45dsbcpk5erxnwoks"
+    },
+    "stein": {
+      "name": "Thomas Steinke",
+      "role": "机器学习与隐私研究",
+      "roleEn": "Machine learning & privacy",
+      "did": "did:plc:thfnaqgktdwqbm42radc322i"
+    },
+    "markar": {
+      "name": "Marzena Karpinska",
+      "role": "自然语言处理研究",
+      "roleEn": "NLP researcher",
+      "did": "did:plc:57khpogm34p4gkgaryoxjqkk"
+    },
+    "marcel": {
+      "name": "Marcel Bollmann",
+      "role": "自然语言处理研究",
+      "roleEn": "NLP researcher",
+      "did": "did:plc:fket32lcdyk3b25rudr73bm6"
+    },
+    "arliecoles": {
+      "name": "Arlie Coles",
+      "role": "语音识别研究",
+      "roleEn": "Speech recognition researcher",
+      "did": "did:plc:fkzoahd45ythigsb7edjyefc"
+    },
+    "chriswolfvision": {
+      "name": "Christian Wolf",
+      "role": "计算机视觉与机器人研究",
+      "roleEn": "Computer vision & robotics",
+      "did": "did:plc:ghwikxokwu7h7punwyvsqxxc"
+    },
+    "abursuc": {
+      "name": "Andrei Bursuc",
+      "role": "自动驾驶与视觉研究",
+      "roleEn": "Autonomous driving & vision",
+      "did": "did:plc:e5d3zydmog256v2xqho6lqt6"
+    },
+    "davidpicard": {
+      "name": "David Picard",
+      "role": "视觉与机器学习研究",
+      "roleEn": "Computer vision & ML",
+      "did": "did:plc:ppamp6bqrppcvjukxxe3avch"
+    },
+    "kscottz": {
+      "name": "kscottz",
+      "role": "机器人与视觉工程师",
+      "roleEn": "Robotics & vision engineer",
+      "did": "did:plc:ns6xqiptap7swm5ube4dnrpg"
+    },
+    "atabb": {
+      "name": "Amy Tabb",
+      "role": "农业机器人研究",
+      "roleEn": "Agricultural robotics researcher",
+      "did": "did:plc:26umwausmm4z5g46omx5g6qq"
+    },
+    "astylianou": {
+      "name": "Abby Stylianou",
+      "role": "计算机视觉研究",
+      "roleEn": "Computer vision researcher",
+      "did": "did:plc:i46c3bmm6xiauppftcejtjhg"
+    },
+    "catherinebreslin": {
+      "name": "Catherine Breslin",
+      "role": "语音与语言技术研究",
+      "roleEn": "Speech & language technology",
+      "did": "did:plc:6j5bvjws3mm7xsxfu56rrhtz"
+    },
+    "dynamicwebpaige": {
+      "name": "Paige Bailey",
+      "role": "AI 开发者体验",
+      "roleEn": "AI developer experience",
+      "did": "did:plc:hby2qzn47oc2oyfi2rokt7d7"
+    },
+    "bartwr": {
+      "name": "Bart Wronski",
+      "role": "图形学与机器学习研究",
+      "roleEn": "Graphics & ML researcher",
+      "did": "did:plc:wm4e6mmexrlsxgzypxk5kbhp"
+    },
+    "diack": {
+      "name": "Abdoulaye Diack",
+      "role": "应用 AI 研究",
+      "roleEn": "Applied AI",
+      "did": "did:plc:x6m5zvil3cirjfu3co4uf2gb"
+    }
+  },
+  "items": [
+    {
+      "person": "nsaphra",
+      "key": "3n5r67gpb5k2h",
+      "date": "2026-12-29",
+      "topic": "arts",
+      "zh": "读《国王的人马》的间隙，Naomi 还在翻几本消遣小说。可她的账号也有同行在看。读到多“俗”的书，她才会不好意思把它列进公开书单？",
+      "en": "Naomi is alternating All the King’s Men with decidedly lighter fare. She’s still debating just how much of her guilty-pleasure reading belongs on a book thread her professional peers can see."
+    },
+    {
+      "person": "arnicas",
+      "key": "3n5qfc3aoy22x",
+      "date": "2026-12-28",
+      "topic": "making",
+      "zh": "Kindle 里买过的书总也找不到。趁假期，Lynn 把订单、Goodreads 导出记录和 Calibre 里的资料凑到一起，给自己搭了个能翻的书架。最费劲的还是把一本本书的信息对齐。",
+      "en": "Lynn spent part of the holidays building a local view of her unruly Kindle collection. Matching up Amazon orders, Goodreads exports and Calibre records turned out to be the tricky part.",
+      "media": "images"
+    },
+    {
+      "person": "rtommccoy",
+      "key": "3n5lexlcnts2e",
+      "date": "2026-12-26",
+      "topic": "arts",
+      "zh": "Tom 听歌时开始给一种奇怪的事列清单。歌词里唱得煞有介事的合唱团，在现实里真有这么个团吗？他先记下了两首。",
+      "en": "Tom started an oddly specific list while listening to music. Which songs refer to choirs that may never have existed? He has two examples so far."
+    },
+    {
+      "person": "markriedl",
+      "key": "3n5j5kaavnk26",
+      "date": "2026-12-26",
+      "topic": "friends",
+      "zh": "圣诞节，家里人的智能设备正等着他挨个修。",
+      "en": "Mark checked in with a very short Christmas update. He was on repair duty for the family’s connected gadgets."
+    },
+    {
+      "person": "chriswolfvision",
+      "key": "3n5ipfhhgck2n",
+      "date": "2026-12-25",
+      "topic": "love",
+      "zh": "给伴侣挑了块 GPS 跑表。Christian 把两份礼物摆在一起拍了张照，上次送的也是跑表，隔了整整 25 年。",
+      "en": "Christian put two presents for his partner side by side for a photo. Both are GPS running watches. He gave them a quarter of a century apart.",
+      "media": "images"
+    },
+    {
+      "person": "chriswolfvision",
+      "key": "3n5banbhk5k2t",
+      "date": "2026-12-22",
+      "topic": "life",
+      "zh": "Christian 拆开几个德语词玩。鼓是“拿来敲的东西”，工具是“拿来干活的东西”，车呢，正好是“拿来开的东西”。三个词都有同一个尾巴，Zeug。",
+      "en": "Christian has been playing with German compounds. The words for drums, tools and vehicles all end in Zeug, with the first half telling you what to do with the stuff."
+    },
+    {
+      "person": "davidpicard",
+      "key": "3n4uupahbes27",
+      "date": "2026-12-18",
+      "topic": "arts",
+      "zh": "听 Forbidden 新专辑的最后一首，David 突然想起三十多年前听过的一段小样。旋律好像对得上，歌名却记不准了。他把模糊的记忆发出来，想知道是不是自己听岔了。",
+      "en": "A closing track on the new Forbidden album reminded David of a demo from the early nineties. The melody felt familiar, the title less so. He’s wondering if anyone else hears it."
+    },
+    {
+      "person": "ctrlalttim",
+      "key": "3n4ryp4yeec2t",
+      "date": "2026-12-16",
+      "topic": "sport",
+      "zh": "手表给 Timothée 排了两天训练。周二是长跑，1 小时 25 分。周三是普通跑，1 小时 24 分。他怀疑教练在跟他开玩笑。",
+      "en": "Timothée suspects his running watch has a sense of humor. It scheduled an 85-minute long run for Tuesday and an ordinary run for Wednesday, a full minute shorter."
+    },
+    {
+      "person": "devdevcharlie",
+      "key": "3n4g4lnyvyk24",
+      "date": "2026-12-12",
+      "topic": "sport",
+      "zh": "去年春天跑完第一个 5 公里，Charlie 还想不通别人怎么能跑 10 公里。今年 3 月跑了全马，刚又从澳大利亚跑完 50 公里回来。当天说再也不跑了，现在自己都不太信。",
+      "en": "After her first 5K last spring, Charlie couldn’t imagine running twice that far. Then came a marathon in March and now a 50K in Australia. Her finish-line vow to stop there is already looking shaky.",
+      "media": "images"
+    },
+    {
+      "person": "stein",
+      "key": "3n47iuvlmfk2v",
+      "date": "2026-12-09",
+      "topic": "friends",
+      "zh": "Thomas 在想，要是有家餐馆，服务员愿意耐心地一勺勺喂宝宝，爸妈是不是就能坐在一起，把自己那份饭趁热吃完了？",
+      "en": "Thomas is imagining a restaurant where someone on staff would patiently feed the baby a spoonful at a time, leaving both parents free to enjoy their meal."
+    },
+    {
+      "person": "chriswolfvision",
+      "key": "3n47ltooqy22j",
+      "date": "2026-12-09",
+      "topic": "sport",
+      "zh": "看国际象棋世界冠军赛时，Christian 为一步弃后激动不已。麻烦在于他两边都想支持，最后却只能有一个赢家。",
+      "en": "A queen sacrifice at the world chess championship had Christian on the edge of his seat. His problem is that he’s rooting for both players.",
+      "media": "images"
+    },
+    {
+      "person": "vikramsaraph",
+      "key": "3n3xm3gntrk2l",
+      "date": "2026-12-06",
+      "topic": "friends",
+      "zh": "亲戚寄来一幅妈妈 1989 年画的画。画里应该是佛罗里达的柏树园。花园早已关门，却又作为乐高乐园的一部分留了下来。",
+      "en": "A relative sent Vikram a painting his mother made in 1989. He thinks it depicts a Florida garden that closed years ago but lives on inside a Legoland park.",
+      "media": "images"
+    },
+    {
+      "person": "vikramsaraph",
+      "key": "3n3p4brtgok2c",
+      "date": "2026-12-02",
+      "topic": "arts",
+      "zh": "翻看一年的听歌记录，Vikram 最大的新发现是 The Good Natured。他还看出了 Spotify 给他推歌的偏好，老爱挑 2005 到 2015 年间活跃的独立摇滚乐队。",
+      "en": "Vikram’s discovery of the year was The Good Natured. Looking back, he noticed his recommendations kept circling indie bands active between 2005 and 2015."
+    },
+    {
+      "person": "davideaversa",
+      "key": "3n3lzl6tbyk26",
+      "date": "2026-12-01",
+      "topic": "arts",
+      "zh": "Davide 的十一月过得不算顺，读书看片倒还在继续。小说追到杰克·雷彻系列，电影还在一部部补希区柯克，他还玩了《时之笛》的重制版。",
+      "en": "In a rough November, Davide kept going with the Jack Reacher books and his Hitchcock movie marathon. He also spent time with a remake of Ocarina of Time."
+    },
+    {
+      "person": "chriswolfvision",
+      "key": "3n3e6g7dkic2g",
+      "date": "2026-11-28",
+      "topic": "life",
+      "zh": "看完一段区分咖啡种类的短视频，Christian 终于理清了那些名字。接下来，他想找家店试试 Cortado。",
+      "en": "A short video finally helped Christian sort out the names on a coffee menu. A cortado is next on his list to try."
+    },
+    {
+      "person": "marcel",
+      "key": "3n2xkohw7y222",
+      "date": "2026-11-23",
+      "topic": "arts",
+      "zh": "Marcel 习惯等游戏出了四五年再玩。偏偏最近网上到处都在聊《侠盗猎车手 6》，他觉得照这个节奏，连上网都成了难事。",
+      "en": "Marcel tends to get to games four or five years after release. With Grand Theft Auto VI everywhere, he’s finding it particularly hard to be online right now."
+    },
+    {
+      "person": "nsaphra",
+      "key": "3n24tboorsc2i",
+      "date": "2026-11-12",
+      "topic": "society",
+      "zh": "车站外的人行横道斜着画，行人照样直着过。Naomi 天天惦记这处别扭的路口，尤其是人行道边缘降下来的那段坡，和大家实际走的方向根本对不上。",
+      "en": "Naomi keeps getting distracted by a diagonal crossing near a transit stop. People cross straight across anyway, leaving the curb ramps out of line with where they actually walk."
+    },
+    {
+      "person": "domoritz",
+      "key": "3mztlsxbw2k2n",
+      "date": "2026-11-09",
+      "topic": "travel",
+      "zh": "坐火车进波士顿，下车走几步就能到住处。这个小小的便利让 Dominik 想起上一次坐火车去汉堡，最喜欢的也是出站就能步行的那一段。",
+      "en": "Stepping off a train in Boston and walking straight to his hotel brought back Dominik’s trip to Hamburg. He loved being able to make the last leg on foot both times."
+    },
+    {
+      "person": "astylianou",
+      "key": "3mzixclfzus2s",
+      "date": "2026-11-05",
+      "topic": "sport",
+      "zh": "Abby 已经开始为赛季末的客场之行兴奋了。要去得克萨斯，看圣路易斯城踢今年最后一场常规赛。",
+      "en": "Abby was already excited about an away trip to Texas to cheer on St. Louis City in their last regular-season match of the year."
+    },
+    {
+      "person": "david-p-reichert",
+      "key": "3my5uhdjqrc2q",
+      "date": "2026-10-18",
+      "topic": "arts",
+      "zh": "刚读完格雷格·伊根的《离散》，David 还在想小说里那个住满数字心灵的世界。假如里面的居民只是以为自己有意识，这个故事读起来会有什么不同？",
+      "en": "After finishing Greg Egan’s Diaspora, David was still thinking about its digital inhabitants. How differently would the book read if they only believed themselves conscious?"
+    },
+    {
+      "person": "mmitchell",
+      "key": "3mvje35fqlc2a",
+      "date": "2026-09-15",
+      "topic": "nature",
+      "zh": "林子里，一只鸣禽正向同伴唱歌。Margaret 录下了这只 Bewick’s wren 的一小段视频，说这段偶遇让她开心了整整一周。",
+      "en": "Margaret caught a Bewick’s wren on video singing to other birds in the woods. That short encounter was the highlight of her week.",
+      "media": "video"
+    },
+    {
+      "person": "devdevcharlie",
+      "key": "3mv7lqt3lkc2k",
+      "date": "2026-09-11",
+      "topic": "travel",
+      "zh": "和鲸同游第四天，Charlie 一整天都在看鲸用鳍拍水。",
+      "en": "On day four Charlie kept seeing fins slap the water, over and over throughout the day.",
+      "media": "video",
+      "series": "whales"
+    },
+    {
+      "person": "devdevcharlie",
+      "key": "3mv7mlf6ol22k",
+      "date": "2026-09-11",
+      "topic": "travel",
+      "zh": "和鲸同游第五天，接连遇到好几群，其中一群足足有七头。Charlie 把这段视频留作这一周的收尾。",
+      "en": "On the fifth day Charlie swam with several groups of whales, including a pod of seven. It was her last outing of the week.",
+      "media": "video",
+      "series": "whales"
+    },
+    {
+      "person": "devdevcharlie",
+      "key": "3mv2xxds7d22d",
+      "date": "2026-09-09",
+      "topic": "travel",
+      "zh": "和鲸同游第三天，又遇到了一对母子。这一回，它们旁边还跟着另外两头鲸。",
+      "en": "On day three Charlie spotted another mother and calf. This time they had two other whales for company.",
+      "media": "video",
+      "series": "whales"
+    },
+    {
+      "person": "devdevcharlie",
+      "key": "3muxxr7qjmc2y",
+      "date": "2026-09-08",
+      "topic": "travel",
+      "zh": "和鲸同游第二天，遇见了一头母鲸和它的幼崽。昨天还得往深处找，今天母子俩就在近处。",
+      "en": "Day two brought Charlie close to a mother whale and her calf after the deep dives she had watched the previous day.",
+      "media": "video",
+      "series": "whales"
+    },
+    {
+      "person": "devdevcharlie",
+      "key": "3muvijjcuv22s",
+      "date": "2026-09-07",
+      "topic": "travel",
+      "zh": "和鲸同游第一天，Charlie 晕船了。鲸大都待在深处，看得不太清楚。后来有一头唱了起来，声音的震动传到了她身上。",
+      "en": "Swimming with whales, day one. Charlie got seasick and most of the whales stayed well below the surface. Then one began to sing and she could feel the vibrations through her body.",
+      "media": "video",
+      "series": "whales"
+    },
+    {
+      "person": "stein",
+      "key": "3muswlxlqpk2g",
+      "date": "2026-09-06",
+      "topic": "friends",
+      "zh": "带孩子骑车，半路上脚踏板掉了。一家人推车去餐馆吃午饭，边吃边研究怎么回去，最后叫外卖送来一把内六角扳手，就地把车修好了。",
+      "en": "A pedal came off on a family bike ride. Over lunch at a restaurant, Thomas worked out how to get everyone home. A delivery service brought over a hex key and he fixed the bike on the spot."
+    },
+    {
+      "person": "catherinebreslin",
+      "key": "3mtesah573c2p",
+      "date": "2026-08-19",
+      "topic": "making",
+      "zh": "平时做语音技术的 Catherine 这回分享的是自己的摄影作品。她拍的几张照片和其他摄影师的作品一起，收进了 Shutter Hub 的剑桥城市影集。",
+      "en": "Catherine shared a piece of news from her photography life. Some of her pictures appear alongside other photographers’ work in Shutter Hub’s Cambridge city collection."
+    },
+    {
+      "person": "rtommccoy",
+      "key": "3msqs5cwwts2s",
+      "date": "2026-08-11",
+      "topic": "arts",
+      "zh": "Tom 翻维基百科，发现介绍 double dactyl 这种英文诗体的页面里，藏着一句看似普通的说明文字。按节奏念出来，它本身就是一节符合规则的诗。",
+      "en": "Tom spotted an Easter egg in Wikipedia’s entry on double dactyls. One ordinary-looking stretch of prose scans as a stanza of the very kind of verse it describes.",
+      "media": "images"
+    },
+    {
+      "person": "jeffdean",
+      "key": "3mr3issbtj22p",
+      "date": "2026-07-20",
+      "topic": "sport",
+      "zh": "第一次到现场看世界杯，Jeff 和几位多年同事、老朋友一起去的。他把一次进攻拆成了 43 秒的小剧场，从传中会不会给大了，一直看到最后那脚射门。",
+      "en": "For his first in-person World Cup match, Jeff went with longtime colleagues and friends. His 43-second account follows a single attack from a cross that might have gone too far to the shot.",
+      "media": "video"
+    },
+    {
+      "person": "mmitchell",
+      "key": "3mny7b3seb22z",
+      "date": "2026-06-11",
+      "topic": "nature",
+      "zh": "蓝紫色飞燕草开得正盛。今天一只黄蝴蝶落了上去，Margaret 特意发了张照片，想让大家也看看这个配色。",
+      "en": "Margaret’s blue-purple delphinium was coming into bloom when a yellow butterfly settled on it. She shared the pairing with her followers.",
+      "media": "images"
+    },
+    {
+      "person": "domoritz",
+      "key": "3mnvk3d2yac2q",
+      "date": "2026-06-10",
+      "topic": "life",
+      "zh": "在窄路上骑车，后面的司机摁喇叭。Dominik 停下车，都准备好挨一顿说了。原来是一位老太太想替朋友的儿子打听，骑车该买什么鞋、什么头盔。",
+      "en": "Hearing a horn on a narrow road, Dominik stopped his bike and braced for a scolding. The driver wanted advice on cycling shoes and a helmet for a friend’s son."
+    },
+    {
+      "person": "ctrlalttim",
+      "key": "3mmfluweg3k2y",
+      "date": "2026-05-22",
+      "topic": "life",
+      "zh": "事情挤在一起的一天，Timothée 把手机调到飞行模式，找了个安静的角落吃完午饭。他给这顿无声的午餐打了满分。",
+      "en": "On an overwhelming day, Timothée put his phone in airplane mode and found a quiet spot for lunch. His verdict on eating in complete silence was a perfect score.",
+      "media": "images"
+    },
+    {
+      "person": "ctrlalttim",
+      "key": "3mle2mjlom227",
+      "date": "2026-05-08",
+      "topic": "sport",
+      "zh": "Timothée 算了笔通勤时间账。家到单位恰好 10 公里，跑去只比坐火车多 10 分钟，比骑车多 15 分钟。突然多出了一条可以跑的路线。",
+      "en": "Timothée realized his commute was exactly 10 km. Running it would take only ten minutes more than the train and fifteen more than cycling."
+    },
+    {
+      "person": "kscottz",
+      "key": "3mkr73eolhs2n",
+      "date": "2026-05-01",
+      "topic": "nature",
+      "zh": "换掉草坪之后，院子里的本地蜂明显多了。现在 kscottz 想再看一看，有没有只吃特定植物的蛾子也被这些野花吸引过来。",
+      "en": "Native bees have multiplied since kscottz replaced the lawn with wildflowers. Now comes another question. Are moths that feed on particular plants showing up too?",
+      "media": "images",
+      "series": "garden"
+    },
+    {
+      "person": "diack",
+      "key": "3mj3rgm7cus2l",
+      "date": "2026-04-10",
+      "topic": "life",
+      "zh": "Abdoulaye 记下这个月喝到的一款咖啡。苦味很轻，先是果香，闻起来有一点茉莉花的味道，喝完后余味留了很久。",
+      "en": "Abdoulaye took tasting notes on his coffee of the month. Little bitterness, a fruity flavor, a hint of jasmine on the nose and a finish that lingers.",
+      "media": "images"
+    },
+    {
+      "person": "kscottz",
+      "key": "3mijxzisd2k2k",
+      "date": "2026-04-03",
+      "topic": "nature",
+      "zh": "让后院重新野起来的第三年，kscottz 停了割草，种下本地野花，给小动物留水和树枝堆，还自己做了蚯蚓肥。虫子、鸟和蝴蝶慢慢回来了。",
+      "en": "Three years into rewilding a backyard, kscottz has traded mowing for native flowers, brush piles, water and homemade worm compost. The birds, butterflies and other insects are returning.",
+      "media": "images",
+      "series": "garden"
+    },
+    {
+      "person": "dynamicwebpaige",
+      "key": "3miag4k4hk22m",
+      "date": "2026-03-30",
+      "topic": "making",
+      "zh": "Paige 逛卡尔弗城书展，遇上可以自己写诗、动手做小志的摊位。逛书展的人也能在现场做一本自己的小刊物。",
+      "en": "At the Culver City book festival Paige found a station for writing poems and making zines. Visitors could make a little publication of their own.",
+      "media": "images"
+    },
+    {
+      "person": "dynamicwebpaige",
+      "key": "3mhvqomytms2p",
+      "date": "2026-03-26",
+      "topic": "making",
+      "zh": "Paige 做了一款看街景猜地名的游戏，然后亲自玩了西雅图这一关。八题只对两题，连自己都被自己逗乐了。",
+      "en": "Paige built a city guessing game and tried the Seattle round herself. She got two out of eight right and found it hilarious to be so bad at her own game.",
+      "media": "images"
+    },
+    {
+      "person": "atabb",
+      "key": "3mc777iiyks2t",
+      "date": "2026-01-12",
+      "topic": "arts",
+      "zh": "Amy 在读书推荐里挑了一本写音乐抄谱人的小说《Tregian’s Ground》。书的主人公是 Francis Tregian，故事顺着他和一本古老键盘曲集的渊源展开。",
+      "en": "Amy’s book pick was Anne Cuneo’s Tregian’s Ground, a novel about Francis Tregian, the music copyist associated with the Fitzwilliam Virginal Book.",
+      "media": "images"
+    }
+  ]
+}

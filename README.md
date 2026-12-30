@@ -5,7 +5,7 @@
 - [个人主页](https://shanweiqiao.github.io/information-board/)
 - [AI 动态](https://shanweiqiao.github.io/information-board/ai-watch/)
 - [阅读与订阅](https://shanweiqiao.github.io/information-board/reading/)
-- [人物观点](https://shanweiqiao.github.io/information-board/perspectives/)
+- [人物近况](https://shanweiqiao.github.io/information-board/perspectives/)
 - [大模型接入](https://shanweiqiao.github.io/information-board/model-access/)
 - [爱好](https://shanweiqiao.github.io/information-board/bookshelf/)
 
@@ -55,11 +55,19 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 
 两个模型通过 llama.cpp 在 Linux x64 的 CPU 上依次运行。Actions 分开缓存权重并校验 SHA-256，无需翻译 API 密钥。运行 `python scripts/update_overseas_briefs.py --plan` 可查看待处理数量，运行 `python scripts/update_overseas_briefs.py --check` 可检查覆盖情况。这两个命令均不下载模型。
 
-## 人物观点
+## 人物近况
 
-[中文](https://shanweiqiao.github.io/information-board/perspectives/)和[英文](https://shanweiqiao.github.io/information-board/en/perspectives/)共用[人物、话题与文章](site/src/data/perspectives.json)。选录 AI 从业者在公开文章和访谈中谈及的生活经历与社会观察。新增条目时，核对发言人、上下文和发表日期，写明来源，提供可直接访问的链接和中英文转述。原文只标月份时，日期保留到月。
+[中文](https://shanweiqiao.github.io/information-board/perspectives/)和[英文](https://shanweiqiao.github.io/information-board/en/perspectives/)默认展示日常短帖。旅行、读书、运动、自然观察和没做完的小实验都可收录。本人分享的系列记录可以从头读。长文保留在「文章与访谈」，按北京时间轮换今日选读。收藏沿用账号同步。
 
-「今日选读」按北京时间从已核对的内容中轮换，其余按日期倒序排列。页面直接展示站内摘要，只有打开出处时才访问外部网站。收藏沿用账号同步。可用 `node --test scripts/tests/perspectives.test.mjs` 检查资料。
+- [短帖和公开账号](site/src/data/field-notes.json)按 Bluesky 账号 DID 和原帖记录键确定出处。加入账号前核对公开身份和发言。人工整理的中英文短帖以具体经历为主，保留疑问和未完成的过程。系列记录使用同一 series 标识。
+- 每天北京时间 07:23 安排自动收集，手动运行和代码发布也会检查。脚本只从选定账号的近 90 天公开英文原创帖中筛选，排除回复、转发、引用帖、含标签警示的内容和技术类关键词。每人最多保留两条自动节选。规则筛选可能漏收或误选，原帖可直接查看。图片与视频保留在原站。
+- [自动节选](data/people-updates.json)只收录有中文译文的片段。使用阅读页的 Hy-MT3 缓存，机器翻译带标注。正常更新会移出已从近期来源消失的自动节选。单个账号访问失败时保留该账号上次的结果。已提交的公开节选在 Git 历史中仍可见。
+- [文章与访谈](site/src/data/perspectives.json)记录出处、发表日期及中英文转述。原文只标月份时，日期保留到月。
+
+```bash
+python3.12 -m unittest discover -s scripts/tests -p 'test_people.py'
+node --test scripts/tests/perspectives.test.mjs
+```
 
 ## 会议投稿
 

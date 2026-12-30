@@ -12,6 +12,10 @@ on:
       - 'scripts/update_conference_deadlines.py'
       - 'scripts/update_academic_events.py'
       - 'scripts/tests/academic-events.test.mjs'
+      - 'scripts/update_people.py'
+      - 'scripts/tests/test_people.py'
+      - 'scripts/tests/perspectives.test.mjs'
+      - 'data/people-updates.json'
       - 'scripts/tests/profile-sync.test.mjs'
       - 'scripts/tests/email-login.test.mjs'
       - 'data/academic-event*.json'
@@ -95,6 +99,10 @@ jobs:
           if ! timeout 240s python scripts/update_reader.py "${reader_args[@]}"; then
             echo '::warning::Reading refresh did not complete. Keeping the last snapshot.'
           fi
+      - name: Check public personal posts
+        run: |
+          python -m unittest discover -s scripts/tests -p 'test_people.py'
+          node --test scripts/tests/perspectives.test.mjs
       - name: Check overseas translation queue
         id: briefs
         run: |
@@ -103,6 +111,14 @@ jobs:
           echo "pending=$(python scripts/update_overseas_briefs.py --plan)" >> "$GITHUB_OUTPUT"
           echo "quota=$(python scripts/translate_quota.py --plan)" >> "$GITHUB_OUTPUT"
           python -m unittest discover -s scripts/tests -p 'test_discover_classics.py'
+          people=0
+          if [[ "$GITHUB_EVENT_NAME" != schedule || "${{ github.event.schedule }}" == '23 23 * * *' ]]; then
+            if ! people=$(timeout 65s python scripts/update_people.py --plan --queue "$RUNNER_TEMP/people.json"); then
+              echo '::warning::Keeping the previous personal posts.'
+              people=0
+            fi
+          fi
+          echo "people=$people" >> "$GITHUB_OUTPUT"
           classic=0
           if ! classic=$(timeout 35s python scripts/discover_classics.py --plan --queue "$RUNNER_TEMP/classics.json"); then
             echo '::warning::Keeping the last complete classics catalog.'
@@ -112,7 +128,7 @@ jobs:
       # Separate archives keep peak disk use down while restoring/saving the 7B model.
       - name: Cache llama.cpp and Qwen English summarizer
         uses: actions/cache@v4
-        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.classic != '0'
+        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.classic != '0' || steps.briefs.outputs.people != '0'
         with:
           path: |
             ${{ runner.temp }}/overseas-model/llama.tar.gz
@@ -120,7 +136,7 @@ jobs:
           key: overseas-${{ runner.os }}-${{ runner.arch }}-llama-b12774-qwen3-1.7b-q8-v2
       - name: Cache Hy-MT3 Chinese translator
         uses: actions/cache@v4
-        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.classic != '0' || steps.briefs.outputs.quota != '0'
+        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.classic != '0' || steps.briefs.outputs.people != '0' || steps.briefs.outputs.quota != '0'
         with:
           path: ${{ runner.temp }}/overseas-model/hy-mt3-7b-q4_k_m.gguf
           key: overseas-hy-mt3-7b-q4-k-m-e08a5098918c
@@ -130,6 +146,13 @@ jobs:
           if ! timeout 690s python scripts/update_overseas_briefs.py --cache "$RUNNER_TEMP/overseas-model"; then
             echo '::warning::Overseas generation incomplete. Saving progress for the next refresh.'
           fi
+      - name: Translate short excerpts from public posts
+        if: steps.briefs.outputs.people != '0'
+        run: |
+          if ! timeout 110s python scripts/update_people.py --queue "$RUNNER_TEMP/people.json" --cache "$RUNNER_TEMP/overseas-model"; then
+            echo '::warning::Personal posts will retry on the next daily run.'
+          fi
+          node --test scripts/tests/perspectives.test.mjs
       - name: Translate verified usage notices
         if: steps.briefs.outputs.quota != '0'
         run: |
@@ -165,7 +188,7 @@ jobs:
           fi
       - name: Save refreshed snapshots
         run: |
-          git add -- data/academic-events.json data/ai-quota-translations.json data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json data/reader-classics.json
+          git add -- data/people-updates.json data/academic-events.json data/ai-quota-translations.json data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json data/reader-classics.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

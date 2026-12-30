@@ -18,7 +18,6 @@ test('every perspective has an attributed bilingual summary and a valid publicat
     assert.equal(new Date(item.date).toISOString().slice(0, item.date.length), item.date);
   }
   assert.deepEqual(new Set(items.map(item => item.person)), new Set(Object.keys(people)));
-  assert.deepEqual(new Set(items.map(item => item.topic)), new Set(Object.keys(topics)));
 });
 
 test('articles have distinct HTTPS sources after favorites normalize links', () => {
@@ -30,5 +29,34 @@ test('articles have distinct HTTPS sources after favorites normalize links', () 
     url.hash = '';
     assert.ok(!seen.has(url.href), item.url);
     seen.add(url.href);
+  }
+});
+
+const notes = JSON.parse(readFileSync(new URL('../../site/src/data/field-notes.json', import.meta.url), 'utf8'));
+const updates = JSON.parse(readFileSync(new URL('../../data/people-updates.json', import.meta.url), 'utf8'));
+
+test('short posts link to distinct public authors and original records', () => {
+  const seen = new Set();
+  const authors = Object.values(notes.people);
+  assert.equal(new Set(authors.map(person => person.did)).size, authors.length);
+  for (const person of authors) {
+    assert.match(person.did, /^did:plc:[a-z2-7]{24}$/);
+    assert.ok(person.name && person.role && person.roleEn);
+  }
+  for (const row of [...notes.items, ...updates]) {
+    const person = notes.people[row.person];
+    assert.ok(person && topics[row.topic], row.key);
+    assert.match(row.key, /^[a-z2-7]{13}$/);
+    const url = [person.did, row.key].join('/');
+    assert.ok(!seen.has(url), row.key);
+    seen.add(url);
+    assert.match(row.zh, /\p{Script=Han}/u);
+    assert.match(row.en, /[A-Za-z]/);
+    assert.equal(new Date(row.date).toISOString().slice(0, 10), row.date);
+    assert.ok(!row.media || ['images', 'video'].includes(row.media));
+  }
+  for (const row of updates) {
+    assert.ok(row.en.split(/\s+/).length <= 23);
+    assert.match(row.en, / …$/);
   }
 });

@@ -1,21 +1,59 @@
 ---
-import { ArrowUpRight, BookOpen, RefreshCw, Search } from 'lucide-astro';
+import { ArrowUpRight, BookOpen, RefreshCw, Search, Images, Video } from 'lucide-astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FavoriteButton from '../components/FavoriteButton.astro';
 import { isEnglish, languageText } from '../utils/site-language';
 import { people, topics, items } from '../data/perspectives.json';
+import notes from '../data/field-notes.json';
+import updates from '../../../data/people-updates.json';
 
 const english = isEnglish(Astro.url.pathname);
 const t = languageText(Astro.url.pathname);
-const title = t('人物观点', 'Perspectives');
-const description = t('AI 圈的人谈生活、关系和社会变化。', 'People in AI on life, relationships and a changing society.');
+const title = t('人物近况', 'People');
+const description = t('做 AI 的人，最近在忙些什么？', 'What are people in AI up to outside work?');
 const lang = english ? 'en' : 'zh';
 const dateLabel = (date: string) => new Intl.DateTimeFormat(english ? 'en' : 'zh-CN', {
   year: 'numeric', month: 'short', day: date.length === 10 ? 'numeric' : undefined, timeZone: 'UTC',
 }).format(new Date(date));
-const authors = Object.entries(people).sort(([, a], [, b]) =>
-  t(a.name, a.nameEn).localeCompare(t(b.name, b.nameEn), lang));
-const stories = [...items].sort((a, b) => b.date.localeCompare(a.date));
+
+const series = {
+  whales: t('与鲸同游', 'Swimming with whales'),
+  garden: t('后院观察', 'Rewilding a backyard'),
+};
+interface Note {
+  person: string; key: string; date: string; topic: string; zh: string; en: string;
+  media?: string; series?: string; machine?: boolean;
+}
+const short: (Note & { excerpt: boolean })[] = [
+  ...notes.items.map(item => ({ ...item, excerpt: false })),
+  ...(updates as Note[]).map(item => ({ ...item, excerpt: true })),
+];
+const authors: Record<string, { name: string; nameEn?: string; role: string; roleEn: string; did?: string }> = {
+  ...people, ...notes.people,
+};
+const stories = [
+  ...short.map(item => {
+    const author = notes.people[item.person as keyof typeof notes.people];
+    return {
+      ...item, kind: 'notes', title: '', body: item[lang],
+      url: 'https://bsky.app/profile/' + author.did + '/post/' + item.key,
+      source: item.media === 'video' ? t('看原帖视频', 'Watch original')
+        : item.media === 'images' ? t('看原帖图片', 'View photos') : t('查看原帖', 'Original post'),
+      attribution: item.excerpt ? t(item.machine ? '原帖节选 · 机器翻译' : '原帖节选 · 译文', 'Excerpt') : '',
+    };
+  }),
+  ...items.map(item => ({
+    ...item, ...item[lang], kind: 'articles', key: '', media: '', series: '', attribution: '',
+  })),
+].sort((a, b) => b.date.localeCompare(a.date) || b.key.localeCompare(a.key));
+const authorIds = [...new Set(stories.map(item => item.person))].sort((a, b) =>
+  authors[a].name.localeCompare(authors[b].name, lang));
+const displayName = (id: string) => english ? authors[id].nameEn || authors[id].name : authors[id].name;
+const kinds = [
+  ['notes', t('日常短帖', 'Everyday notes')],
+  ['articles', t('文章与访谈', 'Essays & interviews')],
+  ['all', t('全部内容', 'All posts')],
+];
 ---
 
 <BaseLayout title={title} description={description}>
@@ -24,30 +62,34 @@ const stories = [...items].sort((a, b) => b.date.localeCompare(a.date));
       <div class="archive-header-main"><h1 class="archive-title">{title}</h1></div>
       <div class="archive-copy">
         <p class="archive-subtitle">{description}</p>
-        <p class="archive-note">{t('选自公开文章与访谈，标题和正文均为转述。', 'Editorial summaries of public essays and interviews.')}</p>
+        <p class="archive-note">{t('公开短帖、文章与访谈的转述。原帖节选另有标注。', 'Notes from public posts, essays and interviews. Excerpts are labeled.')}</p>
       </div>
     </header>
 
-    <section class="controls" aria-label={t('筛选观点', 'Filter perspectives')} hidden>
+    <section class="controls" aria-label={t('筛选内容', 'Filter posts')} hidden>
+      <div class="kinds" role="group" aria-label={t('内容类型', 'Format')}>
+        {kinds.map(([key, label]) => <button type="button" data-kind={key}>{label}</button>)}
+      </div>
       <div class="topics" role="group" aria-label={t('话题', 'Topics')}>
-        <button type="button" data-topic="" aria-pressed="true">{t('全部', 'All')}</button>
+        <button type="button" data-topic="">{t('全部话题', 'All topics')}</button>
         {Object.entries(topics).map(([key, topic]) =>
-          <button type="button" data-topic={key} aria-pressed="false">{topic[lang]}</button>)}
+          <button type="button" data-topic={key}>{topic[lang]}</button>)}
       </div>
       <div class="tools">
         <select aria-label={t('人物', 'Person')}>
           <option value="">{t('全部人物', 'All people')}</option>
-          {authors.map(([key, person]) => <option value={key}>{t(person.name, person.nameEn)}</option>)}
+          {authorIds.map(id => <option value={id}>{displayName(id)}</option>)}
         </select>
         <label class="search">
           <Search size={16} aria-hidden="true" />
           <input type="search" placeholder={t('关键词', 'Search')} aria-label={t('搜索人物或内容', 'Search people or stories')} />
         </label>
         <div class="result">
-          <span role="status" data-count data-unit={t('篇', 'stories')}></span>
+          <span role="status" data-count></span>
           <button type="button" data-clear hidden>{t('清除筛选', 'Clear filters')}</button>
         </div>
       </div>
+      <p data-series-label hidden></p>
     </section>
 
     <section class="pick" aria-labelledby="pick-title" hidden>
@@ -58,33 +100,47 @@ const stories = [...items].sort((a, b) => b.date.localeCompare(a.date));
       <div data-pick aria-live="polite"></div>
     </section>
     <div class="stories">
-      {stories.map((story) => {
-        const author = people[story.person as keyof typeof people];
+      {stories.map(story => {
+        const author = authors[story.person];
         const topic = topics[story.topic as keyof typeof topics];
-        const name = t(author.name, author.nameEn);
-        const { title, body } = story[lang];
+        const name = displayName(story.person);
+        const group = series[story.series as keyof typeof series];
+        const savedTitle = story.title || [name, topic[lang], story.date].join(' · ');
         return (
-          <article data-person={story.person} data-category={story.topic}
-            data-keywords={[author.name, author.nameEn, topic.zh, topic.en].join(' ')}>
+          <article data-person={story.person} data-category={story.topic} data-format={story.kind}
+            data-series={story.series} data-keywords={[author.name, author.nameEn, topic.zh, topic.en, group].join(' ')}>
             <div class="byline">
-              <span class="tag">{topic[lang]}</span>
-              <strong>{name}</strong>
+              <strong>{author.did ? (
+                <a href={'https://bsky.app/profile/' + author.did} target="_blank" rel="noopener noreferrer"
+                  title={t('查看公开主页', 'View public profile')}>{name}<ArrowUpRight size={13} aria-hidden="true" /></a>
+              ) : name}</strong>
               <span>{t(author.role, author.roleEn)}</span>
+              <span class="tag">{topic[lang]}</span>
             </div>
-            <h2>{title}</h2>
-            <p>{body}</p>
+            {story.title && <h2>{story.title}</h2>}
+            <p>{story.body}</p>
             <footer>
               <time datetime={story.date}>{dateLabel(story.date)}</time>
+              {story.attribution && <span>{story.attribution}</span>}
               <a href={story.url} target="_blank" rel="noopener noreferrer">
+                {story.media === 'images' && <Images size={14} aria-hidden="true" />}
+                {story.media === 'video' && <Video size={14} aria-hidden="true" />}
                 {story.source}<ArrowUpRight size={14} aria-hidden="true" />
               </a>
-              <FavoriteButton url={story.url} title={title} source={name} date={story.date} summary={body} />
+              {group && <button type="button" data-read-series={story.series} data-label={group} hidden>
+                {group} · {t('从头读', 'Read in order')}
+              </button>}
+              <FavoriteButton url={story.url} title={savedTitle} source={name} date={story.date} summary={story.body} />
             </footer>
           </article>
         );
       })}
     </div>
-    <p class="empty" hidden>{t('没有找到匹配的观点，试试其他人物或话题。', 'No matches. Try a different person or topic.')}</p>
+    <p class="empty" hidden>{t('没有找到匹配的内容，试试其他人物或话题。', 'No matches. Try a different person or topic.')}</p>
+    <p class="source-note">{t(
+      '短帖来自 Bluesky 公开账号，日期按北京时间显示。自动收录只展示节选，图片和视频在原帖查看。',
+      'Short posts come from public Bluesky feeds. Dates use Beijing time. Automatic additions are excerpts. Photos and videos open on the original post.'
+    )}</p>
   </main>
 </BaseLayout>
 
@@ -94,12 +150,15 @@ const stories = [...items].sort((a, b) => b.date.localeCompare(a.date));
     const root = document.querySelector<HTMLElement>('[data-perspectives]');
     if (!root || mounted.has(root)) return;
     mounted.add(root);
+    const en = document.documentElement.lang.startsWith('en');
     const controls = root.querySelector<HTMLElement>('.controls')!;
+    const kinds = controls.querySelectorAll<HTMLButtonElement>('[data-kind]');
     const topics = controls.querySelectorAll<HTMLButtonElement>('[data-topic]');
     const person = controls.querySelector('select')!;
     const search = controls.querySelector('input')!;
     const clear = controls.querySelector<HTMLButtonElement>('[data-clear]')!;
-    const count = controls.querySelector<HTMLElement>('[data-count]')!;
+    const count = controls.querySelector('[data-count]')!;
+    const seriesLabel = controls.querySelector<HTMLElement>('[data-series-label]')!;
     const empty = root.querySelector<HTMLElement>('.empty')!;
     const pick = root.querySelector<HTMLElement>('.pick')!;
     const slot = pick.querySelector<HTMLElement>('[data-pick]')!;
@@ -107,66 +166,101 @@ const stories = [...items].sort((a, b) => b.date.localeCompare(a.date));
     const list = root.querySelector<HTMLElement>('.stories')!;
     const stories = Array.from(list.querySelectorAll('article'), row => ({
       row,
-      text: [row.dataset.keywords, row.querySelector('h2')?.textContent, row.querySelector('p')?.textContent]
-        .join(' ').toLowerCase(),
+      text: [row.dataset.keywords, row.querySelector('.byline')?.textContent,
+        row.querySelector('h2')?.textContent, row.querySelector('p')?.textContent].join(' ').toLowerCase(),
     }));
-    // Rotate at midnight in Beijing, independently of build time or the visitor's time zone.
-    const today = () => Math.floor((Date.now() + 8 * 3_600_000) / 86_400_000);
-    let day = today();
-    let index = day % stories.length;
+    const essays = stories.filter(({ row }) => row.dataset.format === 'articles');
+    const day = () => Math.floor((Date.now() + 8 * 3_600_000) / 86_400_000);
+    let offset = 0;
+    let kind = 'notes';
     let topic = '';
+    let series = '';
+    let oldestFirst = false;
 
     function update() {
       const query = search.value.trim().toLowerCase();
-      const filtered = Boolean(topic || person.value || query);
-      let matches = 0;
-      for (const button of topics) button.setAttribute('aria-pressed', String(button.dataset.topic === topic));
+      const filtered = Boolean(topic || person.value || query || series);
+      const visibleTopics = new Set<string>();
+      const visibleAuthors = new Set<string>();
+      const matches = new Set<string>();
+      let total = 0;
       for (const { row, text } of stories) {
-        row.hidden = Boolean((topic && topic !== row.dataset.category)
-          || (person.value && person.value !== row.dataset.person) || !text.includes(query));
-        if (!row.hidden) matches++;
+        const { format, category, person: id } = row.dataset;
+        const inSection = kind === 'all' || kind === format;
+        if (inSection) {
+          visibleTopics.add(category!);
+          visibleAuthors.add(id!);
+        }
+        row.hidden = !inSection || Boolean((topic && topic !== category)
+          || (person.value && person.value !== id) || (series && series !== row.dataset.series)
+          || !text.includes(query));
+        if (!row.hidden) {
+          matches.add(id!);
+          total++;
+        }
       }
-      // Move the original article so its favorite button and date order are preserved.
-      pick.hidden = filtered || !stories.length;
-      const featured = pick.hidden ? null : stories[index].row;
-      if (slot.firstElementChild !== featured) {
-        list.replaceChildren(...stories.map(({ row }) => row));
+      for (const button of kinds) button.setAttribute('aria-pressed', String(button.dataset.kind === kind));
+      for (const button of topics) {
+        button.hidden = Boolean(button.dataset.topic && !visibleTopics.has(button.dataset.topic));
+        button.setAttribute('aria-pressed', String(button.dataset.topic === topic));
+      }
+      for (const option of person.options) option.hidden = Boolean(option.value && !visibleAuthors.has(option.value));
+      for (const button of root.querySelectorAll<HTMLButtonElement>('[data-read-series]')) button.hidden = !!series;
+      seriesLabel.hidden = !series;
+      // Keep the daily pick in the essay archive and each original save button in one place.
+      pick.hidden = kind !== 'articles' || filtered || !essays.length;
+      const featured = pick.hidden ? null : essays[(day() + offset) % essays.length].row;
+      if (slot.firstElementChild !== featured || oldestFirst !== !!series) {
+        oldestFirst = !!series;
+        const rows = stories.map(({ row }) => row);
+        list.replaceChildren(...(oldestFirst ? rows.reverse() : rows));
         if (featured) slot.append(featured);
       }
-      const unit = matches === 1 && count.dataset.unit === 'stories' ? 'story' : count.dataset.unit;
-      count.textContent = [matches, unit].join(' ');
-      empty.hidden = matches > 0;
+      count.textContent = en
+        ? matches.size + (matches.size === 1 ? ' person · ' : ' people · ') + total + (total === 1 ? ' post' : ' posts')
+        : matches.size + ' 人 · ' + total + ' 条';
+      empty.hidden = total > 0;
       clear.hidden = !filtered;
     }
 
+    function reset() {
+      series = topic = person.value = search.value = '';
+    }
+    for (const button of kinds) button.addEventListener('click', () => {
+      kind = button.dataset.kind!;
+      reset();
+      update();
+    });
     for (const button of topics) button.addEventListener('click', () => {
+      series = '';
       topic = button.dataset.topic!;
       update();
     });
-    person.addEventListener('change', update);
-    search.addEventListener('input', update);
+    person.addEventListener('change', () => { series = ''; update(); });
+    search.addEventListener('input', () => { series = ''; update(); });
     clear.addEventListener('click', () => {
-      topic = person.value = search.value = '';
+      reset();
       update();
       topics[0].focus();
     });
-    next.addEventListener('click', () => {
-      index = (index + 1) % stories.length;
-      update();
-    });
-    function refreshDay() {
-      if (document.hidden || day === today()) return;
-      day = today();
-      index = day % stories.length;
-      update();
+    for (const button of list.querySelectorAll<HTMLButtonElement>('[data-read-series]')) {
+      button.addEventListener('click', () => {
+        reset();
+        series = button.dataset.readSeries!;
+        seriesLabel.textContent = button.dataset.label + (en ? ' · Oldest first' : ' · 按时间正序');
+        update();
+        clear.focus({ preventScroll: true });
+        controls.scrollIntoView({ block: 'start' });
+      });
     }
-    document.addEventListener('visibilitychange', refreshDay);
-    document.addEventListener('astro:before-swap', () => {
-      document.removeEventListener('visibilitychange', refreshDay);
-    }, { once: true });
-    next.hidden = stories.length < 2;
+    next.addEventListener('click', () => { offset++; update(); });
+    next.hidden = essays.length < 2;
     controls.hidden = false;
     update();
+    document.addEventListener('visibilitychange', update);
+    document.addEventListener('astro:before-swap', () => {
+      document.removeEventListener('visibilitychange', update);
+    }, { once: true });
   }
   initPerspectives();
   document.addEventListener('astro:page-load', initPerspectives);
@@ -222,7 +316,10 @@ const stories = [...items].sort((a, b) => b.date.localeCompare(a.date));
   .pick article, .stories article:last-child { border: none; }
   .byline, footer, .result, .empty { color: var(--paper-ink-soft); }
   .byline, footer { font-size: .82rem; line-height: 1.5; gap: .35rem .75rem; }
-  .byline strong { font-size: .93rem; color: var(--paper-ink); }
+  .byline strong { font-size: 1rem; color: var(--paper-ink); }
+  .byline a { color: inherit; text-decoration: none; }
+  .byline a:hover { color: var(--paper-accent); text-decoration: underline; }
+  .byline a :global(svg) { display: inline; margin-left: .15rem; vertical-align: -.06rem; color: var(--paper-ink-soft); }
   .tag { padding: .13rem .45rem; background: var(--tint); color: var(--paper-accent); border-radius: 4px; }
   article h2 { margin: .65rem 0 .4rem; font: 650 1.2rem/1.45 var(--font-page-heading); text-wrap: pretty; }
   article p { margin: 0 0 .75rem; font-size: 1rem; line-height: 1.8; }
@@ -240,5 +337,19 @@ const stories = [...items].sort((a, b) => b.date.localeCompare(a.date));
     .controls { margin-bottom: .6rem; }
     .byline, footer { gap: .4rem .58rem; }
     article p { line-height: 1.72; }
+  }
+  .controls { scroll-margin-top: 6.5rem; }
+  .kinds { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; border-bottom: 1px solid var(--paper-line); margin-bottom: .75rem; }
+  .kinds button { padding: .4rem 0 .7rem; color: var(--paper-ink-soft); font-size: .96rem; border-bottom: 2px solid transparent; }
+  .kinds button[aria-pressed="true"] { color: var(--paper-accent); font-weight: 700; border-color: currentColor; }
+  .tools select { max-width: min(40%, 14rem); }
+  .stories article[data-format="notes"] { padding-block: 1.1rem; }
+  .byline + p { margin-top: .5rem; }
+  .source-note { color: var(--paper-ink-soft); font-size: .81rem; line-height: 1.7; }
+  footer a :global(svg:first-child:not(:last-child)) { margin-right: .3rem; margin-left: 0; }
+  [data-series-label] { color: var(--paper-accent); font-size: 1rem; font-weight: 650; }
+  @media (max-width: 640px) {
+    .kinds { column-gap: .85rem; }
+    .kinds button { font-size: .88rem; }
   }
 </style>

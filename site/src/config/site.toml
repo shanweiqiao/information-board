@@ -61,7 +61,7 @@ label = "阅读与订阅"
 href = "/reading/"
 
 [[config.topNav.links]]
-label = "人物观点"
+label = "人物近况"
 href = "/perspectives/"
 
 [[config.topNav.links]]

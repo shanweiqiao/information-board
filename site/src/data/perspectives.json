@@ -62,6 +62,10 @@
     }
   },
   "topics": {
+    "making": { "zh": "动手尝试", "en": "Making things" },
+    "arts": { "zh": "书影音", "en": "Books & arts" },
+    "sport": { "zh": "运动", "en": "Sports" },
+    "nature": { "zh": "自然观察", "en": "Nature" },
     "life": {
       "zh": "日常生活",
       "en": "Everyday life"
