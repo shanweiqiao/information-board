@@ -2,36 +2,39 @@ name: Refresh AI usage notices
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '2-59/5 * * * *'
   # A separate opportunity to catch up when scheduled quota runs are delayed.
   workflow_run:
     workflows: ['Refresh and publish information board']
     branches: [main]
-    types: [completed]
+    types: [requested, completed]
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - '.github/workflows/refresh-ai-quota.yml'
       - 'scripts/update_ai_quota.mjs'
+      - 'scripts/quota-monitor.mjs'
       - 'scripts/claude-promotions.mjs'
       - 'site/src/live/quota-time.mjs'
       - 'site/src/live/quota-view.mjs'
       - 'scripts/tests/ai-quota.test.mjs'
       - 'site/src/live/quota-sources.mjs'
 
-# Do not cancel or queue behind a Pages build; only this snapshot is written.
-concurrency:
-  group: information-board-ai-quota
-  cancel-in-progress: false
-
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   quota:
+    permissions:
+      contents: write
+    concurrency:
+      group: information-board-ai-quota
+      cancel-in-progress: false
+    outputs:
+      changed: ${{ steps.save.outputs.changed }}
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v6
         with:
@@ -42,8 +45,14 @@ jobs:
       - name: Test quota collection
         run: node --test scripts/tests/ai-quota.test.mjs
       - name: Refresh verified public notices
-        run: node scripts/update_ai_quota.mjs --quota-only
+        run: |
+          args=(--quota-only)
+          if [[ "$GITHUB_EVENT_NAME" == schedule || "$GITHUB_EVENT_NAME" == workflow_run ]]; then
+            args+=(--follow)
+          fi
+          node scripts/update_ai_quota.mjs "${args[@]}"
       - name: Save changed snapshot
+        id: save
         run: |
           git add -- data/ai-quota.json
           if ! git diff --cached --quiet; then
@@ -56,4 +65,15 @@ jobs:
               if [ "$attempt" = 3 ]; then exit 1; fi
               git pull --rebase --autostash origin main
             done
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
+
+  # GITHUB_TOKEN pushes do not fire the normal site push workflow.
+  publish:
+    needs: quota
+    if: needs.quota.outputs.changed == 'true'
+    uses: ./.github/workflows/publish-snapshot.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

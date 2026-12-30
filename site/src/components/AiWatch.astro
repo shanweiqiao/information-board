@@ -59,6 +59,10 @@ const checkedAt = allSources.map((source) => source.checkedAt).filter(Boolean).s
     </div>
   </header>
 
+  <div class="quota-backend quiet">
+    <a data-quota-backend href="https://github.com/shanweiqiao/information-board/actions/workflows/refresh-ai-quota.yml">{t('查看后台采集记录', 'Background job history')}</a>
+    <span>{t('页面打开时每分钟自动同步', 'This page syncs every minute while visible')}</span>
+  </div>
   <section class="quota-grid" aria-label={t('官方额度消息', 'Official usage notices')}>
     {products.map((product) => {
       const item = quotaView(quota[product.id], now, t, translations, product.id);
@@ -180,6 +184,9 @@ const checkedAt = allSources.map((source) => source.checkedAt).filter(Boolean).s
   .watch-header { margin-block: 0 clamp(1.5rem, 3vw, 2.35rem); }
   .watch-header .archive-note a { color: var(--paper-accent); }
   .watch-header .archive-copy { align-self: center; }
+  .quota-backend { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; margin: 0 0 .8rem; }
+  .quota-backend a { color: var(--paper-accent); }
+  .quota-backend a[data-delayed="true"] { color: var(--quota-time-ink); }
 
   .quota-meta, .official-links, .filters, .row-meta {
     display: flex;

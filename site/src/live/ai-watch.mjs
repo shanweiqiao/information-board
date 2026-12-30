@@ -21,6 +21,7 @@ function watch(root) {
     ? requested : 'all';
   let lastNews = 0;
   let lastQuota = 0;
+  let lastJobCheck = 0;
   let updatingQuota = false;
   let updatingNews = false;
 
@@ -130,12 +131,34 @@ function watch(root) {
     }));
   }
 
+  async function checkBackgroundJob() {
+    if (Date.now() - lastJobCheck < 5 * 60_000) return;
+    lastJobCheck = Date.now();
+    const status = root.querySelector('[data-quota-backend]');
+    const history = 'https://api.github.com/repos/shanweiqiao/information-board/actions/workflows/refresh-ai-quota.yml/runs?branch=main&per_page=5';
+    try {
+      const { workflow_runs: jobs } = await getPublic(history);
+      const active = jobs.some(job => job.status === 'in_progress');
+      const last = jobs.find(job => job.conclusion === 'success');
+      const completed = Date.parse(last?.updated_at);
+      if (!Number.isFinite(completed) && !active) throw new Error('No completed jobs');
+      const delayed = !active && Date.now() - completed > 15 * 60_000;
+      const message = active ? t('后台采集任务运行中', 'Background job running')
+        : t('后台任务上次成功时间 ', 'Last successful job ') + formatTime(completed);
+      status.dataset.delayed = String(delayed);
+      status.textContent = message + (delayed ? t(' · 调度可能延迟', ' · Schedule may be delayed') : '');
+    } catch {
+      status.dataset.delayed = 'false';
+      status.textContent = t('暂时无法读取后台状态，查看记录', 'Job status unavailable. View history');
+    }
+  }
+
   async function checkQuota() {
     if (updatingQuota || Date.now() - lastQuota < 45_000) return;
     updatingQuota = true;
     lastQuota = Date.now();
     try {
-      const cached = getPublic(remote + '/ai-quota.json', 'json',
+      const cached = getPublic(remote + '/ai-quota.json?minute=' + Math.floor(lastQuota / 60_000), 'json',
         (url, options) => fetch(url, { ...options, cache: 'no-cache' })).catch(() => ({}));
       await Promise.allSettled(Object.keys(quota).map(async provider => {
         const status = root.querySelector('[data-quota="' + provider + '"] [data-quota-check]');
@@ -238,6 +261,7 @@ function watch(root) {
   function refreshVisible() {
     if (!root.isConnected || document.visibilityState !== 'visible') return;
     updateTimers();
+    void checkBackgroundJob();
     void checkQuota();
     void checkNews();
   }

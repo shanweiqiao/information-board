@@ -5,6 +5,7 @@ import { isQuotaNotice, quotaTiming, refreshQuota, seedQuota, verify } from '../
 import { pacificTime, resetSchedule, quotaCountdown } from '../../site/src/live/quota-time.mjs';
 import { quotaView } from '../../site/src/live/quota-view.mjs';
 import { parseOffer, refreshOffers } from '../claude-promotions.mjs';
+import { monitorQuota, nearReset } from '../quota-monitor.mjs';
 
 const id = '2129999999999999999';
 const link = (account = 'antigravity', post = id) => `https://x.com/${account}/status/${post}`;
@@ -304,4 +305,43 @@ test('a new propagation post needs a verified author, matching Pacific day and a
   assert.equal(await check(propagation, [reply], 'openai'), null);
   assert.equal(await check(propagation.replace('6pm', '5pm'), [reply]), null);
   assert.equal(await check('New model will be propagated by 6pm PST.', [reply]), null);
+});
+
+test('background checks use both exact and date-only reset windows and exclude gifts', () => {
+  const at = Date.parse('2026-12-30T00:00:00Z');
+  const hour = 3_600_000;
+  const snapshot = { codex: [reply, ...pastDeadlines] };
+  assert.equal(nearReset(snapshot, at - hour), true);
+  assert.equal(nearReset(snapshot, at + 2 * hour), true);
+  assert.equal(nearReset(snapshot, at + 3 * hour), false);
+  assert.equal(nearReset({ claude: [{ ...reply, nextResetBy: new Date(at).toISOString() }] }, at), true);
+  assert.equal(nearReset({ claude: [{ ...reply, expiresAt: new Date(at).toISOString(), tags: ['赠送重置次数'] }] }, at), false);
+  assert.equal(nearReset({}, at), false);
+});
+
+test('follow-up checks need no browser and publish a changed snapshot without another sleep', async () => {
+  let clock = Date.parse('2026-12-30T01:35:00Z');
+  const before = { codex: [reply, ...pastDeadlines] };
+  const after = { codex: [{ ...reply, id: 'new', nextResetBy: '2026-12-30T02:00:00Z' }, ...before.codex] };
+  let checks = 0;
+  const sleeps = [];
+  const result = await monitorQuota(before, {
+    follow: true, now: () => clock,
+    collect: async () => ++checks === 2 ? after : before,
+    sleep: async ms => { sleeps.push(ms); clock += ms; },
+  });
+  assert.equal(result, after);
+  assert.deepEqual(sleeps, [120_000]);
+  assert.equal(checks, 2);
+});
+
+test('follow-up checks are time bounded and skip idle windows, push and manual runs', async () => {
+  const initial = { codex: [reply, ...pastDeadlines] };
+  for (const [follow, hour, count] of [[true, 0, 16], [false, 0, 1], [true, 6, 1]]) {
+    let clock = Date.UTC(2026, 11, 30, hour);
+    let calls = 0;
+    await monitorQuota(initial, { follow, now: () => clock, sleep: async ms => { clock += ms; },
+      collect: async () => { calls++; return initial; } });
+    assert.equal(calls, count);
+  }
 });

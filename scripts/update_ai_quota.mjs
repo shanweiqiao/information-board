@@ -2,22 +2,17 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { refreshQuota, seedQuota, quotaProviders } from '../site/src/live/quota-sources.mjs';
-import { refreshOffers } from './claude-promotions.mjs';
+import { monitorQuota } from './quota-monitor.mjs';
 
 const output = fileURLToPath(new URL('../data/ai-quota.json', import.meta.url));
 const previous = await readFile(output, 'utf8').then(JSON.parse).catch((error) => {
   if (error.code !== 'ENOENT') throw error;
   return {};
 });
-const quota = Object.fromEntries(await Promise.all(quotaProviders.map(async (provider) => {
-  const cached = previous[provider]?.length ? previous[provider] : await seedQuota(provider);
-  const posts = await refreshQuota(provider, cached);
-  const records = provider === 'claude' ? await refreshOffers(posts) : posts;
+const quota = await monitorQuota(previous, { follow: process.argv.includes('--follow') });
+for (const [provider, records] of Object.entries(quota)) {
   console.log(`${provider}: ${records.length} verified items`);
-  return [provider, records];
-})));
-if (!quotaProviders.some((provider) => quota[provider].length)) throw new Error('No verified quota notices');
+}
 await writeFile(`${output}.tmp`, `${JSON.stringify(quota, null, 2)}\n`);
 await rename(`${output}.tmp`, output);
 
