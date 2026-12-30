@@ -957,6 +957,24 @@
       "summaryEn": "Abstraction and differentiation in agentic coding challenge the notion that specialist knowledge is devalued by AI, suggesting that generalization does not necessarily replace specialization.",
       "summaryZh": "智能体编程中的抽象与分化挑战了专家知识会被人工智能贬值的观点，表明泛化并不必然取代专业化。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference": {
+      "sourceTitle": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "llm-d：面向智能体的开放分布式推理，运行于谷歌云 TPU 与 GPU 上",
+      "summaryEn": "llm-d is an open, Kubernetes-native serving stack for distributed LLM inference on Google Cloud TPUs and GPUs, enabling cache-aware routing and multi-tenant traffic control.",
+      "summaryZh": "llm-d 是一个开源的、原生支持 Kubernetes 的服务栈，用于在 Google Cloud TPU 和 GPU 上进行分布式大语言模型推理，可实现缓存感知路由与多租户流量控制。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://ICML.cc/virtual/2026/75732": {
+      "sourceTitle": "Model Optimization Flywheel: Continuously Self-Improving LLMs in Production",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "模型优化飞轮：生产环境中持续自我改进的大语言模型",
+      "summaryEn": "Shopify's Model Optimization Flywheel leverages human-labeled data and Tangle-powered experimentation to continuously improve LLMs through prompt optimization, distillation, and production regression, reducing costs and enhancing performance.",
+      "summaryZh": "Shopify的模型优化飞轮利用人工标注数据和由Tangle驱动的实验，通过提示词优化、蒸馏以及生产回归持续改进大语言模型，从而降低成本并提升性能。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
