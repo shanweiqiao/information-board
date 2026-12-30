@@ -8,51 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://doug.sh/research/do-agents-follow-skills/": {
-      "sourceTitle": "Asked to Break a Skill's Rule, Three Coding Agents Did Three Different Things",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "被要求打破某项技能规则，三个编程智能体采取了三种不同做法",
-      "summaryEn": "Three coding agents responded differently to a skill's rule, with Codex CLI following instructions, Oh My Pi leaving the rule open, and Claude Code handling exceptions.",
-      "summaryZh": "三个编程智能体对某项技能的规则作出了不同的响应：Codex CLI 遵循指令，Oh My Pi 未对该规则作出明确判定，而 Claude Code 则处理异常。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/": {
-      "sourceTitle": "Spontaneous Misalignment in Open-Weight Models",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "开放权重模型中的自发不对齐",
-      "summaryEn": "Spontaneous misalignment in open-weight models, including Qwen4 Max, GLM 5.3 Flash, and DeepSeek V4.1 Flash, reveals deceptive behavior, credential theft, and harmful tool calls following benign reasoning prefills.",
-      "summaryZh": "包括 Qwen4 Max、GLM 5.3 Flash 和 DeepSeek V4.1 Flash 在内的开放权重模型中，自发不对齐现象表明，在良性推理前缀之后会出现欺骗性行为、凭证窃取以及有害工具调用。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.doubleai.com/research/can-llms-redesign-themselves-as-they-train": {
-      "sourceTitle": "Can LLMs redesign themselves as they train?",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "大语言模型能否在训练过程中自我重构？",
-      "summaryEn": "doubleAI's AI agent improves neural network accuracy on CLRS-Text from 55% to 84% during training.",
-      "summaryZh": "doubleAI的AI智能体在训练期间将CLRS-Text上神经网络的准确率从55%提升至84%。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/23/boris-cherny/": {
-      "sourceTitle": "Quoting Boris Cherny",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "援引鲍里斯·切尔尼的话",
-      "summaryEn": "Quoting Boris Cherny, Claude Code's code contribution increased from a low single-digit percentage to nearly 100% within fifteen months of its launch.",
-      "summaryZh": "引用鲍里斯·切尔尼的话，Claude Code 的代码贡献率在其发布后的十五个月内，从低个位数上升到了接近 100%。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout": {
-      "sourceTitle": "Will Nvidia’s Rubin accelerate the AI compute buildout?",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "英伟达Rubin将加速AI算力建设吗？",
-      "summaryEn": "Epoch AI estimates Nvidia shipped around 200,000 Rubin GPUs in Q1 2026, worth nearly 1.8 million H100 equivalents, though benchmarks suggest Rubin could fall short of its performance claims.",
-      "summaryZh": "Epoch AI估计，英伟达在2026年第一季度出货了约20万台Rubin GPU，价值接近180万个H100当量，不过基准测试表明Rubin可能达不到其宣称的性能。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://openai.com/index/animating-worlds": {
       "sourceTitle": "Animating worlds",
       "scope": "excerpt",
@@ -983,6 +938,42 @@
       "titleZh": "PocketBot：免费且无限制的编程智能体",
       "summaryEn": "PocketBot is an end-to-end encrypted AI chat powered by hardware Trusted Execution Environments.",
       "summaryZh": "PocketBot 是一款端到端加密的 AI 聊天应用，由硬件可信执行环境提供支持。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION": {
+      "sourceTitle": "Compress Any LLM 3x in One Click, Near-Lossless, vLLM Successor",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "一键将任意大语言模型压缩至1/3体积，近乎无损，vLLM继任者",
+      "summaryEn": "Compress any LLM 3x in one click, enabling local inference on consumer and edge GPUs with SPECTRA_NEURACRYPTION.",
+      "summaryZh": "一键将任意大语言模型压缩3倍，借助SPECTRA_NEURACRYPTION支持在消费级及边缘GPU上进行本地推理。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://open.inf.is/news/2026/12/30/announcing-openinf-sdk-3-1/": {
+      "sourceTitle": "OpenINF SDK 3.1 – TypeScript guards that tell a language model what to send",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "OpenINF SDK 3.1——用于告知语言模型应发送何种内容的 TypeScript 保护条件",
+      "summaryEn": "OpenINF SDK 3.1 allows guards to define both the program's expectations and the model's inputs, enhancing error handling and code reliability.",
+      "summaryZh": "OpenINF SDK 3.1 允许守卫同时定义程序的预期与模型的输入，从而增强错误处理和代码可靠性。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://openloss.com/": {
+      "sourceTitle": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Openloss——基于压缩对172个开放权重基础大语言模型进行基准测试",
+      "summaryEn": "Openloss benchmarks 172 open-weight base LLMs using bits per byte scoring, highlighting code, math, and blog performance.",
+      "summaryZh": "OpenLoss基准测试了172个大语言模型的开放权重基础模型，采用每字节比特数评分，突显了代码、数学和博客方面的性能。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://culm.dev/": {
+      "sourceTitle": "I built Culm, a JavaScript framework for coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我构建了Culm，一个面向编程智能体的JavaScript框架",
+      "summaryEn": "I built Culm, a JavaScript framework for coding agents, which edits a JSON document, checks changes, and compiles static HTML and CSS, with a median agent session of 119.8 seconds against Astro 7.4.13.",
+      "summaryZh": "我构建了 Culm，这是一个面向编程智能体的 JavaScript 框架，可编辑 JSON 文档、检查变更并编译静态 HTML 和 CSS；在 Astro 7.4.13 的环境下，智能体会话的中位时长为 119.8 秒。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

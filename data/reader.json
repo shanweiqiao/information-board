@@ -272,8 +272,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-29T18:09:37Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "lil-log": {
       "localDay": "2026-12-30",
@@ -332,8 +332,8 @@
       "checkedAt": "2026-12-30T06:45:35Z"
     },
     "hylee": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T03:33:43Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "arxiv-cl": {
       "localDay": "2026-12-30",
@@ -352,148 +352,148 @@
       "checkedAt": "2026-12-30T06:45:35Z"
     },
     "wechat-frontier": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-sota": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-ainlp": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-zhixingxing": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-liucongnlp": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-ai-tech-review": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-paperagent": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-deep-learning-nlp": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-scir": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-caai": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-paperweekly": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-giantpandallm": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-qingke-ai": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-ml-nlp": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-msra": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-zhuanzhi": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-xixiaoyao": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-extrememart": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "livekit-agents-releases": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "pipecat-releases": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-qbitai": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-aiera": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "qwen-models": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "qwen-audio-models": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "deepseek-models": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "glm-models": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "openai-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "anthropic-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "worldlabs-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-29",
@@ -501,31 +501,31 @@
     },
     "bengio-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "epoch-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "hf-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "simon-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "karpathy-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "lilian-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "raschka-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "clark-blog": {
       "localDay": "2026-12-29",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T15:20:10Z"
+      "checkedAt": "2026-12-30T21:29:41Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-29",
@@ -6981,88 +6981,59 @@
         "links": []
       },
       "firstSeenAt": "2026-12-24T02:47:42Z"
-    },
+    }
+  ],
+  "overseas": [
     {
-      "source": "wechat-giantpandallm",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ%3D%3D&mid=2247533224&idx=1&sn=b3c10876f87a767fb41d80e62baf30a0",
-      "title": "剖析NVIDIA Blackwell：Tensor Memory实测与孤立Kernel基准的失真边界",
-      "publishedAt": "2026-12-23T07:22:16Z",
+      "source": "hn-discovery",
+      "url": "https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION",
+      "title": "Compress Any LLM 3x in One Click, Near-Lossless, vLLM Successor",
+      "publishedAt": "2026-12-30T18:11:07Z",
       "topics": [
-        "agents"
+        "llm",
+        "inference"
       ],
-      "excerpt": "本文由agent帮忙总结和解读，原文：Dissecting NVIDIA Blackwell: Tensor Memory And The Limits Of…",
+      "excerpt": "",
       "reading": {},
-      "firstSeenAt": "2026-12-23T16:45:12Z"
+      "discussionId": "51121971",
+      "firstSeenAt": "2026-12-30T21:29:41Z"
     },
     {
-      "source": "wechat-ai-frontline",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247670491&idx=1&sn=31e58846568775fb58753cdfd297279c",
-      "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
-      "publishedAt": "2026-12-23T07:08:24Z",
-      "topics": [
-        "learning"
-      ],
-      "excerpt": "作者 | 飞野 编辑 | 芳芳 400 台人形机器人，在平行宇宙一般的相同实验场景里 24 小时循环测试。这不是科幻电影，是 Figure AI 最新公开的一座…",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T16:45:12Z"
-    },
-    {
-      "source": "wechat-ainlp",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ%3D%3D&mid=2650459850&idx=1&sn=7c8df8b0a60fbf4d0d45d0593680b7c8",
-      "title": "谷歌后训练VP复盘：10万工程师盲测，把掉队的Gemini拉回前沿",
-      "publishedAt": "2026-12-23T06:50:28Z",
+      "source": "hn-discovery",
+      "url": "https://open.inf.is/news/2026/12/30/announcing-openinf-sdk-3-1/",
+      "title": "OpenINF SDK 3.1 – TypeScript guards that tell a language model what to send",
+      "publishedAt": "2026-12-30T16:47:56Z",
       "topics": [
         "llm"
       ],
-      "excerpt": "昨天，Google官方博客发了一篇专访，受访者是Google DeepMind副总裁Melvin Johnson。他在Google待了11年，现在负责整个Gem…",
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51120969",
+      "firstSeenAt": "2026-12-30T21:29:41Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://openloss.com/",
+      "title": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
+      "publishedAt": "2026-12-30T16:05:09Z",
+      "topics": [
+        "llm",
+        "training",
+        "open-model"
+      ],
+      "excerpt": "Hey HN! I scored various open-weight LLMs with perplexity-like scoring (bits per…",
       "reading": {
-        "kind": "公开索引摘编",
+        "kind": "公开来源摘编",
         "points": [
-          "他在Google待了11年，现在负责整个Gemini系列的后训练。"
+          "I scored various open-weight LLMs with perplexity-like scoring (bits per byte), similarly to the Anthropic and OpenAI posts Only base models are scored (non-instruct), ideally pure next-token predictors althou…",
+          "The scoring is subdivided into code, math, and blogs Blogs is particularly interesting, as you can see how the public intuition that Gemma 31B and OG Llama 70B models are the most \"tasteful\" writers seems to e…"
         ],
         "images": [],
         "links": []
       },
-      "firstSeenAt": "2026-12-23T16:45:12Z"
+      "discussionId": "51120460",
+      "firstSeenAt": "2026-12-30T21:29:41Z"
     },
-    {
-      "source": "wechat-qbitai",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247972798&idx=1&sn=4dec861a9bb8bb4789dcdad38e5ebd4d",
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "publishedAt": "2026-12-23T04:48:54Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "林方舟 发自 凹非寺 量子位 | 公众号 QbitAI物理AI领域的人都能感觉到，最近仿真又火了。提到仿真，就绕不开英伟达、Google DeepMind和Di…",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T16:45:12Z"
-    },
-    {
-      "source": "wechat-qbitai",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247972798&idx=2&sn=336f515b06d8128615f3261eb55c7e54",
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "publishedAt": "2026-12-23T04:48:54Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "允中 发自 凹非寺量子位 | 公众号QbitAIAI产业的竞争焦点正在发生变化。模型能生成什么，已不足以构成长期竞争优势。科研需要从海量候选中识别值得验证的问题…",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T16:45:12Z"
-    },
-    {
-      "source": "wechat-qbitai",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247972798&idx=4&sn=272eac699b82d1c957d798a74c860240",
-      "title": "量子位编辑作者招聘",
-      "publishedAt": "2026-12-23T04:48:54Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "编辑部 发自 凹非寺量子位 | 公众号 QbitAIAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来量子位呢？我们是一家以追踪AI新进展为核心的内容平…",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T16:45:12Z"
-    }
-  ],
-  "overseas": [
     {
       "source": "simon-blog",
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
@@ -7114,6 +7085,21 @@
       "reading": {},
       "discussionId": "51117478",
       "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://culm.dev/",
+      "title": "I built Culm, a JavaScript framework for coding agents",
+      "publishedAt": "2026-12-30T05:13:21Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51114697",
+      "firstSeenAt": "2026-12-30T21:29:41Z"
     },
     {
       "source": "hn-discovery",
@@ -8828,107 +8814,6 @@
       "reading": {},
       "discussionId": "51027942",
       "firstSeenAt": "2026-12-25T14:55:55Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://doug.sh/research/do-agents-follow-skills/",
-      "title": "Asked to Break a Skill's Rule, Three Coding Agents Did Three Different Things",
-      "publishedAt": "2026-12-23T16:21:41Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "51025153",
-      "firstSeenAt": "2026-12-23T16:45:12Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/",
-      "title": "Spontaneous Misalignment in Open-Weight Models",
-      "publishedAt": "2026-12-23T13:52:26Z",
-      "topics": [
-        "open-model",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "51023058",
-      "firstSeenAt": "2026-12-23T16:45:12Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://www.doubleai.com/research/can-llms-redesign-themselves-as-they-train",
-      "title": "Can LLMs redesign themselves as they train?",
-      "publishedAt": "2026-12-23T13:31:17Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "51022826",
-      "firstSeenAt": "2026-12-23T16:45:12Z"
-    },
-    {
-      "source": "simon-blog",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "title": "Quoting Boris Cherny",
-      "publishedAt": "2026-12-23T10:29:47Z",
-      "topics": [
-        "llm",
-        "coding-agent",
-        "agents"
-      ],
-      "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit perc…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic.",
-          "Fifteen months later, it wrote more than 80%.",
-          "Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...]"
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-            "label": "100%"
-          },
-          {
-            "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-            "label": "Boris Cherny"
-          },
-          {
-            "url": "https://simonwillison.net/tags/coding-agents",
-            "label": "coding-agents"
-          },
-          {
-            "url": "https://simonwillison.net/tags/anthropic",
-            "label": "anthropic"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-23T16:45:12Z"
-    },
-    {
-      "source": "epoch-blog",
-      "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
-      "title": "Will Nvidia’s Rubin accelerate the AI compute buildout?",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "topics": [
-        "reasoning"
-      ],
-      "excerpt": "Epoch AI estimates Nvidia shipped around 200,000 Rubin GPUs in its first quarter…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "Epoch AI estimates Nvidia shipped around 200,000 Rubin GPUs in its first quarter on sale through October 2026, worth almost 1.8 million H100 equivalents, though benchmarks suggest Rubin could fall short of its…"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-23T16:45:12Z"
     },
     {
       "source": "openai-blog",
