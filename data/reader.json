@@ -138,6 +138,11 @@
     ],
     "nathan-lambert": [
       {
+        "title": "2026 Interconnects year in review",
+        "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+        "date": "2026-12-29"
+      },
+      {
         "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
         "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
         "date": "2026-12-19"
@@ -146,11 +151,6 @@
         "title": "Can you trust Hugging Face downloads as a metric of success?",
         "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
         "date": "2026-12-15"
-      },
-      {
-        "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-        "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-        "date": "2026-12-14"
       }
     ],
     "eugene-yan": [
@@ -276,8 +276,8 @@
       "checkedAt": "2026-12-29T18:09:37Z"
     },
     "lil-log": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T08:52:20Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "ahead-of-ai": {
       "localDay": "2026-12-30",
@@ -300,12 +300,12 @@
       "checkedAt": "2026-12-30T03:33:43Z"
     },
     "tim-dettmers": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T08:52:20Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "nathan-lambert": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-29T08:52:20Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "eugene-yan": {
       "localDay": "2026-12-30",
@@ -353,147 +353,147 @@
     },
     "wechat-frontier": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-sota": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-ainlp": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-zhixingxing": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-liucongnlp": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-ai-tech-review": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-paperagent": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-deep-learning-nlp": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-scir": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-caai": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-jiqizhixin": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-ai-frontline": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-paperweekly": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-giantpandallm": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-qingke-ai": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-ml-nlp": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-msra": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-zhuanzhi": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-xixiaoyao": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-extrememart": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "qwen-audio-jev": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "qwen-audio-agent-releases": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "livekit-agents-releases": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "pipecat-releases": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-qbitai": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-aiera": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "wechat-aigc-community": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "qwen-models": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "qwen-audio-models": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "deepseek-models": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "glm-models": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "openai-blog": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "anthropic-blog": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "deepmind-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "mistral-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "worldlabs-blog": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-29",
@@ -501,31 +501,31 @@
     },
     "bengio-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "epoch-blog": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "hf-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "simon-blog": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "karpathy-blog": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "lilian-blog": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "raschka-blog": {
       "localDay": "2026-12-30",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "clark-blog": {
       "localDay": "2026-12-29",
@@ -580,8 +580,8 @@
       "checkedAt": "2026-12-17T19:08:43Z"
     },
     "hn-discovery": {
-      "localDay": "2026-12-29",
-      "checkedAt": "2026-12-30T06:45:35Z"
+      "localDay": "2026-12-30",
+      "checkedAt": "2026-12-30T15:20:10Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2026-12-29",
@@ -4533,6 +4533,109 @@
   ],
   "social": [
     {
+      "source": "qwen-audio-agent-releases",
+      "url": "https://github.com/QwenAudio/qwen-audio-agent/releases/tag/v2.3.1",
+      "title": "v2.3.1",
+      "publishedAt": "2026-12-30T13:17:46Z",
+      "topics": [
+        "voice-agent"
+      ],
+      "excerpt": "chore(release): prepare v2.3.1 ( #700 )",
+      "reading": {
+        "kind": "官方发布摘编",
+        "points": [
+          "chore(release): prepare v2.3.1 ( #700 )"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://github.com/QwenAudio/qwen-audio-agent/pull/700",
+            "label": "#700"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247974299&idx=3&sn=0b5823d28fa9ee87ab486882d1825d2c",
+      "title": "OpenAI金融组Leader：人大附校友",
+      "publishedAt": "2026-12-30T08:31:08Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "鱼也 发自 凹非寺 量子位 | 公众号 QbitAI没想到，OpenAI上新的金融线背后带队提升模型金融能力的，是一位年轻的中国面孔。12月22日，OpenAI…",
+      "reading": {},
+      "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247974299&idx=4&sn=3a84cbc497400bf20be5202da9188d81",
+      "title": "量子位编辑作者招聘",
+      "publishedAt": "2026-12-30T08:31:08Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "编辑部 发自 凹非寺量子位 | 公众号 QbitAIAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来量子位呢？我们是一家以追踪AI新进展为核心的内容平…",
+      "reading": {},
+      "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
+    {
+      "source": "wechat-giantpandallm",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ%3D%3D&mid=2247533271&idx=1&sn=58de51b32e73e044af41d189a6e40e0f",
+      "title": "从北门出发，用 MAGI-2 逛成都动物园",
+      "publishedAt": "2026-12-30T06:37:54Z",
+      "topics": [
+        "learning"
+      ],
+      "excerpt": "从北门走到红鹳池，再去熊猫馆，这趟游园先剪出了 14 分 20 秒。每一帧的底片都由 SGLang Diffusion 运行 MAGI-2 无损模式生成。视频还…",
+      "reading": {},
+      "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
+    {
+      "source": "wechat-aiera",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652753303&idx=1&sn=2125f7ac420b9919cc3ff78afe23cc30",
+      "title": "国产纯血GPU硬核突围！96GB光追神卡跑千亿AI，推理狂飙7倍",
+      "publishedAt": "2026-12-30T06:17:00Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "新智元报道外部对华AI算力的封锁，已经到了令人窒息的地步。高端芯片禁售，高带宽显存断供，先进制程层层设卡。一道接一道的硅片高墙，企图把中国AI彻底锁死在算力荒漠…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "高端芯片禁售，高带宽显存断供，先进制程层层设卡。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
+    {
+      "source": "wechat-aiera",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652753303&idx=2&sn=6f22b0ab2918515b6f4d3dac2850d4ae",
+      "title": "突发：数学「大一统理论」或已被AI彻底攻克！",
+      "publishedAt": "2026-12-30T06:17:00Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "新智元报道 上个月，Anthropic 数学家莱文特（Levent Alpöge）和 Claude 联手，给出了黎曼猜想的证明。光是供计算机逐步核验的代码，就有…",
+      "reading": {},
+      "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
+    {
+      "source": "wechat-aiera",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652753303&idx=3&sn=5b38bd998cd96b80b7f1a36b55fbf227",
+      "title": "英伟达给世界模型补物理课，16B在固体力学场景预测中追平64B！",
+      "publishedAt": "2026-12-30T06:17:00Z",
+      "topics": [
+        "multimodal"
+      ],
+      "excerpt": "新智元报道 给视频世界模型看5帧实拍画面和一段场景描述，让它预测接下来的5秒。盯住左下角，球已经落进筐里，半空中却又冒出一个。 左上是实拍，其余三格是 Cosm…",
+      "reading": {},
+      "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
+    {
       "source": "wechat-jiqizhixin",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651084024&idx=1&sn=5ad4d020dd93269779be1b3c017ad01c",
       "title": "MAGI-2正式开源，全球开发者有了新的前沿视频模型",
@@ -6957,127 +7060,61 @@
       "excerpt": "编辑部 发自 凹非寺量子位 | 公众号 QbitAIAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来量子位呢？我们是一家以追踪AI新进展为核心的内容平…",
       "reading": {},
       "firstSeenAt": "2026-12-23T16:45:12Z"
-    },
-    {
-      "source": "wechat-jiqizhixin",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651082444&idx=1&sn=4be6e683a50e7ccef37051740c871d88",
-      "title": "超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案",
-      "publishedAt": "2026-12-23T04:10:14Z",
-      "topics": [
-        "llm",
-        "learning",
-        "open-model"
-      ],
-      "excerpt": "机器之心发布同样的芯片，运行同一个大模型，推理框架能让性能相差多少？近日，智子芯元团队基于自研的 AI 计算加速底座 KernelCAT，为昇腾 950DT 上…",
-      "reading": {
-        "kind": "公开索引摘编",
-        "points": [
-          "机器之心发布同样的芯片，运行同一个大模型，推理框架能让性能相差多少？"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-23T08:54:54Z"
-    },
-    {
-      "source": "wechat-jiqizhixin",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651082444&idx=2&sn=b845f174f87a2758ccbe993fb1a682d2",
-      "title": "当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法",
-      "publishedAt": "2026-12-23T04:10:14Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "编辑｜Panda2026 年 12 月 17 日，湖南大学体育馆内，2026 RCAP 亚太机器人世界杯长沙国际邀请赛正式开赛。在 5V5 足球赛场上，马来西亚…",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T08:54:54Z"
-    },
-    {
-      "source": "wechat-jiqizhixin",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651082444&idx=3&sn=182b3e35393a3ddcdd4e0d89f9a177b4",
-      "title": "让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM",
-      "publishedAt": "2026-12-23T04:10:14Z",
-      "topics": [
-        "llm",
-        "learning"
-      ],
-      "excerpt": "最近，随着 GPT-6.3 Astra、Claude Opus 5.5 等前沿大模型的快速发展，借助视觉理解、代码生成与工具调用，大模型已经能够操控真实机械臂完…",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T08:54:54Z"
-    },
-    {
-      "source": "wechat-ai-tech-review",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247752181&idx=1&sn=c4ca21230b7d7829e1cbeeaed60d49c2",
-      "title": "AI 制药历史时刻！中国团队用虚拟细胞研发帕金森新药，FDA 批准人体试验",
-      "publishedAt": "2026-12-23T03:35:47Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "达摩院联西湖大学，干细胞疗法获批入临床。 编辑丨李希",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T08:54:54Z"
-    },
-    {
-      "source": "wechat-ai-tech-review",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA%3D%3D&mid=2247752181&idx=2&sn=601b1210b64fb3a6e56eba981581a028",
-      "title": "南京大学易子立：从编辑像素到推演世界，给陪伴几十年的 AI 装上记忆 | GAIR 2026",
-      "publishedAt": "2026-12-23T03:35:47Z",
-      "topics": [
-        "multimodal"
-      ],
-      "excerpt": "视频世界模型的缺陷还是很明显的，世界模型要尊重物理规律，也要能对真正的三维空间建模。 作者丨卢纪锴 编辑丨齐铖湧",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T08:54:54Z"
-    },
-    {
-      "source": "wechat-aiera",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652751151&idx=1&sn=8bc2959937f81b67d25da16772f8af50",
-      "title": "GPT-6.3「伪造」遇上克星！国产AI打假，登顶全球榜单",
-      "publishedAt": "2026-12-23T03:25:46Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "新智元报道 AI造假越来越逼真，谁来证明我们看到的是真的？先看下面两只太空人玩偶，能一眼看出有什么不同吗？「这还用问？一个白的，一个蓝的嘛！」行，眼神没毛病。那…",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T08:54:54Z"
-    },
-    {
-      "source": "wechat-aiera",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652751151&idx=2&sn=f2db142abc9b728b444ea62ec85ed704",
-      "title": "英伟达买不到，国产GPU支棱起来了！挑战大显存，冲刺十万卡",
-      "publishedAt": "2026-12-23T03:25:46Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "新智元报道众所周知，美国不再只管「芯片卖给谁」，而是要接管先进芯片与AI算力的整条时空供应链——GPU一卡难求！ 苦英伟达GPU久矣，苦「老黄刀法」久矣！近日，…",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T08:54:54Z"
-    },
-    {
-      "source": "wechat-aiera",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652751151&idx=3&sn=a19e07f1d26274546478759a72bb606c",
-      "title": "「超球面×特征函数」做通用图像鉴伪！哈工大等用统一模型检测图像伪造",
-      "publishedAt": "2026-12-23T03:25:46Z",
-      "topics": [
-        "ai-news"
-      ],
-      "excerpt": "新智元报道 哈尔滨工业大学与清华大学、新南威尔士大学等高校联合研究团队提出了统一深度伪造检测框架UniD²，将人脸伪造、文字篡改、局部图像篡改和AI生成图像统一…",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T08:54:54Z"
-    },
-    {
-      "source": "wechat-paperagent",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA%3D%3D&mid=2247514686&idx=1&sn=9eb82076079d4004632d0d2790083db7",
-      "title": "终于整理好了，Agent前沿方向3000页pdf...",
-      "publishedAt": "2026-12-23T03:13:57Z",
-      "topics": [
-        "agents"
-      ],
-      "excerpt": "大家好，我是paperagent，不是agent！最近Agent圈有个很明显的变化：大家已经不满足于让AI调用工具了，开始卷Agent能不能独立完成复杂任务了。…",
-      "reading": {},
-      "firstSeenAt": "2026-12-23T08:54:54Z"
     }
   ],
   "overseas": [
+    {
+      "source": "simon-blog",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "title": "Quoting Helen Toner",
+      "publishedAt": "2026-12-30T12:44:22Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "If Google's model weights were not stolen, they should make that crystal clear i…",
+      "reading": {
+        "kind": "公开来源摘编",
+        "points": [
+          "If Google's model weights were not stolen, they should make that crystal clear immediately.",
+          "The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.",
+          "— Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment"
+        ],
+        "images": [],
+        "links": [
+          {
+            "url": "https://twitter.com/hlntnr/status/2138042531569188966",
+            "label": "Helen Toner"
+          },
+          {
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+            "label": "Unauthorized exfiltration from a testing environment"
+          },
+          {
+            "url": "https://simonwillison.net/tags/ai-ethics",
+            "label": "ai-ethics"
+          },
+          {
+            "url": "https://simonwillison.net/tags/gemini",
+            "label": "gemini"
+          }
+        ]
+      },
+      "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://github.com/penink-WH/lapilli-ppc64le-power9",
+      "title": "763B Moe LLM on IBM POWER9 and Six 16GB V100s (Ppc64le Port)",
+      "publishedAt": "2026-12-30T11:14:07Z",
+      "topics": [
+        "moe",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51117478",
+      "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
     {
       "source": "hn-discovery",
       "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
@@ -7181,6 +7218,34 @@
       "reading": {},
       "discussionId": "51112857",
       "firstSeenAt": "2026-12-30T03:33:43Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/should-we-believe-what-language-models-say-they-want",
+      "title": "Should we believe what language models say they want?",
+      "publishedAt": "2026-12-29T23:52:58Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51112131",
+      "firstSeenAt": "2026-12-30T15:20:10Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://pocketbot.gg",
+      "title": "PocketBot: Free and Unrestricted Coding Agent",
+      "publishedAt": "2026-12-29T21:04:25Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51109959",
+      "firstSeenAt": "2026-12-30T15:20:10Z"
     },
     {
       "source": "hn-discovery",
@@ -8845,47 +8910,6 @@
         ]
       },
       "firstSeenAt": "2026-12-23T16:45:12Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://github.com/edgaruribe369/weight-lab",
-      "title": "Weight-lab – Merging, shrinking and repairing the weights of language models",
-      "publishedAt": "2026-12-23T03:33:25Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "51018006",
-      "firstSeenAt": "2026-12-23T08:54:54Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://codeosx.dev",
-      "title": "Show HN: A <128 KB coding agent in C89 for any Mac OS X 10.0 computer",
-      "publishedAt": "2026-12-23T00:47:55Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "51016629",
-      "firstSeenAt": "2026-12-23T08:54:54Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://hdx10.com",
-      "title": "Ten LLMs quote p(doom) blind every hour, then argue after the close",
-      "publishedAt": "2026-12-23T00:37:00Z",
-      "topics": [
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "51016507",
-      "firstSeenAt": "2026-12-23T08:54:54Z"
     },
     {
       "source": "epoch-blog",

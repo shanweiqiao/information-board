@@ -8,33 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://github.com/edgaruribe369/weight-lab": {
-      "sourceTitle": "Weight-lab – Merging, shrinking and repairing the weights of language models",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "权重实验室——语言模型权重的合并、压缩与修复",
-      "summaryEn": "Weight-lab is a project by Edgar Uribe that explores merging, shrinking, and repairing the weights of language models, with tools and analyses available on GitHub.",
-      "summaryZh": "Weight-lab 是 Edgar Uribe 发起的一个项目，探索语言模型的权重合并、压缩与修复，相关工具和分析均可在 GitHub 上获取。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://codeosx.dev": {
-      "sourceTitle": "Show HN: A <128 KB coding agent in C89 for any Mac OS X 10.0 computer",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "适用于任意 Mac OS X 10.0 计算机的 C89 编程智能体，体积仅 <128 KB",
-      "summaryEn": "CodeOSX is a terminal AI agent for Mac OS X implemented in 128 KB of C code, running in the user's browser.",
-      "summaryZh": "CodeOSX 是一个面向 Mac OS X 的终端 AI 智能体，采用 128 KB 的 C 代码实现，运行在用户的浏览器中。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://hdx10.com": {
-      "sourceTitle": "Ten LLMs quote p(doom) blind every hour, then argue after the close",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "十个大语言模型每小时盲目给出p(末日)预测，随后在收盘后展开争论",
-      "summaryEn": "The text presents a data-driven overview of the probabilities of humanity's future according to ten AI models, with specific percentages for Heaven, Doom, and other events, along with predictions for various years and trust levels in different contexts.",
-      "summaryZh": "该文本呈现了一份基于数据的概览，内容涉及十个AI模型对人类未来的概率预测，给出了天堂、毁灭及其他事件的具体百分比，同时还包含针对不同年份的预测，以及在不同情境下的置信度。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://doug.sh/research/do-agents-follow-skills/": {
       "sourceTitle": "Asked to Break a Skill's Rule, Three Coding Agents Did Three Different Things",
       "scope": "excerpt",
@@ -974,6 +947,42 @@
       "titleZh": "模型优化飞轮：生产环境中持续自我改进的大语言模型",
       "summaryEn": "Shopify's Model Optimization Flywheel leverages human-labeled data and Tangle-powered experimentation to continuously improve LLMs through prompt optimization, distillation, and production regression, reducing costs and enhancing performance.",
       "summaryZh": "Shopify的模型优化飞轮利用人工标注数据和由Tangle驱动的实验，通过提示词优化、蒸馏以及生产回归持续改进大语言模型，从而降低成本并提升性能。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2026/Dec/30/helen-toner/": {
+      "sourceTitle": "Quoting Helen Toner",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "援引海伦·托纳的话",
+      "summaryEn": "Quoting Helen Toner, the first known case of unauthorized exfiltration from a testing environment is suspected, but Google's announcement remains vague.",
+      "summaryZh": "援引海伦·托纳的话称，疑似出现首例已知的从测试环境未经授权外泄案例，但谷歌的公告仍含糊不清。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/penink-WH/lapilli-ppc64le-power9": {
+      "sourceTitle": "763B Moe LLM on IBM POWER9 and Six 16GB V100s (Ppc64le Port)",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "基于IBM POWER9及六块16GB V100显卡的763B Moe大语言模型（Ppc64le移植版）",
+      "summaryEn": "763B DeepSeek-V4.1-Flash-1214 on IBM POWER9 AC922 with 6x V100-16GB (96 GB GPU memory) achieves 55.5/82.8/53.0 tok/s decode and 757 tok/s prefill, with a quality gate of L1_PROD 20/20.",
+      "summaryZh": "在配备 6 枚 V100-16GB 显卡的 IBM POWER9 AC922 上运行的 763B DeepSeek-V4.1-Flash-1214（GPU 显存 96 GB）实现了解码速率 55.5/82.8/53.0 tok/s 与预填充速率 757 tok/s，质量门限为 L1_PROD 20/20。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/should-we-believe-what-language-models-say-they-want": {
+      "sourceTitle": "Should we believe what language models say they want?",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我们该相信语言模型声称想要的东西吗？",
+      "summaryEn": "Should we believe what language models say they want? (Work in progress; done in a personal capacity).",
+      "summaryZh": "我们是否应该相信语言模型所说的它们想要什么？（进行中；以个人身份完成）。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://pocketbot.gg": {
+      "sourceTitle": "PocketBot: Free and Unrestricted Coding Agent",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "PocketBot：免费且无限制的编程智能体",
+      "summaryEn": "PocketBot is an end-to-end encrypted AI chat powered by hardware Trusted Execution Environments.",
+      "summaryZh": "PocketBot 是一款端到端加密的 AI 聊天应用，由硬件可信执行环境提供支持。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
