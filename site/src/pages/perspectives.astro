@@ -5,6 +5,7 @@ import FavoriteButton from '../components/FavoriteButton.astro';
 import { isEnglish, languageText } from '../utils/site-language';
 import { people, topics, items } from '../data/perspectives.json';
 import notes from '../data/field-notes.json';
+import discoveries from '../../../data/people-popular.json';
 import updates from '../../../data/people-updates.json';
 
 const english = isEnglish(Astro.url.pathname);
@@ -49,10 +50,20 @@ const stories = [
 const authorIds = [...new Set(stories.map(item => item.person))].sort((a, b) =>
   authors[a].name.localeCompare(authors[b].name, lang));
 const displayName = (id: string) => english ? authors[id].nameEn || authors[id].name : authors[id].name;
+const platforms: Record<string, string> = { hn: 'Hacker News', dev: 'DEV', v2ex: 'V2EX' };
+const formats: Record<string, string> = {
+  article: t('文章', 'Articles'), thread: t('讨论', 'Discussions'), reply: t('评论', 'Comments'),
+};
+function popularity(item: typeof discoveries[number]) {
+  if (item.form === 'reply') return item.score + (item.platform === 'dev' ? t(' 赞', ' likes') : t(' 次感谢', ' thanks'));
+  if (item.platform === 'v2ex') return item.replies + t(' 条回复', ' replies');
+  return item.score + (item.platform === 'hn' ? t(' 分', ' points') : t(' 次正向反应', ' reactions'));
+}
 const kinds = [
-  ['notes', t('日常短帖', 'Everyday notes')],
-  ['articles', t('文章与访谈', 'Essays & interviews')],
-  ['all', t('全部内容', 'All posts')],
+  ['notes', t('日常短帖', 'Notes')],
+  ['popular', t('热门发现', 'Discover')],
+  ['articles', t('文章与访谈', 'Long reads')],
+  ['all', t('全部', 'All')],
 ];
 ---
 
@@ -61,7 +72,8 @@ const kinds = [
     <header class="archive-header-shared">
       <div class="archive-header-main"><h1 class="archive-title">{title}</h1></div>
       <div class="archive-copy">
-        <p class="archive-subtitle">{description}</p>
+        <p class="archive-subtitle" data-default-intro>{description}</p>
+        <p class="archive-subtitle" data-discovery-intro hidden>{t('技术社区里的生活见闻，不限作者。', 'Life beyond work, from across tech communities.')}</p>
         <p class="archive-note">{t('公开短帖、文章与访谈的转述。原帖节选另有标注。', 'Notes from public posts, essays and interviews. Excerpts are labeled.')}</p>
       </div>
     </header>
@@ -70,15 +82,34 @@ const kinds = [
       <div class="kinds" role="group" aria-label={t('内容类型', 'Format')}>
         {kinds.map(([key, label]) => <button type="button" data-kind={key}>{label}</button>)}
       </div>
+      <details data-discovery-info hidden>
+        <summary>{t('近 30 天 · 不限作者 · 如何入选', 'Last 30 days · How picks work')}</summary>
+        <p>{t(
+          '从技术社区寻找工作之外的见闻，作者不限于 AI 从业者。同一讨论优先展示受欢迎的评论。不同平台轮流呈现，同一平台的同类内容按热度排列。',
+          'Everyday stories from tech communities, open to any author. A popular comment takes precedence over its thread. Sources alternate, with comparable scores ranked within each source.'
+        )}</p>
+        <p>{t(
+          'Hacker News 至少 150 分和 20 条回复。DEV 帖子至少 35 次正向反应，评论至少 8 赞。V2EX 主题至少 30 条回复，另从有 20 条以上回复的主题中挑选收到至少 4 次感谢的评论。数字为采集时的记录。',
+          'Hacker News requires 150 points and 20 replies. DEV requires 35 reactions on posts or 8 likes on comments. V2EX requires 30 replies per thread or 4 thanks per comment. Counts are snapshots.'
+        )}</p>
+      </details>
       <div class="topics" role="group" aria-label={t('话题', 'Topics')}>
         <button type="button" data-topic="">{t('全部话题', 'All topics')}</button>
         {Object.entries(topics).map(([key, topic]) =>
           <button type="button" data-topic={key}>{topic[lang]}</button>)}
       </div>
       <div class="tools">
-        <select aria-label={t('人物', 'Person')}>
+        <select data-person-filter aria-label={t('人物', 'Person')}>
           <option value="">{t('全部人物', 'All people')}</option>
           {authorIds.map(id => <option value={id}>{displayName(id)}</option>)}
+        </select>
+        <select data-platform-filter aria-label={t('平台', 'Platform')} hidden>
+          <option value="">{t('全部平台', 'All platforms')}</option>
+          {Object.entries(platforms).map(([id, name]) => <option value={id}>{name}</option>)}
+        </select>
+        <select data-form-filter aria-label={t('内容形式', 'Post type')} hidden>
+          <option value="">{t('全部类型', 'All types')}</option>
+          {Object.entries(formats).map(([id, name]) => <option value={id}>{name}</option>)}
         </select>
         <label class="search">
           <Search size={16} aria-hidden="true" />
@@ -135,6 +166,42 @@ const kinds = [
           </article>
         );
       })}
+      {discoveries.map(item => {
+        const topic = topics[item.topic as keyof typeof topics];
+        const { title, body } = item[lang];
+        const source = platforms[item.platform];
+        const reply = item.form === 'reply';
+        const translated = !item.edited && (item.platform === 'v2ex' ? english : !english);
+        return (
+          <article data-format="popular" data-platform={item.platform} data-form={item.form}
+            data-category={item.topic} data-keywords={[item.title, topic.zh, topic.en].join(' ')}>
+            <div class="byline">
+              <strong>{source}</strong>
+              <span>{formats[item.form]}</span>
+              <span class="tag">{topic[lang]}</span>
+              <span class="score">{popularity(item)}</span>
+            </div>
+            <h2>{title}</h2>
+            {body && <p>{body}</p>}
+            <footer>
+              <time datetime={item.date}>{dateLabel(item.date)}</time>
+              {!item.edited && reply && <span>{t('评论节选', 'Comment excerpt')}</span>}
+              {translated && <span>{t('机器翻译', 'Translated')}</span>}
+              <a href={item.url} target="_blank" rel="noopener noreferrer">
+                {reply ? t('直达评论', 'Read comment') : item.form === 'thread' ? t('查看讨论', 'Read thread') : t('阅读原文', 'Read article')}
+                {item.thread === item.url && item.platform !== 'v2ex' && ' · ' + item.replies + t(' 条回复', ' replies')}
+                <ArrowUpRight size={14} aria-hidden="true" />
+              </a>
+              {item.thread !== item.url &&
+                <a href={item.thread} target="_blank" rel="noopener noreferrer">
+                  {t('原帖讨论', 'Discussion')} · {item.replies}
+                </a>}
+              <span class="measured">{t('统计于 ', 'As of ')}{dateLabel(item.checked)}</span>
+              <FavoriteButton url={item.url} title={title} source={source} date={item.date} summary={body} />
+            </footer>
+          </article>
+        );
+      })}
     </div>
     <p class="empty" hidden>{t('没有找到匹配的内容，试试其他人物或话题。', 'No matches. Try a different person or topic.')}</p>
     <p class="source-note">{t(
@@ -154,7 +221,10 @@ const kinds = [
     const controls = root.querySelector<HTMLElement>('.controls')!;
     const kinds = controls.querySelectorAll<HTMLButtonElement>('[data-kind]');
     const topics = controls.querySelectorAll<HTMLButtonElement>('[data-topic]');
-    const person = controls.querySelector('select')!;
+    const person = controls.querySelector<HTMLSelectElement>('[data-person-filter]')!;
+    const platform = controls.querySelector<HTMLSelectElement>('[data-platform-filter]')!;
+    const form = controls.querySelector<HTMLSelectElement>('[data-form-filter]')!;
+    const info = controls.querySelector<HTMLElement>('[data-discovery-info]')!;
     const search = controls.querySelector('input')!;
     const clear = controls.querySelector<HTMLButtonElement>('[data-clear]')!;
     const count = controls.querySelector('[data-count]')!;
@@ -172,36 +242,43 @@ const kinds = [
     const essays = stories.filter(({ row }) => row.dataset.format === 'articles');
     const day = () => Math.floor((Date.now() + 8 * 3_600_000) / 86_400_000);
     let offset = 0;
-    let kind = 'notes';
+    let kind = location.hash === '#popular' ? 'popular' : 'notes';
     let topic = '';
     let series = '';
-    let oldestFirst = false;
+    let order = 'rank';
 
     function update() {
       const query = search.value.trim().toLowerCase();
-      const filtered = Boolean(topic || person.value || query || series);
+      const popular = kind === 'popular';
+      info.hidden = platform.hidden = form.hidden = !popular;
+      person.hidden = popular;
+      root.querySelector<HTMLElement>('[data-default-intro]')!.hidden = popular || kind === 'all';
+      root.querySelector<HTMLElement>('[data-discovery-intro]')!.hidden = !popular && kind !== 'all';
+      const filtered = Boolean(topic || person.value || query || series || platform.value || form.value);
       const visibleTopics = new Set<string>();
       const visibleAuthors = new Set<string>();
       const matches = new Set<string>();
       let total = 0;
       for (const { row, text } of stories) {
         const { format, category, person: id } = row.dataset;
-        const inSection = kind === 'all' || kind === format;
+        const inSection = (kind === 'all' || kind === format)
+          && (!platform.value || platform.value === row.dataset.platform)
+          && (!form.value || form.value === row.dataset.form);
         if (inSection) {
           visibleTopics.add(category!);
-          visibleAuthors.add(id!);
+          if (id) visibleAuthors.add(id);
         }
         row.hidden = !inSection || Boolean((topic && topic !== category)
           || (person.value && person.value !== id) || (series && series !== row.dataset.series)
           || !text.includes(query));
         if (!row.hidden) {
-          matches.add(id!);
+          if (id) matches.add(id);
           total++;
         }
       }
       for (const button of kinds) button.setAttribute('aria-pressed', String(button.dataset.kind === kind));
       for (const button of topics) {
-        button.hidden = Boolean(button.dataset.topic && !visibleTopics.has(button.dataset.topic));
+        button.hidden = Boolean(button.dataset.topic && topic !== button.dataset.topic && !visibleTopics.has(button.dataset.topic));
         button.setAttribute('aria-pressed', String(button.dataset.topic === topic));
       }
       for (const option of person.options) option.hidden = Boolean(option.value && !visibleAuthors.has(option.value));
@@ -210,24 +287,33 @@ const kinds = [
       // Keep the daily pick in the essay archive and each original save button in one place.
       pick.hidden = kind !== 'articles' || filtered || !essays.length;
       const featured = pick.hidden ? null : essays[(day() + offset) % essays.length].row;
-      if (slot.firstElementChild !== featured || oldestFirst !== !!series) {
-        oldestFirst = !!series;
+      const wantedOrder = series ? 'series' : kind === 'all' ? 'recent' : 'rank';
+      if (slot.firstElementChild !== featured || order !== wantedOrder) {
+        order = wantedOrder;
         const rows = stories.map(({ row }) => row);
-        list.replaceChildren(...(oldestFirst ? rows.reverse() : rows));
+        if (order === 'series') rows.reverse();
+        if (order === 'recent') rows.sort((a, b) =>
+          b.querySelector('time')!.dateTime.localeCompare(a.querySelector('time')!.dateTime));
+        list.replaceChildren(...rows);
         if (featured) slot.append(featured);
       }
-      count.textContent = en
-        ? matches.size + (matches.size === 1 ? ' person · ' : ' people · ') + total + (total === 1 ? ' post' : ' posts')
-        : matches.size + ' 人 · ' + total + ' 条';
+      const authorCount = en ? matches.size + (matches.size === 1 ? ' person · ' : ' people · ') : matches.size + ' 人 · ';
+      count.textContent = (popular || kind === 'all' ? '' : authorCount)
+        + total + (en ? (total === 1 ? ' post' : ' posts') : ' 条');
       empty.hidden = total > 0;
       clear.hidden = !filtered;
     }
 
     function reset() {
-      series = topic = person.value = search.value = '';
+      series = topic = person.value = search.value = platform.value = form.value = '';
     }
     for (const button of kinds) button.addEventListener('click', () => {
       kind = button.dataset.kind!;
+      if (kind === 'popular' || location.hash === '#popular') {
+        const url = new URL(location.href);
+        url.hash = kind === 'popular' ? 'popular' : '';
+        history.replaceState(history.state, '', url);
+      }
       reset();
       update();
     });
@@ -237,6 +323,7 @@ const kinds = [
       update();
     });
     person.addEventListener('change', () => { series = ''; update(); });
+    for (const select of [platform, form]) select.addEventListener('change', () => { topic = ''; update(); });
     search.addEventListener('input', () => { series = ''; update(); });
     clear.addEventListener('click', () => {
       reset();
@@ -338,6 +425,12 @@ const kinds = [
     .byline, footer { gap: .4rem .58rem; }
     article p { line-height: 1.72; }
   }
+  [data-discovery-info] { color: var(--paper-ink-soft); line-height: 1.7; margin: .2rem 0 .75rem; font-size: .84rem; }
+  [data-discovery-info] summary { color: var(--paper-accent); cursor: pointer; }
+  [data-discovery-info] p { margin: .4rem 0; }
+  .score { color: var(--paper-accent); margin-inline-start: auto; font-weight: 650; }
+  .measured { font-size: .76rem; }
+  .tools:has([data-platform-filter]:not([hidden])) select { max-width: 48%; }
   .controls { scroll-margin-top: 6.5rem; }
   .kinds { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; border-bottom: 1px solid var(--paper-line); margin-bottom: .75rem; }
   .kinds button { padding: .4rem 0 .7rem; color: var(--paper-ink-soft); font-size: .96rem; border-bottom: 2px solid transparent; }
@@ -349,7 +442,9 @@ const kinds = [
   footer a :global(svg:first-child:not(:last-child)) { margin-right: .3rem; margin-left: 0; }
   [data-series-label] { color: var(--paper-accent); font-size: 1rem; font-weight: 650; }
   @media (max-width: 640px) {
-    .kinds { column-gap: .85rem; }
+    .kinds { column-gap: .72rem; }
+    .tools:has([data-platform-filter]:not([hidden])) select { flex: 1 1 40%; }
+    .tools:has([data-platform-filter]:not([hidden])) .search { flex-basis: 100%; }
     .kinds button { font-size: .88rem; }
   }
 </style>

@@ -11,7 +11,10 @@ function safeItem(value) {
   try {
     const url = new URL(value.url);
     if (url.protocol !== 'https:' || url.username || url.password) return null;
-    url.hash = '';
+    // V2EX identifies the selected reply by its fragment, not just the topic URL.
+    if (!(url.hostname === 'www.v2ex.com' && /^\/t\/\d+$/.test(url.pathname) && /^#r_\d+$/.test(url.hash))) {
+      url.hash = '';
+    }
     return {
       url: url.href,
       title: value.title.slice(0, 750),

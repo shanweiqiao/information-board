@@ -13,6 +13,9 @@ on:
       - 'scripts/update_academic_events.py'
       - 'scripts/tests/academic-events.test.mjs'
       - 'scripts/update_people.py'
+      - 'scripts/update_popular.py'
+      - 'scripts/tests/test_popular.py'
+      - 'data/people-popular.json'
       - 'scripts/tests/test_people.py'
       - 'scripts/tests/perspectives.test.mjs'
       - 'data/people-updates.json'
@@ -102,6 +105,7 @@ jobs:
       - name: Check public personal posts
         run: |
           python -m unittest discover -s scripts/tests -p 'test_people.py'
+          python -m unittest discover -s scripts/tests -p 'test_popular.py'
           node --test scripts/tests/perspectives.test.mjs
       - name: Check overseas translation queue
         id: briefs
@@ -112,12 +116,18 @@ jobs:
           echo "quota=$(python scripts/translate_quota.py --plan)" >> "$GITHUB_OUTPUT"
           python -m unittest discover -s scripts/tests -p 'test_discover_classics.py'
           people=0
+          popular=0
           if [[ "$GITHUB_EVENT_NAME" != schedule || "${{ github.event.schedule }}" == '23 23 * * *' ]]; then
             if ! people=$(timeout 65s python scripts/update_people.py --plan --queue "$RUNNER_TEMP/people.json"); then
               echo '::warning::Keeping the previous personal posts.'
               people=0
             fi
+            if ! popular=$(timeout 75s python scripts/update_popular.py --plan --queue "$RUNNER_TEMP/popular.json"); then
+              echo '::warning::Keeping the previous community discoveries.'
+              popular=0
+            fi
           fi
+          echo "popular=$popular" >> "$GITHUB_OUTPUT"
           echo "people=$people" >> "$GITHUB_OUTPUT"
           classic=0
           if ! classic=$(timeout 35s python scripts/discover_classics.py --plan --queue "$RUNNER_TEMP/classics.json"); then
@@ -128,7 +138,7 @@ jobs:
       # Separate archives keep peak disk use down while restoring/saving the 7B model.
       - name: Cache llama.cpp and Qwen English summarizer
         uses: actions/cache@v4
-        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.classic != '0' || steps.briefs.outputs.people != '0'
+        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.classic != '0' || steps.briefs.outputs.people != '0' || steps.briefs.outputs.popular != '0'
         with:
           path: |
             ${{ runner.temp }}/overseas-model/llama.tar.gz
@@ -136,7 +146,7 @@ jobs:
           key: overseas-${{ runner.os }}-${{ runner.arch }}-llama-b12774-qwen3-1.7b-q8-v2
       - name: Cache Hy-MT3 Chinese translator
         uses: actions/cache@v4
-        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.classic != '0' || steps.briefs.outputs.people != '0' || steps.briefs.outputs.quota != '0'
+        if: steps.briefs.outputs.pending != '0' || steps.briefs.outputs.classic != '0' || steps.briefs.outputs.people != '0' || steps.briefs.outputs.popular != '0' || steps.briefs.outputs.quota != '0'
         with:
           path: ${{ runner.temp }}/overseas-model/hy-mt3-7b-q4_k_m.gguf
           key: overseas-hy-mt3-7b-q4-k-m-e08a5098918c
@@ -153,6 +163,12 @@ jobs:
             echo '::warning::Personal posts will retry on the next daily run.'
           fi
           node --test scripts/tests/perspectives.test.mjs
+      - name: Translate newly discovered titles and comment excerpts
+        if: steps.briefs.outputs.popular != '0'
+        run: |
+          if ! timeout 130s python scripts/update_popular.py --queue "$RUNNER_TEMP/popular.json" --cache "$RUNNER_TEMP/overseas-model"; then
+            echo '::warning::Keeping previous community discoveries until the next scheduled collection.'
+          fi
       - name: Translate verified usage notices
         if: steps.briefs.outputs.quota != '0'
         run: |
@@ -188,7 +204,7 @@ jobs:
           fi
       - name: Save refreshed snapshots
         run: |
-          git add -- data/people-updates.json data/academic-events.json data/ai-quota-translations.json data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json data/reader-classics.json
+          git add -- data/people-popular.json data/people-updates.json data/academic-events.json data/ai-quota-translations.json data/ai-briefing.json data/ai-news.json data/conference-deadlines.json data/reader.json data/reader-overseas-briefs.json data/reader-paper-index.json data/reader-classics.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

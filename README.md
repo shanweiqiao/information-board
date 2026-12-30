@@ -62,10 +62,13 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 - [短帖和公开账号](site/src/data/field-notes.json)按 Bluesky 账号 DID 和原帖记录键确定出处。加入账号前核对公开身份和发言。人工整理的中英文短帖以具体经历为主，保留疑问和未完成的过程。系列记录使用同一 series 标识。
 - 每天北京时间 07:23 安排自动收集，手动运行和代码发布也会检查。脚本只从选定账号的近 90 天公开英文原创帖中筛选，排除回复、转发、引用帖、含标签警示的内容和技术类关键词。每人最多保留两条自动节选。规则筛选可能漏收或误选，原帖可直接查看。图片与视频保留在原站。
 - [自动节选](data/people-updates.json)只收录有中文译文的片段。使用阅读页的 Hy-MT3 缓存，机器翻译带标注。正常更新会移出已从近期来源消失的自动节选。单个账号访问失败时保留该账号上次的结果。已提交的公开节选在 Git 历史中仍可见。
+- 「热门发现」单独按内容筛选，不限制作者，也不推断作者的身份。和短帖同时检查近 30 天的 Hacker News、DEV 和 V2EX。首批写有双语转述，之后新入选的标题和评论节选由 Hy-MT3 翻译。内容不变时复用译文并更新统计，翻译失败的新增条目延后收录。单个平台取数失败时保留窗口内的旧记录。见[采集逻辑](scripts/update_popular.py)及[公开快照](data/people-popular.json)。
+- Hacker News 从 Algolia 返回的高分内容筛选至少 150 分且 20 条回复的主题。DEV 从 watercooler 话题筛选至少 35 次正向反应的帖子，在其中按评论自身的点赞数筛选至少 8 赞的公开顶层评论。V2EX 从生活、旅行等节点筛选至少 30 条回复的主题，并在有 20 条以上回复的主题中选取至少收到 4 次感谢的公开评论。列表优先显示符合标准的评论和原帖入口，合并同一讨论的重复结果，跨平台交替展示。关键词筛选可能误收和漏收，数字代表采集时的社区反应。
 - [文章与访谈](site/src/data/perspectives.json)记录出处、发表日期及中英文转述。原文只标月份时，日期保留到月。
 
 ```bash
 python3.12 -m unittest discover -s scripts/tests -p 'test_people.py'
+python3.12 -m unittest discover -s scripts/tests -p 'test_popular.py'
 node --test scripts/tests/perspectives.test.mjs
 ```
 
