@@ -709,6 +709,21 @@ const shouldShowTocAction = showTocIcon && tocItems.length > 0;
   }
 
   @media (min-width: 1120px) {
+    .blog-top-nav:lang(en) {
+      width: min(calc(100% - 32px), 1340px);
+      gap: 10px;
+    }
+
+    .nav-links:lang(en) {
+      gap: 0;
+      flex-wrap: wrap;
+    }
+
+    .nav-link:lang(en) {
+      padding-inline: clamp(4px, 2vw - 19px, 9px);
+      font-size: clamp(.8rem, 1.1vw, .9rem);
+    }
+
     .brand-route {
       display: none;
     }

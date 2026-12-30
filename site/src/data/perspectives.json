@@ -1,0 +1,347 @@
+{
+  "people": {
+    "ng": {
+      "name": "吴恩达",
+      "nameEn": "Andrew Ng",
+      "role": "DeepLearning.AI 创始人",
+      "roleEn": "Founder of DeepLearning.AI"
+    },
+    "huang": {
+      "name": "黄仁勋",
+      "nameEn": "Jensen Huang",
+      "role": "英伟达联合创始人",
+      "roleEn": "NVIDIA co-founder"
+    },
+    "huyen": {
+      "name": "Chip Huyen",
+      "nameEn": "Chip Huyen",
+      "role": "机器学习作家、背包客",
+      "roleEn": "Machine learning author and backpacker"
+    },
+    "lee": {
+      "name": "李开复",
+      "nameEn": "Kai-Fu Lee",
+      "role": "创新工场创始人",
+      "roleEn": "Founder of Sinovation Ventures"
+    },
+    "li": {
+      "name": "李飞飞",
+      "nameEn": "Fei-Fei Li",
+      "role": "斯坦福大学教授",
+      "roleEn": "Stanford professor"
+    },
+    "willison": {
+      "name": "Simon Willison",
+      "nameEn": "Simon Willison",
+      "role": "LLM 工具作者",
+      "roleEn": "Creator of the LLM command-line tool"
+    },
+    "amodei": {
+      "name": "Dario Amodei",
+      "nameEn": "Dario Amodei",
+      "role": "Anthropic 联合创始人",
+      "roleEn": "Anthropic co-founder"
+    },
+    "altman": {
+      "name": "Sam Altman",
+      "nameEn": "Sam Altman",
+      "role": "OpenAI 联合创始人",
+      "roleEn": "OpenAI co-founder"
+    },
+    "jumper": {
+      "name": "John Jumper",
+      "nameEn": "John Jumper",
+      "role": "AlphaFold 研究者",
+      "roleEn": "AlphaFold researcher"
+    },
+    "karpathy": {
+      "name": "Andrej Karpathy",
+      "nameEn": "Andrej Karpathy",
+      "role": "OpenAI 联合创始人",
+      "roleEn": "OpenAI co-founder"
+    }
+  },
+  "topics": {
+    "life": {
+      "zh": "日常生活",
+      "en": "Everyday life"
+    },
+    "society": {
+      "zh": "社会变化",
+      "en": "Society"
+    },
+    "travel": {
+      "zh": "旅行见闻",
+      "en": "Travel"
+    },
+    "love": {
+      "zh": "爱情",
+      "en": "Love"
+    },
+    "friends": {
+      "zh": "亲情与友情",
+      "en": "Family & friends"
+    },
+    "growth": {
+      "zh": "教育与成长",
+      "en": "Learning & growth"
+    }
+  },
+  "items": [
+    {
+      "person": "ng",
+      "topic": "growth",
+      "date": "2026-12-11",
+      "source": "The Batch",
+      "url": "https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn",
+      "zh": {
+        "title": "练习越做越顺，合上书还会吗？",
+        "body": "吴恩达谈到一项数学教学实验。能向聊天机器人求助的学生，练习时答对了更多题，独立考试时却落后了。最让他担心的是，学生自己并没察觉这个落差。衡量学习工具的价值，他更在意学生离开它之后还会做什么。"
+      },
+      "en": {
+        "title": "What stays with you when the book closes?",
+        "body": "Andrew Ng describes a math class where students with a chatbot did better in practice but worse on their own in the exam. What troubled him most was that the students felt just as confident as their peers. He wants learning tools judged by what students can do without them."
+      }
+    },
+    {
+      "person": "ng",
+      "topic": "life",
+      "date": "2026-11-27",
+      "source": "The Batch",
+      "url": "https://www.deeplearning.ai/the-batch/gratitude-for-the-ai-community",
+      "zh": {
+        "title": "有些朋友让人跟上变化，有些让人慢下来",
+        "body": "在感恩节写给读者的信里，吴恩达先感谢那些让他跟得上行业变化的朋友，临近结尾又感谢生活和工作中让他慢下来的人。即使每周都有新消息，他也希望大家能腾出假期，好好享受与亲友相处的时间。"
+      },
+      "en": {
+        "title": "The people who help you slow down",
+        "body": "In his Thanksgiving letter, Ng thanks the friends who keep him up to speed. He saves a special mention for the people, at work and at home, who help him slow down. Even in a field that changes every week, he hopes readers can make room for unhurried time with family and friends."
+      }
+    },
+    {
+      "person": "willison",
+      "topic": "travel",
+      "date": "2026-09-30",
+      "source": "Simon Willison’s Weblog",
+      "url": "https://simonwillison.net/2026/Sep/30/he-built-this-city/",
+      "zh": {
+        "title": "在纽约，再看一遍缩小的纽约",
+        "body": "在纽约市博物馆，Simon Willison 看到了一座用轻木和纸板搭起来的纽约。乔·麦肯花了 21 年才把它做完。Willison 原本就对这件作品期待很高，亲眼看过后仍觉得惊喜，特意写了一篇短记推荐给路过纽约的读者。"
+      },
+      "en": {
+        "title": "A second New York, built by hand",
+        "body": "At the Museum of the City of New York, Simon Willison found a miniature version of the city that Joe Macken spent 21 years making from balsa wood and cardboard. Willison came with high hopes, and the model still surprised him enough to urge fellow travelers to make the detour."
+      }
+    },
+    {
+      "person": "huang",
+      "topic": "love",
+      "date": "2026-06-11",
+      "source": "Only in America · The Singju Post",
+      "url": "https://singjupost.com/only-in-america-w-jensen-huang-on-vision-risk-and-the-gpu-transcript/",
+      "zh": {
+        "title": "喜欢上同学后，黄仁勋是怎么开口的？",
+        "body": "黄仁勋回忆，大学时他想认识比自己大一岁半的 Lori，先想办法进了她所在的实验课。等到真有机会搭话，他问的竟是她想不想看看自己的作业。多年后他还笑着把这场相识讲成一道算概率的题。"
+      },
+      "en": {
+        "title": "The homework question that started a romance",
+        "body": "In college, Jensen Huang wanted to meet Lori, who was a year and a half older. He found a way into her lab class and finally asked if she would like to see his homework. Telling the story years later, he jokes about how carefully he had worked out the odds."
+      }
+    },
+    {
+      "person": "huang",
+      "topic": "life",
+      "date": "2026-03-23",
+      "source": "Lex Fridman Podcast #494 · 02:17:42",
+      "url": "https://lexfridman.com/jensen-huang-transcript/",
+      "zh": {
+        "title": "想到有一天要离开，今天能做些什么？",
+        "body": "被问到怕不怕死，黄仁勋坦言自己舍不得家人，也舍不得正在做的事。谈到公司总有一天要交给别人，他把对未来的担忧落到今天就能做的事上，尽可能多地把经验、判断和本领教给身边的人。"
+      },
+      "en": {
+        "title": "What can we pass on today?",
+        "body": "Asked about mortality, Huang talks about his attachment to his family and his work. When he thinks about the company one day carrying on without him, he finds something to do right away. He can make a habit of sharing his judgment, experience and skills with the people around him."
+      }
+    },
+    {
+      "person": "amodei",
+      "topic": "society",
+      "date": "2026-01-26",
+      "source": "The Adolescence of Technology",
+      "url": "https://darioamodei.com/essay/the-adolescence-of-technology",
+      "zh": {
+        "title": "当财富越来越集中，成功者欠社会什么？",
+        "body": "Dario Amodei 反对把慈善一概视作作秀。他举了全球公共卫生项目的例子，也提到美国工业大亨曾怎样看待自己的财富。他认为社会为个人成功提供了条件，获益最多的人有责任把一部分财富用于改善他人的生活。"
+      },
+      "en": {
+        "title": "What do the wealthiest owe society?",
+        "body": "Dario Amodei pushes back on the idea that philanthropy is always a sham. He points to public health programs and to how earlier industrialists understood their fortunes. In his view, society helped make those fortunes possible, creating an obligation to share the benefits."
+      }
+    },
+    {
+      "person": "willison",
+      "topic": "travel",
+      "date": "2025-12-08",
+      "source": "Simon Willison’s Weblog",
+      "url": "https://simonwillison.net/2025/Dec/8/museum-of-jurassic-technology/",
+      "zh": {
+        "title": "一家让人分不清真假的博物馆",
+        "body": "从 2019 年开始记录小众博物馆时，Willison 最想去的就是洛杉矶地区的侏罗纪技术博物馆。终于如愿后，他介绍这家馆时，提到它几十年来一直留给参观者的那个疑问。眼前的展品，究竟哪些是真的？"
+      },
+      "en": {
+        "title": "A museum that leaves you guessing",
+        "body": "The Museum of Jurassic Technology in Culver City had topped Willison’s wish list since he started writing about small museums in 2019. When he finally visited, he highlighted a question that has puzzled visitors for decades. How much of what they saw was real?"
+      }
+    },
+    {
+      "person": "altman",
+      "topic": "society",
+      "date": "2025-02-09",
+      "source": "Three Observations",
+      "url": "https://blog.samaltman.com/three-observations",
+      "zh": {
+        "title": "社会变得很快，为什么日子看起来没怎么变？",
+        "body": "2025 年初，Sam Altman 预计，人们这一年照样会恋爱、组建家庭、上网吵架、出门徒步。把时间拉长，他却相信人与人分工和竞争的方式会大变。两种判断之间的距离，恰好是过一天和看十年的差别。"
+      },
+      "en": {
+        "title": "Why upheaval can look like an ordinary day",
+        "body": "Writing in early 2025, Sam Altman expected people to spend much of the year falling in love, starting families, arguing online and going for hikes, much as before. Looking further ahead, he expected a much bigger shift in how people earn a living and help one another."
+      }
+    },
+    {
+      "person": "jumper",
+      "topic": "growth",
+      "date": "2024-10-09",
+      "source": "Nobel Prize · First reactions",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2024/jumper/interview/",
+      "zh": {
+        "title": "刚拿到诺奖，他担心自己再也看不上小事",
+        "body": "得知获奖后，John Jumper 在电话采访里提起理查德·汉明的一个提醒。一个人一旦得了大奖，可能就只肯做看起来重要的事。他担心自己也会如此，错过那些起初不起眼、后来才显出分量的小问题。"
+      },
+      "en": {
+        "title": "The small questions a Nobel Prize might hide",
+        "body": "Just after hearing he had won a Nobel Prize, John Jumper recalled a warning from Richard Hamming. A big prize might tempt someone to work only on problems that already look important. Jumper worried about overlooking the small questions whose significance emerges much later."
+      }
+    },
+    {
+      "person": "amodei",
+      "topic": "life",
+      "date": "2024-10",
+      "source": "Machines of Loving Grace · §5",
+      "url": "https://www.darioamodei.com/essay/machines-of-loving-grace",
+      "zh": {
+        "title": "有人骑得更快，为什么还要一次次骑上山？",
+        "body": "Amodei 会花上一整天练游戏，也想比上次更快地骑上山。知道别人远胜自己，丝毫不妨碍他享受进步的乐趣。他相信，生活里很大一部分意义来自和人相处，哪怕只是散步、游泳，或跟朋友聊聊天。"
+      },
+      "en": {
+        "title": "Why ride uphill when someone else is faster?",
+        "body": "Amodei can happily spend a day improving at a game or trying to beat his own time on a hill. Knowing that others are faster takes little away from that pleasure. For him, much of life’s meaning also comes from being connected to other people, including time spent just talking to friends."
+      }
+    },
+    {
+      "person": "huyen",
+      "topic": "growth",
+      "date": "2024-04-17",
+      "source": "Measuring personal growth",
+      "url": "https://huyenchip.com/2024/04/17/personal-growth.html",
+      "zh": {
+        "title": "五年前让你睡不着的事，今天还在吗？",
+        "body": "Chip Huyen 想衡量自己的成长时，列出了几年前最担心的事。曾经她为签证焦虑，在湾区也总觉得自己格格不入。如今这些困扰已经过去。她还会倒过来问，今天有哪些难题，希望五年后的自己已经不用再操心？"
+      },
+      "en": {
+        "title": "Which worries have quietly disappeared?",
+        "body": "Looking for signs of growth, Chip Huyen revisited her worries from five years earlier. Visa anxiety had faded and the Bay Area finally felt like home. She also turned the question around. Which problems would she like her future self to be free of five years from now?"
+      }
+    },
+    {
+      "person": "li",
+      "topic": "growth",
+      "date": "2023-11-07",
+      "source": "Stanford HAI",
+      "url": "https://hai.stanford.edu/news/fei-fei-li-candid-look-young-immigrants-rise-ai-trailblazer",
+      "zh": {
+        "title": "老师比她更早看见了她能做什么",
+        "body": "从高中数学老师到博士导师，李飞飞记得这些人有一个共同点。在她还不确定自己能走多远时，他们已经看见了她的潜力。她说，在身边很少有其他女性、甚至只有自己一位女性的环境里，这份信任格外重要。"
+      },
+      "en": {
+        "title": "The teachers who saw her potential first",
+        "body": "Fei-Fei Li remembers something her high school math teacher and her doctoral advisers had in common. They could see her potential before she could. That confidence mattered especially when she was one of very few women in a room, or the only one."
+      }
+    },
+    {
+      "person": "lee",
+      "topic": "friends",
+      "date": "2019-06-05",
+      "source": "Time Sensitive",
+      "url": "https://www.timesensitive.fm/episode/kai-fu-lee-power-artificial-intelligence-transform-humanity",
+      "zh": {
+        "title": "哪些时刻，家人不能等你忙完？",
+        "body": "李开复差点因为一次工作汇报，错过大女儿出生的那一刻。患病康复后，他给自己换了一个安排时间的办法。碰到家人的毕业典礼、生日，或是有人需要他帮忙，他会先把时间留出来，再去安排工作。"
+      },
+      "en": {
+        "title": "The family moments that cannot wait",
+        "body": "Kai-Fu Lee nearly missed the birth of his first daughter because of a presentation at work. After recovering from cancer, he changed how he planned his days. When a graduation, a birthday or a family problem called for his presence, he made room for it first and fitted work around it."
+      }
+    },
+    {
+      "person": "huyen",
+      "topic": "friends",
+      "date": "2018-11-16",
+      "source": "How to build meaningful relationships after college",
+      "url": "https://huyenchip.com/2018/11/16/building-meaningful-relationships.html",
+      "zh": {
+        "title": "毕业以后，怎么约一个陌生人见面？",
+        "body": "毕业后，Chip Huyen 发现身边的朋友都在想怎么认识新人。她自己的办法是，先找到一件真想跟对方聊的事，再发出邀请。两人投缘自然很好，哪怕只见这一回，只要双方都带走了新想法，这次见面也值得。"
+      },
+      "en": {
+        "title": "How do you make friends after college?",
+        "body": "Huyen starts with something she genuinely wants to discuss with the other person. Only then does she reach out. Sometimes a friendship grows out of the conversation. Even if they never meet again, she counts it as time well spent when both leave with a new idea."
+      }
+    },
+    {
+      "person": "karpathy",
+      "topic": "growth",
+      "date": "2016-09-07",
+      "source": "A Survival Guide to a PhD",
+      "url": "https://karpathy.github.io/2016/09/07/phd/",
+      "zh": {
+        "title": "读博的自由，也包括学会安排自己",
+        "body": "回顾博士生活时，Andrej Karpathy 提到一件很具体的小事，在一些实验室里，想晚起或临时休一天都可以。他珍惜这份自由，也把学会调节自己的心理状态、结识可能相伴一生的朋友，算进了读博的收获里。"
+      },
+      "en": {
+        "title": "Learning to live with a flexible schedule",
+        "body": "Looking back on his PhD, Andrej Karpathy remembers the freedom to sleep in or take a day off, depending on the adviser. He also counts learning to manage his own state of mind and meeting potential lifelong friends among the benefits of graduate school."
+      }
+    },
+    {
+      "person": "altman",
+      "topic": "love",
+      "date": "2015-04-28",
+      "source": "The days are long but the decades are short",
+      "url": "https://blog.samaltman.com/the-days-are-long-but-the-decades-are-short",
+      "zh": {
+        "title": "长大以后，还能像十几岁时那样去爱吗？",
+        "body": "三十岁时，Altman 请读者回想少年时代喜欢一个人的那股热烈。他希望人长大了，仍愿意用同样的热情对待今天的伴侣。在那份写给朋友的人生清单里，排在第一条的也是给亲近的人留出时间。"
+      },
+      "en": {
+        "title": "Can you still love as intensely as a teenager?",
+        "body": "At thirty, Altman asked readers to remember how strongly they felt about a teenage sweetheart and bring some of that intensity to the relationship they have today. His list of advice opens with a related thought about making time for the people closest to you."
+      }
+    },
+    {
+      "person": "huyen",
+      "topic": "travel",
+      "date": "2012-10-02",
+      "source": "Tuổi Trẻ News",
+      "url": "https://news.tuoitre.vn/young-backpacker-shares-tips-via-book-10335940.htm",
+      "zh": {
+        "title": "一个人旅行，倒有了更多说话的机会",
+        "body": "原本只想从马来西亚去文莱玩三天，Chip Huyen 后来背着包走了两年。她喜欢独行，因为这样更容易和当地人聊起来。有时她索性不带地图，一路问过去，反倒听说了好些地图上找不到的地方。"
+      },
+      "en": {
+        "title": "The conversations you have when you travel alone",
+        "body": "A three-day escape from Malaysia to Brunei grew into two years of backpacking for Chip Huyen. She loved how traveling alone made it easier to get to know local people. Sometimes she left her map behind so she had to ask for directions, discovering places the map would never have shown her."
+      }
+    }
+  ]
+}

@@ -5,6 +5,7 @@
 - [个人主页](https://shanweiqiao.github.io/information-board/)
 - [AI 动态](https://shanweiqiao.github.io/information-board/ai-watch/)
 - [阅读与订阅](https://shanweiqiao.github.io/information-board/reading/)
+- [人物观点](https://shanweiqiao.github.io/information-board/perspectives/)
 - [大模型接入](https://shanweiqiao.github.io/information-board/model-access/)
 - [爱好](https://shanweiqiao.github.io/information-board/bookshelf/)
 
@@ -53,6 +54,12 @@ GitHub Actions 使用仓库自带的短期 `GITHUB_TOKEN` 写入数据和部署�
 [海外动态处理脚本](scripts/update_overseas_briefs.py) 先用 Qwen3-1.7B 根据公开摘录生成英文摘要，再用 [Hy-MT3-7B](https://huggingface.co/tencent/Hy-MT3-7B-GGUF) 翻译标题和摘要。脚本按原文匹配 AI 术语表。只有标题时会标明“仅据标题”。已核对的译文会保留，翻译失败的条目保留原文链接，下次刷新重试。
 
 两个模型通过 llama.cpp 在 Linux x64 的 CPU 上依次运行。Actions 分开缓存权重并校验 SHA-256，无需翻译 API 密钥。运行 `python scripts/update_overseas_briefs.py --plan` 可查看待处理数量，运行 `python scripts/update_overseas_briefs.py --check` 可检查覆盖情况。这两个命令均不下载模型。
+
+## 人物观点
+
+[中文](https://shanweiqiao.github.io/information-board/perspectives/)和[英文](https://shanweiqiao.github.io/information-board/en/perspectives/)共用[人物、话题与文章](site/src/data/perspectives.json)。选录 AI 从业者在公开文章和访谈中谈及的生活经历与社会观察。新增条目时，核对发言人、上下文和发表日期，写明来源，提供可直接访问的链接和中英文转述。原文只标月份时，日期保留到月。
+
+「今日选读」按北京时间从已核对的内容中轮换，其余按日期倒序排列。页面直接展示站内摘要，只有打开出处时才访问外部网站。收藏沿用账号同步。可用 `node --test scripts/tests/perspectives.test.mjs` 检查资料。
 
 ## 会议投稿
 

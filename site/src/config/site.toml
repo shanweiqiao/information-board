@@ -61,6 +61,10 @@ label = "阅读与订阅"
 href = "/reading/"
 
 [[config.topNav.links]]
+label = "人物观点"
+href = "/perspectives/"
+
+[[config.topNav.links]]
 label = "爱好"
 href = "/bookshelf/"
 

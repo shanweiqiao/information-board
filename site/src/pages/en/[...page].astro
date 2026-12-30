@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Home from '../index.astro';
 import Reading from '../reading.astro';
+import Perspectives from '../perspectives.astro';
 import Watch from '../ai-watch.astro';
 import Bookshelf from '../bookshelf.astro';
 import ModelAccess from '../model-access.astro';
@@ -14,7 +15,7 @@ import AcademicEvents from '../academic-events.astro';
 export async function getStaticPaths() {
   const projects = await getCollection('projects', ({ id, data }) => id !== 'index' && !data.draft);
   return [
-    ...[undefined, 'reading', 'ai-watch', 'bookshelf', 'model-access', 'favorites', 'projects', 'academic-events', 'conference-deadlines'].map(
+    ...[undefined, 'reading', 'perspectives', 'ai-watch', 'bookshelf', 'model-access', 'favorites', 'projects', 'academic-events', 'conference-deadlines'].map(
       (page) => ({ params: { page }, props: { project: undefined } }),
     ),
     ...projects.map((project) => ({ params: { page: `projects/${project.id}` }, props: { project } })),
@@ -22,7 +23,7 @@ export async function getStaticPaths() {
 }
 
 const pages = {
-  reading: Reading, 'ai-watch': Watch, bookshelf: Bookshelf,
+  reading: Reading, perspectives: Perspectives, 'ai-watch': Watch, bookshelf: Bookshelf,
   'model-access': ModelAccess, favorites: Favorites, projects: Projects, 'academic-events': AcademicEvents, 'conference-deadlines': ConferenceDeadlines,
 };
 const { page } = Astro.params;

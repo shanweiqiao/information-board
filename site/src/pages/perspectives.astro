@@ -1,0 +1,244 @@
+---
+import { ArrowUpRight, BookOpen, RefreshCw, Search } from 'lucide-astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FavoriteButton from '../components/FavoriteButton.astro';
+import { isEnglish, languageText } from '../utils/site-language';
+import { people, topics, items } from '../data/perspectives.json';
+
+const english = isEnglish(Astro.url.pathname);
+const t = languageText(Astro.url.pathname);
+const title = t('人物观点', 'Perspectives');
+const description = t('AI 圈的人谈生活、关系和社会变化。', 'People in AI on life, relationships and a changing society.');
+const lang = english ? 'en' : 'zh';
+const dateLabel = (date: string) => new Intl.DateTimeFormat(english ? 'en' : 'zh-CN', {
+  year: 'numeric', month: 'short', day: date.length === 10 ? 'numeric' : undefined, timeZone: 'UTC',
+}).format(new Date(date));
+const authors = Object.entries(people).sort(([, a], [, b]) =>
+  t(a.name, a.nameEn).localeCompare(t(b.name, b.nameEn), lang));
+const stories = [...items].sort((a, b) => b.date.localeCompare(a.date));
+---
+
+<BaseLayout title={title} description={description}>
+  <main class="perspectives" data-perspectives>
+    <header class="archive-header-shared">
+      <div class="archive-header-main"><h1 class="archive-title">{title}</h1></div>
+      <div class="archive-copy">
+        <p class="archive-subtitle">{description}</p>
+        <p class="archive-note">{t('选自公开文章与访谈，标题和正文均为转述。', 'Editorial summaries of public essays and interviews.')}</p>
+      </div>
+    </header>
+
+    <section class="controls" aria-label={t('筛选观点', 'Filter perspectives')} hidden>
+      <div class="topics" role="group" aria-label={t('话题', 'Topics')}>
+        <button type="button" data-topic="" aria-pressed="true">{t('全部', 'All')}</button>
+        {Object.entries(topics).map(([key, topic]) =>
+          <button type="button" data-topic={key} aria-pressed="false">{topic[lang]}</button>)}
+      </div>
+      <div class="tools">
+        <select aria-label={t('人物', 'Person')}>
+          <option value="">{t('全部人物', 'All people')}</option>
+          {authors.map(([key, person]) => <option value={key}>{t(person.name, person.nameEn)}</option>)}
+        </select>
+        <label class="search">
+          <Search size={16} aria-hidden="true" />
+          <input type="search" placeholder={t('关键词', 'Search')} aria-label={t('搜索人物或内容', 'Search people or stories')} />
+        </label>
+        <div class="result">
+          <span role="status" data-count data-unit={t('篇', 'stories')}></span>
+          <button type="button" data-clear hidden>{t('清除筛选', 'Clear filters')}</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pick" aria-labelledby="pick-title" hidden>
+      <div class="pick-bar">
+        <h2 id="pick-title"><BookOpen size={16} aria-hidden="true" />{t('今日选读', 'Daily pick')}</h2>
+        <button type="button" data-next><RefreshCw size={14} aria-hidden="true" />{t('换一篇', 'Another pick')}</button>
+      </div>
+      <div data-pick aria-live="polite"></div>
+    </section>
+    <div class="stories">
+      {stories.map((story) => {
+        const author = people[story.person as keyof typeof people];
+        const topic = topics[story.topic as keyof typeof topics];
+        const name = t(author.name, author.nameEn);
+        const { title, body } = story[lang];
+        return (
+          <article data-person={story.person} data-category={story.topic}
+            data-keywords={[author.name, author.nameEn, topic.zh, topic.en].join(' ')}>
+            <div class="byline">
+              <span class="tag">{topic[lang]}</span>
+              <strong>{name}</strong>
+              <span>{t(author.role, author.roleEn)}</span>
+            </div>
+            <h2>{title}</h2>
+            <p>{body}</p>
+            <footer>
+              <time datetime={story.date}>{dateLabel(story.date)}</time>
+              <a href={story.url} target="_blank" rel="noopener noreferrer">
+                {story.source}<ArrowUpRight size={14} aria-hidden="true" />
+              </a>
+              <FavoriteButton url={story.url} title={title} source={name} date={story.date} summary={body} />
+            </footer>
+          </article>
+        );
+      })}
+    </div>
+    <p class="empty" hidden>{t('没有找到匹配的观点，试试其他人物或话题。', 'No matches. Try a different person or topic.')}</p>
+  </main>
+</BaseLayout>
+
+<script>
+  const mounted = new WeakSet();
+  function initPerspectives() {
+    const root = document.querySelector<HTMLElement>('[data-perspectives]');
+    if (!root || mounted.has(root)) return;
+    mounted.add(root);
+    const controls = root.querySelector<HTMLElement>('.controls')!;
+    const topics = controls.querySelectorAll<HTMLButtonElement>('[data-topic]');
+    const person = controls.querySelector('select')!;
+    const search = controls.querySelector('input')!;
+    const clear = controls.querySelector<HTMLButtonElement>('[data-clear]')!;
+    const count = controls.querySelector<HTMLElement>('[data-count]')!;
+    const empty = root.querySelector<HTMLElement>('.empty')!;
+    const pick = root.querySelector<HTMLElement>('.pick')!;
+    const slot = pick.querySelector<HTMLElement>('[data-pick]')!;
+    const next = pick.querySelector<HTMLButtonElement>('[data-next]')!;
+    const list = root.querySelector<HTMLElement>('.stories')!;
+    const stories = Array.from(list.querySelectorAll('article'), row => ({
+      row,
+      text: [row.dataset.keywords, row.querySelector('h2')?.textContent, row.querySelector('p')?.textContent]
+        .join(' ').toLowerCase(),
+    }));
+    // Rotate at midnight in Beijing, independently of build time or the visitor's time zone.
+    const today = () => Math.floor((Date.now() + 8 * 3_600_000) / 86_400_000);
+    let day = today();
+    let index = day % stories.length;
+    let topic = '';
+
+    function update() {
+      const query = search.value.trim().toLowerCase();
+      const filtered = Boolean(topic || person.value || query);
+      let matches = 0;
+      for (const button of topics) button.setAttribute('aria-pressed', String(button.dataset.topic === topic));
+      for (const { row, text } of stories) {
+        row.hidden = Boolean((topic && topic !== row.dataset.category)
+          || (person.value && person.value !== row.dataset.person) || !text.includes(query));
+        if (!row.hidden) matches++;
+      }
+      // Move the original article so its favorite button and date order are preserved.
+      pick.hidden = filtered || !stories.length;
+      const featured = pick.hidden ? null : stories[index].row;
+      if (slot.firstElementChild !== featured) {
+        list.replaceChildren(...stories.map(({ row }) => row));
+        if (featured) slot.append(featured);
+      }
+      const unit = matches === 1 && count.dataset.unit === 'stories' ? 'story' : count.dataset.unit;
+      count.textContent = [matches, unit].join(' ');
+      empty.hidden = matches > 0;
+      clear.hidden = !filtered;
+    }
+
+    for (const button of topics) button.addEventListener('click', () => {
+      topic = button.dataset.topic!;
+      update();
+    });
+    person.addEventListener('change', update);
+    search.addEventListener('input', update);
+    clear.addEventListener('click', () => {
+      topic = person.value = search.value = '';
+      update();
+      topics[0].focus();
+    });
+    next.addEventListener('click', () => {
+      index = (index + 1) % stories.length;
+      update();
+    });
+    function refreshDay() {
+      if (document.hidden || day === today()) return;
+      day = today();
+      index = day % stories.length;
+      update();
+    }
+    document.addEventListener('visibilitychange', refreshDay);
+    document.addEventListener('astro:before-swap', () => {
+      document.removeEventListener('visibilitychange', refreshDay);
+    }, { once: true });
+    next.hidden = stories.length < 2;
+    controls.hidden = false;
+    update();
+  }
+  initPerspectives();
+  document.addEventListener('astro:page-load', initPerspectives);
+</script>
+
+<style>
+  .perspectives {
+    width: min(100%, var(--layout-shell-width));
+    margin-inline: auto;
+    padding: var(--layout-page-top) var(--layout-page-gutter) var(--layout-page-bottom);
+    color: var(--paper-ink);
+    --tint: color-mix(in srgb, var(--paper-accent) 8%, transparent);
+  }
+  [hidden] { display: none !important; }
+  .archive-header-shared { margin-bottom: clamp(1.3rem, 3vw, 2.3rem); }
+  .archive-copy { gap: .3rem; }
+  .archive-header-shared .archive-note { font-size: .78rem; color: var(--paper-ink-soft); }
+  .topics, .tools, .result, .search, .pick-bar, .byline, footer, .pick-bar h2, button {
+    display: flex; flex-wrap: wrap; align-items: center; gap: .45rem;
+  }
+  button, input, select {
+    border: 0; padding: 0; background: transparent; font: inherit; color: inherit;
+  }
+  button, select { cursor: pointer; }
+  button, a { color: var(--paper-accent); }
+  button:hover, a:hover { text-decoration: underline; text-underline-offset: .22em; }
+  .controls { font-size: .87rem; margin-bottom: 1.1rem; }
+  .topics { gap: .3rem; margin-bottom: .75rem; }
+  .topics button { border-radius: 6px; padding: .43rem .7rem; color: var(--paper-ink-soft); }
+  .topics button:hover, .topics button[aria-pressed="true"] {
+    color: var(--paper-accent); background: var(--tint); text-decoration: none;
+  }
+  .topics button[aria-pressed="true"] { font-weight: 700; }
+  .search, select {
+    height: 2.35rem; border: 1px solid var(--paper-line); border-radius: 6px;
+    background: var(--paper-control); padding: 0 .65rem; min-width: 0;
+  }
+  .search { flex: 1 1 10rem; flex-wrap: nowrap; color: var(--paper-ink-soft); }
+  input { width: 100%; min-width: 0; color: var(--paper-ink); }
+  input::placeholder { color: var(--paper-ink-soft); }
+  .result { margin-inline-start: auto; gap: .8rem; font-size: .83rem; padding-inline: .4rem; }
+  .pick {
+    padding: 1rem clamp(.9rem, 2vw, 1.45rem) 0;
+    border: 1px solid color-mix(in srgb, var(--paper-accent) 25%, var(--paper-line));
+    border-radius: 10px; background: color-mix(in srgb, var(--paper-accent) 5%, transparent);
+  }
+  .pick-bar { justify-content: space-between; color: var(--paper-accent); font-size: .83rem; }
+  .pick-bar h2 { margin: 0; font: 650 .87rem var(--font-ui-label); }
+  .pick-bar button { min-height: 1.75rem; }
+  .pick article { padding: .75rem 0 1.15rem; }
+  .pick article h2 { font-size: clamp(1.24rem, 2vw, 1.58rem); }
+  article { padding-block: 1.35rem; border-bottom: 1px solid var(--paper-line); overflow-wrap: anywhere; }
+  .pick article, .stories article:last-child { border: none; }
+  .byline, footer, .result, .empty { color: var(--paper-ink-soft); }
+  .byline, footer { font-size: .82rem; line-height: 1.5; gap: .35rem .75rem; }
+  .byline strong { font-size: .93rem; color: var(--paper-ink); }
+  .tag { padding: .13rem .45rem; background: var(--tint); color: var(--paper-accent); border-radius: 4px; }
+  article h2 { margin: .65rem 0 .4rem; font: 650 1.2rem/1.45 var(--font-page-heading); text-wrap: pretty; }
+  article p { margin: 0 0 .75rem; font-size: 1rem; line-height: 1.8; }
+  footer a { max-width: 100%; }
+  footer a :global(svg) { display: inline; vertical-align: -.14rem; margin-left: .13rem; }
+  footer :global(.favorite-button) { margin-inline-start: auto; min-height: 1.8rem; }
+  .empty { padding-block: 2.5rem; text-align: center; }
+  @media (max-width: 640px) {
+    .topics button { padding-inline: .52rem; min-height: 2.25rem; }
+    .tools { gap: .55rem; }
+    .tools select { max-width: 42%; }
+    .search { flex-basis: 42%; }
+    .result { width: 100%; justify-content: space-between; min-height: 1.8rem; }
+    input, select { font-size: 1rem; }
+    .controls { margin-bottom: .6rem; }
+    .byline, footer { gap: .4rem .58rem; }
+    article p { line-height: 1.72; }
+  }
+</style>
