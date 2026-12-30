@@ -63,7 +63,10 @@ export function quotaView(notices, now, t, translations = {}, provider) {
     }
     // Show the latest elapsed deadline even after the next announcement
     // arrives. A user report is not a confirmation for every account.
-    const previous = notices.find(item => Date.parse(item.nextResetBy || item.estimatedResetAt) <= now);
+    const previous = history.find(item => {
+      const at = item.nextResetBy || item.estimatedResetAt;
+      return Date.parse(at) <= now && !timings.some(target => target.at === at);
+    });
     if (previous) {
       const at = previous.nextResetBy || previous.estimatedResetAt;
       const observed = previous.communityObserved;

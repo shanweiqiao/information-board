@@ -13,6 +13,9 @@ function watch(root) {
     timeZone: 'Asia/Shanghai', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
   });
   const formatTime = (date) => timeFormat.format(new Date(date));
+  const checkTime = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Shanghai', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  });
   const requested = new URLSearchParams(location.search).get('news');
   let selected = [...filters.querySelectorAll('[data-filter]')].some((b) => b.dataset.filter === requested)
     ? requested : 'all';
@@ -132,10 +135,13 @@ function watch(root) {
     updatingQuota = true;
     lastQuota = Date.now();
     try {
-      const cached = getPublic(remote + '/ai-quota.json').catch(() => ({}));
+      const cached = getPublic(remote + '/ai-quota.json', 'json',
+        (url, options) => fetch(url, { ...options, cache: 'no-cache' })).catch(() => ({}));
       await Promise.allSettled(Object.keys(quota).map(async provider => {
+        const status = root.querySelector('[data-quota="' + provider + '"] [data-quota-check]');
+        const initial = quota[provider][0]?.id;
         const latest = provider === 'antigravity' ? [] : refreshQuota(provider, quota[provider]);
-        const saved = (await cached)[provider];
+        const saved = (await cached)?.[provider];
         const merge = items => {
           if (!Array.isArray(items)) return;
           const next = ordered([...quota[provider], ...items.filter(item => isQuotaNotice(provider, item))]);
@@ -144,10 +150,28 @@ function watch(root) {
           renderQuota(provider, Date.now());
         };
         merge(saved);
+        // This timestamp describes the browser's read of the site snapshot.
+        // It says nothing about when the upstream publisher was last checked.
+        const valid = Array.isArray(saved) && saved.some(item => isQuotaNotice(provider, item));
+        const showStatus = () => {
+          const message = initial !== quota[provider][0]?.id
+            ? t('已载入新公告', 'New notice loaded')
+            : valid ? t('已检查本站数据，公告未变', 'Site data checked, no new notice')
+              : t('本站数据读取失败，保留已载入的公告', 'Site data unavailable, showing saved notices');
+          const checked = Date.now();
+          const time = dateNode(checked);
+          time.title = time.textContent;
+          time.textContent = checkTime.format(checked);
+          status.replaceChildren(time, ' · ' + message);
+          status.hidden = false;
+        };
+        showStatus();
+        const snapshotId = quota[provider][0]?.id;
         // Never replace newly verified information with a stale copy from the local cache.
         const ids = new Set(quota[provider].map(item => item.id));
         merge((await latest).filter(item => !ids.has(item.id) || (item.communityObserved &&
           !quota[provider].find(old => old.id === item.id)?.communityObserved)));
+        if (snapshotId !== quota[provider][0]?.id) showStatus();
       }));
     } finally {
       updatingQuota = false;

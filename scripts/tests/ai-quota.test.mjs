@@ -264,3 +264,44 @@ test('a fallback discovery index still requires a verified author and post', asy
   });
   assert.deepEqual(notices.map(n=>n.url), [url]);
 });
+
+const propagation = 'OK. We&#39;re going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.';
+test('the holiday rollout replaces the site estimate without implying a completed or recurring reset', async () => {
+  const url = link('thsottiaux', '2138086935554113935');
+  const notes = await refreshQuota('codex', [], async value => {
+    if (new URL(value).searchParams.get('url') === url) return Response.json(embed(url, propagation));
+    throw Error('index offline');
+  });
+  assert.equal(notes.length, 1);
+  const entries = [...notes, reply, ...pastDeadlines];
+  const before = codexView(entries, Date.parse('2026-12-30T01:50:00Z'));
+  assert.equal(before.at, '2026-12-30T01:37:03.827Z');
+  assert.deepEqual(before.labels, ['已开始推送']);
+  assert.match(before.text, /近期最后一次/);
+  assert.equal(before.timings.length, 1);
+  assert.equal(before.timings[0].at, '2026-12-30T02:00:00.000Z');
+  assert.equal(quotaCountdown(before.timings[0], Date.parse('2026-12-30T01:50:00Z'), zh), '距预告时间 00:10:00');
+  const after = codexView(entries, Date.parse('2026-12-30T02:01:00Z'));
+  assert.deepEqual(after.labels, ['已开始推送']);
+  assert.deepEqual(after.timings.map(obj => [obj.kind, obj.ended]), [['latest', true]]);
+  assert.equal(after.report.at, pastDeadlines[0].nextResetBy);
+  assert.equal(codexView(notes, Date.parse('2026-12-30T02:01:00Z')).report, null);
+});
+
+test('a new propagation post needs a verified author, matching Pacific day and an upcoming deadline', async () => {
+  const url = link('thsottiaux', '2138086935554113940');
+  const notices = await refreshQuota('codex', [reply], async value => {
+    if (String(value).includes('/api/feed')) return Response.json({tweets:[{url, text:propagation}]});
+    if (new URL(value).searchParams.get('url') === url) return Response.json(embed(url, propagation));
+    throw Error('unavailable');
+  });
+  assert.equal(notices[0].url, url);
+  assert.equal(notices[0].nextResetBy, '2026-12-30T02:00:00.000Z');
+  const check = (text, previous, author = 'thsottiaux') =>
+    verify('codex', url, fakeEmbed(text, author, url), previous);
+  assert.equal(await check(propagation, []), null);
+  assert.equal(await check(propagation, [{...reply, at: '2026-12-27T23:00:00Z'}]), null);
+  assert.equal(await check(propagation, [reply], 'openai'), null);
+  assert.equal(await check(propagation.replace('6pm', '5pm'), [reply]), null);
+  assert.equal(await check('New model will be propagated by 6pm PST.', [reply]), null);
+});

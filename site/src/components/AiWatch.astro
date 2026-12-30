@@ -30,7 +30,7 @@ const providers = [
 ];
 const kindLabel = { product: t('产品与功能', 'Products and features'), research: t('科研', 'Research'), model: t('模型', 'Model'), preview: t('模型预告', 'Model preview') };
 const tags: Record<string, string> = english ? {
-  '已确认刷新': 'Reset confirmed', '下一轮预告': 'Next reset announced', '官方预告': 'Official announcement',
+  '已确认刷新': 'Reset confirmed', '已开始推送': 'Rollout started', '下一轮预告': 'Next reset announced', '官方预告': 'Official announcement',
   '疑似已触发': 'Possible rollout', '预告时间已到': 'Announced time reached', '额度显示': 'Usage display',
   '双倍用量': 'Double usage', '双倍用量已结束': 'Double usage ended', '双倍用量预告': 'Double usage announced',
   '赠送重置次数': 'Bonus reset', '赠送重置已过期': 'Bonus reset expired',
@@ -94,6 +94,7 @@ const checkedAt = allSources.map((source) => source.checkedAt).filter(Boolean).s
               <FavoriteButton url={item.url} title={product.name + ' · ' + tag(item.labels[0])} source={product.publisher} date={item.at} summary={item.text} />
             </div> : <p>{t('暂未收录已核验的公开公告。', 'No verified public notices collected yet.')}</p>}
           </div>
+          <div class="quiet" data-quota-check hidden></div>
           <details class="quota-details" data-quota-history hidden={!item?.history.length}>
             <summary>{t('近期公告', 'Recent notices')}</summary>
             <ul class="quota-history" data-quota-history-list>

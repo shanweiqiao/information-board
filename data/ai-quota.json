@@ -1,6 +1,19 @@
 {
   "codex": [
     {
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "account": "thsottiaux",
+      "id": "2138086935554113935",
+      "at": "2026-12-30T01:37:03.827Z",
+      "tags": [
+        "已开始推送"
+      ],
+      "nextResetBy": "2026-12-30T02:00:00.000Z",
+      "summary": "Tibo 表示这是近期最后一次重置，未说明适用套餐。",
+      "summaryEnglish": "Tibo said this is the last reset for a while. Eligible plans were not specified.",
+      "original": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all."
+    },
+    {
       "url": "https://x.com/thsottiaux/status/2137714741552595054",
       "account": "thsottiaux",
       "id": "2137714741552595054",
@@ -118,18 +131,6 @@
       "summary": "Tibo 预告美西时间 12 月 1 日 16:00 左右进行全局重置，对应北京时间 12 月 2 日 08:00 左右。",
       "original": "Global reset tomorrow around 4pm PST. We're so back",
       "communityObserved": true
-    },
-    {
-      "url": "https://x.com/thsottiaux/status/2125853628250599730",
-      "account": "thsottiaux",
-      "id": "2125853628250599730",
-      "at": "2026-11-26T07:26:16.082Z",
-      "tags": [
-        "赠送重置次数"
-      ],
-      "summary": "官方发布了赠送重置的使用说明。",
-      "original": "Banked reset is online",
-      "autoSummary": true
     }
   ],
   "claude": [

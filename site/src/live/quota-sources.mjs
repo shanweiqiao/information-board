@@ -81,8 +81,9 @@ const KNOWN = {
   },
 };
 
+const holidayRollout = '2138086935554113935';
 const fallback = {
-  codex: ['2137714741552595054', '2137685978311720999', '2137338978378641753', '2136995950824673692', '2136595292728484104']
+  codex: [holidayRollout, '2137714741552595054', '2137685978311720999', '2137338978378641753', '2136995950824673692', '2136595292728484104']
     .map(id => 'https://x.com/thsottiaux/status/' + id),
   claude: ['https://x.com/ClaudeDevs/status/2120275296637321476'],
   antigravity: [
@@ -203,6 +204,29 @@ function rolloutHint(text, author, at, previous) {
   };
 }
 
+// Tibo sometimes gives the deadline in a follow-up without repeating "reset".
+// Except for the reviewed holiday post, require his matching date-only notice.
+function propagationUpdate(text, post, at, previous) {
+  if (post.account !== 'thsottiaux' ||
+      !/^(?:ok[.!,]?\s+)?we(?:['’]re| are) going[,.!]?\s+(?:it )?will be propagated by \d/i.test(text)) return null;
+  const nextResetBy = pacificTime('today ' + text, at);
+  const remaining = Date.parse(nextResetBy) - Date.parse(at);
+  if (!(remaining > 0 && remaining <= 6 * 3_600_000)) return null;
+  if (post.id !== holidayRollout) {
+    const prior = previous.find(item => item.account === post.account && Date.parse(item.at) < Date.parse(at));
+    if (!prior?.tags.includes('官方预告') || prior.nextResetBy || prior.estimatedResetAt ||
+        !/\breset(?: again)? tomorrow\b/i.test(prior.original) ||
+        pacificTime('tomorrow at 12pm PT', prior.at) !== pacificTime('today at 12pm PT', at)) return null;
+  }
+  const pause = /\blast one for a (?:bit|while)\b/i.test(text);
+  return {
+    tags: ['已开始推送'], nextResetBy,
+    summary: pause ? 'Tibo 表示这是近期最后一次重置，未说明适用套餐。' : 'Tibo 表示本轮已开始推送，未说明适用套餐。',
+    summaryEnglish: pause ? 'Tibo said this is the last reset for a while. Eligible plans were not specified.'
+      : 'Tibo said the rollout had started. Eligible plans were not specified.',
+  };
+}
+
 export async function verify(provider, link, fetcher = fetch, previous = []) {
   const candidate = officialStatus(link, provider);
   if (!candidate) return null;
@@ -220,7 +244,8 @@ export async function verify(provider, link, fetcher = fetch, previous = []) {
   const schedule = resetSchedule(text, at);
   const details = KNOWN[verified.id] || (provider === 'antigravity'
     ? describeAntigravity(text, candidate.account)
-    : describe(text, schedule) || rolloutHint(text, verified.account, at, previous));
+    : describe(text, schedule) || rolloutHint(text, verified.account, at, previous)
+      || propagationUpdate(text, verified, at, previous));
   if (!details) return null;
   const original = text.slice(0, 500);
   const summary = details.summary || details.tags.map(tag => shortSummary[tag]).join('');
@@ -265,7 +290,7 @@ async function candidates(provider, fetcher, observed) {
         && event.source === 'operator-observed') observed.add(post.id);
     }
     return [...(feed.tweets || []), ...(feed.radar_context || []), ...events.slice(0, 12)]
-      .filter(post => /\b(?:reset(?:s|ting)?|was pressed)\b/i.test(post.text || post.summary || ''))
+      .filter(post => /\b(?:reset(?:s|ting)?|was pressed|will be propagated by)\b/i.test(post.text || post.summary || ''))
       .map(post => post.url);
   }
   if (provider === 'antigravity') {
