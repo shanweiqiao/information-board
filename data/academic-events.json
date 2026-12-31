@@ -5,8 +5,8 @@
       "checkedAt": "2026-12-30T21:29:40Z"
     },
     "ellis": {
-      "localDay": "2026-12-30",
-      "checkedAt": "2026-12-29T23:48:03Z"
+      "localDay": "2026-12-31",
+      "checkedAt": "2026-12-31T02:51:13Z"
     },
     "stanford-hai": {
       "localDay": "2026-12-30",
@@ -50,16 +50,6 @@
       "endDay": "2026-12-23",
       "location": "Multiple Locations",
       "source": "ellis"
-    },
-    {
-      "title": "Richard Socher | The Eureka Machine: Why AI is the Key to Unlocking a New Era of Scientific Discoveries",
-      "url": "https://hai.stanford.edu/events/richard-socher-the-eureka-machine-why-ai-is-the-key-to-unlocking-a-new-era-of-scientific-discoveries",
-      "startDay": "2026-11-30",
-      "kind": "talk",
-      "startAt": "2026-11-30T20:00:00Z",
-      "endDay": "2026-11-30",
-      "endAt": "2026-11-30T21:00:00Z",
-      "source": "stanford-hai"
     },
     {
       "title": "Marlowe | AI + Data for Science with Leonidas Guibas",

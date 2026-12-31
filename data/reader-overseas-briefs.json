@@ -8,60 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://openai.com/index/animating-worlds": {
-      "sourceTitle": "Animating worlds",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "动态呈现世界",
-      "summaryEn": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "summaryZh": "关于艺术家如何利用AI创作并完善完全可编辑动画的更深入预览。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms": {
-      "sourceTitle": "How US adults used AI for the 2026 midterms",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "美国成年人如何利用AI备战2026年中期选举",
-      "summaryEn": "Half of voters who used AI to research the 2026 midterms say it likely changed how they voted, according to a new Epoch AI/PF Global survey of 2,114 US adults.",
-      "summaryZh": "根据Epoch AI与PF Global针对2114名美国成年人开展的一项新调查，一半曾使用人工智能研究2026年中期选举的选民表示，这很可能改变了他们的投票方式。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/MT25MB/Weightless": {
-      "sourceTitle": "A lightweight LLM distilled from a local teacher model for constrained hardware",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "面向受限硬件的、从本地教师模型蒸馏出的轻量级大语言模型",
-      "summaryEn": "A lightweight LLM distilled from a local teacher model for constrained hardware, designed for narrow, verifiable tasks and running efficiently on limited hardware.",
-      "summaryZh": "一种针对受限硬件的、从本地教师模型蒸馏而来的轻量级大语言模型，专为狭窄且可验证的任务而设计，并能在有限硬件上高效运行。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/23/datasette-edit/": {
-      "sourceTitle": "Datasette Edit (Datasette Advent Day 23)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Datasette 编辑（Datasette Advent Day 23）",
-      "summaryEn": "Datasette Edit, an extension of Datasette in the browser, enables private file manipulation with AI-powered editing and cleaning via an OpenRouter backend.",
-      "summaryZh": "Datasette Edit 是浏览器中的 Datasette 扩展，可通过 OpenRouter 后端，借助 AI 驱动的编辑与清洗功能，实现私密文件操作。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/": {
-      "sourceTitle": "Can you ask an LLM to fool Pangram?",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "能否让大语言模型欺骗 Pangram？",
-      "summaryEn": "The AI model Astra, given $20 in Pangram API credits, generated a 550-word essay titled \"In Defence of a Bad Stile\" that Pangram 4.2 deemed AI-generated.",
-      "summaryZh": "AI模型Astra获得20美元Pangram API额度后，生成了一篇题为《为一种糟糕文风辩护》的550字文章，Pangram 4.2判定该文章为AI生成。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/minh27ten/hookclamp": {
-      "sourceTitle": "Show HN: Hookclamp – 0-dep hooks and compact test gates for coding agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Hookclamp——面向编程智能体的零依赖钩子与紧凑测试门",
-      "summaryEn": "Hookclamp provides zero-dependency deterministic guardrails for coding agents, enforcing read/write/git boundaries, compressing verification gate output, and exporting clean MIT open-core repositories.",
-      "summaryZh": "Hookclamp 为编程智能体提供零依赖确定性护栏，强制执行读/写/Git 边界，压缩验证门控输出，并导出干净的 MIT 开源核心仓库。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://jt-home-build.web.app/blog/llm-agent-edits-a-house.html": {
       "sourceTitle": "Letting an LLM edit a 3D house without breaking the stairs",
       "scope": "excerpt",
@@ -974,6 +920,50 @@
       "titleZh": "我构建了Culm，一个面向编程智能体的JavaScript框架",
       "summaryEn": "I built Culm, a JavaScript framework for coding agents, which edits a JSON document, checks changes, and compiles static HTML and CSS, with a median agent session of 119.8 seconds against Astro 7.4.13.",
       "summaryZh": "我构建了 Culm，这是一个面向编程智能体的 JavaScript 框架，可编辑 JSON 文档、检查变更并编译静态 HTML 和 CSS；在 Astro 7.4.13 的环境下，智能体会话的中位时长为 119.8 秒。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/dboreham/vaxllm": {
+      "sourceTitle": "Show HN: LLM Inference on a VAX",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "VAX 上的大语言模型推理",
+      "summaryEn": "LLM inference on a VAX was possible with a Vaxstation 4000 and DEC C code.",
+      "summaryZh": "借助 Vaxstation 4000 和 DEC C 代码，在 VAX 上进行大语言模型推理是可行的。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://trybreakpoint.vercel.app": {
+      "sourceTitle": "Reakpoint – a prompt injection arena, try to jailbreak an LLM",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Reakpoint——提示注入测试场，尝试突破大语言模型的安全限制",
+      "summaryEn": "Reakpoint is an open AI sandbox and prompt injection classification honeypot that captures adversarial payloads and benchmarks guardrail classifiers without inference, evaluating attacks based on their complexity and scoring them on a 0–100 scale.",
+      "summaryZh": "Reakpoint 是一个开放的 AI 沙箱和提示注入分类蜜罐，可捕获对抗性载荷，并在不进行推理的情况下对护栏分类器进行基准测试，依据攻击的复杂度对其进行评估，并按 0–100 分制对其进行评分。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://neargpu.com/": {
+      "sourceTitle": "NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "NearGPU：面向OpenCode、Pi、fx的开源权重模型，可在本地/远程GPU上运行",
+      "summaryEn": "nearGPU enables open-weights model deployment for coding agents on local or remote GPUs, dynamically allocating resources based on system availability.",
+      "summaryZh": "nearGPU 支持在本地或远程 GPU 上对编程智能体进行开放权重模型部署，并根据系统可用性动态分配资源。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://neupaneaayush.com.np/post.html?p=reinforcement-learning-in-language-models": {
+      "sourceTitle": "Reinforcement Learning in Language Models",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "语言模型中的强化学习",
+      "summaryEn": "Reinforcement Learning in Language Models",
+      "summaryZh": "这条动态的主题是“语言模型中的强化学习”。"
+    },
+    "https://github.com/tsvlgd/glanceagent": {
+      "sourceTitle": "Show HN: GlanceAgent, see which coding agent needs you in the GNOME top bar",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "GlanceAgent：查看哪个编程智能体在GNOME顶部栏需要你",
+      "summaryEn": "GlanceAgent displays AI agent activity in the GNOME top bar, requiring GNOME 46 to 51 on Wayland, Python 3.9 or newer, and Claude Code or OpenCode 2.",
+      "summaryZh": "GlanceAgent 在 GNOME 顶部栏中显示 AI 智能体活动，要求在 Wayland 上使用 GNOME 46 至 51，以及 Python 3.9 或更高版本，并使用 Claude Code 或 OpenCode 2。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
