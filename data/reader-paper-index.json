@@ -1,14 +1,14 @@
 {
   "topics": {
     "learning": {
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "papers": [
         {
           "id": "W2970971581",
           "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
           "url": "https://arxiv.org/abs/1912.01703",
           "date": "2019-12-08",
-          "citations": 70799,
+          "citations": 70895,
           "authors": [
             {
               "name": "Adam Paszke",
@@ -22,14 +22,14 @@
               ]
             }
           ],
-          "recentCitations": 1061
+          "recentCitations": 999
         },
         {
           "id": "W2899283552",
           "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
           "url": "https://doi.org/10.1016/j.jcp.2018.10.045",
           "date": "2018-11-03",
-          "citations": 31460,
+          "citations": 31536,
           "authors": [
             {
               "name": "Maziar Raissi",
@@ -43,14 +43,14 @@
               ]
             }
           ],
-          "recentCitations": 1266
+          "recentCitations": 1162
         },
         {
           "id": "W2531409750",
           "title": "Xception: Deep Learning with Depthwise Separable Convolutions",
           "url": "https://doi.org/10.1109/cvpr.2017.195",
           "date": "2017-07-01",
-          "citations": 25182,
+          "citations": 25198,
           "authors": [
             {
               "name": "François Chollet",
@@ -64,14 +64,14 @@
               ]
             }
           ],
-          "recentCitations": 199
+          "recentCitations": 176
         },
         {
           "id": "W2257979135",
           "title": "Mastering the game of Go with deep neural networks and tree search",
           "url": "https://doi.org/10.1038/nature16961",
           "date": "2016-01-27",
-          "citations": 24190,
+          "citations": 24230,
           "authors": [
             {
               "name": "David Silver",
@@ -85,14 +85,14 @@
               ]
             }
           ],
-          "recentCitations": 171
+          "recentCitations": 166
         },
         {
           "id": "W2581082771",
           "title": "Dermatologist-level classification of skin cancer with deep neural networks",
           "url": "https://doi.org/10.1038/nature21056",
           "date": "2017-01-25",
-          "citations": 20086,
+          "citations": 20118,
           "authors": [
             {
               "name": "Andre Esteva",
@@ -106,7 +106,7 @@
               ]
             }
           ],
-          "recentCitations": 226
+          "recentCitations": 209
         },
         {
           "id": "W4407684077",
@@ -153,7 +153,7 @@
               ]
             }
           ],
-          "recentCitations": 3
+          "recentCitations": 2
         },
         {
           "id": "W4321648656",
@@ -181,7 +181,7 @@
           "title": "Deep learning perturbation models can outperform baselines on calibrated metrics",
           "url": "https://doi.org/10.1038/s41587-026-03307-w",
           "date": "2026-10-01",
-          "citations": 62,
+          "citations": 64,
           "authors": [
             {
               "name": "Henry E. Miller",
@@ -200,7 +200,7 @@
           "title": "Deep Learning for Individual Heterogeneity",
           "url": "https://arxiv.org/abs/2010.14694",
           "date": "2026-11-20",
-          "citations": 61,
+          "citations": 62,
           "authors": [
             {
               "name": "Max H. Farrell",
@@ -214,19 +214,19 @@
               ]
             }
           ],
-          "recentCitations": 0
+          "recentCitations": 1
         }
       ]
     },
     "llm": {
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "papers": [
         {
           "id": "W3168867926",
           "title": "LoRA: Low-Rank Adaptation of Large Language Models",
           "url": "https://arxiv.org/abs/2106.09685",
           "date": "2022-04-25",
-          "citations": 44586,
+          "citations": 44777,
           "authors": [
             {
               "name": "J. Edward Hu",
@@ -245,14 +245,14 @@
               ]
             }
           ],
-          "recentCitations": 2343
+          "recentCitations": 2303
         },
         {
           "id": "W7133224126",
           "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
           "url": "https://arxiv.org/abs/2201.11903",
           "date": "2022-01-01",
-          "citations": 43431,
+          "citations": 43516,
           "authors": [
             {
               "name": "Jason W. Wei",
@@ -266,14 +266,14 @@
               ]
             }
           ],
-          "recentCitations": 925
+          "recentCitations": 886
         },
         {
           "id": "W4323655724",
           "title": "ChatGPT for good? On opportunities and challenges of large language models for education",
           "url": "https://doi.org/10.1016/j.lindif.2023.102274",
           "date": "2023-03-09",
-          "citations": 19289,
+          "citations": 19415,
           "authors": [
             {
               "name": "Enkelejda Kasneci",
@@ -287,14 +287,14 @@
               ]
             }
           ],
-          "recentCitations": 1432
+          "recentCitations": 1428
         },
         {
           "id": "W7133239970",
           "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
           "url": "https://arxiv.org/abs/2306.05685",
           "date": "2023-01-01",
-          "citations": 17872,
+          "citations": 17970,
           "authors": [
             {
               "name": "Lianmin Zheng",
@@ -308,14 +308,14 @@
               ]
             }
           ],
-          "recentCitations": 953
+          "recentCitations": 951
         },
         {
           "id": "W3177813494",
           "title": "Evaluating Large Language Models Trained on Code",
           "url": "https://arxiv.org/abs/2107.03374",
           "date": "2021-07-07",
-          "citations": 17301,
+          "citations": 17345,
           "authors": [
             {
               "name": "Mark I-Cheng Chen",
@@ -329,14 +329,14 @@
               ]
             }
           ],
-          "recentCitations": 584
+          "recentCitations": 582
         },
         {
           "id": "W7125861034",
           "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
           "url": "https://arxiv.org/abs/2601.18734",
           "date": "2026-09-29",
-          "citations": 889,
+          "citations": 911,
           "authors": [
             {
               "name": "Siyan Zhao",
@@ -350,14 +350,14 @@
               ]
             }
           ],
-          "recentCitations": 96
+          "recentCitations": 112
         },
         {
           "id": "W4364320763",
           "title": "Can ChatGPT forecast stock price movements? Return predictability and large language models",
           "url": "https://arxiv.org/abs/2304.07619",
           "date": "2026-07-24",
-          "citations": 819,
+          "citations": 824,
           "authors": [
             {
               "name": "Alejandro Lopez-Lira",
@@ -371,14 +371,14 @@
               ]
             }
           ],
-          "recentCitations": 42
+          "recentCitations": 38
         },
         {
           "id": "W7154505894",
           "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
           "url": "https://arxiv.org/abs/2604.13016",
           "date": "2026-11-01",
-          "citations": 438,
+          "citations": 446,
           "authors": [
             {
               "name": "Yaxuan Li",
@@ -397,7 +397,7 @@
               ]
             }
           ],
-          "recentCitations": 34
+          "recentCitations": 41
         },
         {
           "id": "W7168285093",
@@ -425,7 +425,7 @@
           "title": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
           "url": "https://arxiv.org/abs/2407.00079",
           "date": "2026-08-17",
-          "citations": 422,
+          "citations": 426,
           "authors": [
             {
               "name": "Ruoyu Qin",
@@ -439,19 +439,19 @@
               ]
             }
           ],
-          "recentCitations": 28
+          "recentCitations": 31
         }
       ]
     },
     "conditional": {
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "papers": [
         {
           "id": "W2242818861",
           "title": "Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation",
           "url": "https://arxiv.org/abs/1308.3432",
           "date": "2013-08-15",
-          "citations": 5443,
+          "citations": 5462,
           "authors": [
             {
               "name": "Yoshua Bengio",
@@ -465,14 +465,14 @@
               ]
             }
           ],
-          "recentCitations": 165
+          "recentCitations": 163
         },
         {
           "id": "W3040573126",
           "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
           "url": "https://arxiv.org/abs/2006.16668",
           "date": "2020-06-30",
-          "citations": 2089,
+          "citations": 2095,
           "authors": [
             {
               "name": "Dmitry Lepikhin",
@@ -487,7 +487,7 @@
           "title": "Adaptive Computation Time for Recurrent Neural Networks",
           "url": "https://arxiv.org/abs/1603.08983",
           "date": "2016-03-29",
-          "citations": 1329,
+          "citations": 1337,
           "authors": [
             {
               "name": "Alex Graves",
@@ -495,14 +495,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 81
+          "recentCitations": 83
         },
         {
           "id": "W3122317902",
           "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
           "url": "https://openalex.org/W3122317902",
           "date": "2021-05-03",
-          "citations": 1153,
+          "citations": 1159,
           "authors": [
             {
               "name": "Dmitry Lepikhin",
@@ -516,14 +516,14 @@
               ]
             }
           ],
-          "recentCitations": 48
+          "recentCitations": 50
         },
         {
           "id": "W2962944050",
           "title": "BlockDrop: Dynamic Inference Paths in Residual Networks",
           "url": "https://arxiv.org/abs/1711.08393",
           "date": "2018-06-01",
-          "citations": 662,
+          "citations": 664,
           "authors": [
             {
               "name": "Zuxuan Wu",
@@ -537,7 +537,7 @@
               ]
             }
           ],
-          "recentCitations": 7
+          "recentCitations": 8
         },
         {
           "id": "W7125931475",
@@ -558,7 +558,7 @@
               ]
             }
           ],
-          "recentCitations": 5
+          "recentCitations": 4
         },
         {
           "id": "W7126229854",
@@ -618,14 +618,14 @@
               ]
             }
           ],
-          "recentCitations": 5
+          "recentCitations": 4
         },
         {
           "id": "W7106666606",
           "title": "Mixture of Horizons in Action Chunking",
           "url": "https://arxiv.org/abs/2511.19433",
           "date": "2026-09-29",
-          "citations": 50,
+          "citations": 51,
           "authors": [
             {
               "name": "Jing, Dong",
@@ -639,19 +639,19 @@
               ]
             }
           ],
-          "recentCitations": 6
+          "recentCitations": 7
         }
       ]
     },
     "moe": {
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "papers": [
         {
           "id": "W2581624817",
           "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
           "url": "https://arxiv.org/abs/1701.06538",
           "date": "2017-01-23",
-          "citations": 8304,
+          "citations": 8333,
           "authors": [
             {
               "name": "Noam Shazeer",
@@ -665,14 +665,14 @@
               ]
             }
           ],
-          "recentCitations": 343
+          "recentCitations": 337
         },
         {
           "id": "W3119866685",
           "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
           "url": "https://arxiv.org/abs/2101.03961",
           "date": "2021-01-11",
-          "citations": 5906,
+          "citations": 5925,
           "authors": [
             {
               "name": "William Fedus",
@@ -686,14 +686,14 @@
               ]
             }
           ],
-          "recentCitations": 260
+          "recentCitations": 254
         },
         {
           "id": "W4390723197",
           "title": "Mixtral of Experts",
           "url": "https://arxiv.org/abs/2401.04088",
           "date": "2024-01-08",
-          "citations": 5340,
+          "citations": 5353,
           "authors": [
             {
               "name": "Albert Qiaochu Jiang",
@@ -701,14 +701,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 111
+          "recentCitations": 108
         },
         {
           "id": "W4396815229",
           "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
           "url": "https://arxiv.org/abs/2405.04434",
           "date": "2024-05-07",
-          "citations": 2355,
+          "citations": 2365,
           "authors": [
             {
               "name": "DeepSeek-AI",
@@ -723,7 +723,7 @@
           "title": "Modeling Task Relationships in Multi-task Learning with Multi-gate Mixture-of-Experts",
           "url": "https://doi.org/10.1145/3219819.3220007",
           "date": "2018-07-19",
-          "citations": 2202,
+          "citations": 2204,
           "authors": [
             {
               "name": "Jiaqi Ma",
@@ -737,7 +737,7 @@
               ]
             }
           ],
-          "recentCitations": 38
+          "recentCitations": 34
         },
         {
           "id": "W4404308452",
@@ -758,14 +758,14 @@
               ]
             }
           ],
-          "recentCitations": 11
+          "recentCitations": 9
         },
         {
           "id": "W7224751515",
           "title": "Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI",
           "url": "https://arxiv.org/abs/2610.38095",
           "date": "2026-10-28",
-          "citations": 41,
+          "citations": 44,
           "authors": [
             {
               "name": "Nvidia Nvidia",
@@ -773,14 +773,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 22
+          "recentCitations": 24
         },
         {
           "id": "W7167854203",
           "title": "Scaling Mixture-of-Experts Video Pretraining for Embodied Intelligence",
           "url": "https://arxiv.org/abs/2607.07675",
           "date": "2026-07-08",
-          "citations": 41,
+          "citations": 42,
           "authors": [
             {
               "name": "Shuailei Ma",
@@ -788,14 +788,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 7
+          "recentCitations": 8
         },
         {
           "id": "W4404942814",
           "title": "Mixture of experts enables efficient, effective and interpretable protein representation",
           "url": "https://doi.org/10.1038/s41592-026-03410-5",
           "date": "2026-12-15",
-          "citations": 36,
+          "citations": 37,
           "authors": [
             {
               "name": "Ning Sun",
@@ -809,7 +809,7 @@
               ]
             }
           ],
-          "recentCitations": 1
+          "recentCitations": 2
         },
         {
           "id": "W7125788182",
@@ -835,14 +835,14 @@
       ]
     },
     "early-exit": {
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "papers": [
         {
           "id": "W2962677625",
           "title": "BranchyNet: Fast inference via early exiting from deep neural networks",
           "url": "https://doi.org/10.1109/icpr.2016.7900006",
           "date": "2016-12-01",
-          "citations": 2121,
+          "citations": 2124,
           "authors": [
             {
               "name": "Surat Teerapittayanon",
@@ -856,7 +856,7 @@
               ]
             }
           ],
-          "recentCitations": 46
+          "recentCitations": 43
         },
         {
           "id": "W3035038672",
@@ -877,14 +877,14 @@
               ]
             }
           ],
-          "recentCitations": 21
+          "recentCitations": 20
         },
         {
           "id": "W4402671987",
           "title": "LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding",
           "url": "https://arxiv.org/abs/2404.16710",
           "date": "2024-01-01",
-          "citations": 610,
+          "citations": 613,
           "authors": [
             {
               "name": "Mostafa Elhoushi",
@@ -892,7 +892,7 @@
               "institutions": []
             }
           ],
-          "recentCitations": 70
+          "recentCitations": 67
         },
         {
           "id": "W3033737024",
@@ -934,7 +934,7 @@
               ]
             }
           ],
-          "recentCitations": 2
+          "recentCitations": 1
         },
         {
           "id": "W7131862339",
@@ -1004,7 +1004,7 @@
           "title": "On-Device Multimodal Small Language Models for Privacy- Preserving Edge Intelligence Through Quantization Pruning Distillation and Energy-Efficient Inference",
           "url": "https://doi.org/10.56201/wjimt.v9.no12.2025.pg271.302",
           "date": "2026-10-05",
-          "citations": 18,
+          "citations": 19,
           "authors": [
             {
               "name": "Stanley Nwakamma",
@@ -1045,14 +1045,14 @@
       ]
     },
     "audio": {
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "papers": [
         {
           "id": "W4388718054",
           "title": "Qwen-Audio: Advancing Universal Audio Understanding via Unified Large-Scale Audio-Language Models",
           "url": "https://arxiv.org/abs/2311.07919",
           "date": "2023-11-14",
-          "citations": 1129,
+          "citations": 1130,
           "authors": [
             {
               "name": "Yunfei Chu",
@@ -1067,7 +1067,7 @@
           "title": "Audio Flamingo 3: Advancing Audio Intelligence with Fully Open Large Audio Language Models",
           "url": "https://arxiv.org/abs/2507.08128",
           "date": "2025-01-01",
-          "citations": 487,
+          "citations": 488,
           "authors": [
             {
               "name": "Sreyan Ghosh",
@@ -1081,7 +1081,7 @@
               ]
             }
           ],
-          "recentCitations": 16
+          "recentCitations": 15
         },
         {
           "id": "W4402684170",
@@ -1102,7 +1102,7 @@
               ]
             }
           ],
-          "recentCitations": 14
+          "recentCitations": 13
         },
         {
           "id": "W7133212838",
@@ -1123,7 +1123,7 @@
               ]
             }
           ],
-          "recentCitations": 3
+          "recentCitations": 2
         },
         {
           "id": "W4391591726",
@@ -1207,7 +1207,7 @@
               ]
             }
           ],
-          "recentCitations": 5
+          "recentCitations": 4
         },
         {
           "id": "W7204239488",
@@ -1248,14 +1248,14 @@
       ]
     },
     "loop": {
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "papers": [
         {
           "id": "W4407310640",
           "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
           "url": "https://arxiv.org/abs/2502.05171",
           "date": "2025-01-01",
-          "citations": 884,
+          "citations": 904,
           "authors": [
             {
               "name": "Jonas Geiping",
@@ -1274,14 +1274,14 @@
               ]
             }
           ],
-          "recentCitations": 157
+          "recentCitations": 172
         },
         {
           "id": "W4318719568",
           "title": "Looped Transformers as Programmable Computers",
           "url": "https://arxiv.org/abs/2301.13196",
           "date": "2023-07-03",
-          "citations": 500,
+          "citations": 511,
           "authors": [
             {
               "name": "Angeliki Giannou",
@@ -1300,14 +1300,14 @@
               ]
             }
           ],
-          "recentCitations": 74
+          "recentCitations": 84
         },
         {
           "id": "W4414850566",
           "title": "Reasoning with Latent Thoughts: On the Power of Looped Transformers",
           "url": "https://arxiv.org/abs/2502.17416",
           "date": "2025-05-01",
-          "citations": 467,
+          "citations": 478,
           "authors": [
             {
               "name": "Nikunj Saunshi",
@@ -1321,14 +1321,14 @@
               ]
             }
           ],
-          "recentCitations": 68
+          "recentCitations": 78
         },
         {
           "id": "W4388962886",
           "title": "Looped Transformers are Better at Learning Learning Algorithms",
           "url": "https://arxiv.org/abs/2311.12424",
           "date": "2024-05-31",
-          "citations": 228,
+          "citations": 235,
           "authors": [
             {
               "name": "Yang Liu",
@@ -1342,14 +1342,14 @@
               ]
             }
           ],
-          "recentCitations": 28
+          "recentCitations": 34
         },
         {
           "id": "W4403788968",
           "title": "Looped Transformers for Length Generalization",
           "url": "https://arxiv.org/abs/2409.15647",
           "date": "2025-05-01",
-          "citations": 164,
+          "citations": 168,
           "authors": [
             {
               "name": "Fan, Ying",
@@ -1363,14 +1363,14 @@
               ]
             }
           ],
-          "recentCitations": 18
+          "recentCitations": 22
         },
         {
           "id": "W4416191651",
           "title": "Think-at-Hard: Dynamic Looped Transformers for Improved Reasoning",
           "url": "https://arxiv.org/abs/2511.08577",
           "date": "2026-09-29",
-          "citations": 53,
+          "citations": 56,
           "authors": [
             {
               "name": "Tianyu Fu",
@@ -1384,7 +1384,7 @@
               ]
             }
           ],
-          "recentCitations": 9
+          "recentCitations": 12
         },
         {
           "id": "W7206177337",
@@ -1420,14 +1420,14 @@
               ]
             }
           ],
-          "recentCitations": 13
+          "recentCitations": 11
         },
         {
           "id": "W7213394090",
           "title": "LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers",
           "url": "https://arxiv.org/abs/2609.17184",
           "date": "2026-09-15",
-          "citations": 36,
+          "citations": 37,
           "authors": [
             {
               "name": "SangLyul Cho",
@@ -1441,14 +1441,14 @@
               ]
             }
           ],
-          "recentCitations": 16
+          "recentCitations": 17
         },
         {
           "id": "W7169794564",
           "title": "Looped Latent Attention: Cross-Loop KV Compression for Looped Transformers",
           "url": "https://arxiv.org/abs/2607.15456",
           "date": "2026-07-16",
-          "citations": 34,
+          "citations": 35,
           "authors": [
             {
               "name": "James O’ Neill",
@@ -1460,19 +1460,19 @@
               ]
             }
           ],
-          "recentCitations": 10
+          "recentCitations": 11
         }
       ]
     },
     "voice-agent": {
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "papers": [
         {
           "id": "W4404390495",
           "title": "Freeze-Omni: A Smart and Low Latency Speech-to-speech Dialogue Model with Frozen LLM",
           "url": "https://arxiv.org/abs/2411.00774",
           "date": "2025-10-06",
-          "citations": 272,
+          "citations": 276,
           "authors": [
             {
               "name": "Xiong Wang",
@@ -1486,7 +1486,7 @@
               ]
             }
           ],
-          "recentCitations": 30
+          "recentCitations": 32
         },
         {
           "id": "W4409749042",
@@ -1561,7 +1561,7 @@
           "title": "DuplexCascade: Full-Duplex Speech-to-Speech Dialogue with VAD-Free Cascaded ASR-LLM-TTS Pipeline and Micro-Turn Optimization",
           "url": "https://arxiv.org/abs/2603.09180",
           "date": "2026-03-10",
-          "citations": 20,
+          "citations": 21,
           "authors": [
             {
               "name": "Jianing Yang",
@@ -1575,7 +1575,7 @@
               ]
             }
           ],
-          "recentCitations": 4
+          "recentCitations": 5
         },
         {
           "id": "W7204227414",
@@ -1601,7 +1601,7 @@
           "title": "$τ$-Voice: Benchmarking Full-Duplex Voice Agents on Real-World Domains",
           "url": "https://arxiv.org/abs/2603.13686",
           "date": "2026-09-29",
-          "citations": 83,
+          "citations": 85,
           "authors": [
             {
               "name": "Soham Ray",
@@ -1613,7 +1613,7 @@
               ]
             }
           ],
-          "recentCitations": 21
+          "recentCitations": 23
         },
         {
           "id": "W7161276830",
@@ -1679,14 +1679,14 @@
       ]
     },
     "speculative-decoding": {
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "papers": [
         {
           "id": "W4310561894",
           "title": "Fast Inference from Transformers via Speculative Decoding",
           "url": "https://arxiv.org/abs/2211.17192",
           "date": "2023-07-03",
-          "citations": 2919,
+          "citations": 2940,
           "authors": [
             {
               "name": "Yaniv Leviathan",
@@ -1700,14 +1700,14 @@
               ]
             }
           ],
-          "recentCitations": 313
+          "recentCitations": 309
         },
         {
           "id": "W4319166707",
           "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
           "url": "https://arxiv.org/abs/2302.01318",
           "date": "2023-02-02",
-          "citations": 1762,
+          "citations": 1774,
           "authors": [
             {
               "name": "Charlie Chen",
@@ -1715,14 +1715,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 148
+          "recentCitations": 149
         },
         {
           "id": "W4391335474",
           "title": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty",
           "url": "https://arxiv.org/abs/2401.15077",
           "date": "2024-07-08",
-          "citations": 1024,
+          "citations": 1034,
           "authors": [
             {
               "name": "Yuhui Li",
@@ -1736,14 +1736,14 @@
               ]
             }
           ],
-          "recentCitations": 100
+          "recentCitations": 101
         },
         {
           "id": "W4402671987",
           "title": "LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding",
           "url": "https://arxiv.org/abs/2404.16710",
           "date": "2024-01-01",
-          "citations": 610,
+          "citations": 613,
           "authors": [
             {
               "name": "Mostafa Elhoushi",
@@ -1751,14 +1751,14 @@
               "institutions": []
             }
           ],
-          "recentCitations": 70
+          "recentCitations": 67
         },
         {
           "id": "W4402683901",
           "title": "Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding",
           "url": "https://arxiv.org/abs/2401.07851",
           "date": "2024-01-01",
-          "citations": 482,
+          "citations": 485,
           "authors": [
             {
               "name": "Heming Xia",
@@ -1772,14 +1772,14 @@
               ]
             }
           ],
-          "recentCitations": 30
+          "recentCitations": 29
         },
         {
           "id": "W7128006584",
           "title": "DFlash: Block Diffusion for Flash Speculative Decoding",
           "url": "https://arxiv.org/abs/2602.06036",
           "date": "2026-09-29",
-          "citations": 346,
+          "citations": 357,
           "authors": [
             {
               "name": "Jian Chen",
@@ -1793,14 +1793,14 @@
               ]
             }
           ],
-          "recentCitations": 77
+          "recentCitations": 83
         },
         {
           "id": "W7167612858",
           "title": "DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation",
           "url": "https://arxiv.org/abs/2607.05147",
           "date": "2026-07-06",
-          "citations": 186,
+          "citations": 192,
           "authors": [
             {
               "name": "Xin Cheng",
@@ -1819,14 +1819,14 @@
               ]
             }
           ],
-          "recentCitations": 42
+          "recentCitations": 45
         },
         {
           "id": "W7154242594",
           "title": "SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding",
           "url": "https://arxiv.org/abs/2604.09557",
           "date": "2026-09-29",
-          "citations": 52,
+          "citations": 53,
           "authors": [
             {
               "name": "Talor Abramovich",
@@ -1840,14 +1840,14 @@
               ]
             }
           ],
-          "recentCitations": 9
+          "recentCitations": 10
         },
         {
           "id": "W7139955336",
           "title": "SpecForge: A Flexible and Efficient Open-Source Training Framework for Speculative Decoding",
           "url": "https://arxiv.org/abs/2603.18567",
           "date": "2026-09-29",
-          "citations": 43,
+          "citations": 44,
           "authors": [
             {
               "name": "Shenggui Li",
@@ -1861,14 +1861,14 @@
               ]
             }
           ],
-          "recentCitations": 9
+          "recentCitations": 10
         },
         {
           "id": "W7133220763",
           "title": "LK Losses: Direct Acceptance Rate Optimization for Speculative Decoding",
           "url": "https://arxiv.org/abs/2602.23881",
           "date": "2026-09-29",
-          "citations": 40,
+          "citations": 41,
           "authors": [
             {
               "name": "Alexander Samarin",

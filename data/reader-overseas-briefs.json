@@ -965,6 +965,32 @@
       "summaryEn": "GlanceAgent displays AI agent activity in the GNOME top bar, requiring GNOME 46 to 51 on Wayland, Python 3.9 or newer, and Claude Code or OpenCode 2.",
       "summaryZh": "GlanceAgent 在 GNOME 顶部栏中显示 AI 智能体活动，要求在 Wayland 上使用 GNOME 46 至 51，以及 Python 3.9 或更高版本，并使用 Claude Code 或 OpenCode 2。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/7ucina/yaruo-aa-base": {
+      "sourceTitle": "Yaruo-AA-Base: Language Models for Shift_JIS ASCII Art",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Yaruo-AA-Base：用于Shift_JIS ASCII艺术的语言模型",
+      "summaryEn": "Yaruo-AA-Base is a character-level 2D-RoPE language model trained for generating Japanese Shift_JIS ASCII art, with 195M and 63M versions available for drawing one character at a time.",
+      "summaryZh": "Yaruo-AA-Base 是一个字符级 2D-RoPE 语言模型，专为生成日语 Shift_JIS ASCII 艺术图而训练，提供 195M 和 63M 两个版本，可一次绘制一个字符。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/robinsadeghpour/mx-agents": {
+      "sourceTitle": "Show HN: Mx, a coordination layer for parallel coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Mx：面向并行编程智能体的协调层",
+      "summaryEn": "Mx is a local coordination layer for parallel coding agents that enables agents with shell access to share plans, check for overlapping edits, and split work across Git worktrees, using SQLite and avoiding file locking or model calls.",
+      "summaryZh": "Mx 是一个面向并行编程智能体的本地协调层，它使拥有 shell 访问权限的智能体能够共享计划、检查编辑重叠，并在 Git 工作树之间拆分工作，采用 SQLite，同时避免文件锁定或模型调用。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://sh.reddit.com/r/ExperiencedDevs/comments/1yxfmfv/the_unreadability_of_llmgenerated_text_and_you/": {
+      "sourceTitle": "The Unreadability of LLM-Generated Text and You",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型生成文本的可读性难题与你",
+      "summaryEn": "The Unreadability of LLM-Generated Text and You",
+      "summaryZh": "这条动态的主题是“大语言模型生成文本的可读性难题与你”。"
     }
   }
 }
