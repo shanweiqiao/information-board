@@ -8,33 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://jt-home-build.web.app/blog/llm-agent-edits-a-house.html": {
-      "sourceTitle": "Letting an LLM edit a 3D house without breaking the stairs",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "让大语言模型编辑三维房屋且不破坏楼梯",
-      "summaryEn": "Letting an LLM edit a 3D house without breaking the stairs requires a single JSON spec, walls derived from rooms, and rigorous geometry checks.",
-      "summaryZh": "要让大语言模型编辑一座不破坏楼梯的3D房屋，需要一个单一的JSON规范、由房间派生的墙体以及严格的几何检查。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/TysonLabs/lazyide": {
-      "sourceTitle": "Show HN: LazyIDE – A non-modal terminal IDE in Rust built for coding agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "LazyIDE——专为编程智能体打造的 Rust 非模态终端 IDE",
-      "summaryEn": "LazyIDE is a lightweight terminal IDE built with Rust and ratatui, offering features like file tree, tabbed editing, and LSP support, all in a single binary for use with agentic coding tools.",
-      "summaryZh": "LazyIDE 是一个基于 Rust 和 ratatui 构建的轻量级终端 IDE，具备文件树、标签页编辑和 LSP 支持等功能，全部集成于单个二进制文件中，可供智能体编码工具使用。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/vllm-project/vllm": {
-      "sourceTitle": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "面向大语言模型的高吞吐、内存高效推理与服务引擎",
-      "summaryEn": "A high-throughput and memory-efficient inference and serving engine for LLMs, developed by vLLM, supports 200+ model architectures and is easy to use.",
-      "summaryZh": "由vLLM开发的一款面向大语言模型的高吞吐、内存高效的推理与服务引擎，支持200多种模型架构，且易于使用。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html": {
       "sourceTitle": "Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5",
       "scope": "excerpt",
@@ -991,6 +964,42 @@
       "titleZh": "大语言模型生成文本的可读性难题与你",
       "summaryEn": "The Unreadability of LLM-Generated Text and You",
       "summaryZh": "这条动态的主题是“大语言模型生成文本的可读性难题与你”。"
+    },
+    "https://github.com/aashsach/bloodstream": {
+      "sourceTitle": "Bloodstream: Real-time voice agents in Blood",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Bloodstream：Blood中的实时语音智能体",
+      "summaryEn": "Bloodstream enables real-time voice agents in Blood, inspired by Pipecat, with features like turn detection, speech streaming, and multi-turn conversations, requiring no microphone or API key.",
+      "summaryZh": "Bloodstream 支持在 Blood 中实现受 Pipecat 启发的实时语音智能体，具备轮次检测、语音流传输和多轮对话等功能，无需麦克风或 API 密钥。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/kevinpdev/rl-step-by-step/blob/main/blog.ipynb": {
+      "sourceTitle": "A visual, step-by-step example of reinforcement learning for LLM agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "面向大语言模型智能体的强化学习可视化分步示例",
+      "summaryEn": "A visual, step-by-step example of reinforcement learning for LLM agents, using the rl-step-by-step/blog.ipynb notebook.",
+      "summaryZh": "面向大语言模型智能体的强化学习的可视化分步示例，使用 rl-step-by-step/blog.ipynb 笔记本。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://lock.dariodaddamio.com/": {
+      "sourceTitle": "Region locks in Rust to stop coding agents rewriting set-in-stone code",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "某地区锁定Rust，阻止编程智能体重写已成定局的代码",
+      "summaryEn": "Region locks in Rust to prevent coding agents from altering locked parts of a repository, adding 1-10 ms to an edit.",
+      "summaryZh": "Rust 中的区域锁定可防止编程智能体修改仓库中被锁定的部分，每次编辑会增加 1-10 毫秒。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.popularmechanics.com/science/health/a65227001/lucid-dreaming-altered-state-of-consciousness/": {
+      "sourceTitle": "Co-LMLM: Continuous-Query Limited Memory Language Models",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Co-LMLM：连续查询有限记忆语言模型",
+      "summaryEn": "The text describes a scenario where a person experiences a lucid dream, taking control of their dream to avoid a dangerous situation, highlighting the concept of lucid dreaming and its potential for real-world application.",
+      "summaryZh": "该文本描述了一种情境：一个人经历清醒梦，掌控自己的梦境以避开危险处境，突出了清醒梦的概念及其在现实世界中的潜在应用。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
