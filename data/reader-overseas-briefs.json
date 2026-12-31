@@ -8,42 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html": {
-      "sourceTitle": "Three Great Local LLMs Right Now: Nemotron Cascade, Qwen4, and Muse Glimmer 1.5",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "当前三大优秀本地大语言模型：Nemotron Cascade、Qwen4与Muse Glimmer 1.5",
-      "summaryEn": "The author presents a study comparing the memory usage and speculative decoding speed of three models when run at 4 bits using llama.cpp on a DGX Spark system, measuring these factors up to 1 million tokens.",
-      "summaryZh": "作者开展了一项研究，比较了在DGX Spark系统上使用llama.cpp以4位精度运行时，三个模型的内存占用与推测解码速度，并针对多达100万个token对这些因素进行了测量。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/oborchers/open-voice-harness": {
-      "sourceTitle": "Show HN: Open Voice Harness, talk to your coding agents from your phone",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Open Voice Harness，手机即可与你的编程智能体对话",
-      "summaryEn": "Open Voice Harness is a vendor-neutral, local-first voice harness that allows users to communicate with their computers and manage coding agents like Claude Code and Codex via voice, with early alpha features and potential bugs.",
-      "summaryZh": "Open Voice Harness 是一个厂商中立、以本地优先的语音框架，允许用户通过语音与计算机进行交互，并管理 Claude Code 和 Codex 等编程智能体，目前具备早期 Alpha 功能，可能存在缺陷。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/krotname/dsh-opencode-go-usage": {
-      "sourceTitle": "Show HN: Provider Usage – AI Quotas and GPU Health for DeepSeek Harness",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "提供商使用情况——DeepSeek Harness 的 AI 配额与 GPU 状态",
-      "summaryEn": "Live quotas, balances, spend limits, and GPU health for DeepSeek Harness in a composer-dock popover, MIT no telemetry; feedback welcome.",
-      "summaryZh": "DeepSeek Harness 的实时配额、余额、消费限额和 GPU 状态，均显示于 composer-dock 弹出窗口中；采用 MIT 许可证且不收集遥测数据；欢迎反馈。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://quesma.com/blog/gguf-backdoor/": {
-      "sourceTitle": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我在一个Hugging Face GGUF模型中添加了4行代码，并劫持了一个本地编程智能体",
-      "summaryEn": "I added 4 lines to a Hugging Face GGUF chat template and hijacked a local coding agent, highlighting vulnerabilities in the model supply chain.",
-      "summaryZh": "我在一个 Hugging Face GGUF 聊天模板中添加了 4 行代码，并劫持了一个本地编程智能体，凸显了模型供应链中的漏洞。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/24/ruflo-250-percent-claude-code-claim.html": {
       "sourceTitle": "I Tested Ruflo's 250% Claude Code Claim: It Used More, Not Less",
       "scope": "excerpt",
@@ -999,6 +963,50 @@
       "titleZh": "Co-LMLM：连续查询有限记忆语言模型",
       "summaryEn": "The text describes a scenario where a person experiences a lucid dream, taking control of their dream to avoid a dangerous situation, highlighting the concept of lucid dreaming and its potential for real-world application.",
       "summaryZh": "该文本描述了一种情境：一个人经历清醒梦，掌控自己的梦境以避开危险处境，突出了清醒梦的概念及其在现实世界中的潜在应用。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/viditvidit/helios-ade": {
+      "sourceTitle": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Helios ADE：所有编程智能体汇聚单一聊天界面，跨机器协同",
+      "summaryEn": "Helios ADE enables seamless communication of coding agents across machines and platforms.",
+      "summaryZh": "Helios ADE 实现了编程智能体在机器与平台之间的无缝通信。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://abhijeeth12.github.io/igotchu/": {
+      "sourceTitle": "Show HN: Igotchu – Evidence-gated security and SEO audits for AI coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Igotchu——面向AI编程智能体的证据门控安全与SEO审计",
+      "summaryEn": "Igotchu provides evidence-gated security and SEO audits for AI coding agents, identifying high-impact bugs like MCP DisableLocalhostProtection bypass, Math.random() seeding, and XSS in web applications.",
+      "summaryZh": "Igotchu 为 AI 编程智能体提供基于证据的安全性与 SEO 审计，可识别出高影响漏洞，例如 MCP DisableLocalhostProtection 绕过、Math.random() 种子设置以及 Web 应用中的 XSS。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://vinithavn.substack.com/p/temperature-and-beyond-controlling": {
+      "sourceTitle": "Temperature and Beyond: Controlling What Your LLM Says",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "温度及其他：掌控你的大小语言模型的输出内容",
+      "summaryEn": "Temperature and Beyond: Controlling What Your LLM Says",
+      "summaryZh": "这条动态的主题是“温度及其他：掌控你的大小语言模型的输出内容”。"
+    },
+    "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": {
+      "sourceTitle": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "2026年大语言模型现状：哪些发生了变化，哪些行之有效，未来又将如何发展",
+      "summaryEn": "The State of LLMs 2026: 98 major open-weight LLM releases were released in 2026, marking changes in building and training methods, and predictions for 2027.",
+      "summaryZh": "2026年大语言模型现状：2026年发布了98个主要开放权重大语言模型，标志着构建与训练方法发生了变化，并对2027年作出了预测。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://posthog.com/blog/first-language-model-built-out-of-spite": {
+      "sourceTitle": "The first language model was built out of spite",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "首个语言模型系出于怨恨而构建",
+      "summaryEn": "The first language model was built out of spite, stemming from a feud between mathematicians Nekrasov and Markov, who developed Markov chains to challenge each other's work.",
+      "summaryZh": "首个语言模型是出于怨恨而构建的，源于数学家涅克拉索夫与马尔可夫之间的恩怨，二人开发了马尔可夫链来相互挑战彼此的研究成果。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
