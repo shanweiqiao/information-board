@@ -1,6 +1,18 @@
 {
   "codex": [
     {
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "account": "thsottiaux",
+      "id": "2138509638547222619",
+      "at": "2026-12-31T05:36:44.074Z",
+      "tags": [
+        "官方预告"
+      ],
+      "summary": "官方预告将重置额度。",
+      "original": "Tomorrow = Reset",
+      "autoSummary": true
+    },
+    {
       "url": "https://x.com/thsottiaux/status/2138086935554113935",
       "account": "thsottiaux",
       "id": "2138086935554113935",
@@ -117,19 +129,6 @@
       "nextResetBy": "2026-12-03T08:00:00Z",
       "summary": "Tibo 确认这轮全局重置已经完成。他同时预告，美西时间 12 月 2 日结束前会再重置一次，约为北京时间 12 月 3 日 16:00 前。具体时刻以原帖后续为准。",
       "original": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
-      "communityObserved": true
-    },
-    {
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
-      "account": "thsottiaux",
-      "id": "2127647342405054646",
-      "at": "2026-12-01T06:13:50.862Z",
-      "estimatedResetAt": "2026-12-02T00:00:00Z",
-      "tags": [
-        "官方预告"
-      ],
-      "summary": "Tibo 预告美西时间 12 月 1 日 16:00 左右进行全局重置，对应北京时间 12 月 2 日 08:00 左右。",
-      "original": "Global reset tomorrow around 4pm PST. We're so back",
       "communityObserved": true
     }
   ],
