@@ -8,33 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://github.com/vivekrajanna/talktrace": {
-      "sourceTitle": "TalkTrace – Self-Hosted Voice and DOM Feedback SDK with Coding Agent Fix Prompts",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "TalkTrace——支持编程智能体修复提示的自托管语音与DOM反馈SDK",
-      "summaryEn": "TalkTrace is an open-source, self-hosted SDK that converts spoken bug reports into audio notes, Jira/GitHub tickets, and Coding Agent Fix Prompts, using DuckDB and Gemini or local Ollama for processing.",
-      "summaryZh": "TalkTrace 是一个开源、自托管的 SDK，可将口头缺陷报告转换为音频笔记、Jira/GitHub 工单以及编程智能体修复提示，采用 DuckDB 和 Gemini 或本地 Ollama 进行处理。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://codecut.ai/test-llm-app-vcrpy/": {
-      "sourceTitle": "Replaying recorded LLM calls to make tests cheap",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "回放已录制的大小语言模型调用，以降低测试成本",
-      "summaryEn": "The text discusses how LLM tests that involve the model can be slow and costly, and introduces VCR.py as a tool that records each model response once and replays it to make tests faster and more stable, comparing it to other linters like ty, mypy, Pyright, and Pyrefly.",
-      "summaryZh": "该文本探讨了涉及大语言模型的测试可能为何缓慢且成本高昂，并介绍了 VCR.py 这一工具，它仅录制每个模型响应一次并重放该响应，从而让测试更快、更稳定，同时还将其与其他 lint 工具如 ty、mypy、Pyright 和 Pyrefly 进行了比较。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://blog.gaborkozar.me/2026/12/23/against-agentic-coding.html": {
-      "sourceTitle": "Against Agentic Coding",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "对抗智能体编程",
-      "summaryEn": "The text discusses the author's personal experience with AI agents in coding, highlighting their limitations and the prevalence of AI code writing among developers.",
-      "summaryZh": "该文本探讨了作者在编码过程中与AI智能体的个人经历，强调了这些智能体的局限性以及AI代码编写在开发者中的普遍性。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://quesma.com/blog/backdooring-open-weight-models/": {
       "sourceTitle": "We backdoored an open-weight model in a day",
       "scope": "excerpt",
@@ -1042,6 +1015,24 @@
       "titleZh": "Rsi_sunyata——对重新计算失败的答案，大语言模型不予提供",
       "summaryEn": "RSI_sunyata is a verification layer around an external LLM that checks model outputs and self-improvement through recomputation and structural validation.",
       "summaryZh": "RSI_sunyata 是围绕外部大语言模型的一个验证层，它通过重新计算和结构验证来检查模型输出与自我改进。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/getapi-pro/llm-cache-audit": {
+      "sourceTitle": "Show HN: LLM-cache-audit – 60s CLI to test if a proxy strips prompt caching",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型缓存审计——60秒CLI，用于检测代理是否清除提示词缓存",
+      "summaryEn": "LLM-cache-audit is a zero-dependency CLI tool to verify prompt caching, thinking.signature integrity, OpenAI responses, and billing receipts for Anthropic or OpenAI-compatible APIs.",
+      "summaryZh": "LLM-cache-audit 是一个零依赖的 CLI 工具，用于验证提示词缓存、thinking.signature 完整性、OpenAI 响应，以及 Anthropic 或兼容 OpenAI 的 API 的账单收据。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/Tedia-Digital/review-canvas": {
+      "sourceTitle": "Review Canvas – a skill that helps coding agents communicate visually",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "代码审查画布——一项助力编程智能体进行可视化交流的能力",
+      "summaryEn": "Review Canvas simplifies reviewing long agent chats by presenting decisions and work in a single browser page, enhancing clarity and reducing cognitive overload for coding agents like Claude Code, Codex, and Grok Bot.",
+      "summaryZh": "代码审查画布通过将决策和工作内容呈现在单个浏览器页面中，简化了对长篇智能体聊天的审查，从而提升了清晰度，并减轻了 Claude Code、Codex 和 Grok Bot 等编程智能体的认知负荷。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
