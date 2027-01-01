@@ -8,24 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/24/ruflo-250-percent-claude-code-claim.html": {
-      "sourceTitle": "I Tested Ruflo's 250% Claude Code Claim: It Used More, Not Less",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我实测Ruflo所谓Claude Code用量提升250%的说法：实际用量更高，并非更低",
-      "summaryEn": "The author presents that Ruflo's documentation claims it extends Claude Code subscriptions by 250%, with test results showing higher costs compared to plain Claude Code and a swarm.",
-      "summaryZh": "作者指出，Ruflo 的文档声称可将 Claude Code 订阅量扩展 250%，测试结果显示，与普通 Claude Code 和 Swarm 相比，其成本更高。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.pikachu.sh/": {
-      "sourceTitle": "Pikachu.sh: A tiny, fast, & token efficient coding agent",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Pikachu.sh：小巧、快速且 Token 效率高的编程智能体",
-      "summaryEn": "Pikachu.sh is a fast, minimal coding agent for the terminal and Node.js.",
-      "summaryZh": "Pikachu.sh 是一个面向终端和 Node.js 的快速、极简的编程智能体。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://github.com/hashgrid-labs/kvbits": {
       "sourceTitle": "Show HN: Compressing LLM KV caches 72x, faster and almost lossless",
       "scope": "excerpt",
@@ -1007,6 +989,50 @@
       "titleZh": "首个语言模型系出于怨恨而构建",
       "summaryEn": "The first language model was built out of spite, stemming from a feud between mathematicians Nekrasov and Markov, who developed Markov chains to challenge each other's work.",
       "summaryZh": "首个语言模型是出于怨恨而构建的，源于数学家涅克拉索夫与马尔可夫之间的恩怨，二人开发了马尔可夫链来相互挑战彼此的研究成果。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://code-vision-model.com/": {
+      "sourceTitle": "Coding Agents Are State-of-the-Art Computer Vision Models",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "编程智能体为最先进的计算机视觉模型",
+      "summaryEn": "Coding agents achieve better performance on five out of nine tasks compared to specialists on video inputs without task-specific training or learned predictors.",
+      "summaryZh": "与视频输入领域的专家相比，在未进行任务特定训练或学习到的预测器的情况下，编程智能体在九项任务中的五项上取得了更好的性能。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://river.ai/river-1-base": {
+      "sourceTitle": "River-1-Base: 2.66T-parameter open-weight model",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "River-1-Base：2.66万亿参数开放权重模型",
+      "summaryEn": "River-1-Base is a 2.66T-parameter open-weight foundation model with 52.8B active parameters, pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs.",
+      "summaryZh": "River-1-Base 是一个拥有 2.66 万亿参数的开放权重基础模型，活跃参数为 528 亿，在 2,304 块 NVIDIA GB300 GPU 上使用 15.42 万亿个 token 进行了预训练。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://ja.ck.ac/modulation-lens/": {
+      "sourceTitle": "Reading the workspace of language models via directed modulation",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "通过定向调制读取语言模型的工作空间",
+      "summaryEn": "Reading the workspace of language models via directed modulation",
+      "summaryZh": "这条动态的主题是“通过定向调制读取语言模型的工作空间”。"
+    },
+    "https://github.com/1timnightingale/neuroSymbolic": {
+      "sourceTitle": "Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "神经符号MCP微内核——本地14B大语言模型上实现100%兼容",
+      "summaryEn": "Neuro-symbolic MCP microkernel achieves 100% policy compliance on a local 14B LLM without requiring frontier APIs, weight fine-tuning, or repetitive prompts, demonstrating a lean, open-weight model approach.",
+      "summaryZh": "神经符号MCP微内核在本地140亿参数大语言模型上实现了100%策略合规，无需前沿API、权重微调或重复提示，展现了精简的开放权重模型方案。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://huggingface.co/blog/agentic-resource-discovery": {
+      "sourceTitle": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "智能体资源发现1.0与Banyan：连接智能体与全球开放数据",
+      "summaryEn": "Agentic Resource Discovery 1.0 and Banyan enable agents to discover and access open data from publishers like the SEC and World Bank, using the Open Knowledge Format to find exact variables and live numbers directly.",
+      "summaryZh": "智能体资源发现 1.0 和 Banyan 能够使智能体发现并访问来自美国证券交易委员会和世界银行等发布机构的开放数据，利用开放知识格式直接查找确切变量和实时数值。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

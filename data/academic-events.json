@@ -5,8 +5,8 @@
       "checkedAt": "2026-12-31T18:53:39Z"
     },
     "ellis": {
-      "localDay": "2026-12-31",
-      "checkedAt": "2026-12-31T02:51:13Z"
+      "localDay": "2027-01-01",
+      "checkedAt": "2027-01-01T00:49:24Z"
     },
     "stanford-hai": {
       "localDay": "2026-12-31",
@@ -14,15 +14,6 @@
     }
   },
   "events": [
-    {
-      "title": "第 85 期 MLNLP 学术Talk",
-      "url": "https://mlnlpworld.com/activity.html?type=3&id=85",
-      "kind": "talk",
-      "startDay": "2026-07-04",
-      "startAt": "2026-07-04T01:00:00Z",
-      "replay": "https://www.bilibili.com/video/BV1RFNX6DEca",
-      "source": "mlnlp"
-    },
     {
       "title": "第 86 期 MLNLP 学术Talk",
       "url": "https://mlnlpworld.com/activity.html?type=3&id=86",

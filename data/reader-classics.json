@@ -654,6 +654,34 @@
       }
     },
     {
+      "id": "W2170240176",
+      "year": 2015,
+      "title": "Character-level Convolutional Networks for Text Classification",
+      "alias": "Zhang et al.",
+      "author": "Xiang Zhang",
+      "topic": "language",
+      "url": "https://arxiv.org/abs/1509.01626",
+      "citations": 6502,
+      "zh": "本文引入了字符级卷积网络（ConvNets），用于捕捉文本中的局部模式以进行分类。",
+      "en": "The paper introduces character-level convolutional networks (ConvNets) to capture local patterns in text for classification.",
+      "brief": {
+        "background": {
+          "zh": "文本分类任务需要对文本数据进行有效的表征，而词袋模型和n元语法等传统方法在捕捉上下文信息方面存在局限性。",
+          "en": "Text classification tasks require effective representation of textual data, and traditional methods such as bag of words and n-grams have limitations in capturing contextual information."
+        },
+        "contribution": {
+          "zh": "该研究表明，字符级卷积神经网络能够在文本分类中取得最先进或具有竞争力的结果。",
+          "en": "The study demonstrates that character-level ConvNets can achieve state-of-the-art or competitive results in text classification."
+        },
+        "effect": {
+          "zh": "字符级卷积神经网络在大规模数据集上的文本分类任务中优于传统模型。",
+          "en": "Character-level ConvNets outperform traditional models on the task of text classification on large-scale datasets."
+        }
+      },
+      "addedAt": "2027-01-01",
+      "generated": true
+    },
+    {
       "id": "W1816313093",
       "year": 2016,
       "title": "Neural Machine Translation of Rare Words with Subword Units",
@@ -2126,5 +2154,5 @@
       "addedAt": "2026-12-28"
     }
   ],
-  "lastDiscovery": "2026-12-31"
+  "lastDiscovery": "2027-01-01"
 }
