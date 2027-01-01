@@ -8,24 +8,6 @@
       "summaryEn": "Cameron R. Wolfe explains how decision models return structured judgments for routing, classification, and tool selection. The article compares Jev, Kev, Mammoth, and Nimble and discusses confidence calibration and evaluation benchmarks.",
       "summaryZh": "Cameron R. Wolfe 介绍决策模型如何在智能体的路由、分类和工具选择中直接输出结构化判断，并比较 Jev、Kev、Mammoth 和 Nimble 的设计，解释置信度校准及基准评估。"
     },
-    "https://github.com/hashgrid-labs/kvbits": {
-      "sourceTitle": "Show HN: Compressing LLM KV caches 72x, faster and almost lossless",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "大语言模型KV缓存压缩72倍，速度更快且几乎无损",
-      "summaryEn": "72x smaller LLM KV caches, faster than bf16, 99.3% lossless, up to 64 concurrent 32k contexts on a single 24GB GPU.",
-      "summaryZh": "体积缩小72倍的大语言模型KV缓存，速度快于bf16，99.3%无损，单张24GB GPU上最多可支持64个并发的32k上下文。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://olivares.ai/blog/coding-agents-under-one-linux-uid": {
-      "sourceTitle": "Several people's coding agents under one Linux UID: what holds, what doesn't",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "同一 Linux UID 下的多个人所拥有的编程智能体：哪些可行，哪些不可行",
-      "summaryEn": "Several people's coding agents under one Linux UID share the same UID, making it difficult to distinguish between sessions and exposing potential security risks due to shared permissions and ownership.",
-      "summaryZh": "多个用户的编程智能体若处于同一个 Linux UID 下，则会共享同一 UID，这使得区分各个会话变得困难，并且由于权限和所有权共享而带来潜在的安全风险。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://github.com/vivekrajanna/talktrace": {
       "sourceTitle": "TalkTrace – Self-Hosted Voice and DOM Feedback SDK with Coding Agent Fix Prompts",
       "scope": "excerpt",
@@ -1033,6 +1015,33 @@
       "titleZh": "智能体资源发现1.0与Banyan：连接智能体与全球开放数据",
       "summaryEn": "Agentic Resource Discovery 1.0 and Banyan enable agents to discover and access open data from publishers like the SEC and World Bank, using the Open Knowledge Format to find exact variables and live numbers directly.",
       "summaryZh": "智能体资源发现 1.0 和 Banyan 能够使智能体发现并访问来自美国证券交易委员会和世界银行等发布机构的开放数据，利用开放知识格式直接查找确切变量和实时数值。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://cozec.github.io/silentdiff/": {
+      "sourceTitle": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "SilentDiff——审计你的AI编程智能体实际做了哪些改动，与你所要求的有何差异",
+      "summaryEn": "SilentDiff audits AI coding agents to reveal hidden changes, safety directives, and secrets, providing a local CLI tool with exit code 2 to stop sessions that violate safety protocols.",
+      "summaryZh": "SilentDiff 审计 AI 编程智能体，以揭示隐藏的变更、安全指令和机密信息，并提供一个退出码为 2 的本地 CLI 工具，用于终止违反安全协议的会话。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://cosenselabs.com/": {
+      "sourceTitle": "Show HN: A Memory-Augmented Large Language Model",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "记忆增强型大语言模型",
+      "summaryEn": "A Memory-Augmented Large Language Model addresses conversational AI memory issues through a memory layer encoder, with design, training, and early results.",
+      "summaryZh": "一种记忆增强型大语言模型通过记忆层编码器解决对话式AI的记忆问题，并包含设计、训练与早期结果。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/secondspecies02/RSI_SUNYATA": {
+      "sourceTitle": "Rsi_sunyata – Withhold LLM answers that fail recomputation",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Rsi_sunyata——对重新计算失败的答案，大语言模型不予提供",
+      "summaryEn": "RSI_sunyata is a verification layer around an external LLM that checks model outputs and self-improvement through recomputation and structural validation.",
+      "summaryZh": "RSI_sunyata 是围绕外部大语言模型的一个验证层，它通过重新计算和结构验证来检查模型输出与自我改进。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
