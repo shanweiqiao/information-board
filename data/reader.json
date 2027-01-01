@@ -272,8 +272,8 @@
   },
   "checks": {
     "spaces": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2026-12-31T18:53:40Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "lil-log": {
       "localDay": "2027-01-01",
@@ -332,8 +332,8 @@
       "checkedAt": "2027-01-01T08:34:16Z"
     },
     "hylee": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2026-12-31T18:53:40Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "arxiv-cl": {
       "localDay": "2027-01-01",
@@ -352,148 +352,148 @@
       "checkedAt": "2027-01-01T08:34:16Z"
     },
     "wechat-frontier": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-sota": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-ainlp": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-zhixingxing": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-liucongnlp": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-ai-tech-review": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-paperagent": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-deep-learning-nlp": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-scir": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-caai": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-jiqizhixin": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-ai-frontline": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-paperweekly": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-giantpandallm": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-qingke-ai": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-ml-nlp": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-msra": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-zhuanzhi": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-xixiaoyao": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-extrememart": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "qwen-audio-jev": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "qwen-audio-agent-releases": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "livekit-agents-releases": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "pipecat-releases": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-qbitai": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-aiera": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "wechat-aigc-community": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "qwen-models": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "qwen-audio-models": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "deepseek-models": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "glm-models": {
-      "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "localDay": "2027-01-02",
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "openai-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "anthropic-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "deepmind-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "mistral-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "worldlabs-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "fei-fei-blog": {
       "localDay": "2026-12-31",
@@ -501,31 +501,31 @@
     },
     "bengio-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "epoch-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "hf-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "simon-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "karpathy-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "lilian-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "raschka-blog": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "clark-blog": {
       "localDay": "2026-12-31",
@@ -581,7 +581,7 @@
     },
     "hn-discovery": {
       "localDay": "2027-01-01",
-      "checkedAt": "2027-01-01T08:34:16Z"
+      "checkedAt": "2027-01-01T17:36:56Z"
     },
     "cameron-wolfe-blog": {
       "localDay": "2027-01-01",
@@ -1671,7 +1671,31 @@
         "Muhan Xiao",
         "Shijian Li"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Muhan Xiao",
+          "institutions": [
+            "College of Artificial Intelligence, Zhejiang University"
+          ]
+        },
+        "last": {
+          "name": "Shijian Li",
+          "institutions": [
+            "College of Computer Science and Technology, Zhejiang University"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.50820",
+        "corresponding": [
+          {
+            "name": "Shijian Li",
+            "institutions": [
+              "College of Computer Science and Technology, Zhejiang University"
+            ]
+          }
+        ]
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50764",
@@ -1707,7 +1731,20 @@
         "Min Ji",
         "Ji Wang"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Wentao Liu",
+          "institutions": []
+        },
+        "last": {
+          "name": "Ji Wang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.50764",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50760",
@@ -1737,7 +1774,20 @@
         "Ariste Yougbar\\'e",
         "Eric Kambir\\'e"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Ariste Yougbar\\'e",
+          "institutions": []
+        },
+        "last": {
+          "name": "Eric Kambir\\'e",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.50760",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50743",
@@ -1766,7 +1816,24 @@
       "authorNames": [
         "Aadi Palnitkar"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Aadi Palnitkar",
+          "institutions": [
+            "University of Maryland, College Park"
+          ]
+        },
+        "last": {
+          "name": "Aadi Palnitkar",
+          "institutions": [
+            "University of Maryland, College Park"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.50743",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50731",
@@ -1798,7 +1865,20 @@
         "Elad Ben-Zaken",
         "Roei Zigelman"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Ruslan Berdichevsky",
+          "institutions": []
+        },
+        "last": {
+          "name": "Roei Zigelman",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/html/2612.50731",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50727",
@@ -1831,7 +1911,24 @@
         "Raiyan Ahmed",
         "Sanjeda Akter"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Md Najmus Swaqeeb",
+          "institutions": [
+            "BRAC University, Bangladesh"
+          ]
+        },
+        "last": {
+          "name": "Sanjeda Akter",
+          "institutions": [
+            "BRAC University, Bangladesh"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.50727",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50713",
@@ -1864,7 +1961,20 @@
         "Batuhan Kalem",
         "Erdem Ata"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Yusuf Sezer Car",
+          "institutions": []
+        },
+        "last": {
+          "name": "Erdem Ata",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.50713",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50702",
@@ -1895,7 +2005,22 @@
         "Xue Yuan",
         "Zishuo Guo"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Weiye Yuan",
+          "institutions": []
+        },
+        "last": {
+          "name": "Zishuo Guo",
+          "institutions": [
+            "School of Automation and Intelligence, Beijing Jiaotong University, Beijing, China"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.50702",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50620",
@@ -1925,7 +2050,26 @@
       "authorNames": [
         "Weiping Yan"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Weiping Yan",
+          "institutions": [
+            "Department of Computer Science and Engineering, University of Minnesota, Minneapolis, MN, USA",
+            "Department of Electrical and Computer Engineering, University of Minnesota, Minneapolis, MN, USA"
+          ]
+        },
+        "last": {
+          "name": "Weiping Yan",
+          "institutions": [
+            "Department of Computer Science and Engineering, University of Minnesota, Minneapolis, MN, USA",
+            "Department of Electrical and Computer Engineering, University of Minnesota, Minneapolis, MN, USA"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.50620",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50600",
@@ -1956,7 +2100,20 @@
         "Debarghya Ghoshdastidar",
         "Harish Guruprasad Ramaswamy"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Alexandru Cr\\u{a}ciun",
+          "institutions": []
+        },
+        "last": {
+          "name": "Harish Guruprasad Ramaswamy",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.50600",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50566",
@@ -1986,7 +2143,20 @@
         "Kai-Chieh Hsu",
         "Tian-Sheuan Chang"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Kai-Chieh Hsu",
+          "institutions": []
+        },
+        "last": {
+          "name": "Tian-Sheuan Chang",
+          "institutions": []
+        },
+        "source": "https://arxiv.org/abs/2612.50566",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50434",
@@ -2019,7 +2189,24 @@
         "Stephen D. Wilson",
         "William Yang Wang"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Alfonso Amayuelas",
+          "institutions": [
+            "UC Santa Barbara"
+          ]
+        },
+        "last": {
+          "name": "William Yang Wang",
+          "institutions": [
+            "UC Santa Barbara"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.50434",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50395",
@@ -2057,7 +2244,24 @@
         "Stephan Sigg",
         "Flora Salim"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Du Yin",
+          "institutions": [
+            "University of New South Wales, Sydney, Australia"
+          ]
+        },
+        "last": {
+          "name": "Flora Salim",
+          "institutions": [
+            "University of New South Wales, Sydney, Australia"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.50395",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50393",
@@ -2090,7 +2294,22 @@
         "Di Yin",
         "Qiang Lin"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Yunjia Xi",
+          "institutions": []
+        },
+        "last": {
+          "name": "Qiang Lin",
+          "institutions": [
+            "1 Tencent Youtu Lab"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.50393",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50363",
@@ -2123,7 +2342,27 @@
         "Christos Anagnostopoulos",
         "Dongzhu Liu"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Ke Xiao",
+          "institutions": []
+        },
+        "last": {
+          "name": "Dongzhu Liu",
+          "institutions": [
+            "School of Computing Science, University of Glasgow, Glasgow, United Kingdom"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.50363",
+        "corresponding": [
+          {
+            "name": "Ke Xiao",
+            "institutions": []
+          }
+        ]
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50342",
@@ -2152,7 +2391,26 @@
       "authorNames": [
         "Eduardo Fonseca"
       ],
-      "firstSeenAt": "2027-01-01T08:34:16Z"
+      "firstSeenAt": "2027-01-01T08:34:16Z",
+      "authorship": {
+        "first": {
+          "name": "Eduardo Fonseca",
+          "institutions": [
+            "Aboard AI, Inc.",
+            "ORCID: 0009-0001-7760-3278"
+          ]
+        },
+        "last": {
+          "name": "Eduardo Fonseca",
+          "institutions": [
+            "Aboard AI, Inc.",
+            "ORCID: 0009-0001-7760-3278"
+          ]
+        },
+        "source": "https://arxiv.org/html/2612.50342",
+        "corresponding": []
+      },
+      "authorshipChecked": "2027-01-01"
     },
     {
       "url": "https://arxiv.org/abs/2612.50278",
@@ -3957,6 +4215,87 @@
     }
   ],
   "social": [
+    {
+      "source": "wechat-frontier",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc0MTMwMA%3D%3D&mid=2247619868&idx=1&sn=343293d9d12fb8c5ea34151994950493",
+      "title": "LeWAM让世界模型学会直接做出动作，真机任务成功率飙升！",
+      "publishedAt": "2027-01-01T08:51:00Z",
+      "topics": [
+        "multimodal"
+      ],
+      "excerpt": "让机器人在动手之前先在脑子里演一遍，这是世界模型最常见的用法。模型读一张当前画面，再读一串候选动作，预测这串动作做完之后画面会变成什么样。系统从一大批候选里挑最…",
+      "reading": {},
+      "firstSeenAt": "2027-01-01T17:36:56Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247975313&idx=1&sn=dfdfc81ef09c1760e8567c1fbbaec036",
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "publishedAt": "2027-01-01T04:59:52Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "鹭羽 发自 凹非寺量子位 | 公众号 QbitAI不ber，Skydive刚把实时交互炒热，开源界这么快就杀出狠角色了？？今天刷到蚂蚁刚开源的语音模型LLaDA…",
+      "reading": {},
+      "firstSeenAt": "2027-01-01T17:36:56Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247975313&idx=3&sn=ea550caafa7f7f8b2fc61ec41d22549a",
+      "title": "4B开源模型打赢GPT-5.4？秘诀是给它请了个“反面教师”",
+      "publishedAt": "2027-01-01T04:59:52Z",
+      "topics": [
+        "llm",
+        "learning",
+        "multimodal"
+      ],
+      "excerpt": "CV-OPD团队 投稿量子位 | 公众号QbitAI图中小女孩穿着什么颜色的衣服？当研究人员遮住图片中女孩的衣服后，经过视觉蒸馏训练的多模态大模型依然给出了正确…",
+      "reading": {
+        "kind": "公开索引摘编",
+        "points": [
+          "当研究人员遮住图片中女孩的衣服后，经过视觉蒸馏训练的多模态大模型依然给出了正确答案：粉色。"
+        ],
+        "images": [],
+        "links": []
+      },
+      "firstSeenAt": "2027-01-01T17:36:56Z"
+    },
+    {
+      "source": "wechat-qbitai",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247975313&idx=4&sn=579729f687f2401152550cbb3316355d",
+      "title": "量子位编辑作者招聘",
+      "publishedAt": "2027-01-01T04:59:52Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "编辑部 发自 凹非寺量子位 | 公众号 QbitAIAI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来量子位呢？我们是一家以追踪AI新进展为核心的内容平…",
+      "reading": {},
+      "firstSeenAt": "2027-01-01T17:36:56Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651084494&idx=1&sn=dfec2d4d5729363da11b5b1d6f98092a",
+      "title": "OpenAI连发55篇论文，神秘AI挑战霍金赌局",
+      "publishedAt": "2027-01-01T04:20:47Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "编辑｜Neo2026 年的最后一天，OpenAI 给数学界送来了一份重磅年终礼物。在 GitHub 上，OpenAI 更新了自己的数学研究仓库，一口气上传了 5…",
+      "reading": {},
+      "firstSeenAt": "2027-01-01T17:36:56Z"
+    },
+    {
+      "source": "wechat-jiqizhixin",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651084494&idx=2&sn=1eab3b23e5feb8a6f2666ddca4fdcf44",
+      "title": "Nature Scientific Data｜移动网络数据「求而不得」？清华、北邮团队基于生成式AI发布40城蜂窝网络数据集",
+      "publishedAt": "2027-01-01T04:20:47Z",
+      "topics": [
+        "ai-news"
+      ],
+      "excerpt": "图 1｜MobileCN 发布中国 40 城合成蜂窝网络数据集移动网络活动数据——包括活跃用户数、下行流量等——是无线基础设施优化和城市社会计算研究的「地基」。…",
+      "reading": {},
+      "firstSeenAt": "2027-01-01T17:36:56Z"
+    },
     {
       "source": "wechat-ainlp",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ%3D%3D&mid=2650460599&idx=1&sn=594366cd9594ca01720a2c6cb69e4ac1",
@@ -6442,55 +6781,22 @@
       "excerpt": "当Coding Agent已经能写代码，下一步是什么？英伟达联合CMU、MIT等团队给出的答案是：让Agent优化支撑自己运行的GPU Kernel，用Toke…",
       "reading": {},
       "firstSeenAt": "2026-12-26T01:23:40Z"
-    },
-    {
-      "source": "wechat-ainlp",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ%3D%3D&mid=2650460020&idx=1&sn=38fd90809464955bd04b695863930643",
-      "title": "拿DeepSeek-V4基座重训，他们做出反超官方的开源Agent模型",
-      "publishedAt": "2026-12-25T09:01:43Z",
-      "topics": [
-        "open-model",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "拿同一颗DeepSeek-V4-Flash裸基座重头后训练，Prime Intellect做出一款284B开源Agent模型：⁠INTELLECT-4。先跑13…",
-      "reading": {
-        "kind": "公开索引摘编",
-        "points": [
-          "拿同一颗DeepSeek-V4-Flash裸基座重头后训练，Prime Intellect做出一款284B开源Agent模型：⁠INTELLECT-4。"
-        ],
-        "images": [],
-        "links": []
-      },
-      "firstSeenAt": "2026-12-25T14:55:55Z"
-    },
-    {
-      "source": "wechat-ai-frontline",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA%3D%3D&mid=2247670525&idx=1&sn=725beb1d4a4449b9b9949a7f32f30838",
-      "title": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
-      "publishedAt": "2026-12-25T08:25:14Z",
-      "topics": [
-        "multimodal"
-      ],
-      "excerpt": "作者 | 褚杏娟 “我已经彻底解决了 JEPA。”10 天前，浙江大学博士生孙俊涵（Junhan Sun）的一句话，让 AI 圈吵了起来。有人期待这是世界模型的…",
-      "reading": {},
-      "firstSeenAt": "2026-12-25T14:55:55Z"
-    },
-    {
-      "source": "wechat-aigc-community",
-      "url": "https://mp.weixin.qq.com/s?__biz=Mzg3Mzg5MjY3Nw%3D%3D&mid=2247527585&idx=1&sn=d90c9da1a558fb8a77491dcbacead5dc",
-      "title": "AI上宜都！48小时极限创作！最高奖励3万现金，速冲",
-      "publishedAt": "2026-12-25T04:20:04Z",
-      "topics": [
-        "llm",
-        "learning"
-      ],
-      "excerpt": "专注AIGC技术的专业社区，关注大语言模型（LLM）的发展和应用落地，聚焦LLM及AI技术的市场研究和开发者生态，欢迎关注！END",
-      "reading": {},
-      "firstSeenAt": "2026-12-25T14:55:55Z"
     }
   ],
   "overseas": [
+    {
+      "source": "hn-discovery",
+      "url": "https://www.alphaxiv.org/abs/2612.50818",
+      "title": "The Language Model Proposes, Swarm Refines: Automated Design of Opt. Algorithms",
+      "publishedAt": "2027-01-01T12:27:07Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51146034",
+      "firstSeenAt": "2027-01-01T17:36:56Z"
+    },
     {
       "source": "hn-discovery",
       "url": "https://github.com/getapi-pro/llm-cache-audit",
@@ -6503,6 +6809,19 @@
       "reading": {},
       "discussionId": "51144286",
       "firstSeenAt": "2027-01-01T08:34:16Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://aukenid.com/",
+      "title": "New Local LLM Application for Windows and macOS",
+      "publishedAt": "2027-01-01T02:10:44Z",
+      "topics": [
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51141795",
+      "firstSeenAt": "2027-01-01T17:36:56Z"
     },
     {
       "source": "hn-discovery",
@@ -6703,6 +7022,21 @@
       "reading": {},
       "discussionId": "51133678",
       "firstSeenAt": "2027-01-01T00:49:28Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://www.alexghr.me/blog/coding-agent-identity/",
+      "title": "I stopped letting coding agents pretend to be me",
+      "publishedAt": "2026-12-31T14:46:00Z",
+      "topics": [
+        "coding-agent",
+        "agents",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51133461",
+      "firstSeenAt": "2027-01-01T17:36:56Z"
     },
     {
       "source": "hn-discovery",
@@ -7345,6 +7679,20 @@
       "reading": {},
       "discussionId": "51104827",
       "firstSeenAt": "2026-12-29T18:09:37Z"
+    },
+    {
+      "source": "hn-discovery",
+      "url": "https://quesma.com/blog/backdooring-open-weight-models/",
+      "title": "We backdoored an open-weight model in a day",
+      "publishedAt": "2026-12-29T15:07:42Z",
+      "topics": [
+        "open-model",
+        "llm"
+      ],
+      "excerpt": "",
+      "reading": {},
+      "discussionId": "51104746",
+      "firstSeenAt": "2027-01-01T17:36:56Z"
     },
     {
       "source": "hn-discovery",
@@ -8252,20 +8600,6 @@
     },
     {
       "source": "hn-discovery",
-      "url": "https://quesma.com/blog/backdooring-open-weight-models/",
-      "title": "We backdoored an open-weight model in a day",
-      "publishedAt": "2026-12-25T14:48:07Z",
-      "topics": [
-        "open-model",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "51050095",
-      "firstSeenAt": "2026-12-25T14:55:55Z"
-    },
-    {
-      "source": "hn-discovery",
       "url": "https://www.science.org/doi/10.1126/science.ael6556",
       "title": "Abandonment of safe medical advice by LLM under patient resistance",
       "publishedAt": "2026-12-25T14:45:54Z",
@@ -8307,20 +8641,6 @@
     },
     {
       "source": "hn-discovery",
-      "url": "https://github.com/lukejoconnor/spell",
-      "title": "Spell: A language for self-orchestrating language model agents",
-      "publishedAt": "2026-12-25T12:36:40Z",
-      "topics": [
-        "llm",
-        "agents"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "51048875",
-      "firstSeenAt": "2026-12-25T14:55:55Z"
-    },
-    {
-      "source": "hn-discovery",
       "url": "https://github.com/syrax90/mobaide",
       "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
       "publishedAt": "2026-12-25T12:30:32Z",
@@ -8344,44 +8664,6 @@
       "firstSeenAt": "2026-12-26T01:23:40Z"
     },
     {
-      "source": "simon-blog",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "publishedAt": "2026-12-25T11:31:54Z",
-      "topics": [
-        "coding-agent"
-      ],
-      "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full proc…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "How I build and release Datasette plugins (Datasette Advent Day 25)",
-          "The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts.",
-          "It's on PyPI and you can try it in Datasette Lite ."
-        ],
-        "images": [],
-        "links": [
-          {
-            "url": "https://datasette.io/videos/day-25-building-datasette-plugins",
-            "label": "How I build and release Datasette plugins (Datasette Advent Day 25)"
-          },
-          {
-            "url": "https://github.com/simonw/datasette-plugin",
-            "label": "datasette-plugin cookiecutter template"
-          },
-          {
-            "url": "https://github.com/datasette/datasette-sparklines",
-            "label": "datasette-sparklines"
-          },
-          {
-            "url": "https://pypi.org/project/datasette-sparklines/",
-            "label": "on PyPI"
-          }
-        ]
-      },
-      "firstSeenAt": "2026-12-25T14:55:55Z"
-    },
-    {
       "source": "hn-discovery",
       "url": "https://rex.mindmeld360.com/blog/the-testing-diamond-when-coding-agents-write-your-tests",
       "title": "Coding Agents Broke the Test Pyramid",
@@ -8395,30 +8677,6 @@
       "reading": {},
       "discussionId": "51046691",
       "firstSeenAt": "2026-12-26T15:47:00Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://github.com/ohmywired/omw",
-      "title": "Show HN: Ohmywired helps coding agents talk to each other",
-      "publishedAt": "2026-12-25T03:48:09Z",
-      "topics": [
-        "coding-agent",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "Who said that? I work with several AI assistants at once, using herdr and other…",
-      "reading": {
-        "kind": "公开来源摘编",
-        "points": [
-          "I work with several AI assistants at once, using herdr and other tools to help them work together.",
-          "One of the challenges I kept running into is the fact that agents couldn't easily identify, talk to each other, and most importantly be able to separate messages from me and from other agents.",
-          "This caused my agents (mostly Claude) to spend valuable tokens questioning the validity of messages from other agents."
-        ],
-        "images": [],
-        "links": []
-      },
-      "discussionId": "51045916",
-      "firstSeenAt": "2026-12-25T14:55:55Z"
     },
     {
       "source": "hn-discovery",
@@ -8464,22 +8722,6 @@
       "reading": {},
       "discussionId": "51033760",
       "firstSeenAt": "2026-12-25T20:41:55Z"
-    },
-    {
-      "source": "hn-discovery",
-      "url": "https://www.doit.com/blog/code-graphs-cut-inference-costs",
-      "title": "Do code graphs cut inference costs for AI coding agents?",
-      "publishedAt": "2026-12-23T19:45:48Z",
-      "topics": [
-        "coding-agent",
-        "inference",
-        "agents",
-        "llm"
-      ],
-      "excerpt": "",
-      "reading": {},
-      "discussionId": "51027942",
-      "firstSeenAt": "2026-12-25T14:55:55Z"
     }
   ]
 }

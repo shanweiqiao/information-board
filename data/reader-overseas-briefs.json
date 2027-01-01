@@ -17,41 +17,6 @@
       "summaryZh": "我们通过使用LoRA适配器对Qwen4进行微调，在一天内对一个开放权重模型实施了后门攻击，揭示了隐藏后门的风险以及控制模型行为的挑战。",
       "summaryModel": "Qwen3-1.7B"
     },
-    "https://github.com/lukejoconnor/spell": {
-      "sourceTitle": "Spell: A language for self-orchestrating language model agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Spell：一种用于自编排语言模型智能体的语言",
-      "summaryEn": "Spell is a Lisp dialect embedded in Clojure for self-programmed execution of language model agents, enabling self-orchestrating agents through programmatic context management.",
-      "summaryZh": "Spell 是嵌入到 Clojure 中的一种 Lisp 方言，用于语言模型智能体的自编程执行，能够通过程序化上下文管理实现自编排智能体。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/": {
-      "sourceTitle": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "我如何构建与发布 Datasette 插件（Datasette 冒险日第 25 天）",
-      "summaryEn": "How I build and release Datasette plugins (Datasette Advent Day 25) - datasette-sparklines converts JSON arrays of numbers into inline charts and is available on PyPI.",
-      "summaryZh": "我如何构建和发布 Datasette 插件（Datasette Advent Day 25）——datasette-sparklines 可将数字 JSON 数组转换为内联图表，并已在 PyPI 上发布。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/ohmywired/omw": {
-      "sourceTitle": "Show HN: Ohmywired helps coding agents talk to each other",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Ohmywired助力编程智能体相互交互",
-      "summaryEn": "Ohmywired helps coding agents communicate and distinguish messages from users and other agents.",
-      "summaryZh": "Ohmywired 帮助编程智能体进行通信，并区分来自用户和其他智能体的消息。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.doit.com/blog/code-graphs-cut-inference-costs": {
-      "sourceTitle": "Do code graphs cut inference costs for AI coding agents?",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "代码图能否降低AI编程智能体的推理成本？",
-      "summaryEn": "Do code graphs cut inference costs for AI coding agents?",
-      "summaryZh": "这条动态的主题是“代码图能否降低AI编程智能体的推理成本？”。"
-    },
     "https://github.com/italianconcerto/roguelm": {
       "sourceTitle": "Show HN: Rogue edits open-weight language models without using a refusal vector",
       "scope": "excerpt",
@@ -1033,6 +998,33 @@
       "titleZh": "代码审查画布——一项助力编程智能体进行可视化交流的能力",
       "summaryEn": "Review Canvas simplifies reviewing long agent chats by presenting decisions and work in a single browser page, enhancing clarity and reducing cognitive overload for coding agents like Claude Code, Codex, and Grok Bot.",
       "summaryZh": "代码审查画布通过将决策和工作内容呈现在单个浏览器页面中，简化了对长篇智能体聊天的审查，从而提升了清晰度，并减轻了 Claude Code、Codex 和 Grok Bot 等编程智能体的认知负荷。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.alphaxiv.org/abs/2612.50818": {
+      "sourceTitle": "The Language Model Proposes, Swarm Refines: Automated Design of Opt. Algorithms",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "语言模型提出，群体优化完善：最优算法自动化设计",
+      "summaryEn": "The author presents SwarmRefine, a system that separates the writing and refining of optimization algorithms, allowing a model to propose algorithms and a swarm of agents to refine them without the cost of repeated calls.",
+      "summaryZh": "作者提出了SwarmRefine，这是一个将优化算法的编写与优化分离的系统，使得模型能够提出算法，由一组智能体对其进行优化，而无需承担重复调用的开销。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://aukenid.com/": {
+      "sourceTitle": "New Local LLM Application for Windows and macOS",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "面向 Windows 和 macOS 的全新本地大语言模型应用",
+      "summaryEn": "A new local LLM application for Windows and macOS allows users to chat, summarize documents, and draft side-by-side, with a 30-day trial and annual subscription at $10, ensuring privacy and local inference.",
+      "summaryZh": "一款面向 Windows 和 macOS 的全新本地大语言模型应用允许用户进行聊天、文档摘要和并排起草，提供 30 天试用以及每年 10 美元的订阅服务，确保隐私与本地推理。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://www.alexghr.me/blog/coding-agent-identity/": {
+      "sourceTitle": "I stopped letting coding agents pretend to be me",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "我不再允许编程智能体冒充我",
+      "summaryEn": "I stopped letting coding agents pretend to be me, using Pact to let them sign commits and push as alexghr-bot without exposing the bot's private SSH key.",
+      "summaryZh": "我不再允许编程智能体冒充我，而是使用 Pact 让它们以 alexghr-bot 的身份签署提交并推送代码，同时不暴露该机器人的私有 SSH 密钥。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
