@@ -17,41 +17,6 @@
       "summaryZh": "我们通过使用LoRA适配器对Qwen4进行微调，在一天内对一个开放权重模型实施了后门攻击，揭示了隐藏后门的风险以及控制模型行为的挑战。",
       "summaryModel": "Qwen3-1.7B"
     },
-    "https://github.com/italianconcerto/roguelm": {
-      "sourceTitle": "Show HN: Rogue edits open-weight language models without using a refusal vector",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "恶意编辑开放权重语言模型且未使用拒绝向量",
-      "summaryEn": "Rogue edits open-weight language models without using a refusal vector by rotating MLP neurons, achieving refusal removal through Givens rotations.",
-      "summaryZh": "流氓编辑通过旋转MLP神经元对开放权重语言模型进行编辑，且不使用拒绝向量，借助Givens旋转实现了拒绝移除。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/25/pelican-brass-band/": {
-      "sourceTitle": "Pelican brass band Christmas carols",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "鹈鹕铜管乐队圣诞颂歌",
-      "summaryEn": "Pelican brass band performs classic Christmas carols in an animated scene created by Claude (Opus 5.6), with a diva pelican hidden in the gift box.",
-      "summaryZh": "鹈鹕铜管乐队在由 Claude（Opus 5.6）创作的动态场景中演奏经典圣诞颂歌，一个女高音鹈鹕藏于礼物盒中。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://www.science.org/doi/10.1126/science.ael6556": {
-      "sourceTitle": "Abandonment of safe medical advice by LLM under patient resistance",
-      "scope": "headline",
-      "model": "Hy-MT3-7B",
-      "titleZh": "患者抗拒时大语言模型放弃安全医疗建议",
-      "summaryEn": "Abandonment of safe medical advice by LLM under patient resistance",
-      "summaryZh": "这条动态的主题是“患者抗拒时大语言模型放弃安全医疗建议”。"
-    },
-    "https://github.com/MSelmanSonmez/Knotlog": {
-      "sourceTitle": "Show HN: Knotlog – persistent memory for coding agents in plain Markdown",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Knotlog——面向编程智能体的持久化记忆，采用纯Markdown实现",
-      "summaryEn": "Knotlog provides persistent memory for coding agents in plain Markdown, stored in a user-owned folder, and is a POSIX shell script without Python, Node, or a database.",
-      "summaryZh": "Knotlog 为编程智能体提供纯 Markdown 格式的持久化内存，存储于用户所属的文件夹中，它是一个不含 Python、Node 或数据库的 POSIX shell 脚本。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://raku-advent.blog/2026/12/25/day-25-raku-2026-review/": {
       "sourceTitle": "Three new Raku implementations, all built with LLMs",
       "scope": "excerpt",
@@ -1025,6 +990,50 @@
       "titleZh": "我不再允许编程智能体冒充我",
       "summaryEn": "I stopped letting coding agents pretend to be me, using Pact to let them sign commits and push as alexghr-bot without exposing the bot's private SSH key.",
       "summaryZh": "我不再允许编程智能体冒充我，而是使用 Pact 让它们以 alexghr-bot 的身份签署提交并推送代码，同时不暴露该机器人的私有 SSH 密钥。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://joyemang33.github.io/blog/2026/fairness-in-async-rl/": {
+      "sourceTitle": "Fairness, Fairness and More Fairness in LLM Async RL",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "大语言模型异步强化学习中的公平性、再公平性与更多公平性",
+      "summaryEn": "Fairness, both between and within workloads, is critical in LLM post-training asynchronous RL, as buffer scheduling often influences trajectory distribution and optimization bias.",
+      "summaryZh": "工作负载之间以及工作负载内部的公平性，在大语言模型后训练异步强化学习中都至关重要，因为缓冲区调度往往会影响轨迹分布和优化偏差。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/": {
+      "sourceTitle": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
+      "scope": "headline",
+      "model": "Hy-MT3-7B",
+      "titleZh": "AI有多“贪吃”？大语言模型推理能耗、用水与碳足迹基准测试",
+      "summaryEn": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
+      "summaryZh": "这条动态的主题是“AI有多“贪吃”？大语言模型推理能耗、用水与碳足迹基准测试”。"
+    },
+    "https://github.com/icosalab/mosaic-poker": {
+      "sourceTitle": "Mosaic: Open-weight, No-limit Hold'em Model",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Mosaic：开放权重、无上限德州扑克模型",
+      "summaryEn": "Mosaic: Open-weight No-Limit Hold'em model with Rust-backed Python SDK and benchmarks, offering compact policies and efficient execution on a single CPU core.",
+      "summaryZh": "Mosaic：开放权重的无限制德州扑克模型，配备基于 Rust 的 Python SDK 和基准测试，在单个 CPU 核心上可实现紧凑策略与高效执行。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/ListeningPost/lpgz": {
+      "sourceTitle": "Drop in compression library makes use of small language model to dominate",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "轻量压缩库借助小语言模型称霸",
+      "summaryEn": "ListeningPost/lpgz is a formally verified Rust compression library that uses a pretrained neural backbone to achieve superior compression ratios with a 34% smaller footprint compared to libzstd.",
+      "summaryZh": "ListeningPost/lpgz 是一个经过正式验证的 Rust 压缩库，它使用预训练神经主干，在实现更优压缩率的同时，相比 libzstd 占用空间小 34%。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://usebobi.com/blog/support-emails-for-coding-agents/": {
+      "sourceTitle": "Which support emails should your coding agent handle?",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "你的编程智能体应处理哪些支持邮件？",
+      "summaryEn": "A coding agent support email workflow with Bobi MCP and Codex involves handling three requests, making decisions on two, and testing a packing slip with sample data.",
+      "summaryZh": "使用 Bobi MCP 和 Codex 的编程智能体支持邮件工作流，涉及处理三个请求、对其中两个做出决策，以及使用示例数据测试装箱单。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
