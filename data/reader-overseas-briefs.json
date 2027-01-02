@@ -1017,6 +1017,24 @@
       "summaryEn": "Claudebus is a single-file, zero-dependency LAN message bus for AI coding agents, enabling direct communication between machines on a local network without requiring a human copy-paste bridge.",
       "summaryZh": "Claudebus 是一个单文件、零依赖的局域网消息总线，专为 AI 编程智能体设计，可实现本地网络中机器之间的直接通信，无需人工复制粘贴作为桥梁。",
       "summaryModel": "Qwen3-1.7B"
+    },
+    "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms": {
+      "sourceTitle": "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs [video]",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "从发现漏洞到发布修复：大语言模型时代扩展 Firefox 安全防护 [视频]",
+      "summaryEn": "Firefox's security bug discovery increased sevenfold in 2026, driven by LLMs like Claude Mythos Preview, leading to improved fixes and faster patching in the face of attacks.",
+      "summaryZh": "2026年，Firefox的安全漏洞发现量增长了七倍，这得益于Claude Mythos Preview等大语言模型，从而在面临攻击时带来了更优的修复方案和更快的补丁发布。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://clayengine.com/": {
+      "sourceTitle": "Clay Engine – A game engine built for your coding agent",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Clay Engine——专为你的编程智能体打造的游戏引擎",
+      "summaryEn": "Clay Engine is a free game engine for creating 2D and 3D games for desktop and mobile, with no royalties.",
+      "summaryZh": "Clay Engine 是一款免费游戏引擎，可用于为桌面和移动设备制作 2D 和 3D 游戏，且无需支付版税。",
+      "summaryModel": "Qwen3-1.7B"
     }
   }
 }
