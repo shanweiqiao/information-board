@@ -17,42 +17,6 @@
       "summaryZh": "我们通过使用LoRA适配器对Qwen4进行微调，在一天内对一个开放权重模型实施了后门攻击，揭示了隐藏后门的风险以及控制模型行为的挑战。",
       "summaryModel": "Qwen3-1.7B"
     },
-    "https://github.com/tinybigideas/lobe-market": {
-      "sourceTitle": "Lobe Market – deterministic multi-agent evolution, no LLM-as-judge",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Lobe市场——确定性多智能体演化，无需大语言模型作为评判者",
-      "summaryEn": "Lobe Market is a deterministic multi-agent evolution framework where four specialist lobes compete to patch code, scored by hard gates and tests, with no LLM-as-judge.",
-      "summaryZh": "Lobe Market 是一个确定性多智能体演化框架，其中四个专业叶节点竞相修补代码，由硬门控和测试进行评分，不采用大语言模型作为评判者。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://simonwillison.net/2026/Dec/26/sholto-douglas/": {
-      "sourceTitle": "Quoting Sholto Douglas, Anthropic",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "援引肖尔托·道格拉斯的话，Anthropic",
-      "summaryEn": "Anthropic's 5.6 model is the smartest but overly paranoid, hindering productivity due to its self-imposed rules.",
-      "summaryZh": "Anthropic的5.6模型是最聪明的，但过度多疑，因其自我设定的规则而阻碍了生产力。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://llmstack-book.hitzel.net/": {
-      "sourceTitle": "The LLM Stack: A Practical Guide to Understanding AI",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "大语言模型技术栈：理解人工智能实用指南",
-      "summaryEn": "The LLM Stack: A Practical Guide to Understanding AI provides an online HTML version that breaks down modern AI systems into six clear layers for effective understanding.",
-      "summaryZh": "《大语言模型技术栈：理解人工智能实用指南》提供了一个在线HTML版本，该版本将现代人工智能系统划分为六个清晰的层级，以便有效理解。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://perf.voidzero.dev/": {
-      "sourceTitle": "Prompts to upgrade your JavaScript tooling with your coding agent",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "借助编程智能体升级你的 JavaScript 工具链的提示词",
-      "summaryEn": "Prompts to upgrade your JavaScript tooling with your coding agent, including Vite+ and Oxlint, to enhance performance and reduce dependencies.",
-      "summaryZh": "使用你的编程智能体升级你的 JavaScript 工具链的提示，包括 Vite+ 和 Oxlint，以提升性能并减少依赖。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://github.com/CyberTofue/Superintelligence-1": {
       "sourceTitle": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
       "scope": "excerpt",
@@ -1034,6 +998,42 @@
       "titleZh": "Clay Engine——专为你的编程智能体打造的游戏引擎",
       "summaryEn": "Clay Engine is a free game engine for creating 2D and 3D games for desktop and mobile, with no royalties.",
       "summaryZh": "Clay Engine 是一款免费游戏引擎，可用于为桌面和移动设备制作 2D 和 3D 游戏，且无需支付版税。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://book.weightle.ss/": {
+      "sourceTitle": "Model Internals: A rev-eng guide to following LLM from checkpoint to execution",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "模型内部机制：从检查点到执行的 大语言模型 重新工程化指南",
+      "summaryEn": "The text describes a guide that outlines the process of tracing a language model's behavior from its training checkpoints to its actual execution, presented in an interactive format by Matt Suiche with a foreword by Dark Jensen.",
+      "summaryZh": "该文本介绍了一份指南，概述了从语言模型的训练检查点追溯其实际执行行为的流程；该指南由 Matt Suiche 以交互式形式呈现，并由 Dark Jensen 撰写序言。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/czfygc/multi-agent-team-playbook": {
+      "sourceTitle": "Templates for running multiple AI coding agents as a team",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "多人工智能编程智能体协同运行的模板",
+      "summaryEn": "Templates for running multiple AI coding agents as a team, including dispatch, handoff, non-author review, and evidence gates, are available under MIT licensing.",
+      "summaryZh": "用于以团队形式运行多个 AI 编程智能体的模板，包括调度、交接、非作者代码审查和证据关卡，均依据 MIT 许可协议提供。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2027/Jan/2/trivial/": {
+      "sourceTitle": "No more trivial problems",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "再无琐碎问题",
+      "summaryEn": "The author discusses how the traditional distinction between \"trivial\" and \"non-trivial\" in programming has become less meaningful with the rise of imagination-class models, which make many tasks appear simple by default.",
+      "summaryZh": "作者探讨了随着想象力级模型的兴起，编程中“琐碎”与“非琐碎”的传统区分已变得意义减弱，这类模型会使许多任务默认显得简单。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/veracust-HQ/sieveroute": {
+      "sourceTitle": "Show HN: SieveRoute – Deterministic LLM eval (SQLite WASM) and cascade router",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "SieveRoute——确定性大语言模型评估（SQLite WASM）与级联路由器",
+      "summaryEn": "SieveRoute enables deterministic LLM evaluation and cascade routing with audited transcripts, featuring SQLite WASM, Zod, and policy gates, and is part of the Kaggle v1.1 benchmark.",
+      "summaryZh": "SieveRoute 支持基于经审核转录文本的确定性大语言模型评估与级联路由，集成了 SQLite WASM、Zod 和策略门控，是 Kaggle v1.1 基准测试的一部分。",
       "summaryModel": "Qwen3-1.7B"
     }
   }
