@@ -997,6 +997,34 @@
       }
     },
     {
+      "id": "W2604763608",
+      "year": 2017,
+      "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
+      "alias": "Finn et al.",
+      "author": "Chelsea Finn",
+      "topic": "train",
+      "url": "https://arxiv.org/abs/1703.03400",
+      "citations": 16783,
+      "zh": "该算法采用模型不可知的元学习，在多种任务上训练模型，从而能够在少量样本下实现快速适应。",
+      "en": "The algorithm uses model-agnostic meta-learning to train a model on a variety of tasks, enabling fast adaptation with few samples.",
+      "brief": {
+        "background": {
+          "zh": "将深度网络快速高效地适配到新任务上的挑战，是机器学习中的一个关键问题。",
+          "en": "The challenge of adapting deep networks to new tasks quickly and efficiently is a key issue in machine learning."
+        },
+        "contribution": {
+          "zh": "该方法提升了泛化性能，并加速了强化学习中的微调。",
+          "en": "The method improves generalization performance and accelerates fine-tuning in reinforcement learning."
+        },
+        "effect": {
+          "zh": "该方法在两个少样本图像分类基准数据集上取得了最先进的结果。",
+          "en": "The approach achieves state-of-the-art results on two few-shot image classification benchmarks."
+        }
+      },
+      "addedAt": "2027-01-02",
+      "generated": true
+    },
+    {
       "id": "W2766453196",
       "year": 2017,
       "title": "Graph Attention Networks",
@@ -2154,5 +2182,5 @@
       "addedAt": "2026-12-28"
     }
   ],
-  "lastDiscovery": "2027-01-01"
+  "lastDiscovery": "2027-01-02"
 }

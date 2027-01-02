@@ -17,60 +17,6 @@
       "summaryZh": "我们通过使用LoRA适配器对Qwen4进行微调，在一天内对一个开放权重模型实施了后门攻击，揭示了隐藏后门的风险以及控制模型行为的挑战。",
       "summaryModel": "Qwen3-1.7B"
     },
-    "https://raku-advent.blog/2026/12/25/day-25-raku-2026-review/": {
-      "sourceTitle": "Three new Raku implementations, all built with LLMs",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "三项全新Raku实现，均基于大语言模型构建",
-      "summaryEn": "Three new Raku implementations, developed with LLMs, are in progress, offering executable versions that run at least a significant portion of the Official Raku Test Suite.",
-      "summaryZh": "三个利用大语言模型开发的新版 Raku 实现正在进行中，提供可执行版本，这些版本能够运行官方 Raku 测试套件中的至少相当大一部分。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://representation-personal-site.vercel.app/writing/learned-pruning/": {
-      "sourceTitle": "Letting a language model choose its own shape",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "让语言模型自行决定形态",
-      "summaryEn": "Letting a language model choose its own shape involves deleting parts to achieve faster performance on an H100, with varying quality outcomes depending on the method used.",
-      "summaryZh": "让语言模型自行选择其结构，涉及删除部分内容，以便在 H100 上实现更快的性能；根据所采用的方法不同，最终效果的质量也会有所差异。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://github.com/syrax90/mobaide": {
-      "sourceTitle": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "Mobaide——无需SSH，即可在所有电脑上使用编程智能体",
-      "summaryEn": "Mobaide is a free, open-source app for running AI coding agents on computers via phone or desktop browser.",
-      "summaryZh": "Mobaide 是一款免费的开源应用，可通过手机或桌面浏览器在电脑上运行 AI 编程智能体。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://dotfizz.design/": {
-      "sourceTitle": "Show HN: A design reference library for both humans and coding agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "面向人类与编程智能体的设计参考库",
-      "summaryEn": "A design reference library for both humans and coding agents that compares website screenshots, typography, and color palettes across devices and explores original motion studies.",
-      "summaryZh": "一个面向人类与编程智能体的设计参考库，用于跨设备比较网站截图、排版和配色方案，并探索原创动态研究。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a": {
-      "sourceTitle": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "格鲁格式脑洞大开的AI开发者：大语言模型附录（2025）",
-      "summaryEn": "A survivor's guide to coding when the robots are helping (badly), offering insights into the challenges and complexities of using LLMs in development.",
-      "summaryZh": "当机器人（糟糕地）提供帮助时，面向开发者的编码生存指南，深入剖析在开发中使用大语言模型的挑战与复杂性。",
-      "summaryModel": "Qwen3-1.7B"
-    },
-    "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/": {
-      "sourceTitle": "A 2019 I2C Robotics Board, Revisited with AI Coding Agents",
-      "scope": "excerpt",
-      "model": "Hy-MT3-7B",
-      "titleZh": "2019款I2C机器人开发板，借助AI编程智能体再度审视",
-      "summaryEn": "A 2019 I2C Robotics Board, Revisited with AI Coding Agents, highlights the challenges of building a software-first robotics board with I2C sensors and motors on WiFi, and the potential of AI coding agents like Gorai to simplify the process.",
-      "summaryZh": "2019年I2C机器人开发板，结合AI编程智能体重新审视，凸显了在WiFi环境下打造配备I2C传感器和电机的软件优先机器人开发板的挑战，以及像Gorai这样的AI编程智能体简化该流程的潜力。",
-      "summaryModel": "Qwen3-1.7B"
-    },
     "https://github.com/tinybigideas/lobe-market": {
       "sourceTitle": "Lobe Market – deterministic multi-agent evolution, no LLM-as-judge",
       "scope": "excerpt",
@@ -1034,6 +980,42 @@
       "titleZh": "你的编程智能体应处理哪些支持邮件？",
       "summaryEn": "A coding agent support email workflow with Bobi MCP and Codex involves handling three requests, making decisions on two, and testing a packing slip with sample data.",
       "summaryZh": "使用 Bobi MCP 和 Codex 的编程智能体支持邮件工作流，涉及处理三个请求、对其中两个做出决策，以及使用示例数据测试装箱单。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms/": {
+      "sourceTitle": "2026 in LLMs: The year of tools in a loop",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "2026年大语言模型领域：工具闭环之年",
+      "summaryEn": "2026 marked a pivotal year for LLMs, with AI labs discovering a business model that secured Anthropic a trillion-dollar IPO and agents emerging as a valuable software category.",
+      "summaryZh": "2026年对大语言模型而言是一个关键之年，AI实验室发现了一种商业模式，为Anthropic带来了价值万亿美元的IPO，同时智能体也崛起为一个有价值的软件类别。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://sfcontext.com/p/bjbjib8ASj8FgnN6gJAD4g": {
+      "sourceTitle": "A spreadsheet of 1000 companies working on inference/training services for LLM's",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "一份涵盖1000家从事大语言模型推理/训练服务公司的电子表格",
+      "summaryEn": "A spreadsheet of 1000 companies working on inference/training services for LLM's, with evidence behind each row.",
+      "summaryZh": "一份包含1000家从事大语言模型推理/训练服务公司的电子表格，每行均有佐证。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://casimirlab.nl/progress-350m-15b": {
+      "sourceTitle": "GLD-LLM 350M at 15.6B tokens: beating GPT-NL 26B on SQuAD-NL",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "GLD-LLM 350M处理156亿token：在SQuAD-NL上超越GPT-NL 26B",
+      "summaryEn": "GLD-LLM 350M at 15.6B tokens outperforms GPT-NL 26B on SQuAD-NL with 68.5 F1 and 55.2 EM, but faces limitations in understanding dense text and maintaining Engram's factual specialization.",
+      "summaryZh": "GLD-LLM 350M 在 156 亿个 token 下，在 SQuAD-NL 数据集上的表现优于 GPT-NL 26B，F1 得分为 68.5、EM 得分为 55.2，但在理解密集文本以及保持 Engram 的事实专精性方面仍存在局限。",
+      "summaryModel": "Qwen3-1.7B"
+    },
+    "https://github.com/amateurhour81/claudebus": {
+      "sourceTitle": "Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents",
+      "scope": "excerpt",
+      "model": "Hy-MT3-7B",
+      "titleZh": "Claudebus——面向AI编程智能体的430行纯标准库局域网消息总线",
+      "summaryEn": "Claudebus is a single-file, zero-dependency LAN message bus for AI coding agents, enabling direct communication between machines on a local network without requiring a human copy-paste bridge.",
+      "summaryZh": "Claudebus 是一个单文件、零依赖的局域网消息总线，专为 AI 编程智能体设计，可实现本地网络中机器之间的直接通信，无需人工复制粘贴作为桥梁。",
       "summaryModel": "Qwen3-1.7B"
     }
   }

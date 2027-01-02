@@ -43,23 +43,6 @@
       "source": "ellis"
     },
     {
-      "title": "Marlowe | AI + Data for Science with Leonidas Guibas",
-      "url": "https://hai.stanford.edu/events/marlowe-ai-data-for-science-with-leonidas-guibas-122-430pm-at-coda-e160",
-      "startDay": "2026-12-02",
-      "kind": "talk",
-      "startAt": "2026-12-03T00:30:00Z",
-      "endDay": "2026-12-02",
-      "endAt": "2026-12-03T01:30:00Z",
-      "source": "stanford-hai"
-    },
-    {
-      "title": "NVIDIA & Marlowe | Accelerating Biological Discovery with AI — Youssef Nashed",
-      "url": "https://hai.stanford.edu/events/nvidia-marlowe-accelerating-biological-discovery-with-ai-youssef-nashed",
-      "startDay": "2026-12-02",
-      "kind": "talk",
-      "source": "stanford-hai"
-    },
-    {
       "title": "ELLIS Sites NeurIPS Fest 2026 - Unit Heidelberg",
       "url": "https://ellis.eu/events/ellis-sites-neurips-2026-heidelberg",
       "kind": "conference",
